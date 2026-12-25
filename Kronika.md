@@ -292,7 +292,7 @@ W czerwcu 1664 roku urzędnicy obejrzeli zamek „na kępie między jeziorami�
 
 ### Szewcy i krawiec
 
-W 1724 roku starościna Anna Radziwiłłowa wzięła w obronę człuchowskich szewców. Nikt nie miał im przeszkadzać w handlu na jarmarkach. Dwa lata później zakazano tu przyjeżdżać szewcom z Białego Boru i Czarnego. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Biały Bór poskarżył się na zjeździe w Gniewie. Rada Chojnic ujęła się za obcymi szewcami. Zaproponowała, żeby Debrzno, Człuchów i Biały Bór przyjechały do niej i zakończyły spór „jak najłagodniej”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Jak się skończył, nie wiemy.
+W 1724 roku starościna Anna Radziwiłłowa wzięła w obronę człuchowskich szewców. Nikt nie miał im przeszkadzać w handlu na jarmarkach. Dwa lata później zakazano tu przyjeżdżać szewcom z [Białego Boru](https://adamzorib.github.io/bialy-bor/) i Czarnego. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Biały Bór poskarżył się na zjeździe w Gniewie. Rada Chojnic ujęła się za obcymi szewcami. Zaproponowała, żeby Debrzno, Człuchów i Biały Bór przyjechały do niej i zakończyły spór „jak najłagodniej”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Jak się skończył, nie wiemy.
 
 Ta sama starościna pojechała do Chojnic bronić krawca Hasmanna. Hasmann mówił, że zostanie katolikiem. Potem skazano go na trzy lata wygnania, bo miał grozić burmistrzowi. Jezuici ukryli go u siebie i twierdzili, że świadkowie kłamali. Na prośbę starościny rada pozwoliła mu wrócić do pracy. [48](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=27)
 
@@ -760,7 +760,9 @@ Gazeta opisuje wypadek „żydowskiej kobiety z Człuchowa”. [161](https://ww
 
 ### Siódmy nauczyciel
 
-W 1856 roku gmina postanowiła posyłać dzieci do szkoły miejskiej. [158](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=132) W 1876 roku burmistrz szukał siódmego nauczyciela, wyznania mojżeszowego. Miasto płaciło 750 marek, a gmina żydowska dokładała 600 za lekcje religii. [165](https://www.digitale-sammlungen.de/de/view/bsb11327940?page=742) Wyjeżdżali stąd też ludzie, którym się powiodło. N. L. Weile urodził się w Człuchowie w 1850 roku. W Berlinie w 1879 roku kupił ze wspólnikiem firmę i zrobił z niej dużą hurtownię części do pianin. [166](https://www.digitale-sammlungen.de/de/view/bsb00004267?page=178)
+W 1856 roku gmina postanowiła posyłać dzieci do szkoły miejskiej. [158](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=132) W 1876 roku burmistrz szukał siódmego nauczyciela, wyznania mojżeszowego. Miasto płaciło 750 marek, a gmina żydowska dokładała 600 za lekcje religii. [165](https://www.digitale-sammlungen.de/de/view/bsb11327940?page=742) W wykazie z 1887 roku taki nauczyciel jest: Abraham Ascher, urodzony w 1849 roku. Czy przyjechał na to ogłoszenie, nie wiemy. Pracował z ośmioma ewangelikami i katolikami, a dzieci było w szkole 540. Najstarszy z nauczycieli, Anton Bleske, skończył seminarium jeszcze w 1838 roku. [294](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+Wyjeżdżali stąd też ludzie, którym się powiodło. N. L. Weile urodził się w Człuchowie w 1850 roku. W Berlinie w 1879 roku kupił ze wspólnikiem firmę i zrobił z niej dużą hurtownię części do pianin. [166](https://www.digitale-sammlungen.de/de/view/bsb00004267?page=178)
 
 ### Rok 1900: kłamstwo
 
@@ -1036,7 +1038,7 @@ Gazeta podała dokładną godzinę. 31 marca 2006 roku, 16.29, do Chojnic. Pote
 
 ![Dworzec przed remontem](assets/dworzec2019.webp)
 
-Kwiecień 2019 roku. Zdjęcie: Urząd Miejski w Człuchowie, CC BY-SA 4.0, Wikimedia Commons. [296](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_dworzec_kolejowy_rozbi%C3%B3rka.jpg)
+Kwiecień 2019 roku. Zdjęcie: Urząd Miejski w Człuchowie, CC BY-SA 4.0, Wikimedia Commons. [297](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_dworzec_kolejowy_rozbi%C3%B3rka.jpg)
 
 ### Obelisk i mapa
 
@@ -1054,7 +1056,7 @@ Od 2013 roku muzeum mieści się w zamku, w murach dawnego kościoła ewangel
 
 ![Wieża i muzeum](assets/wieza2026.webp)
 
-Zdjęcie: Tournasol7, wrzesień 2026 roku, CC BY-SA 4.0, Wikimedia Commons. [294](https://commons.wikimedia.org/wiki/File:Czluchow_Castle_(12).jpg)
+Zdjęcie: Tournasol7, wrzesień 2026 roku, CC BY-SA 4.0, Wikimedia Commons. [295](https://commons.wikimedia.org/wiki/File:Czluchow_Castle_(12).jpg)
 
 ### Trzy słuchy z królikiem
 
@@ -1066,7 +1068,7 @@ Pod kościołem świętego Jakuba była krypta starostów z rodu Weiherów. Wł
 
 ![Kościół świętego Jakuba](assets/jakub2018.webp)
 
-Zdjęcie: Andreas Ederus Thorunensis, CC BY-SA 4.0, Wikimedia Commons. [295](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w,_Pomerania,_Poland,_church_of_Saint_Jacob.jpg)
+Zdjęcie: Andreas Ederus Thorunensis, CC BY-SA 4.0, Wikimedia Commons. [296](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w,_Pomerania,_Poland,_church_of_Saint_Jacob.jpg)
 
 ### Dwieście osiemdziesiąt dwie osoby
 
@@ -1308,6 +1310,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Leon** — kupiec, pisał do sejmu
 
+**Abraham Ascher, Anton Bleske** — nauczyciele szkoły miejskiej, 1887 rok
+
 **N. L. Weile** — kupiec z Człuchowa w Berlinie
 
 **Hamburger** — kantor, 1900 rok
@@ -1340,7 +1344,7 @@ Szukaj nazwy *Schlochau*, dawniej też *Slochow* i *Słuchów*. Uważaj: tak sam
 
 Katolicy należeli do parafii świętego Jakuba. Ewangelicy mają własną parafię dopiero od 1826 roku. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274) Wcześniej chodzili do kościoła w Kłodawie i Bińczu, a później przyjeżdżał pastor z Gronowa. Śluby i chrzty dawał im jednak katolicki proboszcz, więc trzeba szukać także w księgach świętego Jakuba. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Gmina żydowska przestała istnieć w 1940 roku. [177](https://spurenimvest.de/2023/06/16/weile-johanna/) Uczniów zakładu dla głuchoniemych przywożono z całej prowincji, więc ich rodziny mogły mieszkać daleko. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
 
-Wspólne pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [297](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [298](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -2311,16 +2315,19 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 293. [„Rocznik Statystyczny Województwa Koszalińskiego”, 1964](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) · PL  
    Ludność miast w latach 1950–1963, powiat według spisu z 1960 r. i ruch naturalny, s. 8, 11, 12 i 19. — Odczyt ze skanu · XII 2026
 
-294. [Zamek w Człuchowie, zdjęcie z września 2026 roku, autor: Tournasol7, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Czluchow_Castle_(12).jpg) · PL  
+294. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+   S. 125–126, nr 39: miejska szkoła wspólna dla wyznań, 9 klas, 9 nauczycieli, 540 uczniów. Rektor Theodor Nauck, piąty nauczyciel Abraham Ascher. — Odczyt ze skanu · XII 2026
+
+295. [Zamek w Człuchowie, zdjęcie z września 2026 roku, autor: Tournasol7, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Czluchow_Castle_(12).jpg) · PL  
    Licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-295. [Kościół św. Jakuba w Człuchowie, zdjęcie z 2 września 2018 roku, autor: Andreas Ederus Thorunensis, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w,_Pomerania,_Poland,_church_of_Saint_Jacob.jpg) · PL  
+296. [Kościół św. Jakuba w Człuchowie, zdjęcie z 2 września 2018 roku, autor: Andreas Ederus Thorunensis, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w,_Pomerania,_Poland,_church_of_Saint_Jacob.jpg) · PL  
    Licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-296. [Dworzec kolejowy w Człuchowie, zdjęcie z 13 kwietnia 2019 roku, Urząd Miejski w Człuchowie, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_dworzec_kolejowy_rozbi%C3%B3rka.jpg) · PL  
+297. [Dworzec kolejowy w Człuchowie, zdjęcie z 13 kwietnia 2019 roku, Urząd Miejski w Człuchowie, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_dworzec_kolejowy_rozbi%C3%B3rka.jpg) · PL  
    Licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-297. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+298. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
