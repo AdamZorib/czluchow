@@ -292,7 +292,7 @@ W czerwcu 1664 roku urzędnicy obejrzeli zamek „na kępie między jeziorami�
 
 ### Szewcy i krawiec
 
-W 1724 roku starościna Anna Radziwiłłowa wzięła w obronę człuchowskich szewców. Nikt nie miał im przeszkadzać w handlu na jarmarkach. Dwa lata później zakazano tu przyjeżdżać szewcom z [Białego Boru](https://adamzorib.github.io/bialy-bor/) i Czarnego. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Biały Bór poskarżył się na zjeździe w Gniewie. Rada Chojnic ujęła się za obcymi szewcami. Zaproponowała, żeby Debrzno, Człuchów i Biały Bór przyjechały do niej i zakończyły spór „jak najłagodniej”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Jak się skończył, nie wiemy.
+W 1724 roku starościna Anna Radziwiłłowa wzięła w obronę człuchowskich szewców. Nikt nie miał im przeszkadzać w handlu na jarmarkach. Dwa lata później zakazano tu przyjeżdżać szewcom z Białego Boru i Czarnego. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Biały Bór poskarżył się na zjeździe w Gniewie. Rada Chojnic ujęła się za obcymi szewcami. Zaproponowała, żeby Debrzno, Człuchów i Biały Bór przyjechały do niej i zakończyły spór „jak najłagodniej”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Jak się skończył, nie wiemy.
 
 Ta sama starościna pojechała do Chojnic bronić krawca Hasmanna. Hasmann mówił, że zostanie katolikiem. Potem skazano go na trzy lata wygnania, bo miał grozić burmistrzowi. Jezuici ukryli go u siebie i twierdzili, że świadkowie kłamali. Na prośbę starościny rada pozwoliła mu wrócić do pracy. [48](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=27)
 
@@ -444,6 +444,10 @@ Król dał ewangelikom dziesięć tysięcy talarów na nowy kościół. Stanął
 
 15 maja 1828 roku kościół poświęcono. Benwitz obliczył, że ewangelicy czekali na regularne nabożeństwa 219 lat. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Do nowej parafii zapisywali się ludzie mieszkający ponad dwadzieścia kilometrów stąd. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274)
 
+### Misa w nowym kształcie
+
+W ewangelickim kościele była stara metalowa misa do chrztu. Taką samą miał kościół w [Pietrzykowie](https://adamzorib.github.io/pietrzykowo/#misa1834). Około 1834 roku miłośnicy historii z Chojnic zapisali, że „z nieznanych powodów” kazano nadać jej nowocześniejszy kształt. To, co było w niej dawne, całkiem zniknęło. [319](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+
 ### Ucieczka z kwarantanny
 
 W 1831 roku przez Prusy szła cholera. Człuchów miał zakład kwarantanny. W sierpniu uciekli z niego dwaj mężczyźni, zatrzymani bez dokumentów i podejrzani o kradzież. Mówili, że są z Nieszawy. Szukano ich przez gazetę. Jeden miał zieloną kurtkę, białe spodnie i krzywy palec. Uciekł bez czapki. [81](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=522) Cholera powiat ominęła. W całej rejencji zachorowało ponad dziewięć tysięcy osób, a tu nikt. [82](https://www.digitale-sammlungen.de/de/view/bsb10085010?page=341)
@@ -464,6 +468,12 @@ W lutym 1838 roku L. P. Lewinsohn zaprosił podróżnych do nowej gospody „P
 
 Stara wieża nie miała dachu, a jej szczyt się kruszył. Około 1844 roku król Fryderyk Wilhelm IV kazał ją naprawić. Wtedy dostała nowe blanki. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) [9](https://www.digitale-sammlungen.de/de/view/bsb00142264?page=627) Te zęby u góry, które widać dziś na każdym zdjęciu, nie są więc średniowieczne.
 
+### Dwadzieścia dwa lata w jednym mieście
+
+Karl Hahlweg był synem zarządcy z Człuchowa. Kiedy w 1838 roku zdawał maturę w Szczecinku, jego ojciec już nie żył. Został doktorem i od 1843 do 1865 roku leczył w Człuchowie. Potem przeniósł się do Görlitz. Umarł tam 28 września 1898 roku. [301](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n23)
+
+Do tej samej szkoły chodzili inni chłopcy stąd. Karl Grützmacher, syn rolnika, był przez trzydzieści sześć lat pastorem w Skokach w Wielkopolsce. [302](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n19) Gustav Wilde, syn człuchowskiego pastora, pracował trzydzieści trzy lata w jednej parafii na Pomorzu. [303](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n34)
+
 ### Poseł ma ustąpić
 
 W 1848 roku w Niemczech pierwszy raz wybierano wspólny parlament. Powiaty człuchowski i złotowski wysłały do Frankfurtu posła Martiny’ego. Zapewniał, że nie jest republikaninem, a potem głosował ze skrajną lewicą. Wyborcy zapłacili za ogłoszenie we frankfurckiej gazecie i wezwali go, żeby ustąpił. Dodali, że i tak prawie nikt go tu nie znał. [90](https://www.digitale-sammlungen.de/de/view/bsb10503264?page=346)
@@ -471,6 +481,12 @@ W 1848 roku w Niemczech pierwszy raz wybierano wspólny parlament. Powiaty cz
 ![List otwarty do posła](assets/wyborcy1848.webp)
 
 Wyborcy z powiatu wzywają Martiny’ego, żeby ustąpił. Frankfurt, lato 1848 roku. [90](https://www.digitale-sammlungen.de/de/view/bsb10503264?page=346)
+
+### Kwiat, który łapie muchy
+
+Nauczyciel Haub z gimnazjum w Chojnicach co roku na wiosnę chodził po okolicy z uczniami albo sam. W 1847 roku wydał spis dzikich roślin, po łacinie. Na łąkach pod Człuchowem w maju kwitł tłustosz. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) To jedna z niewielu polskich roślin, które łapią owady. Muchy przylepiają się do jej liści. [314](https://pl.wikipedia.org/wiki/T%C5%82ustosz_pospolity) Pod koniec lata kwitła tam goryczuszka, a w czerwcu gółka, dziki storczyk o purpurowych, czasem białych kwiatach. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21)
+
+W lasku na wzgórzu Luizy, tym samym, którego burmistrz nie chciał oddać, latem żółto kwitł posłonek. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) Czy te rośliny rosną tu do dziś, nie wiemy.
 
 ### Ksiądz w alkowie
 
@@ -514,6 +530,10 @@ Potrzeba była pilna. Dawne więzienie spłonęło. Więźniów trzymano na stry
 
 Rok 1859 przyniósł suszę, grad, przymrozki i szarańczę. Zimą w powiecie zaczął się głód. „Bezrolni żebrzą półnadzy w sąsiednich powiatach”, pisała gazeta z Magdeburga. [96](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=698) Prywatny list, wydrukowany w marcu, mówił o dziesięciu kobietach, które w ciągu dwóch tygodni umarły w połogu z wycieńczenia. Tego samego dnia półurzędowa gazeta uspokajała, że epidemii tyfusu nie będzie. [97](https://www.digitale-sammlungen.de/de/view/bsb10504921?page=1036)
 
+### Zginął w pojedynku
+
+Johannes Martins, syn urzędnika, urodził się w Człuchowie w 1841 roku. 26 marca 1863 roku zdał maturę w Szczecinku i pojechał do Berlina studiować prawo. Zginął 2 listopada tego samego roku w pojedynku. Miał dwadzieścia dwa lata. [304](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n39) Z kim się pojedynkował i o co poszło, spis nie mówi.
+
 ### Jarmark musi poczekać
 
 Cholera, która w 1831 roku ominęła powiat, przyszła później. W listopadzie 1848 roku umarł na nią w Człuchowie dwudziestosiedmioletni Hans Carl Hellmuth Eggert, czwarty z siedmiu synów pocztowca z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice zawiadomili o tym przez berlińską gazetę. [102](https://www.digitale-sammlungen.de/de/view/bsb10505449?page=1441) We wrześniu 1866 roku z powodu cholery przełożono jarmark o cztery tygodnie. [83](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=282)
@@ -542,6 +562,8 @@ Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodzi�
 
 Pierwsze ćwierćwiecze zakładu dla głuchoniemych: 679 uczniów. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
 
+Synowie nauczycieli zakładu chodzili do gimnazjum w Chojnicach. Maturę zdali tam Franz Spohn w 1894 roku, Karl Eimert, syn dyrektora, w 1901 roku i Walter Nagorsen w 1902 roku. [305](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_001_217387/page/n36) [306](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) [307](https://archive.org/details/kpbc.umk.pl.588_konitz_konigliches_1902_001_211684/page/n28)
+
 ### Trzeci chłopiec
 
 2 lutego 1899 roku przed południem pod dwoma głuchymi chłopcami załamał się lód na jeziorze. Trzeci zdołał wyciągnąć jednego. Drugi, czternastoletni, utonął. [141](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72295934) Gazeta nie podała imienia tego, który ratował.
@@ -568,9 +590,11 @@ Rycina z książki Johannesa Heisego. Po lewej dachy miasta. [8](https://archiv
 
 ### Zimno na dnie
 
-Uczonych bardziej ciekawiło jezioro. Latem 1887 roku botanik Robert Caspary badał rośliny w około stu dwudziestu jeziorach powiatu. O człuchowskim mówił, że to „bogaty magazyn najwspanialszych ramienic”. [126](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=97) Ramienice to podwodne rośliny podobne do skrzypów.
+Uczonych bardziej ciekawiło jezioro. Latem 1887 roku botanik Robert Caspary badał rośliny w około stu dwudziestu jeziorach powiatu. W Człuchowie zaczął od dwóch jezior. Oba nazywały się Amtssee, większe i mniejsze. O mniejszym mówił, że to „bogaty magazyn najwspanialszych ramienic”. [126](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=97) Ramienice to podwodne rośliny podobne do skrzypów.
 
-Rok później przyjechał Arthur Seligo. Jezioro miało 33,3 metra głębokości. Zimą, 18 stycznia 1889 roku, temperaturę na dnie zmierzył człuchowski budowniczy powiatowy Dohne. Było od trzech do trzech i pół stopnia. Dohne narysował też mapę głębokości jeziora. [127](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=685)
+Caspary oglądał też mury. Na ruinie zamku i na zachodniej ścianie ewangelickiego kościoła rosła mała paprotka, zanokcica murowa. W suchym murze zamku trzymał się kozłek, z którego robi się krople na uspokojenie. [316](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
+
+W lipcu 1888 roku przyjechał Arthur Seligo. Większe jezioro miało 33,3 metra głębokości. Zimą, 18 stycznia 1889 roku, temperaturę na dnie zmierzył człuchowski budowniczy powiatowy Dohne. Było od trzech do trzech i pół stopnia. Dohne narysował też mapę głębokości jeziora. [127](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=685) Latem 1889 roku rośliny powiatu spisywał Richard Schultz. Na wycieczkach pomagał mu nauczyciel Lorenz z Człuchowa. [318](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
 W lutym 1891 roku Seligo wydrukował wykaz wód całego dorzecza Gwdy. O człuchowskim jeziorze napisał: „raki wymarły”. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) Zabiła je najpewniej zaraza. W 1883 roku doszła do dorzecza Gwdy i raki padły tam prawie wszędzie. [299](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120) Miasto miało za to szczupaki, leszcze i sielawy, a w innym swoim jeziorze stynki. Wpuszczono też nowe ryby: węgorze, sieje i sandacze, a do małego jeziora karpie. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
@@ -580,7 +604,7 @@ Na początku lat osiemdziesiątych agent namówił wielu mieszczan, żeby ubezpi
 
 ### Osiemdziesięciu na raz
 
-W piątek 13 grudnia 1889 roku był jarmark przed Bożym Narodzeniem. Najlepiej szły zabawki. O ósmej wieczorem burmistrz Klatt zebrał ludzi w sali hotelu Wolffroma. Chciał założyć ochotniczą straż pożarną. Zgłosiło się od razu ponad osiemdziesiąt osób. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251) W mieście, które tyle razy płonęło, nie trzeba było nikogo przekonywać. To już nasz domysł.
+W piątek 13 grudnia 1889 roku był jarmark przed Bożym Narodzeniem. Najlepiej szły zabawki. O ósmej wieczorem burmistrz Klatt zebrał ludzi w sali hotelu Wolffroma. Chciał założyć ochotniczą straż pożarną. Zgłosiło się od razu ponad osiemdziesiąt osób. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251) W mieście, które tyle razy płonęło, nie trzeba było nikogo przekonywać. To już nasz domysł. Do pierwszego pożaru ochotnicy wyjechali 20 września 1890 roku, do [Dębnicy](https://adamzorib.github.io/debnica/#owczarnia1890). Zwierzęta z płonącej owczarni udało się uratować. [321](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
 ### Muzyka w lasku
 
@@ -598,6 +622,8 @@ W październiku 1885 roku otwarto szkołę rolniczą. Uczyła od połowy paźd
 
 1 października 1892 roku otwarto szpital powiatowy. Miał 52 łóżka i dwie siostry diakonisy z Gdańska. W 1898 roku leżało w nim 215 mężczyzn i 36 kobiet. Chory zostawał przeciętnie dwadzieścia pięć dni. Zmarło dwanaście osób. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) Dlaczego kobiet było tak mało, sprawozdanie nie wyjaśnia.
 
+W mieście leczyli też Eugen Ammon i Peter Strowitzki. Obaj skończyli gimnazjum w Chojnicach. Ammon zdał maturę w 1874 roku, a w 1886 roku już nie żył. [309](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [310](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
+
 ### Gaz na świńskim targu
 
 W listopadzie 1900 roku miasto ogłosiło, że chce zbudować gazownię. Miała stanąć nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
@@ -614,6 +640,16 @@ Książka adresowa z około 1896 roku wymienia browar Rudolfa Leya, młyn z p
 
 Na dole trzy wiersze człuchowskiej mleczarni. Nad nimi reklama butów dla koni. [136](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190)
 
+### Urodzeni w Człuchowie
+
+Bernhard Caminer i Felix Finder urodzili się w Człuchowie, w żydowskich rodzinach, w 1862 i 1863 roku. Obaj zdali maturę w Szczecinku i obaj zostali lekarzami. W 1907 roku Finder leczył we Wrocławiu, a Caminer w Elberfeld nad Wupperem. [311](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n52) [312](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n54)
+
+Detloff Klatt, syn burmistrza, urodził się tu 28 maja 1882 roku. W 1901 roku zdał maturę w Chojnicach i wybrał teologię. [306](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) Został pastorem w więzieniu. W 1926 roku wydał książkę „Das Los der Vorbestraften”, czyli „Los ludzi, którzy byli karani”. [313](https://lobid.org/gnd/124448593)
+
+### Wieża widoczna z daleka
+
+W lipcu 1905 roku nauczyciel Fritz Römer stanął na górze Burgwall za [Białym Borem](https://adamzorib.github.io/bialy-bor/#roemer1905). Gołym okiem zobaczył wieżę kościoła w Człuchowie. Zapisał, że stoi około 46 kilometrów dalej. [317](https://archive.org/details/jahresbericht00veregoog/page/n45) Którego kościoła, nie napisał. Kościół ewangelicki był oparty o wieżę zamku, więc może widział właśnie ją.
+
 ### Dom towarowy przy rynku
 
 W 1892 roku hotelarz Janke postawił obok swojego hotelu budynek dla poczty. Pracowało w nim około trzydziestu osób. Poczta jest tam do dziś. Z tego samego roku jest szkoła miejska przy ulicy Szczecińskiej, z ozdobami z ceramiki i aulą pod drewnianym stropem. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
@@ -623,6 +659,8 @@ W 1905 roku naprzeciwko kościoła stanął „Kaufhaus”, dom towarowy żydo
 ### Notariusz w więzieniu
 
 W czerwcu 1897 roku sąd w Chojnicach skazał człuchowskiego adwokata i notariusza Tartarę na sześć lat więzienia. Sprzeniewierzył cudze pieniądze, i to wiele razy. Pisały o tym nawet gazety w Bawarii. [137](https://www.digitale-sammlungen.de/de/view/bsb11790281?page=599)
+
+Najpewniej był to Max Tartara. Maturę zdał w Chojnicach w 1872 roku, a w 1886 roku był już adwokatem w Człuchowie. [308](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44)
 
 ### Trzydzieści marek za ciche msze
 
@@ -772,7 +810,7 @@ Gazeta opisuje wypadek „żydowskiej kobiety z Człuchowa”. [160](https://ww
 
 ### Siódmy nauczyciel
 
-W 1856 roku gmina postanowiła posyłać dzieci do szkoły miejskiej. [157](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=132) W 1876 roku burmistrz szukał siódmego nauczyciela, wyznania mojżeszowego. Miasto płaciło 750 marek, a gmina żydowska dokładała 600 za lekcje religii. [164](https://www.digitale-sammlungen.de/de/view/bsb11327940?page=742) W wykazie z 1887 roku taki nauczyciel jest: Abraham Ascher, urodzony w 1849 roku. Czy przyjechał na to ogłoszenie, nie wiemy. Pracował z ośmioma ewangelikami i katolikami, a dzieci było w szkole 540. Najstarszy z nauczycieli, Anton Bleske, skończył seminarium jeszcze w 1838 roku. [293](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+W 1856 roku gmina postanowiła posyłać dzieci do szkoły miejskiej. [157](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=132) W 1876 roku burmistrz szukał siódmego nauczyciela, wyznania mojżeszowego. Miasto płaciło 750 marek, a gmina żydowska dokładała 600 za lekcje religii. [164](https://www.digitale-sammlungen.de/de/view/bsb11327940?page=742) W wykazie z 1887 roku taki nauczyciel jest: Abraham Ascher, urodzony w 1849 roku. Czy przyjechał na to ogłoszenie, nie wiemy. Daty by się zgadzały. Ernst Ascher, syn nauczyciela z Człuchowa, urodził się w styczniu 1876 roku jeszcze w Jastrowiu. W 1894 roku zdał maturę w Chojnicach i wybrał medycynę. [305](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_001_217387/page/n36) Abraham Ascher pracował z ośmioma ewangelikami i katolikami, a dzieci było w szkole 540. Najstarszy z nauczycieli, Anton Bleske, skończył seminarium jeszcze w 1838 roku. [293](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
 Wyjeżdżali stąd też ludzie, którym się powiodło. N. L. Weile urodził się w Człuchowie w 1850 roku. W Berlinie w 1879 roku kupił ze wspólnikiem firmę i zrobił z niej dużą hurtownię części do pianin. [165](https://www.digitale-sammlungen.de/de/view/bsb00004267?page=178)
 
@@ -897,6 +935,12 @@ We wrześniu 1945 roku do pierwszej klasy zapisano ponad dwudziestu uczniów. W
 ### Kolejka z rynku
 
 Z rynku ułożono tory i wywożono gruz wagonikami. Trwało to pięć lat. Cegły z Człuchowa wywozili też ludzie z okolicy, do Chojnic. „Tam przecież była Polska”, wyjaśniła po latach gazeta. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+### Środkiem miasta
+
+30 kwietnia 1946 roku milicja i Urząd Bezpieczeństwa szukały koło Lisewa ciężarówki. Jechało nią siedmiu partyzantów majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną, a wóz zabrali rano dwóm radzieckim żołnierzom. Jeden z nich zginął. Zablokowano drogę z Przechlewa do Człuchowa. Partyzanci tymczasem wrócili na główną szosę i przejechali przez środek miasta. Nikt ich nie zatrzymał. Pojechali w stronę Chojnic. [320](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+Trzy tygodnie później rozbili posterunek milicji w [Przechlewie](https://adamzorib.github.io/przechlewo/#maj1946). Z Człuchowa ruszyło za nimi osiemdziesięciu ludzi. Też wrócili z niczym. [320](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 ### Miasto bez „ł”
 
@@ -1166,6 +1210,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 V 1828** — Kościół ewangelicki w ruinach zamku. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
 
+**około 1834** — Wiadomość o przerobionej misie do chrztu. [319](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+
 **około 1844** — Wieża dostaje nowe blanki. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135)
 
 **VI 1854** — Zabójstwo na poczcie. [88](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150) [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
@@ -1175,6 +1221,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XI 1877** — Pierwszy pociąg do Chojnic. [119](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166)
 
 **13 XII 1889** — Ochotnicza straż pożarna. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251)
+
+**20 IX 1890** — Ochotnicza straż jedzie do pierwszego pożaru, do Dębnicy. [321](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
 **II 1891** — Raki w jeziorze wymarły. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
@@ -1195,6 +1243,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26/27 II 1945** — Miasto zajmuje 19. Armia. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
 
 **IX 1945** — Polska szkoła i liceum. [230](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
+
+**30 IV 1946** — Partyzanci przejeżdżają przez środek miasta. [320](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **7 V 1946** — Urzędowa nazwa Człuchów. [261](https://eli.gov.pl/eli/MP/1946/85/ogl)
 
@@ -1315,6 +1365,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johannes Heise** — konserwator, zmierzył zamek
 
 **Rudolf i Arnold Ley** — właściciele browaru
+
+**Detloff Klatt** — syn burmistrza, pastor, autor książki o ludziach po wyroku
+
+**Bernhard Caminer i Felix Finder** — urodzeni w Człuchowie w latach sześćdziesiątych XIX wieku
 
 **Albrecht von Mach** — landrat w latach 1899–1920
 
@@ -2353,6 +2407,69 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 300. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Bartmann i Gabriel (n3–n4), Roeck i Schrammen (n4), Weiland i Wolff (n5), wszyscy ze Schlochau. — Odczyt ze skanu · XII 2026
+
+301. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n23) · DE  
+   S. 22: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+302. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n19) · DE  
+   S. 18: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+303. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n34) · DE  
+   S. 33: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+304. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n39) · DE  
+   S. 38: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+305. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1894](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_001_217387/page/n36) · DE  
+   S. 33: maturzyści, jesień 1893 i Wielkanoc 1894. — Odczyt ze skanu · XII 2026
+
+306. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1901](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) · DE  
+   S. 17: maturzyści, 19 września 1900 i 22 lutego 1901. — Odczyt ze skanu · XII 2026
+
+307. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1902](https://archive.org/details/kpbc.umk.pl.588_konitz_konigliches_1902_001_211684/page/n28) · DE  
+   S. 29: maturzyści, 28 sierpnia 1901 i 5 marca 1902. — Odczyt ze skanu · XII 2026
+
+308. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) · DE  
+   S. 50: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+309. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) · DE  
+   S. 49: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+310. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45) · DE  
+   S. 51: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+311. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n52) · DE  
+   S. 51: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+312. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n54) · DE  
+   S. 53: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+313. [Klatt, Detloff: hasło w kartotece osób Niemieckiej Biblioteki Narodowej (GND)](https://lobid.org/gnd/124448593) · DE  
+   Pastor, ur. 28 V 1882 w Człuchowie, autor książki „Das Los der Vorbestraften” (1926). — Kartoteka biblioteczna · odczyt XII 2026
+
+314. [Wikipedia, „Tłustosz pospolity”](https://pl.wikipedia.org/wiki/T%C5%82ustosz_pospolity) · PL  
+   Roślina owadożerna, siadające owady przyklejają się do śluzu na liściach. — Sprawdzono ze źródłem · XII 2026
+
+315. [P. F. Haub, Plantarum, quae circa Conicium sponte crescunt (dzikie rośliny okolic Chojnic), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) · DE  
+   Tłustosz na łąkach pod Schlochau (s. 20), goryczuszka (obraz n40), posłonek w lasku Louisenhöhe (n60), gółka „ad Schlochau” (n80). — Odczyt ze skanu · XII 2026
+
+316. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100) · DE  
+   S. 88: rośliny na ruinie zamku, na ewangelickim kościele i w zamkowym murze. — Odczyt ze skanu · XII 2026
+
+317. [F. Römer, Ergebnis der botanischen Durchforschung des nordwestlichen Teiles des Kreises Schlochau in Westpreußen, w: Jahres-Bericht des Preußischen Botanischen Vereins](https://archive.org/details/jahresbericht00veregoog/page/n45) · DE  
+   S. 34–42: badania od 10 do 25 lipca 1905 roku. S. 34: letnie mieszkanie w foluszu. S. 35: Burgwall i widok na Człuchów, kąpiel, rybak. S. 36: moczarka w Łobezie. S. 37: las „Keil”, naparstnica. Rok wynika z tekstu: ostatni pobyt „przed pięcioma laty”, w lipcu 1900. — Odczyt ze skanu · XII 2026
+
+318. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177) · DE  
+   S. 9 (obraz 177): nauczyciel Lorenz ze Schlochau pomagał na wycieczkach. — Odczyt ze skanu · XII 2026
+
+319. [Achter und Neunter Jahresbericht der Gesellschaft für Pommersche Geschichte und Alterthumskunde, 1832–1834, Szczecin 1836](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29) · DE  
+   S. 29: misa chrzcielna w ewangelickim kościele w Schlochau, przerobiona „z nieznanych powodów”. — Odczyt ze skanu · XII 2026
+
+320. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947, Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
+   S. 14–15: 30 IV 1946 roku partyzanci przejeżdżają przez środek Człuchowa. S. 27: pościg 21 V 1946 roku. — Opracowanie historyka · odczyt XII 2026
+
+321. [Der Gesellige, nr 222, 23 IX 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2) · DE  
+   Wiadomość z Człuchowa z 21 września: pożar owczarni w Dębnicy, pierwszy wyjazd ochotniczej straży. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
