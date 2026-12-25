@@ -592,7 +592,7 @@ Przez dwadzieścia pięć lat przyjęto 679 dzieci. W sprawozdaniu zapisano, dl
 
 Jeden ojciec był muzykiem. Podobno „mocno dmuchał” w instrument przy kołysce dziecka. Jeden uczeń uciekł i nigdy go nie znaleziono. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
 
-Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodziły do jednej szkoły bez względu na wyznanie. W 1898 roku było ich 136. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
+Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodziły do jednej szkoły bez względu na wyznanie. W 1898 roku było ich 136. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) Nauka trwała sześć lat, a od jesieni 1905 roku osiem. [332](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549654/page/n1)
 
 ![Dwadzieścia pięć lat szkoły](assets/glusi1899.webp)
 
@@ -721,6 +721,10 @@ Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [114](https://ar
 ### Wojna z daleka
 
 Front pierwszej wojny nigdy tu nie doszedł. W niemieckich listach strat jest 266 osób z dopiskiem „Schlochau”, z tego 81 zabitych lub zmarłych. [153](https://doi.org/10.5281/zenodo.18330751) Część mogła pochodzić z powiatu, a nie z miasta. W lutym 1915 roku berliński rzeźnik, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902)
+
+### Stulecie po cichu
+
+W listopadzie 1915 roku szkoła miejska obchodziła sto lat. Świętowano skromnie, tylko w gronie szkoły. Gazeta wyjaśniła, że to z powodu poważnych czasów. Trwała druga jesień wojny. Szkoła była stara, ale jej budynek wciąż nowy: miał dwadzieścia trzy lata. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5) Stoi do dziś przy ulicy Szczecińskiej. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
 
 ### Szynki landrata
 
@@ -1271,6 +1275,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
 
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
+
+**XI 1915** — Stulecie szkoły miejskiej. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
 **10 I 1920** — Nowa granica dziewięć kilometrów od miasta. [146](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
@@ -2542,6 +2548,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 331. [Die Cholera-Epidemie des Jahres 1873 in Norddeutschland, Berlin 1879](https://www.digitale-sammlungen.de/de/view/bsb11384402?page=61) · DE  
    Rejencja kwidzyńska: z wszystkich powiatów cholera ominęła tylko człuchowski. — Odczyt ze skanu · XII 2026
+
+332. [Thorner Zeitung nr 243, 15 X 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549654/page/n1) · DE  
+   Nauka w zakładach dla głuchoniemych w Człuchowie i Malborku trwa odtąd osiem lat. — Odczyt ze skanu · XII 2026
+
+333. [Der Gesellige nr 263, 9 XI 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5) · DE  
+   Wiadomość z Człuchowa z 8 listopada o stuleciu szkoły miejskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
