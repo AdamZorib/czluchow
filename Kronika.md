@@ -572,6 +572,8 @@ Uczonych bardziej ciekawiło jezioro. Latem 1887 roku botanik Robert Caspary ba
 
 Rok później przyjechał Arthur Seligo. Jezioro miało 33,3 metra głębokości. Zimą, 18 stycznia 1889 roku, temperaturę na dnie zmierzył człuchowski budowniczy powiatowy Dohne. Było od trzech do trzech i pół stopnia. Dohne narysował też mapę głębokości jeziora. [127](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=685)
 
+W lutym 1891 roku Seligo wydrukował wykaz wód całego dorzecza Gwdy. O człuchowskim jeziorze napisał: „raki wymarły”. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) Zabiła je najpewniej zaraza. W 1883 roku doszła do dorzecza Gwdy i raki padły tam prawie wszędzie. [299](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120) Miasto miało za to szczupaki, leszcze i sielawy, a w innym swoim jeziorze stynki. Wpuszczono też nowe ryby: węgorze, sieje i sandacze, a do małego jeziora karpie. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
 ### Ubezpieczone krowy
 
 Na początku lat osiemdziesiątych agent namówił wielu mieszczan, żeby ubezpieczyli bydło w berlińskiej spółce „Union”. Kiedy latem 1884 roku zgłoszono pierwsze szkody, spółka upadła. Pieniędzy nikt nie dostał. Ubezpieczeni musieli za to jeszcze dopłacić, a opornych pozwano do sądu. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205037)
@@ -717,6 +719,8 @@ Na jednym z nich, przy szosie do Kołdowa, widać półkole baraków wokół pu
 24 lutego ruszyła radziecka 19. Armia. Pod Człuchowem broniono się szczególnie zacięcie. Niemcy uderzyli na nią pułkiem piechoty i osiemnastoma czołgami i działami pancernymi. Walka trwała cztery godziny. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Dzień później Rosjanie byli już nad jeziorem, na skraju miasta. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 Kiedy weszli do środka? Radziecka historia tej bitwy podaje 26 lutego. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Miasto obchodzi rocznicę 27 lutego. [243](https://czluchow.eu/print/pdf/node/393) Człowiek, który był wtedy dzieckiem i mieszkał w Człuchowie, pamiętał noc z 26 na 27. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) Może wszyscy mają rację.
+
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mieszkańców Człuchowa, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. To dentysta, doktor Johannes Schrammen, elektromonter Fritz Roeck, ślusarz maszynowy Aloysius Weiland, robotnik leśny Otto Bartmann i rolnicy Paul Gabriel i Bernhard Wolff. Mieli około czterdziestu lat, dentysta 48. Ślad po trzech z nich urywa się w samym mieście. [300](https://archive.org/details/vc-vermiss/page/n4)
 
 ### Skąd się wzięło sześćdziesiąt procent
 
@@ -1171,6 +1175,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XI 1877** — Pierwszy pociąg do Chojnic. [119](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166)
 
 **13 XII 1889** — Ochotnicza straż pożarna. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251)
+
+**II 1891** — Raki w jeziorze wymarły. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
 **1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
 
@@ -2338,6 +2344,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 297. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+298. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) · DE  
+   S. 118: jeziora przy Człuchowie, głębokość i ryby. — Odczyt ze skanu · XII 2026
+
+299. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 2, sprawozdanie za rok 1888/89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120) · DE  
+   S. 13: zaraza raków w Prusach Zachodnich od 1883 roku. — Odczyt ze skanu · XII 2026
+
+300. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Bartmann i Gabriel (n3–n4), Roeck i Schrammen (n4), Weiland i Wolff (n5), wszyscy ze Schlochau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
