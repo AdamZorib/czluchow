@@ -682,6 +682,8 @@ Bernhard Caminer i Felix Finder urodzili się w Człuchowie, w żydowskich ro
 
 Detloff Klatt, syn burmistrza, urodził się tu 28 maja 1882 roku. W 1901 roku zdał maturę w Chojnicach i wybrał teologię. [306](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) Został pastorem w więzieniu. W 1926 roku wydał książkę „Das Los der Vorbestraften”, czyli „Los ludzi, którzy byli karani”. [313](https://lobid.org/gnd/124448593)
 
+O jego ojcu gazeta napisała w lutym 1907 roku. Burmistrz Klatt miał odejść na emeryturę 1 października, po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
+
 ### Wieża widoczna z daleka
 
 W lipcu 1905 roku nauczyciel Fritz Römer stanął na górze Burgwall za [Białym Borem](https://adamzorib.github.io/bialy-bor/#roemer1905). Gołym okiem zobaczył wieżę kościoła w Człuchowie. Zapisał, że stoi około 46 kilometrów dalej. [317](https://archive.org/details/jahresbericht00veregoog/page/n45) Którego kościoła, nie napisał. Kościół ewangelicki był oparty o wieżę zamku, więc może widział właśnie ją.
@@ -1275,6 +1277,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
 
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
+
+**II 1907** — Gazeta pisze, że burmistrz Klatt odejdzie na emeryturę po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
 
 **XI 1915** — Stulecie szkoły miejskiej. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
@@ -2554,6 +2558,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 333. [Der Gesellige nr 263, 9 XI 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5) · DE  
    Wiadomość z Człuchowa z 8 listopada o stuleciu szkoły miejskiej. — Odczyt ze skanu · XII 2026
+
+334. [Thorner Zeitung, 9 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1) · DE  
+   Krótka wiadomość z Człuchowa: burmistrz Klatt odejdzie 1 października na emeryturę. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
