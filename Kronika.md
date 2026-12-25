@@ -712,6 +712,22 @@ Historyk Konstanty Kościński podał inne liczby. W całej parafii, razem ze w
 
 Polacy mieli jednak własnych kandydatów. W 1880 roku na Polaka głosowało w okręgu 4589 osób, w 1894 roku 3506. [130](https://www.digitale-sammlungen.de/de/view/bsb00085429?page=413) [131](https://www.digitale-sammlungen.de/de/view/bsb00085566?page=503) Okręg obejmował też powiat złotowski, więc to nie są głosy samego Człuchowa.
 
+### Trzy dni za jedno „hurra”
+
+Kto skończył służbę w wojsku, musiał co jakiś czas stawić się na zebraniu rezerwistów. Wiosną 1907 roku w Człuchowie podliczono tam kary. Ponad sześćdziesięciu mężczyzn dostało grzywnę albo areszt, bo przeprowadzili się i nie zgłosili tego na czas. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
+
+Jeden rezerwista dostał trzy dni aresztu za coś innego. Nie krzyknął ze wszystkimi „hurra” na cześć cesarza. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1) Jak się nazywał i dlaczego milczał, gazeta nie napisała.
+
+### Pięć tysięcy świń do Berlina
+
+Rolnicy z powiatów Człuchów i Chojnice mieli wspólną spółdzielnię. Zbierała od nich tłuste zwierzęta i wysyłała na sprzedaż. W 1906 roku były to 4924 świnie, 755 cieląt, 39 baranów i 28 sztuk bydła. Świnie sprzedawano na targu w Berlinie. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1)
+
+Nigdy wcześniej spółdzielnia nie sprzedała tak dużo. W ciągu roku liczba członków wzrosła z 1376 do 1644. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1)
+
+### Recytator odjechał z kasą
+
+W 1907 roku do Człuchowa przyjechał artysta z Berlina, który występował z recytacjami. Chciał urządzić wieczór w stowarzyszeniu miłośników poezji żydowskiej. Prawie wszystkie rodziny żydowskie w mieście wpłaciły mu sporą zaliczkę, bo obiecał sprowadzić z Berlina dobrego pianistę. Odjechał z pieniędzmi. W czerwcu gazeta napisała, że ciągle nie wrócił. [337](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599336/page/n0)
+
 ### Numer pierwszy ma browar
 
 W 1914 roku telefon numer 1 miał browar Leya w Kołdowie, wtedy jeszcze osobnej wsi. Hotel Wolffrom miał trójkę, młyn braci Neumann siódemkę, a apteka „Pod Łabędziem” siedemnastkę. Do zakładu głuchoniemych dzwoniło się pod 27. [114](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
@@ -1279,6 +1295,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
 
 **II 1907** — Gazeta pisze, że burmistrz Klatt odejdzie na emeryturę po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
+
+**IV 1907** — Rezerwista idzie do aresztu, bo nie krzyknął „hurra” na cześć cesarza. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
 
 **XI 1915** — Stulecie szkoły miejskiej. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
@@ -2561,6 +2579,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 334. [Thorner Zeitung, 9 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1) · DE  
    Krótka wiadomość z Człuchowa: burmistrz Klatt odejdzie 1 października na emeryturę. — Odczyt ze skanu · XII 2026
+
+335. [Thorner Zeitung, 18 IV 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1) · DE  
+   Wiadomość z Człuchowa o wiosennym zebraniu rezerwistów i karach. — Odczyt ze skanu · XII 2026
+
+336. [Thorner Zeitung, 9 V 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1) · DE  
+   Wynik spółdzielni, która sprzedawała bydło z powiatów Człuchów i Chojnice, za 1906 rok. — Odczyt ze skanu · XII 2026
+
+337. [Thorner Zeitung, 16 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599336/page/n0) · DE  
+   Wiadomość z Człuchowa o recytatorze, który zebrał pieniądze i odjechał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
