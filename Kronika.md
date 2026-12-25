@@ -194,7 +194,7 @@ Nowy dokument policzył wszystko od początku. Miasto miało 42 [włóki](https:
 
 ### Świadkowie mają 90 i 80 lat
 
-Burmistrz, który stał wtedy przed królem, to najpewniej Adam Hoppe. W 1545 roku nazwano go w [Debrznie](https://adamzorib.github.io/debrzno/) „mądrym burmistrzem z Człuchowa”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13) W 1554 roku Christoff Hoppe, zapewne krewny, musiał udowodnić przed sądem w Debrznie, że jego ojciec zapłacił za ziemię. Przyprowadził dwóch świadków. Jeden miał dziewięćdziesiąt lat, a drugi osiemdziesiąt. [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13)
+Burmistrz, który stał wtedy przed królem, to najpewniej Adam Hoppe. W 1545 roku nazwano go w Debrznie „mądrym burmistrzem z Człuchowa”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13) W 1554 roku Christoff Hoppe, zapewne krewny, musiał udowodnić przed sądem w Debrznie, że jego ojciec zapłacił za ziemię. Przyprowadził dwóch świadków. Jeden miał dziewięćdziesiąt lat, a drugi osiemdziesiąt. [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13)
 
 ### Prawie jak Malbork
 
@@ -592,6 +592,8 @@ Przez dwadzieścia pięć lat przyjęto 679 dzieci. W sprawozdaniu zapisano, dl
 
 Jeden ojciec był muzykiem. Podobno „mocno dmuchał” w instrument przy kołysce dziecka. Jeden uczeń uciekł i nigdy go nie znaleziono. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
 
+Do Człuchowa zjeżdżali się też dorośli głusi. 12 sierpnia 1894 roku na swoje kościelne święto przyszło ich około 160. Kilkoro przyjechało aż z Berlina. Po nabożeństwie i komunii zjedli razem obiad w lasku. [365](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_189_247441/page/n1) Ilu z nich uczyło się w Człuchowie, gazeta nie podała.
+
 Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodziły do jednej szkoły bez względu na wyznanie. W 1898 roku było ich 136. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) Nauka trwała sześć lat, a od jesieni 1905 roku osiem. [332](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549654/page/n1)
 
 W kwietniu 1897 roku gazeta napisała o dawnym uczniu, czeladniku szewskim. Podobno odzyskał słuch i mowę tak dobrze, że komisja wojskowa uznała go za zdatnego. Jesienią miał iść do wojska. [355](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2)
@@ -605,6 +607,10 @@ Synowie nauczycieli zakładu chodzili do gimnazjum w Chojnicach. Maturę zdali 
 ### Trzeci chłopiec
 
 2 lutego 1899 roku przed południem pod dwoma głuchymi chłopcami załamał się lód na jeziorze. Trzeci zdołał wyciągnąć jednego. Drugi, czternastoletni, utonął. [141](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72295934) Gazeta nie podała imienia tego, który ratował.
+
+### Trzydzieści marek za ciche msze
+
+W 1875 roku państwo pruskie walczyło z Kościołem katolickim. Sąd w Człuchowie skazał księdza Muchowskiego, bo bez pozwolenia odprawił kilka cichych mszy w [Polnicy](https://adamzorib.github.io/polnica/). Miał zapłacić 30 marek albo iść na pięć dni do aresztu. [152](https://www.digitale-sammlungen.de/de/view/bsb11305591?page=929)
 
 ### Pociąg o 7.59
 
@@ -654,9 +660,19 @@ Pod koniec lipca 1895 roku z Człuchowa napisano do gazety z Grudziądza, że
 
 W 1890 roku na cmentarzu w Kaldau, dziś [Kołdowie](https://adamzorib.github.io/koldowo/), ktoś otworzył grób i trumnę. Głowę zmarłego oddzielono i odwrócono. Gazeta tłumaczyła to starym przesądem. Kiedy w rodzinie umierał jeden po drugim, miało to przerwać serię. [128](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
 
+### Tysiąc siedemset drzew przy szosach
+
+W marcu 1891 roku gotowa była nowa szosa z Człuchowa do Debrzna. Jedna [prowadziła tam już w 1861 roku](https://adamzorib.github.io/debrzno/#kolej1900). Może ta szła inną drogą, a może starą zbudowano od nowa. Gazeta tego nie wyjaśnia. Powiat miał odtąd prawie trzysta kilometrów szos. Drzewa do obsadzania poboczy hodował sam, w pięciu szkółkach. Rok wcześniej posadził przy szosach 1753. [372](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_061_245475/page/n4) W samym Człuchowie szkółka wyhodowała 1200 młodych drzewek dla pozostałych czterech. [372](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_061_245475/page/n4)
+
 ### Szkoła tylko na zimę
 
 W październiku 1885 roku otwarto szkołę rolniczą. Uczyła od połowy października do połowy kwietnia, kiedy w polu nie ma pracy. Kurs kosztował 20 marek. Uczniowie mieszkali u mieszczan za 30 marek miesięcznie, czyli stancja była droższa od nauki. [124](https://www.digitale-sammlungen.de/de/view/bsb11795212?page=100)
+
+### Hurra pod lasem
+
+14 i 15 września 1891 roku wojsko ćwiczyło pod Człuchowem. Jedna strona umocniła się za wzgórzem, druga je na koniec zdobyła. Po drodze zajęła las miejski. Strzelały do siebie działa, a jedna kompania zapuściła się za daleko. Przeciwnicy przywitali ją okrzykiem „hurra” i musiała uznać się za pokonaną. Podobno generał i tak ją pochwalił, za odwagę. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1)
+
+W tym samym lesie był wtedy prawdziwy pożar. Spłonęło ponad czterdzieści mórg, czyli około dziesięciu hektarów, młodego lasu. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) Kiedy przyjechała straż z miasta, ogień ugasili już żołnierze i robotnicy kolejowi. [380](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_216_245789/page/n1) Od czego się zapaliło, nie wiedziano.
 
 ### Dwadzieścia pięć dni w szpitalu
 
@@ -664,13 +680,31 @@ W październiku 1885 roku otwarto szkołę rolniczą. Uczyła od połowy paźd
 
 W mieście leczyli też Eugen Ammon i Peter Strowitzki. Obaj skończyli gimnazjum w Chojnicach. Ammon zdał maturę w 1874 roku, a w 1886 roku już nie żył. [309](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [310](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
 
-### Gaz na świńskim targu
+### Siedemdziesiąt kobiet
 
-W listopadzie 1900 roku miasto ogłosiło, że chce zbudować gazownię. Miała stanąć nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+W styczniu 1894 roku zebrało się w Człuchowie żydowskie towarzystwo kobiet. Należało do niego siedemdziesiąt członkiń. Powstało w lutym 1891 roku, żeby pomagać chorym i rodzinom, w których ktoś umarł. [381](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_046_245459/page/n2) Na czele stanęła pani Neumann, żona kupca. W zarządzie były też panie Selbiger, Hoffmann i Oppel, żony kupców, i żona nauczyciela Aschera. [368](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_013_246654/page/n4) Imion gazeta nie podała.
 
-![Gaz na świńskim targu](assets/gaz1900.webp)
+W tym czasie urzędnik gminy żydowskiej z Człuchowa dostał karę za ubój rytualny, czyli według zasad religii. Policyjny przepis pozwalał na niego tylko w rzeźniach i za zgodą władz, a tam, gdzie rzeźni nie było, zabraniał go w ogóle. Sąd w Człuchowie uniewinnił urzędnika. Uznał, że przepis jest nieważny, bo pruska konstytucja daje wolność wyznania. 16 kwietnia 1894 roku to samo orzekł sąd w Chojnicach. Gazeta dodała, że zakaz zniosło już ministerstwo. [369](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_095_246867/page/n4)
 
-Ogłoszenie miasta z 28 listopada 1900 roku. Podpisał burmistrz Klatt. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564)
+### Drabina została pod oknem
+
+W nocy z 2 na 3 lutego 1894 roku ktoś przystawił drabinę do okna sądu w Człuchowie. Wybił górną szybę, otworzył dolne okno i wszedł do sklepionej izby z księgami gruntowymi. Przeszukał szafy, ale niczego nie wziął. Najpewniej chciał się stąd dostać do kasy. Drabinę zostawił pod oknem. [364](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_030_246680/page/n4)
+
+### Jagody dla Anglii
+
+W czerwcu 1894 roku na targ w Człuchowie przyniesiono pierwsze czarne jagody. Kupcy Vansburger i Dennin handlowali nimi już rok wcześniej. Teraz wszystkie miały pojechać do Anglii. Do miasta przyszły cztery wagony samych koszy. Z przewozem kosztowały około 2000 marek. [360](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_145_246918/page/n4)
+
+Dla biednych ludzi był to dobry zarobek. Kobieta mogła dostać za dzień zbierania nawet trzy albo cztery marki, a dziecko do dwóch. [360](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_145_246918/page/n4)
+
+### Dwa pudełka na tort
+
+W 1894 roku gazeta dwa razy wymieniła pudełko na torty z Człuchowa na liście chronionych wynalazków. Na początku stycznia było to pudełko cukiernika Wolkego, które dawało się rozłożyć na części. W grudniu podobne miał Hugo Kran: obręcz, dwa wieczka i taśma na krzyż. [361](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n1) [362](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_297_247898/page/n4) Czy któreś weszło do sklepów, nie wiemy.
+
+### Podatek od fortepianu
+
+30 sierpnia 1894 roku magistrat i radni uchwalili pięć nowych podatków. Od 1 kwietnia 1895 roku miasto miało brać pieniądze od psów, zabaw, piwa, fortepianów i rowerów. [366](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_205_247458/page/n5)
+
+W tym samym roku miasto chciało też mieć szkołę dla nauczycieli. W lutym szkolne władze prowincji zapytały, czy zbuduje ją za własne pieniądze, na dziewięćdziesięciu uczniów. Państwo płaciłoby 4500 marek czynszu rocznie. Podobno magistrat się zgodził. [367](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_034_246685/page/n4) Śladu po takiej szkole nie znaleźliśmy. Pewnie nic z tego nie wyszło.
 
 ### Browar, młyn i cygara
 
@@ -689,48 +723,6 @@ W listopadzie 1896 roku kupcy z Człuchowa umówili się, że nie będą już
 ### Tysiąc ziaren ikry za trzy i pół marki
 
 Powiat miał w Człuchowie własną wylęgarnię ryb. Wiosną 1897 roku wylęgły się tam sielawy, pstrągi i liny. Część ikry sprzedano innym wylęgarniom. Tysiąc ziaren ikry pstrąga kosztował trzy i pół marki, a sielawy półtorej. Do Prus Wschodnich poszło 90 tysięcy ziaren ikry sielawy, po dwie marki za tysiąc. [355](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2)
-
-### Krzepki jak mało kto
-
-21 października 1897 roku przed sądem w Człuchowie stanął Mathias Poerschke, dawny nauczyciel bez stałego domu. Miał siedemdziesiąt lat. Nie zapłacił rachunku w gospodzie, ukradł cygara, żebrał i podał fałszywe nazwisko. Przyznał się do wszystkiego. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
-
-Z akt wynikało, że ponad trzydzieści cztery lata przesiedział w ciężkich więzieniach, a do tego dochodziły lżejsze kary. Mimo to wyglądał „tak dobrze i krzepko, jak niewielu w jego wieku”. Dostał tydzień więzienia i sześć tygodni aresztu. Potem miał trafić do zakładu poprawczego. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
-
-### Katolicy nie wstąpili
-
-10 grudnia 1897 roku założono w Człuchowie koło [stowarzyszenia dla krzewienia niemczyzny](https://adamzorib.github.io/czarne/slownik.html#hakata). Przemawiał przyjezdny z Poznania. Od razu zapisało się trzydzieści jeden osób. Przewodniczącym został pastor Böttcher, kasę wziął rektor Schulz, a protokoły miał pisać nauczyciel Bartz. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
-
-Gazeta dodała, że jedno warto zauważyć. Wszyscy katolicy, którzy byli na sali, nie wstąpili, „choć to Niemcy”. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
-
-### Urodzeni w Człuchowie
-
-Bernhard Caminer i Felix Finder urodzili się w Człuchowie, w żydowskich rodzinach, w 1862 i 1863 roku. Obaj zdali maturę w Szczecinku i obaj zostali lekarzami. W 1907 roku Finder leczył we Wrocławiu, a Caminer w Elberfeld nad Wupperem. [311](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n52) [312](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n54)
-
-Detloff Klatt, syn burmistrza, urodził się tu 28 maja 1882 roku. W 1901 roku zdał maturę w Chojnicach i wybrał teologię. [306](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) Został pastorem w więzieniu. W 1926 roku wydał książkę „Das Los der Vorbestraften”, czyli „Los ludzi, którzy byli karani”. [313](https://lobid.org/gnd/124448593)
-
-O jego ojcu gazeta napisała w lutym 1907 roku. Burmistrz Klatt miał odejść na emeryturę 1 października, po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
-
-### Nowa wyspa
-
-W 1902 roku budowano w Człuchowie most kolejowy, nad samym jeziorem. Kawałek jeziora trzeba było zasypać, żeby poprowadzić po nim tor. Dno było grząskie. W kwietniu ciężar ziemi wypchnął muł do góry. Dziesięć metrów od nasypu z wody wyszła nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
-
-Kilka dni później duża część nasypu znowu zapadła się w głąb. Gazeta z Torunia napisała, że zasypywanie sprawia przedsiębiorcom „wiele trudności”. [354](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1) Najpewniej chodziło o linię do Przechlewa, którą budowano właśnie wtedy.
-
-### Wieża widoczna z daleka
-
-W lipcu 1905 roku nauczyciel Fritz Römer stanął na górze Burgwall za [Białym Borem](https://adamzorib.github.io/bialy-bor/#roemer1905). Gołym okiem zobaczył wieżę kościoła w Człuchowie. Zapisał, że stoi około 46 kilometrów dalej. [317](https://archive.org/details/jahresbericht00veregoog/page/n45) Którego kościoła, nie napisał. Kościół ewangelicki był oparty o wieżę zamku, więc może widział właśnie ją.
-
-### Lato pożarów
-
-W czerwcu 1905 roku spłonęło w mieście siedem stodół. Trzy ostatnie, które miały jeszcze słomiane dachy, ocalały. Obok rozebrano wcześniej dwie inne i została po nich wolna przestrzeń, której ogień nie przeskoczył. Trzy tygodnie później, w środę 5 lipca wieczorem, spłonęły i one. Podejrzewano podpalenie. [348](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1)
-
-W piątek 4 sierpnia o wpół do dziesiątej rano zapaliło się przy Langestraße, po polsku ulicy Długiej. Ogień zaczął się u Flataua, który robił pantofle. Przeszedł na szewca Kundego i kowala Jürgeita. Spłonęło dziesięć budynków, a osiem rodzin zostało bez dachu. Dwie godziny później od samego żaru zajął się dach domu po drugiej stronie ulicy. Ten dom też spłonął. Strażacy ochotnicy uratowali za to sąsiedni. [349](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1)
-
-### Dom towarowy przy rynku
-
-W 1892 roku hotelarz Janke postawił obok swojego hotelu budynek dla poczty. Pracowało w nim około trzydziestu osób. Poczta jest tam do dziś. Z tego samego roku jest szkoła miejska przy ulicy Szczecińskiej, z ozdobami z ceramiki i aulą pod drewnianym stropem. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
-
-W 1905 roku naprzeciwko kościoła stanął „Kaufhaus”, dom towarowy żydowskiego przedsiębiorcy Lewina Soldina. Ma wykusz, a na najwyższym piętrze półokrągłe okna. W 1945 roku przejęła go Spółdzielnia Spożywców „Odrodzenie”. W domu przy Królewskiej 13 wciąż są sklepy i mieszkania. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Co stało się z Soldinem, nie wiemy.
 
 ### Szampan w Wiedniu
 
@@ -756,9 +748,75 @@ W marcu 1897 roku policzono jego długi. Każdy, kto mu zaufał, miał odzyska
 
 Prokurator żądał ośmiu lat, sąd dał sześć. [343](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4) Pisały o tym nawet gazety w Bawarii. [137](https://www.digitale-sammlungen.de/de/view/bsb11790281?page=599) Tartara nie odsiedział całej kary. Zmarł w więzieniu we Wronkach na początku marca 1901 roku. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
 
-### Trzydzieści marek za ciche msze
+### Krzepki jak mało kto
 
-W 1875 roku państwo pruskie walczyło z Kościołem katolickim. Sąd w Człuchowie skazał księdza Muchowskiego, bo bez pozwolenia odprawił kilka cichych mszy w [Polnicy](https://adamzorib.github.io/polnica/). Miał zapłacić 30 marek albo iść na pięć dni do aresztu. [152](https://www.digitale-sammlungen.de/de/view/bsb11305591?page=929)
+21 października 1897 roku przed sądem w Człuchowie stanął Mathias Poerschke, dawny nauczyciel bez stałego domu. Miał siedemdziesiąt lat. Nie zapłacił rachunku w gospodzie, ukradł cygara, żebrał i podał fałszywe nazwisko. Przyznał się do wszystkiego. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
+
+Z akt wynikało, że ponad trzydzieści cztery lata przesiedział w ciężkich więzieniach, a do tego dochodziły lżejsze kary. Mimo to wyglądał „tak dobrze i krzepko, jak niewielu w jego wieku”. Dostał tydzień więzienia i sześć tygodni aresztu. Potem miał trafić do zakładu poprawczego. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
+
+### Katolicy nie wstąpili
+
+10 grudnia 1897 roku założono w Człuchowie koło [stowarzyszenia dla krzewienia niemczyzny](https://adamzorib.github.io/czarne/slownik.html#hakata). Przemawiał przyjezdny z Poznania. Od razu zapisało się trzydzieści jeden osób. Przewodniczącym został pastor Böttcher, kasę wziął rektor Schulz, a protokoły miał pisać nauczyciel Bartz. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
+
+Gazeta dodała, że jedno warto zauważyć. Wszyscy katolicy, którzy byli na sali, nie wstąpili, „choć to Niemcy”. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
+
+### Kto zapłaci za ruinę?
+
+Latem 1898 roku mury zamku się sypały. Było to groźne dla zwiedzających i dla wozów na szosie pod wzgórzem. Ruina należała do parafii ewangelickiej, ale parafia nie miała na nią pieniędzy. Gazeta dodała, że niezbyt jej na niej zależało. Zapłaciły więc państwo i prowincja. W lipcu najgroźniejsze miejsca podmurowywano już od dołu. [373](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_164_259220/page/n4)
+
+### Dzień rowerów, noc złodziei
+
+W niedzielę 11 września 1898 roku człuchowscy rowerzyści pierwszy raz urządzili letnie święto. Miasto było odświętnie ozdobione. Były wyścigi, koncert i uroczysty przejazd. Wzięło w nim udział wiele pań, także spoza miasta. [374](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n8)
+
+Tej samej nocy ktoś włamał się do kościoła katolickiego i do synagogi. W kościele złodzieje wycisnęli szyby, wyłamali żelazne pręty i opróżnili dwie skarbony. W zakrystii przerzucili szafę z szatami mszalnymi. W synagodze też zabrali tylko pieniądze ze skarbon. [375](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n4) Czy ich złapano, nie wiemy.
+
+### Urodzeni w Człuchowie
+
+Bernhard Caminer i Felix Finder urodzili się w Człuchowie, w żydowskich rodzinach, w 1862 i 1863 roku. Obaj zdali maturę w Szczecinku i obaj zostali lekarzami. W 1907 roku Finder leczył we Wrocławiu, a Caminer w Elberfeld nad Wupperem. [311](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n52) [312](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n54)
+
+Detloff Klatt, syn burmistrza, urodził się tu 28 maja 1882 roku. W 1901 roku zdał maturę w Chojnicach i wybrał teologię. [306](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) Został pastorem w więzieniu. W 1926 roku wydał książkę „Das Los der Vorbestraften”, czyli „Los ludzi, którzy byli karani”. [313](https://lobid.org/gnd/124448593)
+
+O jego ojcu gazeta napisała w lutym 1907 roku. Burmistrz Klatt miał odejść na emeryturę 1 października, po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
+
+### Gaz na świńskim targu
+
+W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano komisję, która miała pojechać do Złotowa i obejrzeć tamtejsze urządzenia. [376](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_287_259352/page/n1) Skończyło się jednak na gazie. W listopadzie 1900 roku miasto ogłosiło, że chce zbudować gazownię. Miała stanąć nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+![Gaz na świńskim targu](assets/gaz1900.webp)
+
+Ogłoszenie miasta z 28 listopada 1900 roku. Podpisał burmistrz Klatt. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564)
+
+### Nowa wyspa
+
+W 1902 roku budowano w Człuchowie most kolejowy, nad samym jeziorem. Kawałek jeziora trzeba było zasypać, żeby poprowadzić po nim tor. Dno było grząskie. W kwietniu ciężar ziemi wypchnął muł do góry. Dziesięć metrów od nasypu z wody wyszła nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
+
+Kilka dni później duża część nasypu znowu zapadła się w głąb. Gazeta z Torunia napisała, że zasypywanie sprawia przedsiębiorcom „wiele trudności”. [354](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1) Najpewniej chodziło o linię do Przechlewa, którą budowano właśnie wtedy.
+
+### Kreska w spisie wyborców
+
+W 1901 roku mieszkańcy Człuchowa wybierali radnych. Głosowali w trzech klasach, a o klasie decydowały podatki. Spis wyborców leżał do wglądu w lipcu. 19 listopada, dwa dni przed wyborami, ktoś go zmienił. Wymazał kreskę zrobioną ołówkiem i jedenaście numerów niżej narysował nową, atramentem. W ten sposób jedenastu ludzi z trzeciej klasy znalazło się w drugiej. Było ich tam wcześniej pięćdziesięciu siedmiu. [370](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528945/page/n1)
+
+Dzień przed wyborami spis podpisał burmistrz. Potem ktoś zaskarżył wybór dwóch radnych, Totzka i Bohla. W czerwcu 1902 roku sąd zbadał dowody i zarzuty się potwierdziły. Wyborcy i partie nie wiedzieli o zmianie. Gazeta napisała, że musiało to wpłynąć na wynik. Totzek był przewodniczącym rady. Jego sprawa straciła sens, bo od 1 lipca przenoszono go gdzie indziej i tracił miejsce w radzie. [370](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528945/page/n1) Kto narysował nową kreskę, gazeta nie napisała. Wyroku nie znamy.
+
+### Sikawki pompują z piwnic
+
+5 czerwca 1902 roku nad Człuchowem przez kilka godzin lało. Spadł też grad wielkości wiśni. Rury pod ulicami nie pomieściły wody i wlała się do piwnic. U kupców Haasego i R. Fleiga wypompowywano ją strażackimi sikawkami. Fleig oceniał szkodę na kilka tysięcy marek i chciał, żeby zapłaciło miasto. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1) Czy zapłaciło, nie wiemy.
+
+### Wieża widoczna z daleka
+
+W lipcu 1905 roku nauczyciel Fritz Römer stanął na górze Burgwall za [Białym Borem](https://adamzorib.github.io/bialy-bor/#roemer1905). Gołym okiem zobaczył wieżę kościoła w Człuchowie. Zapisał, że stoi około 46 kilometrów dalej. [317](https://archive.org/details/jahresbericht00veregoog/page/n45) Którego kościoła, nie napisał. Kościół ewangelicki był oparty o wieżę zamku, więc może widział właśnie ją.
+
+### Lato pożarów
+
+W czerwcu 1905 roku spłonęło w mieście siedem stodół. Trzy ostatnie, które miały jeszcze słomiane dachy, ocalały. Obok rozebrano wcześniej dwie inne i została po nich wolna przestrzeń, której ogień nie przeskoczył. Trzy tygodnie później, w środę 5 lipca wieczorem, spłonęły i one. Podejrzewano podpalenie. [348](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1)
+
+W piątek 4 sierpnia o wpół do dziesiątej rano zapaliło się przy Langestraße, po polsku ulicy Długiej. Ogień zaczął się u Flataua, który robił pantofle. Przeszedł na szewca Kundego i kowala Jürgeita. Spłonęło dziesięć budynków, a osiem rodzin zostało bez dachu. Dwie godziny później od samego żaru zajął się dach domu po drugiej stronie ulicy. Ten dom też spłonął. Strażacy ochotnicy uratowali za to sąsiedni. [349](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1)
+
+### Dom towarowy przy rynku
+
+W 1892 roku hotelarz Janke postawił obok swojego hotelu budynek dla poczty. Pracowało w nim około trzydziestu osób. Poczta jest tam do dziś. Z tego samego roku jest szkoła miejska przy ulicy Szczecińskiej, z ozdobami z ceramiki i aulą pod drewnianym stropem. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Kamień węgielny położono uroczyście 24 czerwca 1891 roku. Uczniowie słuchali przemówień, a rektor Nauck kazał im podziękować miastu pilnością, dobrym zachowaniem i okrzykiem „niech żyje”. [379](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1)
+
+W 1905 roku naprzeciwko kościoła stanął „Kaufhaus”, dom towarowy żydowskiego przedsiębiorcy Lewina Soldina. Ma wykusz, a na najwyższym piętrze półokrągłe okna. W 1945 roku przejęła go Spółdzielnia Spożywców „Odrodzenie”. W domu przy Królewskiej 13 wciąż są sklepy i mieszkania. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Co stało się z Soldinem, nie wiemy.
 
 ### Kto mówił po polsku
 
@@ -1202,7 +1260,9 @@ W piątek 27 lipca 2001 roku o wpół do czwartej po południu z rynku wyjec
 
 ### Jeden cokół, wiele pomników
 
-W 1895 roku postawiono na dzisiejszym placu Bohaterów pomnik cesarza. Po wojnie była tam gwiazda z sierpem. 11 listopada 2001 roku stanął orzeł z brązu. [227](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) Jeden z radnych powiedział, że wolałby same cokoły. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
+Jesienią 1894 roku w Człuchowie zebrano już dość pieniędzy, żeby zacząć robić pomnik cesarza Wilhelma I. Miał stanąć w najładniejszym miejscu miasta, na starym cmentarzu ewangelickim, obsadzonym już zielenią. Zaplanowano trzy metry brązu na cokole z piaskowca, a na cokole portrety cesarza Fryderyka III, Bismarcka i Moltkego. Chciano go odsłonić 22 marca 1895 roku, w urodziny Wilhelma I. [363](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_236_247775/page/n2) W styczniu 1895 roku miasto przejęło cmentarz od parafii, właśnie pod pomnik. [377](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_014_257244/page/n5) Na początku marca kładziono fundament. [378](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_057_257287/page/n2) Czy zdążono na czas, nie wiemy.
+
+Pomnik stanął w 1895 roku na dzisiejszym placu Bohaterów. Po wojnie była tam gwiazda z sierpem. 11 listopada 2001 roku stanął orzeł z brązu. [227](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) Jeden z radnych powiedział, że wolałby same cokoły. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 W 2007 roku pomnik rozebrano, a potem ustawiono nowy, też z orłem. Gazeta wydrukowała zdjęcie, na którym na jego koronie siedzi gołąb. Podpis brzmiał: „Prawie jak orzeł”. [229](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264)
 
@@ -1354,7 +1414,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1891** — Raki w jeziorze wymarły. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
+**24 VI 1891** — Kamień węgielny szkoły miejskiej. [379](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1)
+
+**14–15 IX 1891** — Manewry i pożar w lesie miejskim. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1)
+
 **1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
+
+**I 1894** — Zebranie żydowskiego towarzystwa kobiet, siedemdziesiąt członkiń. [368](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_013_246654/page/n4)
+
+**2/3 II 1894** — Ktoś włamuje się do sądu przez okno. [364](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_030_246680/page/n4)
+
+**VI 1894** — Cztery wagony koszy na jagody dla Anglii. [360](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_145_246918/page/n4)
+
+**12 VIII 1894** — Kościelne święto głuchych, około 160 uczestników. [365](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_189_247441/page/n1)
+
+**30 VIII 1894** — Miasto uchwala podatek od psów, piwa, zabaw, fortepianów i rowerów. [366](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_205_247458/page/n5)
 
 **VII 1895** — Zapowiedź uzdrowiska w bukowym lasku. [351](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1)
 
@@ -1367,6 +1441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 X 1897** — Siedemdziesięcioletni były nauczyciel przed sądem. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
 
 **10 XII 1897** — Powstaje koło stowarzyszenia, zwanego później Hakatą. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
+
+**11 IX 1898** — Pierwsze święto rowerzystów, w nocy włamania do kościoła i synagogi. [374](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n8) [375](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n4)
 
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
 
@@ -2740,6 +2816,75 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 359. [„Der Gesellige”, Grudziądz, nr 128, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_128_264499/page/n2) · DE  
    Wiadomość z Człuchowa z 1 czerwca: sprzedaż odlewni żelaza — Odczyt ze skanu · XII 2026
+
+360. [„Der Gesellige”, Grudziądz, nr 145, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_145_246918/page/n4) · DE  
+   Wiadomość z Człuchowa z 21 czerwca: borówki do Anglii — Odczyt ze skanu · XII 2026
+
+361. [„Der Gesellige”, Grudziądz, nr 2, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_002_246641/page/n1) · DE  
+   Lista wynalazków z prowincji: rozkładane pudełko na torty, Wolke w Człuchowie — Odczyt ze skanu · XII 2026
+
+362. [„Der Gesellige”, Grudziądz, nr 297, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_297_247898/page/n4) · DE  
+   Lista wynalazków z prowincji: pudełko na torty, Hugo Kran w Człuchowie — Odczyt ze skanu · XII 2026
+
+363. [„Der Gesellige”, Grudziądz, nr 236, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_236_247775/page/n2) · DE  
+   Wiadomość z Człuchowa z 6 października: zebranie w sprawie pomnika cesarza — Odczyt ze skanu · XII 2026
+
+364. [„Der Gesellige”, Grudziądz, nr 30, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_030_246680/page/n4) · DE  
+   Wiadomość z Człuchowa z 3 lutego: włamanie do sądu — Odczyt ze skanu · XII 2026
+
+365. [„Der Gesellige”, Grudziądz, nr 189, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_189_247441/page/n1) · DE  
+   Wiadomość z Człuchowa z 13 sierpnia: święto głuchoniemych — Odczyt ze skanu · XII 2026
+
+366. [„Der Gesellige”, Grudziądz, nr 205, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_205_247458/page/n5) · DE  
+   Wiadomość z Człuchowa z 31 sierpnia: nowe podatki miejskie — Odczyt ze skanu · XII 2026
+
+367. [„Der Gesellige”, Grudziądz, nr 34, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_034_246685/page/n4) · DE  
+   Wiadomość z Człuchowa z 8 lutego: seminarium nauczycielskie — Odczyt ze skanu · XII 2026
+
+368. [„Der Gesellige”, Grudziądz, nr 13, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_013_246654/page/n4) · DE  
+   Wiadomość z Człuchowa z 15 stycznia: zebranie żydowskiego towarzystwa kobiet — Odczyt ze skanu · XII 2026
+
+369. [„Der Gesellige”, Grudziądz, nr 95, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_095_246867/page/n4) · DE  
+   Wyrok w sprawie zakazu uboju rytualnego, sądy w Człuchowie i Chojnicach — Odczyt ze skanu · XII 2026
+
+370. [„Thorner Zeitung”, Toruń, czerwiec 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528945/page/n1) · DE  
+   Wiadomość z Człuchowa z 13 czerwca: spór o wybór radnych — Odczyt ze skanu · XII 2026
+
+371. [„Thorner Zeitung”, Toruń, czerwiec 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1) · DE  
+   Wiadomość z Człuchowa o ulewie z 5 czerwca — Odczyt ze skanu · XII 2026
+
+372. [„Der Gesellige”, Grudziądz, nr 61, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_061_245475/page/n4) · DE  
+   Wiadomość z Człuchowa z 10 marca: szosy i szkółki drzew — Odczyt ze skanu · XII 2026
+
+373. [„Der Gesellige”, Grudziądz, nr 164, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_164_259220/page/n4) · DE  
+   Wiadomość z Człuchowa z 13 lipca: naprawa ruin zamku — Odczyt ze skanu · XII 2026
+
+374. [„Der Gesellige”, Grudziądz, nr 215, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n8) · DE  
+   Wiadomość z Człuchowa z 11 września: święto rowerzystów — Odczyt ze skanu · XII 2026
+
+375. [„Der Gesellige”, Grudziądz, nr 215, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n4) · DE  
+   Wiadomość z Człuchowa z 12 września: włamanie do kościoła i synagogi — Odczyt ze skanu · XII 2026
+
+376. [„Der Gesellige”, Grudziądz, nr 287, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_287_259352/page/n1) · DE  
+   Wiadomość z Człuchowa z 6 grudnia: plan elektrycznego światła — Odczyt ze skanu · XII 2026
+
+377. [„Der Gesellige”, Grudziądz, nr 14, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_014_257244/page/n5) · DE  
+   Wiadomość z Człuchowa z 14 stycznia: stary cmentarz pod pomnik cesarza — Odczyt ze skanu · XII 2026
+
+378. [„Der Gesellige”, Grudziądz, nr 57, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_057_257287/page/n2) · DE  
+   Wiadomość z Człuchowa z 6 marca: fundament pod pomnik cesarza — Odczyt ze skanu · XII 2026
+
+379. [„Der Gesellige”, Grudziądz, nr 146, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1) · DE  
+   Wiadomość z Człuchowa z 24 czerwca: kamień węgielny szkoły — Odczyt ze skanu · XII 2026
+
+380. [„Der Gesellige”, Grudziądz, nr 216, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_216_245789/page/n1) · DE  
+   Wiadomość z Człuchowa z 14 września: pożar lasu miejskiego — Odczyt ze skanu · XII 2026
+
+381. [„Der Gesellige”, Grudziądz, nr 46, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_046_245459/page/n2) · DE  
+   Wiadomość z Człuchowa z 22 lutego: powstaje żydowskie towarzystwo kobiet — Odczyt ze skanu · XII 2026
+
+382. [„Der Gesellige”, Grudziądz, nr 218, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) · DE  
+   Wiadomości z Człuchowa z 15 i 16 września: pożar lasu miejskiego i bitwa na manewrach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
