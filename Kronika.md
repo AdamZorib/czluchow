@@ -444,10 +444,6 @@ Król dał ewangelikom dziesięć tysięcy talarów na nowy kościół. Stanął
 
 15 maja 1828 roku kościół poświęcono. Benwitz obliczył, że ewangelicy czekali na regularne nabożeństwa 219 lat. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Do nowej parafii zapisywali się ludzie mieszkający ponad dwadzieścia kilometrów stąd. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274)
 
-### Misa w nowym kształcie
-
-W ewangelickim kościele była stara metalowa misa do chrztu. Taką samą miał kościół w [Pietrzykowie](https://adamzorib.github.io/pietrzykowo/#misa1834). Około 1834 roku miłośnicy historii z Chojnic zapisali, że „z nieznanych powodów” kazano nadać jej nowocześniejszy kształt. To, co było w niej dawne, całkiem zniknęło. [319](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
-
 ### Ucieczka z kwarantanny
 
 W 1831 roku przez Prusy szła cholera. Człuchów miał zakład kwarantanny. W sierpniu uciekli z niego dwaj mężczyźni, zatrzymani bez dokumentów i podejrzani o kradzież. Mówili, że są z Nieszawy. Szukano ich przez gazetę. Jeden miał zieloną kurtkę, białe spodnie i krzywy palec. Uciekł bez czapki. [81](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=522) Cholera powiat ominęła. W całej rejencji zachorowało ponad dziewięć tysięcy osób, a tu nikt. [82](https://www.digitale-sammlungen.de/de/view/bsb10085010?page=341)
@@ -460,9 +456,25 @@ W 1831 roku przez Prusy szła cholera. Człuchów miał zakład kwarantanny. W
 
 Wiadomość o śmierci trębacza Schemmela. [84](https://www.digitale-sammlungen.de/de/view/bsb10541927?page=219)
 
+### Misa w nowym kształcie
+
+W ewangelickim kościele była stara metalowa misa do chrztu. Taką samą miał kościół w [Pietrzykowie](https://adamzorib.github.io/pietrzykowo/#misa1834). Około 1834 roku miłośnicy historii z Chojnic zapisali, że „z nieznanych powodów” kazano nadać jej nowocześniejszy kształt. To, co było w niej dawne, całkiem zniknęło. [319](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
+
 ### Pod Złotym Lwem
 
 W lutym 1838 roku L. P. Lewinsohn zaprosił podróżnych do nowej gospody „Pod Złotym Lwem”. Stała na końcu miasta od strony Chojnic, naprzeciw poczty i tuż przy bitej drodze. Gospodarz obiecywał „rzetelną i szybką obsługę”. [86](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=170)
+
+### Przejazdem
+
+Przez Człuchów jeździło się z Berlina do Królewca i dalej, do Rosji. W październiku 1820 roku przejechał tędy rosyjski poeta Wasilij Żukowski. W dzienniku zapisał o mieście trzy słowa: „Pokój z kanapą”. [322](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78)
+
+![Trzy słowa poety](assets/zukowski-1820.webp)
+
+Dziennik Wasilija Żukowskiego. W drugim wierszu: „Шлохау. Горница съ канапе”, czyli Człuchów i pokój z kanapą. [322](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78)
+
+Francuz de la Nourais był mniej łaskawy. Jego opis drogi z Berlina do Królewca wydrukowano w styczniu 1836 roku. Minął Wałcz, Jastrowie, Lędyczek i Człuchów i na każdej poczcie na próżno czekał, że zobaczy trochę bujniejszą zieleń albo choć ślad przemysłu i dobrobytu. W Chojnicach trafił do „jednej z najgorszych gospód w całych Niemczech”. [323](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14)
+
+Około 1839 roku jechał tędy z ojcem kilkunastoletni Rudolf Gottschall, późniejszy pisarz. Po latach wspominał Chojnice, Człuchów, Wałcz i „inne melancholijne mieściny”, w których musieli czasem nocować. [324](https://www.digitale-sammlungen.de/de/view/bsb11861202?page=72) Czy spali też w Człuchowie, nie napisał.
 
 ### Wieża dostaje koronę
 
@@ -1207,6 +1219,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 II 1807** — Polskie wojsko w Człuchowie bierze swoich za Prusaków. [105](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6)
 
 **VI 1811** — Miasto prosi króla, żeby nie wycinał buków. [233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252)
+
+**X 1820** — Rosyjski poeta zapisuje: „Pokój z kanapą”. [322](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78)
 
 **15 V 1828** — Kościół ewangelicki w ruinach zamku. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
 
@@ -2470,6 +2484,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 321. [Der Gesellige, nr 222, 23 IX 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2) · DE  
    Wiadomość z Człuchowa z 21 września: pożar owczarni w Dębnicy, pierwszy wyjazd ochotniczej straży. — Odczyt ze skanu · XII 2026
+
+322. [Dzienniki Wasilija Żukowskiego, wyd. I. Byczkow, 1903 (po rosyjsku), s. 74](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) · RU  
+   Podróż z Rosji do Berlina, wpis pod 12 października 1820 roku według starego kalendarza, czyli 24 października według naszego: Chojnice, Człuchów, Peterswalde, Jastrowie. — Odczyt ze skanu · XII 2026
+
+323. [P. A. de la Nourais, Universités allemandes. Koenigsberg, „Revue germanique”, styczeń 1836, s. 4](https://www.digitale-sammlungen.de/de/view/bsb10734772?page=14) · FR  
+   Droga pocztowa z Berlina do Królewca przez Wałcz, Jastrowie, Lędyczek, Człuchów i Chojnice. — Odczyt ze skanu · XII 2026
+
+324. [Rudolf von Gottschall, Aus meiner Jugend, Berlin 1898, s. 66](https://www.digitale-sammlungen.de/de/view/bsb11861202?page=72) · DE  
+   Wspomnienie z podróży z ojcem z Moguncji do Królewca przez Wałcz, Człuchów i Chojnice, około 1839 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
