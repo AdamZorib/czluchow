@@ -556,6 +556,8 @@ Johannes Martins, syn urzędnika, urodził się w Człuchowie w 1841 roku. 26
 
 Cholera, która w 1831 roku ominęła powiat, przyszła później. W listopadzie 1848 roku umarł na nią w Człuchowie dwudziestosiedmioletni Hans Carl Hellmuth Eggert, czwarty z siedmiu synów pocztowca z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice zawiadomili o tym przez berlińską gazetę. [102](https://www.digitale-sammlungen.de/de/view/bsb10505449?page=1441) We wrześniu 1866 roku z powodu cholery przełożono jarmark o cztery tygodnie. [83](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=282)
 
+W 1873 roku chorobę przywieźli flisacy, którzy płynęli Wisłą i Notecią. Cholera przeszła wtedy przez całą rejencję kwidzyńską. Ominęła tylko jeden powiat, człuchowski. Raport dodaje, że ten powiat leży najwyżej i nie łączy się bezpośrednio z tymi rzekami. Pewnie dlatego choroba tu nie dotarła. [331](https://www.digitale-sammlungen.de/de/view/bsb11384402?page=61)
+
 ### Dwa strzały
 
 W nocy z 24 na 25 września 1868 roku z jarmarku w Brusach wracał wóz. Jechali nim młynarz Schönemann i kupiec Nax z Człuchowa, a na siedzeniach spali siostra kupca Amanda i czeladnik. Pod Chojnicami ktoś strzelił dwa razy z bliska. Obaj mężczyźni zmarli z ran. [103](https://www.digitale-sammlungen.de/de/view/bsb10621190?page=625)
@@ -2537,6 +2539,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 330. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Amtsadministrator und Lieutenant Krüger zu Schlochau”; s. XXIX: „Hinze zu Schlochau”; s. XXXI: „Schönke zu Schlochau”. — Odczyt ze skanu · XII 2026
+
+331. [Die Cholera-Epidemie des Jahres 1873 in Norddeutschland, Berlin 1879](https://www.digitale-sammlungen.de/de/view/bsb11384402?page=61) · DE  
+   Rejencja kwidzyńska: z wszystkich powiatów cholera ominęła tylko człuchowski. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
