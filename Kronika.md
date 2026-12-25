@@ -716,6 +716,12 @@ Na dole trzy wiersze człuchowskiej mleczarni. Nad nimi reklama butów dla koni.
 
 W maju 1895 roku Hugo Kran senior z Człuchowa zastrzegł swój pomysł jako wzór użytkowy. To prostsza ochrona niż patent. Był to wieszak na ubrania z dwoma uchwytami na kapelusze. Zamykały się razem z hakiem. [352](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_114_257344/page/n4)
 
+### Bez nas nie pojedzie
+
+W marcu 1896 roku minister obiecał kolej przez północno-wschodnią część powiatu. 23 marca zebrała się komisja z dyrektorem kolei z Gdańska i landratem. Uznała, że dworzec w Człuchowie leży źle, bo dookoła są duże jeziora. Tor miał się zaczynać w [Brzeźnie](https://adamzorib.github.io/brzezno/). [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
+
+Dwa dni później burmistrz Klatt opowiedział o tym mieszkańcom. Przyszło ich bardzo dużo. Mówiono, że bez Człuchowa kolej się nie opłaci i że znaleziono już dobrą drogę przez jezioro. Zebranie wybrało ludzi, którzy mieli walczyć o dworzec. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) Najpewniej dopięli swego. W 1902 roku budowano tor właśnie w Człuchowie, przez jezioro. [354](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1)
+
 ### Sto marek kary za prezent
 
 W listopadzie 1896 roku kupcy z Człuchowa umówili się, że nie będą już rozdawać prezentów na Boże Narodzenie. Kto by się wyłamał, miał zapłacić sto marek. Chodziło najpewniej o upominki dla klientów. Zamierzali też wkrótce założyć własne towarzystwo. [350](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4) Rok później towarzystwo już działało. 9 grudnia 1897 roku zabroniło członkom dawać klientom prezenty gwiazdkowe. Kara była ta sama, sto marek. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
@@ -1431,6 +1437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 VIII 1894** — Miasto uchwala podatek od psów, piwa, zabaw, fortepianów i rowerów. [366](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_205_247458/page/n5)
 
 **VII 1895** — Zapowiedź uzdrowiska w bukowym lasku. [351](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1)
+
+**25 III 1896** — Mieszkańcy chcą, żeby nowa kolej wychodziła z Człuchowa. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
 **XI 1896** — Kupcy umawiają się, że nie będą dawać prezentów na Boże Narodzenie. [350](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4)
 
@@ -2885,6 +2893,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 382. [„Der Gesellige”, Grudziądz, nr 218, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) · DE  
    Wiadomości z Człuchowa z 15 i 16 września: pożar lasu miejskiego i bitwa na manewrach — Odczyt ze skanu · XII 2026
+
+383. [„Der Gesellige”, Grudziądz, nr 75, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) · DE  
+   Wiadomość z Człuchowa z 26 marca: zebranie w sprawie nowej kolei — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
