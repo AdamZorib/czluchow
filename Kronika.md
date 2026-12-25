@@ -1388,7 +1388,7 @@ W 1408 roku wielki mistrz dał sześć grzywien sołtysowi i Clawsowi Wolffow
 
 W 2024 roku planowano nowy tor z Człuchowa, osiem kilometrów. [280](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RATUSZA_nr11%20NR%201%20-%2035%20-%202024.pdf)
 
-**Kroniki okolicy** [Kołdowo](https://adamzorib.github.io/koldowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Kołdowo](https://adamzorib.github.io/koldowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Płonica](https://adamzorib.github.io/plonica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Człuchów na mapie z 1935 roku
 
