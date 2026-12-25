@@ -1,0 +1,2328 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Zamek i jego miasto
+
+Człuchów zaczął się od zamku. Krzyżacy postawili go między jeziorami i przez ponad sto lat rządzili stąd całą okolicą. Miasto pod murami było dodatkiem do twierdzy. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [26](https://www.digitale-sammlungen.de/de/view/bsb10455524?page=61)
+
+### 250 grzywien
+
+4 września 1312 roku Mikołaj, syn hrabiego Mikołaja z Ponieca, sprzedał Krzyżakom swoje dziedziczne dobra: Człuchów i wieś Brode. Dostał 250 [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna). Umowę spisano w Człuchowie. [2](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=86) [1](https://archive.org/details/voigt-geschichte-preussens.-bd.-4-1830/page/n294) To najstarsza pewna wiadomość o tym miejscu, jaką znamy. W streszczeniach, które znamy, nie ma słowa o zamku ani o mieście.
+
+Czasem podaje się rok 1187. W 1830 roku Benwitz z Chojnic powtórzył za starą kroniką, że miasto powstało po śmierci księcia Subisława, który zmarł w 1187 roku. [7](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=31) To późna opowieść. Żaden znany nam dokument z tamtych czasów Człuchowa nie wymienia.
+
+### Pierwszy komtur
+
+W styczniu 1323 roku Prus o imieniu Mylosz dostał w Człuchowie dokument na dziesięć łanów ziemi. Miał za to stawiać się konno i w pancerzu, gdy wezwą go bracia z zamku. Dokument wspomina Ludwika von Liebenzell, „niegdyś komtura w Człuchowie, świętej pamięci”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) mieszkał więc tutaj najpóźniej na początku lat dwudziestych XIV wieku.
+
+Kiedy zaczęto budowę, nie wiemy. W 1325 roku ludzie, którym nadano ziemię w jednej z nowych wsi, mieli obowiązek pomagać „przy budowie naszego domu w Człuchowie”. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1348 roku świadkiem umowy był na zamku brat Jan z Frankfurtu, „mistrz od kamieni”. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Budowa pewnie jeszcze wtedy trwała.
+
+### Czterdzieści pięć metrów
+
+Zamek był kwadratem o boku 48 metrów, z dziedzińcem w środku. Od miasta wchodziło się przez trzy mosty. Wszystko to zmierzył w XIX wieku konserwator Johannes Heise, częściowo już tylko z fundamentów. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163)
+
+Wieża ma prawie 45 metrów. Na dole mur jest gruby na cztery i pół metra, u góry na dwa. Drzwi były w połowie wysokości. Na dnie są dwa lochy, jeden nad drugim. Do każdego prowadził tylko otwór z góry. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163) W takim lochu siedzieli później burgrabia Jurga i dowódca Dąbrowski. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+
+![Zamek z lotu ptaka](assets/plan1887.webp)
+
+Plan konserwatora Heisego. Czarny kwadrat pośrodku to dawny dom Krzyżaków. W jego rogu stoi ośmioboczna wieża z okrągłym wnętrzem. Na dole jezioro. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163)
+
+### „Nasze miasto Człuchów”
+
+19 czerwca 1348 roku wielki mistrz Heinrich Dusemer dał miastu przywilej. Mieszczanie dostali 43 [łany](https://adamzorib.github.io/czarne/slownik.html#lan) i prawo chełmińskie. Miasto już wtedy istniało, bo mistrz pisze o „naszym mieście” i jego mieszkańcach. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Dokument dokładnie dzieli pieniądze i ziemię. Pleban miał cztery łany. Pisarz Mikołaj dostał też cztery, „za swoją wierną służbę”. Z każdego płatnego łanu oddawano na zamek co roku dwanaście korców zboża i dwie kury. Z łaźni, jatek i kramów dwie trzecie brali Krzyżacy. Jedna trzecia zostawała w mieście, „żeby je ulepszać”. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+O murach, ratuszu ani o targu nie ma ani słowa. Wśród świadków jest za to wielki komtur Winrich von Kniprode, późniejszy wielki mistrz. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Może stąd wzięło się podanie, że był komturem w Człuchowie. Na listach komturów go nie ma. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35711.126954081/page/n79)
+
+![„Unsir stat zcu Slochow”](assets/przywilej1348.webp)
+
+Przywilej dla miasta w druku z 1921 roku. Te słowa znaczą „nasze miasto Człuchów”. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Pisarz zostaje wójtem
+
+W 1393 roku wójt Henryk przyniósł Krzyżakom stary dokument. Wójtostwo z dziewięcioma łanami dano w nim kiedyś „pisarzowi Mikołajowi”. [14](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) To najpewniej ten sam Mikołaj, który w 1348 roku dostał cztery łany za wierną służbę. Nowy przywilej pozwalał wójtowi łowić ryby w jeziorze Modsee małymi sieciami i „tylko na własny stół”. [14](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Izdebka dla plebana
+
+W 1365 roku biskup Piotr poświęcił zamkową kaplicę. Znamy to z dwóch łacińskich napisów, które ktoś na szczęście przepisał. [6](https://www.digitale-sammlungen.de/de/view/bsb10013518?page=190)
+
+W grudniu 1378 roku na zamku gościł wielki mistrz Winrich von Kniprode. Umówił się tu z Konradem, plebanem z Chojnic. Pleban dawał pieniądze na lepsze jedzenie dla chorych braci. W zamian mógł zbudować sobie izdebkę przy zamkowej infirmerii, czyli pokojach dla chorych, i mieszkać w niej „z jednym sługą”. Po śmierci wszystko, co miał, zostawało zakonnikom. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Awantura na polowaniu
+
+Około 1390 roku książę Warcisław z Pomorza spotkał na polowaniu komtura Johanna von Schönfeld. Podszedł do niego w gniewie i potraktował go „jak otwartego wroga”. O mało go nie pobił. Krzyżacy poskarżyli się na księcia. Napisali do jego matki. [12](https://archive.org/details/voigt-geschichte-preussens.-bd.-5-1832/page/n593)
+
+### Wiśnie, miód i ryby
+
+Wiosną 1399 roku człuchowski wójt przywiózł do Malborka drzewka wiśniowe. Dostał za to trzy grzywny. [19](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=37) Co roku jechało też do stolicy zakonu szesnaście beczek miodu. [23](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=521) W 1406 roku wójt Hanke zawiózł wielkiemu mistrzowi od komtura dwie beczułki ryb, najpewniej siei. [20](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=401)
+
+### Drobne dla uczniów
+
+W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen przejeżdżał przez Człuchów. Wydatki z drogi trafiły do księgi skarbnika. Cztery szelągi dostali uczniowie. Dwa skojce dostali pachołkowie na murze. Trzy szelągi poszły na pranie. [21](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) To najstarszy ślad szkoły w mieście.
+
+![„Den schulern zu Slochaw”](assets/uczniowie1408.webp)
+
+Wydatki wielkiego mistrza w podróży: uczniowie, pachołkowie na murze, pranie. [21](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+
+### Zjazd przed wojną
+
+W lipcu 1409 roku wielki mistrz spotkał się w Człuchowie z księciem szczecińskim. Heroldowi księcia dał cztery grzywny, a służbie dziesięć. [22](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=567) Kilka tygodni później wybuchła wojna. Komturzy z Człuchowa i Tucholi przez osiem dni pustoszyli pogranicze. Spalili Sępólno i Kamień, zajęli Bydgoszcz. [24](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n62)
+
+### Baranek na chorągwi
+
+15 lipca 1410 roku pod Grunwaldem walczyła chorągiew komturstwa i miasta Człuchowa. Szli w niej bracia, rycerze, ziemianie i mieszczanie. Prowadził ich Arnold von Baden. Komturem był dopiero od trzech miesięcy. [26](https://www.digitale-sammlungen.de/de/view/bsb10455524?page=61) [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35711.126954081/page/n79) Zginął. Znaleziono go wśród trupów i odwieziono do Malborka. [26](https://www.digitale-sammlungen.de/de/view/bsb10455524?page=61)
+
+Chorągiew zdobyli Polacy, więc wiemy, jak wyglądała. Jan Długosz kazał ją namalować. Na czerwonym polu stoi biały Baranek Boży. Jego krew spływa do kielicha. [25](https://commons.wikimedia.org/wiki/File:Banderia_Prutenorum_1448_(41025651).jpg)
+
+![Baranek i kielich](assets/choragiew1410.webp)
+
+Chorągiew komturstwa i miasta Człuchowa, zdobyta pod Grunwaldem. Karta z rękopisu Jana Długosza. [25](https://commons.wikimedia.org/wiki/File:Banderia_Prutenorum_1448_(41025651).jpg)
+
+Po bitwie zamki na Pomorzu poddawały się jeden po drugim. Król pisał listy i groził. Według kroniki z tamtych lat nie posłuchały go Człuchów i Chojnice. [27](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=331)
+
+### Za dużo braci
+
+W 1423 roku komtur napisał do wielkiego mistrza, że braci jest z nim dwudziestu dziewięciu. Prosił, żeby trzech zabrać. Brakowało komnat i miejsc do spania, a ciągle zajeżdżali goście. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
+
+### Posłowie bez korony
+
+W sierpniu 1430 roku do Człuchowa przyszli pobici ludzie. Byli to posłowie wielkiego księcia Witolda i króla Węgier i Niemiec, Zygmunta Luksemburskiego. W drodze napadli ich Polacy. „Są ranni, zbici i obrabowani”, pisał komtur. Posłowi króla Zygmunta zabrano złoto, klejnoty, książki i ubrania warte tysiąc dukatów. Prawie wszyscy szli pieszo. [28](https://www.digitale-sammlungen.de/de/view/bsb11522974?page=1046)
+
+Witold miał wtedy zostać królem Litwy i czekał na koronę. Napastnicy pewnie jej szukali. „Korony im nie zabrano”, uspokajał komtur, „bo jej nie mieli”. Obiecał odesłać posłów wozem i konno, „żeby nie musieli iść piechotą”. [28](https://www.digitale-sammlungen.de/de/view/bsb11522974?page=1046)
+
+### Husyci pod zamkiem
+
+W 1432 roku policzono straty od najazdów w okolicy. Wyszły 33 624 grzywny. [29](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n616) Rok później pod zamkiem stało polskie wojsko, a z nim husyci, czescy wojownicy, których bała się cała Europa. Stali krótko. 6 lipca poszli na Chojnice. [30](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n634) Czy próbowali zdobyć Człuchów, nie wiemy.
+
+### Książka o Rolandzie
+
+W 1437 roku spisano książki na zamku. Trzynaście było po niemiecku. Wśród nich żywoty pustelników, Apokalipsa, kronika rzymska i „książka o Rolandzie”, czyli opowieść o rycerzu Karola Wielkiego. Łacińskich ksiąg było na zamku około dwudziestu. [16](https://www.digitale-sammlungen.de/de/view/bsb10013964?page=235) [17](https://www.digitale-sammlungen.de/de/view/bsb00050027?page=332) Zakonnicy zapewne słuchali takich książek przy posiłkach. Taki był zwyczaj u Krzyżaków, ale o samym Człuchowie nikt tego nie zapisał.
+
+![Trzynaście książek](assets/ksiazki1437.webp)
+
+„Dryczen dewtsche bucher”, czyli trzynaście niemieckich ksiąg. Na końcu Roland. [16](https://www.digitale-sammlungen.de/de/view/bsb10013964?page=235)
+
+### Rachunek za jeden rok
+
+Zachował się rachunek zamku z 1443 roku. Komtur wydał 300 grzywien na buty i ubrania dla służby. Sześć sztuk pięknego sukna dla panów kosztowało ze strzyżeniem 69 grzywien. Pięć sztuk szarego sukna dla stajennych i chłopców, którzy nosili listy, tylko 25. Szpital miał 36 grzywien dochodu, a wydał 63. [18](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Dwanaście tysięcy strzał
+
+W 1446 roku spisano broń. Na wieży leżało dwieście kóp strzał do kusz, czyli dwanaście tysięcy. Było też 28 dział i rusznic, ponad dziewięćdziesiąt kusz i pięć i pół beczki prochu. W kuchni czekało 480 połci słoniny. [15](https://doi.org/10.15762/ZH.2017.38)
+
+Miasto płaciło zamkowi tyle samo z łanu, co w 1348 roku: dwanaście korców zboża i dwie kury. Tylko że płatnych łanów było już dwanaście i pół, a nie trzydzieści. Słodownia stała pusta. [15](https://doi.org/10.15762/ZH.2017.38) Dlaczego, spis nie mówi. Część ziemi zamieniono na pastwisko: dopisek z XV wieku przy przywileju daje mieszczanom na nie dziesięć łanów. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Koniec w lutym
+
+W styczniu 1454 roku komtur był w Tucholi i rozmawiał z tamtejszą radą o żądaniach zbuntowanej szlachty i miast. Swojego puszkarza wolał zatrzymać u siebie, żeby „nie ponieść szkody”. [31](https://www.digitale-sammlungen.de/de/view/bsb11635321?page=261) W lutym Prusy zbuntowały się przeciw zakonowi. Komtur prosił o kilkuset konnych. Przysłano mu czterdziestu. Zamek otoczyli gdańszczanie. [32](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n380)
+
+Broni i jedzenia było dość. Brakowało ludzi. Szlachta, która schroniła się w zamku, nocą uciekała przez mur. Podczas szturmu najemnicy z Marchii pokłócili się z miejscowymi. Potem sami odmówili walki i zmusili komtura, żeby się poddał. [32](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n380) Kronika zakonu winiła kogoś innego. Wójt Świdwina, Hans Dobenecker, miał przyjechać na pomoc z ludźmi z Nowej Marchii, ale „dał się od tego odwieść”. [33](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=677)
+
+![Jak padł zamek](assets/poddanie1454.webp)
+
+Historyk Johannes Voigt streszcza list komtura: ucieczki przez mur, kłótnia, poddanie. [32](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n380)
+
+Bracia odeszli do Chojnic i poprosili wielkiego mistrza, żeby pozwolił im wrócić do Niemiec. [32](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n380) Ostatni komtur, Johann Rabe, do domu nie dotarł. W Chojnicach „zastrzelono go z rusznicy”. [33](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=677) Zamku Krzyżacy już nigdy nie odzyskali.
+
+## 1454–1772 · Starostowie i starościny
+
+Przez trzysta osiemnaście lat zamek należał do polskich królów. Rządzili nim starostowie. Jeden z nich został ścięty, inny ożenił się z księżną, a pięć razy władzę miała kobieta. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) Miasto pod zamkiem było przez cały ten czas małe, drewniane i często płonęło. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [39](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### „Klucz do całego kraju”
+
+W lutym 1454 roku w Prusach wybuchło powstanie przeciw Krzyżakom. Gdańsk wysłał do Człuchowa dwóch rajców, Kurta von Dalen i Johanna Peckowa. Najpóźniej 25 lutego zamek był w ich rękach. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft29.11426637/page/n50) [34](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=23) Tak kupcy zostali dowódcami twierdzy.
+
+Zachowało się ponad pięćdziesiąt ich raportów. Brakowało pieniędzy, brakowało jedzenia, żołnierze uciekali. Prawie w każdym liście jest prośba o piwo. Raz oddział odszedł, bo zamiast piwa dostał cienkusz. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft29.11426637/page/n50) O chłopach z okolicy jeden z dowódców napisał, że „zabijają wszystko, co im wpadnie w ręce”. O zamku pisał, że jest „kluczem do waszego miasta i całego kraju”. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft29.11426637/page/n50)
+
+### Rodzynki, figi i szyszki
+
+W Gdańsku mówiono, że dowódcy w Człuchowie chcą, żeby im posyłać rodzynki i figi. Dalen i Peckow odpisali: niech ci, co tak mówią, przyjadą sami. Jeżeli potrafią obronić zamek o szyszkach, to proszę bardzo. [34](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=23)
+
+### Puszkarz w wieży
+
+Największe działo z zamku załadowano na wóz do Gdańska. Ludzie z okolicy mówili, że gdy zabiorą działo, „cała ich pociecha przepadnie”. [34](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=23)
+
+Drugie wielkie działo, przywiezione z Tucholi, pękło. Winą obarczono puszkarza Hansa Czinkefitza. Miał dosypać do prochu piasku. Zamknięto go w wieży w Człuchowie. Pisał stamtąd, że jest niewinny i że odleje nowe działo na własny koszt. [34](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=23) Czy go wypuszczono, nie wiemy.
+
+### Winni gdańszczanie
+
+We wrześniu król Kazimierz Jagiellończyk przegrał [bitwę pod Chojnicami](https://adamzorib.github.io/czarne/bitwa.html). Kilka tygodni później gdańszczanie musieli opuścić zamek. Próbowano na nich zrzucić winę za klęskę. Do października Gdańsk wydał na obronę Człuchowa około sześciu tysięcy [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna). [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft29.11426637/page/n50)
+
+### Pan Włodek dostaje zamek
+
+13 grudnia 1455 roku król oddał zamek Mikołajowi Szarleńskiemu i Włodkowi z Danaborza. Mieli trzymać w nim stu jeźdźców i dwustu pieszych. Rok później Włodek został sam. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) W 1456 roku niezadowoleni najemnicy zakonu złupili i spalili miasto. Ludzie schronili się z dobytkiem w zamku. Najemnicy oblegli i zamek, ale Gdańsk szybko przysłał pomoc. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Wiemy o tym z artykułu z 1830 roku, a nie z dokumentu z tamtych lat.
+
+### Bunt Jurgi
+
+Zamku pilnował w imieniu Włodka jego burgrabia, szlachcic Jurga. Najpóźniej w 1461 roku Jurga wysłał z zamku wszystkich, których nie mógł wciągnąć w spisek. Niby po łupy. Potem zajął twierdzę dla siebie. Nie wpuścił do niej nawet króla, który stał z wojskiem pod Chojnicami. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+
+Tłumaczył, że przejął list swojego pana. Włodek kazał w nim wtrącić go do wieży. Król obiecał Jurdze przebaczenie, jeśli odda zamek. Jurga nie chciał. Pod koniec 1462 roku pojmała go własna załoga, a wśród niej Jerzy Dąbrowski. Wrzucono go na dno wieży, a zamek trzymano dalej w imieniu króla. Jan Długosz zapisał koniec tej historii. Włodek dostał w ręce dwunastu z tych ludzi. Obiecał im bezpieczeństwo, a potem kazał ich wbić na pal. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+
+### Cztery wozy mąki
+
+Po Włodku dowodził tu Jerzy Dąbrowski. W 1466 roku trzymał jeńca z Pomorza, Marcina Zitzewitza. Polubił go i pozwalał mu jeździć do domu. Załodze brakowało zboża, więc Zitzewitz obiecał przywieźć cztery wozy mąki. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+
+Przyjechał. Przy każdym wozie szło czterech ludzi. Dogadali się z częścią załogi, zajęli zamek i wrzucili Dąbrowskiego na dno wieży. Trzymali twierdzę siedem dni. 29 lipca nadjechało czterdziestu królewskich jeźdźców i Zitzewitz wybiegł przeciw nim za bramę. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+
+W zamku zostali dwaj księża, nauczyciel i kilku kleryków. Zamknęli za nim bramę. Potem wyłamali drzwi wieży i wyciągnęli Dąbrowskiego z towarzyszami sieciami na zwierzynę. Z góry rzucali kamieniami. Zitzewitz uciekł do Słupska na zabranych koniach, „półnagi i boso”. Król dał kapłanom i klerykom nowe szaty. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+
+Tak opowiada Jan Długosz. Król Kazimierz sam wspomniał o tym w liście. Napisał, że zamek odzyskali dwaj księża, żak i dwaj chłopcy, i to „cudem, nie siłą ani orężem”. [49](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=472) Długosz pisze więc o nauczycielu, a król o żaku. Jeśli rację miał Długosz, to pierwszy znany nam nauczyciel w Człuchowie. Imienia nie zapisano.
+
+![Dwaj księża i nauczyciel](assets/kromer1555.webp)
+
+Kronika Marcina Kromera powtarza historię odzyskania zamku z 1466 roku. [59](https://www.digitale-sammlungen.de/de/view/bsb00091673?page=582)
+
+### Ścięty za zamek
+
+Włodek z Danaborza nie pogodził się z utratą zamku. W 1467 roku uderzył na Człuchów, ale na próżno. 15 maja ścięto go jako buntownika. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de)
+
+### Trzy jarmarki i targ w poniedziałek
+
+W Wielki Czwartek 1504 roku król Aleksander chciał „polepszyć położenie naszego miasta”. Pozwolił na targ w każdy poniedziałek i na trzy jarmarki w roku: na świętego Wita, na świętą Jadwigę i w drugą niedzielę Wielkiego Postu. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Sześćdziesiąt lat później urzędnicy zapisali, że targów miejskich nie ma tu nigdy, a jarmarki są dwa. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+### Cztery tysiące florenów
+
+Zamek był wtedy w zastawie. Król Zygmunt Stary na początku swojego panowania wykupił go za 4000 florenów. [52](https://www.digitale-sammlungen.de/de/view/bsb12088800?page=39) W lutym 1508 roku oddał go Janowi Zarembie. Ten wypędził poprzedniego starostę, Piotra Górskiego. W marcu Górski dostał od króla list żelazny, czyli obietnicę bezpieczeństwa, żeby mógł zabrać swoje rzeczy. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de)
+
+### Przywileje poszły z dymem
+
+W maju 1526 roku burmistrz i rajca pojechali do Gdańska, do króla Zygmunta Starego. Stare przywileje „pochłonął ogień w czasie wojny”. Prosili, żeby odtworzyć je z dawnych rejestrów. Król zauważył, że są biedni przez wojny i „dwukrotne spalenie miasta”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Nowy dokument policzył wszystko od początku. Miasto miało 42 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka). Cztery trzymał pleban, dziewięć wójt, a jedną woźny zamkowy. Kto wyciął drzewo bez zgody rady, płacił trzy grzywny. Mieszczanie dostali jezioro, które nazywano Burgersehe. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Świadkowie mają 90 i 80 lat
+
+Burmistrz, który stał wtedy przed królem, to najpewniej Adam Hoppe. W 1545 roku nazwano go w Debrznie „mądrym burmistrzem z Człuchowa”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13) W 1554 roku Christoff Hoppe, zapewne krewny, musiał udowodnić przed sądem w Debrznie, że jego ojciec zapłacił za ziemię. Przyprowadził dwóch świadków. Jeden miał dziewięćdziesiąt lat, a drugi osiemdziesiąt. [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13)
+
+### Prawie jak Malbork
+
+W 1555 roku Marcin Kromer napisał, że zamek w Człuchowie „niewiele ustępuje” Malborkowi wielkością i umocnieniem. [59](https://www.digitale-sammlungen.de/de/view/bsb00091673?page=582) Zdanie się spodobało. Powtarzano je w książkach przez prawie trzysta lat, za każdym razem trochę śmielej. W 1843 roku Człuchów już Malborkowi dorównywał. [58](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=198) [54](https://polona.pl/preview/bcba7b8f-fbac-4508-9d63-95b38c7458b5)
+
+### Sześć kotłów gorzałki
+
+W 1564 roku urzędnicy króla policzyli 56 domów i ośmiu rzemieślników: czterech szewców, dwóch kowali, piekarza i ślusarza. Zapisali też: „miasteczko to nie jest budowne, ani obwarowane dla nieprzyjaciela”. I jeszcze jedno: „pleban ma żonę”. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+Sześć lat później poborca policzył 20 domów przy rynku i 25 przy ulicach. Doliczył się też sześciu kotłów do pędzenia gorzałki. Od słodu i piwa miasto zapłaciło 26 złotych i 22 grosze. To prawie połowa całego podatku. [42](https://jbc.bj.uj.edu.pl/dlibra/publication/798568)
+
+### Starosta, księżna i pastor
+
+Pleban miał żonę, bo najpewniej był już luteraninem. W 1546 roku starostwo dostał Janusz Latalski, za wstawiennictwem królowej Bony. Jego syn Stanisław ożenił się w 1563 roku z Georgią, siostrą księcia pomorskiego. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft48.15875721/page/n0) Rok później do Człuchowa przyszedł Paul Elard. Uczył się w Wittenberdze i mieszkał tam w domu Jana Bugenhagena, przyjaciela Lutra. Sam to zapisał, gdy go święcono na pastora. [60](https://www.digitale-sammlungen.de/de/view/bsb11828867?page=68) Był pierwszym ewangelickim kaznodzieją w mieście, na zamku i w farze. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft48.15875721/page/n0) [44](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=713)
+
+Po nim uczył jego brat Jan. Jeden z następnych pastorów, Jan Schnittke, kazał po polsku. [44](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=713) W 1570 roku starosta dał Janowi Elardowi oprócz fary sześć kościołów w okolicznych wsiach. Obiecał też, że przejmą je synowie. Elard jeszcze żadnych synów nie miał. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+### Rektor ochrzczony dwa razy
+
+Szkołą luterańską w „Sluchowie”, na Pomorzu przy polskiej granicy, kierował Krzysztof Ostorodus, syn pastora z Goslaru. Poznał tu [braci polskich](https://adamzorib.github.io/czarne/slownik.html#bracia). W 1585 roku pojechał na ich synod w Chmielniku i dał się ochrzcić po raz drugi. Wrócił i zaczął przekonywać innych. Stracił za to posadę. [62](https://www.digitale-sammlungen.de/de/view/bsb11685075?page=597) [63](https://www.digitale-sammlungen.de/de/view/bsb10004781?page=409) Najstarsza znana nam książka, która wprost nazywa to miasto Człuchowem, jest z 1857 roku. [64](https://www.digitale-sammlungen.de/de/view/bsb10735650?page=139) Nazwa i położenie się zgadzają.
+
+![„College de Sluchow”](assets/ostorodus1723.webp)
+
+Francuska książka o braciach polskich. Ostorodusa oskarżono, że zwalcza nauki luteran, i wypędzono. [63](https://www.digitale-sammlungen.de/de/view/bsb10004781?page=409)
+
+### Kościół wraca do katolików
+
+5 lipca 1599 roku ogłoszono w Człuchowie rozkaz króla. Mieszczanie mieli oddać kościół katolikom. Według historyka ks. Pawła Panskego nie opierali się. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Mimo to już w 1600 roku przyszedł do miasta nowy pastor, Joachim Pfefferkorn. Został tu do 1609 roku. [44](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=713) Potem luteranie nie mieli tu własnego kościoła przez ponad dwieście lat. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
+
+![Siedmiu pastorów](assets/pastorzy1755.webp)
+
+Lista ewangelickich kaznodziejów Człuchowa. Pierwszy to Paul Elard, ostatni Joachim Pfefferkorn. [44](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=713)
+
+Katolicy dostali nowy kościół parafialny w latach 1644–1647. Kazał go zbudować starosta Jakub Weiher. W 1907 roku wisiały w nim trzy stare dzwony. Najstarszy, z 1527 roku, pochodził podobno z zamkowej kaplicy, więc upominali się o niego ewangelicy. Dwa młodsze odlał w 1630 i 1631 roku Franciszek Dubois z Lotaryngii. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Co się z nimi stało, nie wiemy.
+
+### Dzwon dla skazańców
+
+30 czerwca 1617 roku proboszcz Michał Doneraw przyszedł do sądu na zamku z dwunastoma skargami na mieszczan. Nie chodzą do kościoła. Biegają do pastorów, którzy kryją się w okolicy. Rajca Michał Joede czyta ludziom w domu luterańskie kazania. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+Najdziwniejsza była skarga o dzwony. Luteranie chowali swoich przy dzwonach z ratusza. Starosta Jan Weiher tego zakazał. Jeden dzwon był od zegara. Drugim dzwoniono wtedy, gdy „złoczyńców wyprowadzają na stracenie”. Żegnać nim mieszczanina to wstyd, uznał starosta. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+Za każde święto bez kościoła wyznaczył trzy grosze kary. Własnej szkoły luteranom nie pozwolił zbudować, choć dzień wcześniej Joede zażądał jej „z przysięgą i w złości”. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) Z tej skargi wiemy, że miasto miało ratusz z zegarem i że wykonywano tu wyroki śmierci.
+
+### Weiherowie
+
+Od 1611 do 1657 roku rządzili tu Weiherowie. Najpierw Ludwik, potem Jan, Melchior i Jakub. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) Melchior zbudował naprzeciw zamkowego dziedzińca kamienicę z pokojami do mieszkania. [39](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Zamek Weiherów miał też „bardzo piękną aptekę”. Wspomina o niej relacja z 1656 roku, zresztą po to, żeby napisać, że Polacy ją zniszczyli. [38](https://www.digitale-sammlungen.de/de/view/bsb10407878?page=276)
+
+### Zawrócili milę przed miastem
+
+W kwietniu 1627 roku szwedzcy pułkownicy Streiff i Teuffel stali w [Czarnem](https://adamzorib.github.io/czarne/miasto/). Wzięli osiem kompanii jazdy i 180 muszkieterów i ruszyli zdobyć Człuchów. Milę przed miastem zobaczyli, że Polacy już tam są. Skręcili na Debrzno. [50](https://archive.org/details/theatrum-europaeum-vol-01-1662/page/n1163) Kilka dni później musieli się poddać [pod Czarnem](https://adamzorib.github.io/czarne/bitwa.html).
+
+![Milę przed miastem](assets/szwedzi1627.webp)
+
+Theatrum Europaeum, wielka kronika wojen, opisuje marsz na „Schlochaw” w kwietniu 1627 roku. [50](https://archive.org/details/theatrum-europaeum-vol-01-1662/page/n1163)
+
+Konstanty Kościński napisał w 1907 roku, że Szwedzi spalili wtedy Człuchów. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Źródła nie podał. Ani niemieckie, ani polskie relacje z 1627 roku nic o tym nie mówią. [50](https://archive.org/details/theatrum-europaeum-vol-01-1662/page/n1163) [51](https://archive.org/details/pamitnikiokonie00konigoog/page/n28)
+
+### Pięć dni w styczniu
+
+Zimą 1656 roku Szwedzi zajęli prawie całe Prusy Królewskie. Poza Gdańskiem po polskiej stronie zostały tylko trzy twierdze: Malbork, Puck i Człuchów. Zamek bronił się pięć dni. 30 stycznia poddał się pułkownikowi Weissensteinowi. [47](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015)
+
+W środku było kilkuset doświadczonych żołnierzy, działa i zbrojownia „jak w znakomitym mieście”. Jedzenia starczyłoby na półtora roku. Najpierw padły Kujawy, przygródek przed zamkiem. Potem ogłoszono rozejm. Szwedzi namówili wtedy załogę, żeby się poddała. Żołnierze nie chcieli wracać do swoich panów Weiherów i przeszli na służbę szwedzką. Wypuszczono tylko komendanta z dwoma ludźmi. [38](https://www.digitale-sammlungen.de/de/view/bsb10407878?page=276) Relację wydrukowano po niemiecku cztery lata później. Polskiej nie znamy.
+
+![Poddanie zamku](assets/kapitulacja1656.webp)
+
+Niemiecka relacja o oblężeniu. Na dole jest zdanie o pięknej aptece. [38](https://www.digitale-sammlungen.de/de/view/bsb10407878?page=276)
+
+W 1657 roku na zamku siedziało czterech jezuitów z Chojnic. Wymieniono ich na luterskich kaznodziejów i 31 lipca byli wolni. Jeszcze w tym samym roku Szwedzi odeszli, „obładowani łupem”. [48](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=27)
+
+### Dwie wersje jednej nocy
+
+Na przełomie 1656 i 1657 roku król szwedzki wysłał spod Gdańska pułkownika Ascheberga, żeby wybadał, co robią Polacy. Ascheberg szedł całą noc i o trzeciej nad ranem uderzył na polskie oddziały stojące we wsiach pod Chojnicami. Według niemieckiej kroniki zginęło w ogniu około 2500 koni i wielu ludzi. Z łupem poszedł do Człuchowa. [47](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015) Polski żołnierz Mikołaj Jemiołowski zapamiętał to inaczej. Szwedami dowodził według niego Stenbock. O świcie to Polacy gonili Szwedów w stronę Człuchowa, „na milę albo na dwie”. [66](https://www.digitale-sammlungen.de/de/view/bsb10779269?page=134)
+
+### Obrona z mieszczanami
+
+Na początku 1659 roku szwedzki generał Wirtz wpadł do Prus „po lodach przez błota, rzeki, jeziora”. W Człuchowie omal nie złapał starosty, podkanclerzego Bogusława Leszczyńskiego. Starosta miał jednak przy sobie ludzi i „mieszczan zachęciwszy, obronił się”. [65](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11) To jedyny znany nam opis, w którym Człuchowa bronią jego mieszkańcy. Zostawiła go tylko polska strona.
+
+### Pięć razy rządziła kobieta
+
+Jakub Weiher umarł 21 lutego 1657 roku. Starostwo zostało przy wdowie, Joannie Katarzynie z Radziwiłłów. Wyszła drugi raz za mąż, za Bogusława Leszczyńskiego, i szybko znów owdowiała. Miała więc Człuchów dwa razy, a pierwszy raz owdowiała, gdy miała około dwudziestu lat. [55](https://commons.wikimedia.org/wiki/File:Jana_Kaciaryna_Wejher-La%C5%A1%C4%8Dynskaja_(Radzivi%C5%82)._%D0%AF%D0%BD%D0%B0_%D0%9A%D0%B0%D1%86%D1%8F%D1%80%D1%8B%D0%BD%D0%B0_%D0%92%D1%8D%D0%B9%D0%B3%D1%8D%D1%80-%D0%9B%D1%8F%D1%88%D1%87%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB)_(H._Lajbovi%C4%8D,_1758,_1875).jpg) Po niej rządziły tu jeszcze trzy wdowy po Radziwiłłach: Katarzyna, siostra króla Jana Sobieskiego, Anna z Sanguszków i Anna z Mycielskich. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de)
+
+![Trzy starościny](assets/starosciny1758.webp)
+
+Od lewej: Joanna Katarzyna z Radziwiłłów, Anna z Sanguszków i Anna z Mycielskich. Rytował Hirsz Leybowicz. [55](https://commons.wikimedia.org/wiki/File:Jana_Kaciaryna_Wejher-La%C5%A1%C4%8Dynskaja_(Radzivi%C5%82)._%D0%AF%D0%BD%D0%B0_%D0%9A%D0%B0%D1%86%D1%8F%D1%80%D1%8B%D0%BD%D0%B0_%D0%92%D1%8D%D0%B9%D0%B3%D1%8D%D1%80-%D0%9B%D1%8F%D1%88%D1%87%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB)_(H._Lajbovi%C4%8D,_1758,_1875).jpg) [56](https://commons.wikimedia.org/wiki/File:POL_Anna_Katarzyna_Sanguszko.jpg) [57](https://commons.wikimedia.org/wiki/File:Hanna_Ludvika_Radzivi%C5%82_(Mycielskaja)._%D0%93%D0%B0%D0%BD%D0%BD%D0%B0_%D0%9B%D1%8E%D0%B4%D0%B2%D1%96%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB_(%D0%9C%D1%8B%D1%86%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F)_(H._Lajbovi%C4%8D,_1758).jpg)
+
+### „Gdzie idzie o ludzkie życie”
+
+31 października 1658 roku sąd na zamku zajął się sprawą z Debrzna. Tamtejszy sędzia sądził Gertrudę Mettags, kobietę z ludu. Do pomocy wziął trzech prostych mieszczan, a pominął rajców. Rada się poskarżyła. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4)
+
+Zarzut zapisano po łacinie tak dziwnie, że pewnie jest w nim błąd. Najpewniej chodziło o czary albo truciznę. Zamek nie ukarał sędziego. Kazał mu jednak dobrać rajcę i dwóch starszych mieszczan, bo tam, gdzie idzie o ludzkie życie, „trzeba wiele namysłu i rady”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Co się stało z Gertrudą, nie wiemy.
+
+### „Drewniane, żadnej nie mające municji”
+
+W czerwcu 1664 roku urzędnicy obejrzeli zamek „na kępie między jeziorami”. Było w nim „więcej sklepów niżeli do pomieszkania sposobnych gmachów”. Sklepy to piwnice. Dachy, belki i część murów wymagały wielkiej naprawy. Miasto naprzeciwko było drewniane i bez umocnień. Dawniej wiele osób płaciło za ogrody. Teraz płacił już tylko Augustyn Piotr, a reszta ogrodów leżała pusto. [39](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Szewcy i krawiec
+
+W 1724 roku starościna Anna Radziwiłłowa wzięła w obronę człuchowskich szewców. Nikt nie miał im przeszkadzać w handlu na jarmarkach. Dwa lata później zakazano tu przyjeżdżać szewcom z Białego Boru i Czarnego. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Biały Bór poskarżył się na zjeździe w Gniewie. Rada Chojnic ujęła się za obcymi szewcami. Zaproponowała, żeby Debrzno, Człuchów i Biały Bór przyjechały do niej i zakończyły spór „jak najłagodniej”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Jak się skończył, nie wiemy.
+
+Ta sama starościna pojechała do Chojnic bronić krawca Hasmanna. Hasmann mówił, że zostanie katolikiem. Potem skazano go na trzy lata wygnania, bo miał grozić burmistrzowi. Jezuici ukryli go u siebie i twierdzili, że świadkowie kłamali. Na prośbę starościny rada pozwoliła mu wrócić do pracy. [48](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=27)
+
+### Człowiek na drodze
+
+W 1749 roku na publicznej drodze zginął Maciej Ostrowicki, jeździec z zamku. Zabił go Klicki, którego nazwano „szpiegiem brandenburskim”. Wpis w księdze sądowej ktoś potem przekreślił. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+### Dom z zielonymi piecami
+
+W maju 1748 roku ludzie Radziwiłła obeszli zamek pokój po pokoju i wszystko zapisali. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Dzięki nim możemy wejść do środka.
+
+Od strony miasta była obrotowa zapora, nowy most i brama z dwoma łańcuchami. Furta była dębowa, „bardzo stara”, z małym okrągłym okienkiem. Dalej stała stajnia na 39 koni i słup z żelazną obręczą dla żołnierzy, którzy coś przeskrobali. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+Radziwiłłowie nie mieszkali w krzyżackich murach. Mieli obok piętrowy dom z zielonymi i białymi piecami, z oknami w ołowianych ramkach i dwiema salami. Był tam pokoik dla praczek i kuchnia ze studnią w fosie. Piecyk dla cukierników stał za drugim mostkiem, w oficynie przy starym zamku. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### Loch z okrągłą dziurą
+
+Przy bramie było więzienie. Pod nim drugie, w ziemi: „w środku okrągła dziura, do spuszczania ekscesantów”. Ekscesant to ktoś, kto narozrabiał. Obok, w domku krytym darnią, mieszkał pisarz. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+![„Do spuszczania Excessantów”](assets/loch1748.webp)
+
+Opis więzienia przy bramie w spisie zamku. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+Sąd zbierał się na piętrze zgniłej oficyny nad fosą. Belki podparto, a cegła odpadała. Za to przepierzenie było ładne, pomalowane na zielono. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### Zboże w pokojach Krzyżaków
+
+Stary zamek stał prawie pusty. W dawnych pokojach krzyżackich leżało zboże. Na parterze, pod sklepieniem, trzymano konie i cielęta. Najwyższa ośmioboczna wieża nie miała dachu. Małą turmę przy bramie, czyli dawne więzienie, przerobiono na łaźnię. Trzecie piętro opisano krótko: „puste gmachy wszystkie, dach wkoło dziurawy”. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+Wielka kaplica miała sześć wysokich okien, „przez większą część wytłuczonych”. Został w niej ładny ołtarz, wąska ambona i malowany chór. Zachowały się też dwa ręczne młyny Krzyżaków, ale już bez żelaza. Były i podziemne przejścia, zwane wycieczkami, już zawalone. Jedna taka wycieczka „miała iść w pole”. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Z dawnej siły zostały dwie żelazne armaty bez podstaw. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### Przedmieście
+
+Między miastem a zamkiem leżało Przedmieście. Należało do starosty, a nie do miasta. Gdy spalił się dom Michela Nica, zamek zabrał jego ziemię, bo nie było go stać na odbudowę. Zamkowe domy wynajmowali głównie Żydzi, między innymi szklarz, krawiec i szkolnik. W jednym domu mieszkali razem zamkowy cieśla, murarz i rybak. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+Mieszczanin Zemrog przyszedł do komisarzy ze skargą. Dawny administrator zabrał mu plac i nie zapłacił. Komisarze wypytali „starych ludzi” i przyznali mu rację. Pieniędzy nie dali. Odesłali go do łaski księcia. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### Pisarz w areszcie
+
+Na końcu komisarze poprosili o rachunki. Pisarz Michał Żychliński ich nie miał. Te, które przygotował, były „podległe i fałszywe”. Kazano go zamknąć i nie wypuszczać, „aż dowodne i sprawiedliwe rachunki wyprowadzi”. W żelaznej skrzyni leżało 5640 złotych. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Czy pisarz się doliczył, nie wiemy. Dziewięć lat wcześniej Michał Żychliński, zapewne ten sam, jako notariusz zamkowego sądu, karał chłopów ze [Strzeczony](https://adamzorib.github.io/strzeczona/) za pobicie miejskiego strażnika pól. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4)
+
+### Dziesięć rosyjskich pułków
+
+W czasie wojny siedmioletniej przyszli Rosjanie. W marcu pojawiło się czterdziestu huzarów i kozaków „na wywiady”, a 16 czerwca główna armia, dziesięć pułków. Kościński wpisał to pod rokiem 1757. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Najpewniej był to rok 1758, bo dopiero wtedy armia generała Fermora szła tędy na zachód. [68](https://www.digitale-sammlungen.de/de/view/bsb11603541?page=122)
+
+### Od szewca do dziedzica
+
+Jan Jerzy Joede, zapewne szewc, urodził się w 1687 roku w pobliskiej wsi, a ożenił z córką człuchowskiego burmistrza Teskego. Ich syn Piotr był budowniczym Radziwiłła. Wnuk został w 1796 roku burmistrzem, kupił dobra i podpisywał się „von Joeden-Koniecpolski”. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy szewc był potomkiem rajcy, który w 1617 roku czytał sąsiadom luterańskie kazania, nie wiemy.
+
+### Ostatni starosta
+
+W 1771 roku starostwo dostał podkanclerzy Jan Borch. Nacieszył się nim rok. We wrześniu 1772 roku pruscy urzędnicy zapisali jako starostę kogoś innego, Karola Radziwiłła. Radziwiłł upomniał się w Berlinie o Człuchów. Miał trzy miesiące, żeby złożyć przysięgę pruskiemu królowi. Nie złożył. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de)
+
+Jeszcze na początku 1775 roku siedziało w Człuchowie kilku marszałków [konfederacji barskiej](https://adamzorib.github.io/czarne/slownik.html#bar). Radziwiłł wysłał im z Wenecji listy do carycy Katarzyny i króla Fryderyka. Mieli je przekazać dalej. Zatrzymali je, a książę „strofował ich za to”. [67](https://www.digitale-sammlungen.de/de/view/bsb11885870?page=283)
+
+## 1772–1871 · Miasto z cegieł zamku
+
+W 1772 roku nad zamkową bramą zawisł pruski orzeł. Kilkadziesiąt lat później zamku już nie było. Ocalała wieża i kawałek murów. Reszta poszła na cegły, także dla miasta, które w tym czasie dwa razy spłonęło. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257) [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
+
+### Dwunastu huzarów
+
+Dwa lata po rozbiorze w okolicę przyjechał młody Anglik, Nathaniel Wraxall. Zboczył z drogi dwie mile, żeby zobaczyć zamek. Ksiądz z najbliższej wsi opowiedział mu, jak skończyło się polskie panowanie. Przyjechało dwunastu pruskich huzarów. Wypędzili pięćdziesięciu żołnierzy księcia Radziwiłła i przybili nad bramą orła. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257)
+
+![Dwunastu na pięćdziesięciu](assets/huzarzy1775.webp)
+
+Niemieckie wydanie listów Wraxalla: huzarzy i pruski orzeł nad bramą. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257)
+
+Zamek zachwycił gościa. W Prusach ustępował tylko Malborkowi. Przez jezioro prowadził drewniany most, długi na dziewięćset stóp. Wieża, kaplica i piwnice mogły, jego zdaniem, stać jeszcze setki lat. Tylko pokoje Radziwiłłów nie nadawały się już do mieszkania. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257) Z księdzem Anglik rozmawiał po łacinie. W Chojnicach żebrak poprosił go o pieniądze „bardzo czystą łaciną”. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257)
+
+### Prośba o kościół
+
+W 1772 roku miasto miało 812 mieszkańców, w tym 217 Żydów. [93](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=70) W kwietniu 1773 roku ewangelicy napisali do nowego króla. Przypomnieli, że mieli kiedyś kościół, ale go zabrano, a pastora pobito. Katolicy mają dwa kościoły, a oni żadnego, „bo wielka bieda jest u nas”. Minister odpowiedział po sześciu dniach. Odmówił. [70](https://www.digitale-sammlungen.de/de/view/bsb11370477?page=522)
+
+### Domy z drewna i słomy
+
+W 1789 roku uczony pastor Goldbeck opisał Człuchów w swojej książce o Prusach. Miasto ma „tylko 137 bardzo źle zbudowanych domów”, kościół katolicki i synagogę. Mieszkają tu przeważnie Polacy i katolicy, ale są też niemieccy ewangelicy i Żydzi. Kiedyś było lepiej. Nad jeziorem zostały wielkie piwnice i resztki browarów. Miasto podupadło, bo „dziewięć razy spłonęło do szczętu”. [71](https://archive.org/details/10000859bsb/page/n89)
+
+Jezioro przy mieście spuszczono, żeby zyskać łąki. [71](https://archive.org/details/10000859bsb/page/n89) Domy były drewniane, kryte słomą. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) Taka zabudowa czekała na następny pożar.
+
+### 14 lipca 1793 roku
+
+Tego dnia Człuchów spłonął prawie cały. „Dwoje ludzi straciło życie w płomieniach”. [73](https://www.digitale-sammlungen.de/de/view/bsb10014948?page=132) Wcześniej, w 1786 roku, miasto spaliło się tak samo. Tak pisał w 1830 roku Benwitz z Chojnic. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Lekarz powiatowy Adler podał w 1852 roku inne lata, 1792 i 1794. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) Dzienną datę mamy tylko dla pożaru z 1793 roku i jej się trzymamy. Po ogniu z 1786 roku król dał miastu osiem tysięcy [talarów](https://adamzorib.github.io/czarne/slownik.html#talar) na odbudowę. [99](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=407)
+
+![„Prawie całkiem”](assets/pozar1793.webp)
+
+Kronika wydarzeń: 14 lipca spłonął Człuchów, zginęło dwoje ludzi. [73](https://www.digitale-sammlungen.de/de/view/bsb10014948?page=132)
+
+### Zamek na cegły
+
+Mieszczanie nie mieli z czego się budować. Władze pozwoliły im brać za darmo cegły z zamku. Zniknęły mury, budynki i kościół zamkowy, „w brutalny sposób”, jak napisał doktor Adler. Zostawiono wieżę. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
+
+Cegły brali nie tylko mieszczanie. Już w 1789 roku Goldbeck zanotował, że zamek rozebrano „przed kilku laty”, a z cegieł postawiono budynki królewskiego urzędu. [71](https://archive.org/details/10000859bsb/page/n89) Brało więc i państwo, i pogorzelcy. Kto zaczął, nie wiadomo. W ten sposób w starych domach Człuchowa mogą do dziś tkwić cegły Krzyżaków.
+
+### Królowa Luiza i wieża
+
+Dlaczego nie rozebrano wieży? W 1835 roku drukowano już, że dba się o nią, bo miejsce to bardzo podobało się królowej Luizie. [99](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=407) Czterdzieści lat później opowiadano więcej. Przejeżdżając przez miasto, królowa miała poprosić męża, żeby powstrzymał rozbiórkę. [76](https://www.digitale-sammlungen.de/de/view/bsb11313981?page=321) Według Torbusa było to w 1803 roku. [9](https://www.digitale-sammlungen.de/de/view/bsb00142264?page=627) Pastor Schmidt dodał, że królewska para spacerowała tu w drodze do Królewca, kiedy uciekała przed Napoleonem. [98](https://www.digitale-sammlungen.de/de/view/bsb11387261?page=54) Rozkazu na piśmie nie znaleźliśmy.
+
+Lasek na półwyspie obok zamku, zwanym dawniej Kujawami, nazwano na jej cześć Luisenhain, czyli gaj Luizy. [76](https://www.digitale-sammlungen.de/de/view/bsb11313981?page=321)
+
+![Wieża nad jeziorem](assets/wieza1879.webp)
+
+Rysunek do artykułu pastora Schmidta. Przy wieży stoi już kościół z 1828 roku. [98](https://www.digitale-sammlungen.de/de/view/bsb11387261?page=54)
+
+### „Nie możemy rozstać się z tym laskiem”
+
+Z królową wiąże się jeszcze jedna historia. Opisał ją historyk Marian Fryda. Po wojnie z Napoleonem Prusy szukały pieniędzy. Postanowiono wyciąć buki na Kujawach i sprzedać ziemię. Drzewa wyceniono na 193 talary. W czerwcu 1811 roku burmistrz Steffahni i rajcy napisali do króla. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252)
+
+„Najłaskawszy Królu! My nie możemy rozstać się z tym laskiem”, pisali. To pamiątka po zmarłej królowej, która kiedyś uszczęśliwiła miasto swoją obecnością. Chcieli kupić lasek za te same 193 talary. Król się zgodził, ale urzędnicy odmówili. Wzgórze nazwano imieniem Luizy, a buki zostały. Miasto przejęło lasek dopiero około 1826 roku. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252)
+
+### Szewc i złota kołyska
+
+O wieży opowiadano legendę. Pod blankami wystaje kamień zwany szewskim stołkiem. Skazanemu na śmierć szewcowi obiecano życie, jeśli usiądzie na nim i uszyje but. Przy ostatnim ściegu wypadło mu szydło. Schylił się po nie i spadł. [98](https://www.digitale-sammlungen.de/de/view/bsb11387261?page=54) Historyk Tomasz Torbus uważa, że kamień służył do czegoś innego. Najpewniej był to pisuar dla załogi. Na tym samym piętrze miała ona kominek i piec do chleba. [9](https://www.digitale-sammlungen.de/de/view/bsb00142264?page=627)
+
+Druga legenda mówi o skarbie. Zarządca zamku znalazł w murze złoto i kołyskę z czystego złota. Skarb zataił, ale kołyskę podarował księciu Radziwiłłowi, gdy urodziło mu się dziecko. Tak się zdradził. Reszta skarbu leży podobno na dnie jeziora. [76](https://www.digitale-sammlungen.de/de/view/bsb11313981?page=321)
+
+### Dziura w wieży
+
+Do wieży nie dało się wejść z ziemi. Dawne drzwi były około czterdziestu stóp nad ziemią, czyli na wysokości czwartego piętra. W 1807 roku ktoś wykuł na dole otwór wielkości małych drzwi. Mur ma w tym miejscu czternaście stóp grubości. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Chodziło o to, żeby dostać się do środka. Kto kazał to zrobić, Benwitz nie napisał.
+
+### „Wer da?”
+
+W lutym 1807 roku przyszli Polacy, sprzymierzeńcy Napoleona. 13 lutego o czwartej rano generał Michał Sokolnicki siedział w Człuchowie i pisał o pomoc. Patrole widziały pod Szczecinkiem Prusaków. Trzech ludzi podeszło do obcych ognisk i nie wróciło. Generał prosił choćby o jeden batalion piechoty. [105](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6)
+
+Rano nie wytrzymał i sam ruszył w stronę Czarnego. Milę przed nim spotkał cztery polskie bataliony, które szły ze Szczecina. O dziewiątej wieczorem napisał drugi raport. Alarm wziął się z pomyłki. Starzy żołnierze zamiast „kto idzie?” wołali na warcie z przyzwyczajenia „wer da?”, po niemiecku. Swoi wzięli swoich za Prusaków. Kilka pruskich patroli jednak naprawdę krążyło koło Szczecinka. [105](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6)
+
+Tej nocy w mieście spały dwa bataliony. [105](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6) Człuchów miał wtedy około 1100 mieszkańców. [77](https://www.digitale-sammlungen.de/de/view/bsb10013244?page=122) Za Polakami szli następni, razem do dziesięciu tysięcy ludzi, krajem już ogłodzonym. „Biada ludziom”, zapisał generał. [105](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6)
+
+### Uprzejmy pułkownik
+
+W nocy z 8 na 9 lutego 1813 roku Kozacy zatrzymali w Człuchowie pruskiego porucznika Prittwitza. Jechał do Grudziądza po działa. Odwieźli go do Chojnic, do pułkownika Tettenborna. Ten przyjął go bardzo serdecznie, dał mu rosyjski paszport i zaproponował pracę u siebie. Szukał oficerów, którzy znają język i okolicę. Porucznik grzecznie odmówił. [78](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=159)
+
+### Sędzia z piórami na kapeluszu
+
+Carl Kalau objął sąd w Człuchowie po swoim ojcu. Wcześniej był sędzią w Ostrołęce. W 1807 roku przesiedział tam bitwę w piwnicy, z rodziną i ostatnią krową. Jedno z dzieci umarło z głodu. Kiedy ucichło, wrócił do rodziny z kulą armatnią pod jedną pachą i chlebem pod drugą. Kula utkwiła w szafie w jego domu. Za chleb zapłacił ostatnim talarem. [79](https://www.digitale-sammlungen.de/de/view/bsb11606761?page=122)
+
+W 1813 roku mieszczanie wystarali się dla niego o stopień majora pospolitego ruszenia, choć nigdy nie był w wojsku. Wspominał to potem z uśmiechem. Kapelusz z piórami i szpadę bardzo sobie jednak cenił. [79](https://www.digitale-sammlungen.de/de/view/bsb11606761?page=122)
+
+### Miasto bez długów
+
+Po wojnach z Napoleonem miasta w okolicy tonęły w długach. Grudziądz był winien prawie 130 tysięcy talarów, Chojnice piętnaście tysięcy. W zestawieniu wydrukowanym w 1864 roku jest zdanie, że Człuchów „nie miał wcale długów wojennych”. [101](https://www.digitale-sammlungen.de/de/view/bsb10013965?page=62) Jak to się udało, nie wyjaśniono.
+
+### Pożyczone dzwony
+
+W 1817 roku minęło trzysta lat od wystąpienia Lutra. Ewangelicy w Człuchowie nie mieli kościoła ani dzwonów. Dostali pozwolenie, żeby bić w katolickie. [80](https://www.digitale-sammlungen.de/de/view/bsb10502089?page=122) Dwieście lat wcześniej w tym samym mieście starosta zakazał luteranom dzwonić. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+### Schody, które kazano zasypać
+
+Król dał ewangelikom dziesięć tysięcy talarów na nowy kościół. Stanął w latach 1826–1827 w ruinach zamku, oparty o wieżę. Kiedy kopano fundamenty, robotnicy trafili na kamienne schody prowadzące w dół. Murarz chciał nimi zejść. Nie pozwolono mu. „Musiał schody zasypać”. Benwitz przypuszczał, że prowadziły do grobowców Krzyżaków. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
+
+15 maja 1828 roku kościół poświęcono. Benwitz obliczył, że ewangelicy czekali na regularne nabożeństwa 219 lat. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Do nowej parafii zapisywali się ludzie mieszkający ponad dwadzieścia kilometrów stąd. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274)
+
+### Ucieczka z kwarantanny
+
+W 1831 roku przez Prusy szła cholera. Człuchów miał zakład kwarantanny. W sierpniu uciekli z niego dwaj mężczyźni, zatrzymani bez dokumentów i podejrzani o kradzież. Mówili, że są z Nieszawy. Szukano ich przez gazetę. Jeden miał zieloną kurtkę, białe spodnie i krzywy palec. Uciekł bez czapki. [81](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=522) Cholera powiat ominęła. W całej rejencji zachorowało ponad dziewięć tysięcy osób, a tu nikt. [82](https://www.digitale-sammlungen.de/de/view/bsb10085010?page=341)
+
+### Trębacz, który miał 107 lat
+
+20 czerwca 1833 roku umarł w Człuchowie Johann Christian Schemmel. Był trębaczem w huzarach Blüchera i służył w wojsku prawie trzydzieści osiem lat. Na starość pilnował miejskiej bramy. Gazety podały, że miał 107 lat, i wiadomość dotarła aż do Monachium. [84](https://www.digitale-sammlungen.de/de/view/bsb10541927?page=219) Metryki nie znamy, więc wiek trzeba przyjąć na wiarę. Trzy lata później dopisano, że zostawił wdowę. Miała 78 lat. [85](https://www.digitale-sammlungen.de/de/view/bsb10530551?page=655)
+
+![„W rzadkim wieku 107 lat”](assets/trebacz1833.webp)
+
+Wiadomość o śmierci trębacza Schemmela. [84](https://www.digitale-sammlungen.de/de/view/bsb10541927?page=219)
+
+### Pod Złotym Lwem
+
+W lutym 1838 roku L. P. Lewinsohn zaprosił podróżnych do nowej gospody „Pod Złotym Lwem”. Stała na końcu miasta od strony Chojnic, naprzeciw poczty i tuż przy bitej drodze. Gospodarz obiecywał „rzetelną i szybką obsługę”. [86](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=170)
+
+### Wieża dostaje koronę
+
+Stara wieża nie miała dachu, a jej szczyt się kruszył. Około 1844 roku król Fryderyk Wilhelm IV kazał ją naprawić. Wtedy dostała nowe blanki. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) [9](https://www.digitale-sammlungen.de/de/view/bsb00142264?page=627) Te zęby u góry, które widać dziś na każdym zdjęciu, nie są więc średniowieczne.
+
+### Poseł ma ustąpić
+
+W 1848 roku w Niemczech pierwszy raz wybierano wspólny parlament. Powiaty człuchowski i złotowski wysłały do Frankfurtu posła Martiny’ego. Zapewniał, że nie jest republikaninem, a potem głosował ze skrajną lewicą. Wyborcy zapłacili za ogłoszenie we frankfurckiej gazecie i wezwali go, żeby ustąpił. Dodali, że i tak prawie nikt go tu nie znał. [90](https://www.digitale-sammlungen.de/de/view/bsb10503264?page=346)
+
+![List otwarty do posła](assets/wyborcy1848.webp)
+
+Wyborcy z powiatu wzywają Martiny’ego, żeby ustąpił. Frankfurt, lato 1848 roku. [90](https://www.digitale-sammlungen.de/de/view/bsb10503264?page=346)
+
+### Ksiądz w alkowie
+
+Ksiądz Thamm z Debrzna od lat kłócił się z biskupem. W 1853 roku był wikarym w Człuchowie, a od lutego 1854 roku nie miał gdzie mieszkać. Wynajął tu w końcu alkowę, czyli wnękę na łóżko w cudzym mieszkaniu. Płacił za nią kupcowi Rau dziesięć srebrnych groszy miesięcznie. Miał 61 lat. Pisał skargi do ministra i do papieża. [104](https://www.digitale-sammlungen.de/de/view/bsb10517895?page=268) Znamy tylko jego wersję.
+
+### Noc na poczcie
+
+W 1854 roku w Człuchowie nie było nawet tuzina piętrowych domów. Nie paliła się żadna latarnia. Ojcowie miasta uważali, że wieczorem nikt nie ma czego szukać na ulicy. A kto musi, niech weźmie własną. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+![„Schlochau to miasteczko”](assets/powiesc1874.webp)
+
+Początek opowiadania o zbrodni na poczcie: niskie czarne domy i kałuże. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+24 czerwca młodzież tańczyła w lasku nad jeziorem. Był tam pomocnik pocztowy Emil Krieger i jego przyjaciel Fritz Mengering, syn nadleśniczego. W nocy Mengering przyszedł do Kriegera na pocztę i go zabił. Zabrał 2060 talarów. [88](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150) W opowiadaniu jest ich trochę ponad 1600. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+Woźnica pocztowy wracał późno ze schadzki. Usłyszał krzyk i hałas. Przyłożył ucho do okna. Pomyślał, że urzędnik ma gościa i za dużo wypił. Poszedł spać. [88](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150)
+
+### Partia kart
+
+Najpierw podejrzewano listonosza, który znalazł ciało. Potem odezwał się właściciel gospody, Julius Wolframm. Jego gość wrócił po północy blady. Trzymał obie ręce w kieszeniach. Kazał sobie zapalić świecę, nie tknął piwa i wyszedł. Na kołdrze została krew. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+W dniu pogrzebu Kriegera Mengering grał w karty w hotelu w Nakle, z urzędnikami tego miasta. Żandarm poczekał, aż skończą partię. Potem go aresztował. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+### W trzcinie
+
+Dozorca więzienia w Człuchowie wyprowadzał Mengeringa na spacer. Pewnego dnia więzień przeskoczył mur. Godzinami stał w trzcinie jeziora, a mieszczanie szukali go z latarniami. Uszedł do znajomego na wieś. Ten przyjął go życzliwie i posłał po żandarma do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+3 kwietnia 1855 roku sąd w Chojnicach skazał go na śmierć. Wyrok wykonano latem. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7) Mówiono, że ojciec poprosił króla o pozwolenie, żeby sam mógł zastrzelić syna i zdjąć hańbę z nazwiska. Autor, który to spisał, zastrzegł, że w aktach tego nie ma. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7) Tę historię znamy z listu w gazecie z 1854 roku i z opowiadania wydanego dwadzieścia lat później. Opowiadanie jest ubarwione, więc szczegóły z niego trzeba brać ostrożnie.
+
+Zachował się też list gończy. Sąd wysłał go już 25 czerwca, dzień po zabawie. Szukano „wykształconego, bardzo zręcznego człowieka” z jasnymi włosami, wąsami i blizną na języku. [89](https://www.digitale-sammlungen.de/de/view/bsb10767133?page=26) Mengeringa podejrzewano więc od razu. Tak samo jest w opowiadaniu: listy gończe rozesłano jeszcze tego samego dnia, po zeznaniu gospodarza. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7) Sąd liczył wtedy, że zginęło około 1500 talarów. [89](https://www.digitale-sammlungen.de/de/view/bsb10767133?page=26)
+
+### Sąd na raty
+
+W 1855 roku zaplanowano nowy gmach sądu za 16 950 talarów. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81) Potem plan zmieniono i cena urosła do 24 200. Miasto i ludzie z okolicy obiecali dołożyć 2681, częściowo w materiałach. Państwo płaciło po kawałku. Na sam rok 1858 trzeba było jeszcze dziesięciu tysięcy. [95](https://www.digitale-sammlungen.de/de/view/bsb10518073?page=79)
+
+Potrzeba była pilna. Dawne więzienie spłonęło. Więźniów trzymano na strychach, w walącym się więzieniu miejskim i w dawnym areszcie z trzema małymi celami. Jednej z nich nie dało się ogrzać. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81)
+
+### Zimą 1860 roku
+
+Rok 1859 przyniósł suszę, grad, przymrozki i szarańczę. Zimą w powiecie zaczął się głód. „Bezrolni żebrzą półnadzy w sąsiednich powiatach”, pisała gazeta z Magdeburga. [96](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=698) Prywatny list, wydrukowany w marcu, mówił o dziesięciu kobietach, które w ciągu dwóch tygodni umarły w połogu z wycieńczenia. Tego samego dnia półurzędowa gazeta uspokajała, że epidemii tyfusu nie będzie. [97](https://www.digitale-sammlungen.de/de/view/bsb10504921?page=1036)
+
+### Jarmark musi poczekać
+
+Cholera, która w 1831 roku ominęła powiat, przyszła później. W listopadzie 1848 roku umarł na nią w Człuchowie dwudziestosiedmioletni Hans Carl Hellmuth Eggert, czwarty z siedmiu synów pocztowca z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice zawiadomili o tym przez berlińską gazetę. [102](https://www.digitale-sammlungen.de/de/view/bsb10505449?page=1441) We wrześniu 1866 roku z powodu cholery przełożono jarmark o cztery tygodnie. [83](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=282)
+
+### Dwa strzały
+
+W nocy z 24 na 25 września 1868 roku z jarmarku w Brusach wracał wóz. Jechali nim młynarz Schönemann i kupiec Nax z Człuchowa, a na siedzeniach spali siostra kupca Amanda i czeladnik. Pod Chojnicami ktoś strzelił dwa razy z bliska. Obaj mężczyźni zmarli z ran. [103](https://www.digitale-sammlungen.de/de/view/bsb10621190?page=625)
+
+Ranny Nax zdążył jeszcze krzyknąć: „Dajcie no pistolety!”. Chciał przestraszyć napastnika. Amanda zobaczyła w błysku strzału tylko czarno ubraną postać. Sąd skazał na śmierć Ignaza Molskiego, zwolnionego z wojska ułana. Następnego dnia Molski strzelił na tej samej drodze do robotnika i to mu udowodniono. Dowody w sprawie dwóch zabitych budziły jednak wątpliwości. Król zamienił wyrok na dożywocie. [103](https://www.digitale-sammlungen.de/de/view/bsb10621190?page=625) Kto naprawdę strzelał, nie wiadomo na pewno.
+
+## 1871–1918 · Pociąg, gaz i cicha szkoła
+
+Po 1871 roku Człuchów dostał kolej, szpital, gaz i straż pożarną. Około 1900 roku wychodziły tu cztery gazety. Była tu też szkoła, do której przywożono głuche dzieci z całej prowincji. Miasto rosło jednak powoli. W 1871 roku miało 2908 mieszkańców, a w 1910 roku 3616. [92](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [129](https://polona.pl/item-view/b67045cc-b484-4d27-8953-f6d794e4aca2?page=163)
+
+### Szkoła dla dzieci, które nie słyszą
+
+1 grudnia 1873 roku otwarto w Człuchowie zakład dla głuchoniemych. Zaczęło dwadzieścioro uczniów, dziesięciu chłopców i dziesięć dziewczynek. Dziewięć lat później zakład miał już własny gmach z ośmioma klasami i aulą. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
+
+Przez dwadzieścia pięć lat przyjęto 679 dzieci. W sprawozdaniu zapisano, dlaczego straciły słuch. Najczęściej przez zapalenie opon mózgowych, 236 razy. Sto razy przez tyfus. Osiemdziesięcioro pięcioro nie słyszało od urodzenia. Przy pięciorgu wpisano „strach”, a przy pięciorgu kołtun, czyli zbite włosy, które brano wtedy za chorobę. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
+
+Jeden ojciec był muzykiem. Podobno „mocno dmuchał” w instrument przy kołysce dziecka. Jeden uczeń uciekł i nigdy go nie znaleziono. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
+
+Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodziły do jednej szkoły bez względu na wyznanie. W 1898 roku było ich 136. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
+
+![Dwadzieścia pięć lat szkoły](assets/glusi1899.webp)
+
+Pierwsze ćwierćwiecze zakładu dla głuchoniemych: 679 uczniów. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
+
+### Trzeci chłopiec
+
+2 lutego 1899 roku przed południem pod dwoma głuchymi chłopcami załamał się lód na jeziorze. Trzeci zdołał wyciągnąć jednego. Drugi, czternastoletni, utonął. [141](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72295934) Gazeta nie podała imienia tego, który ratował.
+
+### Pociąg o 7.59
+
+1 listopada 1877 roku ruszyła kolej z Człuchowa do Chojnic. Dziennie jeździły dwa pociągi w każdą stronę. Z Człuchowa odjeżdżał jeden o 7.59, drugi o 3.16 po południu. Do Chojnic jechało się około czterdziestu minut. [119](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166) Tego samego dnia pociągiem ruszyła też poczta. [120](https://www.digitale-sammlungen.de/de/view/bsb11352351?page=588) Dalej tor się urywał. Do Czarnego dojechano dopiero 16 stycznia 1878 roku. [150](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=35)
+
+![Pierwszy rozkład](assets/kolej1877.webp)
+
+Dwa pociągi dziennie do Chojnic i dwa z powrotem. [119](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166)
+
+Dworzec stanął po drugiej stronie jeziora. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Nazywał się Schlochau, ale do miasta nie należał. Leżał na ziemi wsi Lichtenhagen, dziś [Ględowa](https://adamzorib.github.io/gledowo/), choć do niej było ponad dwa kilometry. Wyszło to na jaw, gdy sejm pruski badał skargę na wybory. [151](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) W 1881 roku kolej wystąpiła o prawo do brania z jeziora wody dla parowozów. [123](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=940)
+
+12 stycznia 1885 roku pociąg z Chojnic wypadł w śnieżycy z szyn koło [Rychnów](https://adamzorib.github.io/rychnowy/). Nikt nie ucierpiał. Około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym, jedynym, który został na torach. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+
+### „Bez żadnego interesu”
+
+W latach osiemdziesiątych XIX wieku przyjechał tu Johannes Heise, który spisywał zabytki prowincji. O mieście napisał krótko. Rynek jest duży, ale domy „małe i nieznaczące”. Całe miasto jest „bez żadnego interesu architektonicznego”. Zamek narysował i zmierzył. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163)
+
+![Wieża i kościół](assets/heise1886.webp)
+
+Rycina z książki Johannesa Heisego. Po lewej dachy miasta. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163)
+
+### Zimno na dnie
+
+Uczonych bardziej ciekawiło jezioro. Latem 1887 roku botanik Robert Caspary badał rośliny w około stu dwudziestu jeziorach powiatu. O człuchowskim mówił, że to „bogaty magazyn najwspanialszych ramienic”. [126](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=97) Ramienice to podwodne rośliny podobne do skrzypów.
+
+Rok później przyjechał Arthur Seligo. Jezioro miało 33,3 metra głębokości. Zimą, 18 stycznia 1889 roku, temperaturę na dnie zmierzył człuchowski budowniczy powiatowy Dohne. Było od trzech do trzech i pół stopnia. Dohne narysował też mapę głębokości jeziora. [127](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=685)
+
+### Ubezpieczone krowy
+
+Na początku lat osiemdziesiątych agent namówił wielu mieszczan, żeby ubezpieczyli bydło w berlińskiej spółce „Union”. Kiedy latem 1884 roku zgłoszono pierwsze szkody, spółka upadła. Pieniędzy nikt nie dostał. Ubezpieczeni musieli za to jeszcze dopłacić, a opornych pozwano do sądu. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205037)
+
+### Osiemdziesięciu na raz
+
+W piątek 13 grudnia 1889 roku był jarmark przed Bożym Narodzeniem. Najlepiej szły zabawki. O ósmej wieczorem burmistrz Klatt zebrał ludzi w sali hotelu Wolffroma. Chciał założyć ochotniczą straż pożarną. Zgłosiło się od razu ponad osiemdziesiąt osób. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251) W mieście, które tyle razy płonęło, nie trzeba było nikogo przekonywać. To już nasz domysł.
+
+### Muzyka w lasku
+
+Obok zamku był lasek, po niemiecku *Wäldchen*. Latem 1889 roku grali tam trębacze z Torunia. W sierpniu zapowiadano dziecięce dożynki, ale nie w lasku, tylko koło nadleśnictwa Lindenberg. Pochód przez miasto miał otwierać wóz żniwny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84878) [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84896) W styczniu 1891 roku miasto szukało dzierżawcy tamtejszej restauracji. Dotychczasowy uważał kiedyś, że 240 marek to za dużo. Kiedy ktoś go przebił, zaproponował 1150. [144](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223453)
+
+### Otwarty grób
+
+W 1890 roku na cmentarzu w Kaldau, dziś [Kołdowie](https://adamzorib.github.io/koldowo/), ktoś otworzył grób i trumnę. Głowę zmarłego oddzielono i odwrócono. Gazeta tłumaczyła to starym przesądem. Kiedy w rodzinie umierał jeden po drugim, miało to przerwać serię. [128](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
+
+### Szkoła tylko na zimę
+
+W październiku 1885 roku otwarto szkołę rolniczą. Uczyła od połowy października do połowy kwietnia, kiedy w polu nie ma pracy. Kurs kosztował 20 marek. Uczniowie mieszkali u mieszczan za 30 marek miesięcznie, czyli stancja była droższa od nauki. [124](https://www.digitale-sammlungen.de/de/view/bsb11795212?page=100)
+
+### Dwadzieścia pięć dni w szpitalu
+
+1 października 1892 roku otwarto szpital powiatowy. Miał 52 łóżka i dwie siostry diakonisy z Gdańska. W 1898 roku leżało w nim 215 mężczyzn i 36 kobiet. Chory zostawał przeciętnie dwadzieścia pięć dni. Zmarło dwanaście osób. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) Dlaczego kobiet było tak mało, sprawozdanie nie wyjaśnia.
+
+### Gaz na świńskim targu
+
+W listopadzie 1900 roku miasto ogłosiło, że chce zbudować gazownię. Miała stanąć nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+![Gaz na świńskim targu](assets/gaz1900.webp)
+
+Ogłoszenie miasta z 28 listopada 1900 roku. Podpisał burmistrz Klatt. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564)
+
+### Browar, młyn i cygara
+
+Książka adresowa z około 1896 roku wymienia browar Rudolfa Leya, młyn z parowym tartakiem, odlewnię żelaza, trzy drukarnie, dwa wiatraki i fabrykę cygar. Były cztery hotele i gospody, bank i szkoła dla córek. [135](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=366) Mleczarnia ogłaszała się aż w Palatynacie, na drugim końcu Niemiec. Dziesięć funtów sera wysyłała pocztą za 2,75 marki. [136](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190) Browar przetrwał do końca wojny. W 1947 roku przejęło go polskie państwo. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up)
+
+![Buty dla koni i ser](assets/ser1895.webp)
+
+Na dole trzy wiersze człuchowskiej mleczarni. Nad nimi reklama butów dla koni. [136](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190)
+
+### Notariusz w więzieniu
+
+W czerwcu 1897 roku sąd w Chojnicach skazał człuchowskiego adwokata i notariusza Tartarę na sześć lat więzienia. Sprzeniewierzył cudze pieniądze, i to wiele razy. Pisały o tym nawet gazety w Bawarii. [137](https://www.digitale-sammlungen.de/de/view/bsb11790281?page=599)
+
+### Trzydzieści marek za ciche msze
+
+W 1875 roku państwo pruskie walczyło z Kościołem katolickim. Sąd w Człuchowie skazał księdza Muchowskiego, bo bez pozwolenia odprawił kilka cichych mszy w [Polnicy](https://adamzorib.github.io/polnica/). Miał zapłacić 30 marek albo iść na pięć dni do aresztu. [153](https://www.digitale-sammlungen.de/de/view/bsb11305591?page=929)
+
+### Kto mówił po polsku
+
+W 1905 roku mieszkało tu 3531 osób. Niewiele ponad połowę stanowili ewangelicy. Katolików było 1499, Żydów 243. Język polski podało 39 osób, a 13 powiedziało, że mówi i po polsku, i po niemiecku. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up)
+
+Historyk Konstanty Kościński podał inne liczby. W całej parafii, razem ze wsiami, było 3109 katolików, w tym trzystu Polaków. „Żywioł polsko-kaszubski”, pisał, jest „teraz na ostatnim miejscu”. [129](https://polona.pl/item-view/b67045cc-b484-4d27-8953-f6d794e4aca2?page=163) Sto lat wcześniej większość mieszkańców stanowili Polacy i katolicy. [71](https://archive.org/details/10000859bsb/page/n89)
+
+Polacy mieli jednak własnych kandydatów. W 1880 roku na Polaka głosowało w okręgu 4589 osób, w 1894 roku 3506. [130](https://www.digitale-sammlungen.de/de/view/bsb00085429?page=413) [131](https://www.digitale-sammlungen.de/de/view/bsb00085566?page=503) Okręg obejmował też powiat złotowski, więc to nie są głosy samego Człuchowa.
+
+### Numer pierwszy ma browar
+
+W 1914 roku telefon numer 1 miał browar Leya w Kołdowie, wtedy jeszcze osobnej wsi. Hotel Wolffrom miał trójkę, młyn braci Neumann siódemkę, a apteka „Pod Łabędziem” siedemnastkę. Do zakładu głuchoniemych dzwoniło się pod 27. [114](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
+
+![Kto miał telefon](assets/telefony1914.webp)
+
+Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [114](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
+
+### Wojna z daleka
+
+Front pierwszej wojny nigdy tu nie doszedł. W niemieckich listach strat jest 266 osób z dopiskiem „Schlochau”, z tego 81 zabitych lub zmarłych. [154](https://doi.org/10.5281/zenodo.18330751) Część mogła pochodzić z powiatu, a nie z miasta. W lutym 1915 roku berliński rzeźnik, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902)
+
+### Szynki landrata
+
+Zimą 1917 roku brakowało jedzenia. [Landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) von Mach był od października na długim urlopie z powodu choroby. Zaraz zaczęto mówić, że nie wróci, bo ukrył w domu mąkę i szynki. Wrócił i ogłosił w gazecie, że to kłamstwo. „Jadowite języki wykorzystały moją nieobecność”, napisał. [142](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_012_169981) Kto miał rację, nie wiemy.
+
+## 1918–1945 · Miasto przy granicy
+
+W 1920 roku granica z Polską stanęła dziewięć kilometrów od miasta. Człuchów został po niemieckiej stronie, odcięty od Chojnic. Dwadzieścia pięć lat później przestał być niemiecki. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [146](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
+
+### Granica, która chodziła po mapie
+
+28 lutego 1919 roku polska delegacja w Paryżu zażądała granicy „na zachód od miast Złotów i Człuchów”. Miasto miało więc być polskie. W maju zwycięskie państwa narysowały inną linię. Człuchów zostawał w Niemczech, ale kolej z Piły do Chojnic dostawała Polska. W ostatecznym traktacie Niemcy zatrzymały także kolej. [146](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
+
+Traktat zaczął działać 10 stycznia 1920 roku. Od powiatu odpadł kawałek na północnym wschodzie, między innymi [Konarzyny](https://adamzorib.github.io/konarzyny/). [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) Co mówili o tym mieszkańcy Człuchowa, nie wiemy. Żadnej relacji nie znaleźliśmy.
+
+### Tory, które skręcają przed granicą
+
+Granica przecięła linię do Chojnic. Około 1926 roku zbudowano więc nowy tor do [Wierzchowa](https://adamzorib.github.io/wierzchowo/), do głównej linii po niemieckiej stronie. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) Na mapie z 1935 roku widać, jak pod wsią [Brzeźno](https://adamzorib.github.io/brzezno/) skręca wielkim łukiem tuż przed Polską. Stary tor do Chojnic biegnie dalej prosto przez granicę. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+![Łuk przed granicą](assets/petla1935.webp)
+
+Tory pod Brzeźnem, po niemiecku Deutsch Briesen. Z prawej granica z Polską. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Miasto rośnie
+
+W 1910 roku Człuchów miał 3616 mieszkańców. W 1925 roku już ponad pięć tysięcy. [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Nie urodziło się nagle tyle dzieci. W 1923 roku włączono do miasta sąsiednie [Kołdowo](https://adamzorib.github.io/koldowo/). [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) Przyjechali też Niemcy z ziem, które dostała Polska. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [148](https://czluchow.eu/print/pdf/node/393)
+
+### Pięćdziesiąt marek wdowy
+
+18 kwietnia 1920 roku proboszcz Albert Kather poprosił z ambony o pieniądze na rozbudowę kościoła. Pierwsze pięćdziesiąt marek dała biedna wdowa. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462) Potem przyszła inflacja. Pieniądze traciły wartość z dnia na dzień. Proboszcz zamienił je więc na materiały budowlane i składał je przy kościele. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462)
+
+Pierwszy projekt odrzucono w Berlinie. Budowa ruszyła w kwietniu 1926 roku, a skończyła się dwa lata później. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462) [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau)
+
+### Kąpielisko pod wieżą
+
+W lasku koło zamku zbudowano po wojnie kąpielisko i boisko. Kąpielisko nazwano „Grenzmarkbad”, od nowej prowincji na granicy. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) Na mapie z 1935 roku jest i jedno, i drugie, a obok strzelnica. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) W 1927 roku do szkoły miejskiej chodziło 467 dzieci: 262 ewangelickie, 197 katolickich i 8 żydowskich. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+
+### Kolejarz z leśniczówki
+
+Karl Schröder urodził się w 1897 roku w leśniczówce Braunhirsch. Był to przysiółek miasta. W 1895 roku stał tam jeden dom i mieszkały cztery osoby. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) [109](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) Po wojnie pracował na kolei. Wstąpił do związku, który głosił nienawiść do Żydów. Od 1928 roku kierował NSDAP w całym powiecie. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319)
+
+W 1933 roku został przewodniczącym rady miejskiej, posłem do Reichstagu i zastępcą landrata. Sam to wszystko podał w swoim życiorysie. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) Kogo wtedy w Człuchowie usunięto, pobito albo zamknięto, nie wiemy. Nie znaleźliśmy nazwisk. To nie znaczy, że takich ludzi nie było. Nie znamy też wyników wyborów w samym mieście.
+
+### Wrzesień 1939
+
+1 września niemieckie wojsko szło z tych stron na Chojnice. [155](https://en.wikipedia.org/wiki/Battle_of_Chojnice_(1939)) O samym Człuchowie w tym dniu nic pewnego nie znaleźliśmy. Jeszcze we wrześniu szły przez miasto kolumny polskich jeńców do obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/). [148](https://czluchow.eu/print/pdf/node/393)
+
+### „Dzień dobry”
+
+Ojciec pewnego chłopca był Polakiem i robił ser w miejskiej mleczarni. Syn mieszkał tu od 1940 roku i chodził do niemieckiej szkoły. Raz powiedział nauczycielowi „dzień dobry” zamiast „Heil Hitler”. Nauczyciel sięgnął po trzcinę. Chłopiec rzucił w niego piórnikiem i uciekł w pole. Rodzinę obronił sąsiad, Niemiec, który pracował w starostwie. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) Chłopiec opowiedział to jako starszy człowiek w 2001 roku.
+
+### Msza dla Polaków
+
+W 1941 roku do gospodarstwa w Kujankach przywieziono szesnastolatka spod Ciechanowa. Miał pracować. Wielu Polaków pracowało też w samym mieście. W pierwszą niedzielę miesiąca wolno im było iść w Człuchowie na mszę, osobną, tylko dla nich. „W innych nie było nam wolno brać udziału”, wspominał. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929)
+
+Polscy jeńcy roznosili wśród Polaków tajne gazetki. Ktoś ich najpewniej zdradził. Niemcy znaleźli gazetki w domu, w którym jeńcy mieszkali, i skazali ich na śmierć. Zostali powieszeni. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929) Świadek nie podał ani nazwisk, ani liczby, ani daty. Innego źródła nie mamy.
+
+### Dwustu Amerykanów
+
+W styczniu 1945 roku do obozu w Czarnem należała też grupa robocza „Schlochau”. Było w niej dwustu amerykańskich jeńców w dwunastu oddziałach. W rozmowach z Niemcami reprezentował ich Arnold Trautman. [133](https://www.pegasusarchive.org/pow/S2B/cSt_2B_MilInt1Nov45.htm)
+
+### Ostatnie zdjęcie
+
+20 lutego 1945 roku, około południa, nad miastem przeleciał samolot i zrobił zdjęcia. Rynek i ulice wyglądają na nich na całe. Na jeziorze leży chyba lód. [147](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=144) Zdjęć nie pokazujemy, bo nie mamy do nich praw.
+
+Na jednym z nich, przy szosie do Kołdowa, widać półkole baraków wokół pustego placu. Nie ma ich na planie z 1929 roku ani na mapie z 1943 roku. Wydawcy zdjęć uznali to za obóz z placem apelowym. Nie napisali, czyj. [147](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=144) My też tego nie wiemy.
+
+### 26 czy 27 lutego
+
+24 lutego ruszyła radziecka 19. Armia. Pod Człuchowem broniono się szczególnie zacięcie. Niemcy uderzyli na nią pułkiem piechoty i osiemnastoma czołgami i działami pancernymi. Walka trwała cztery godziny. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Dzień później Rosjanie byli już nad jeziorem, na skraju miasta. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
+Kiedy weszli do środka? Radziecka historia tej bitwy podaje 26 lutego. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Miasto obchodzi rocznicę 27 lutego. [148](https://czluchow.eu/print/pdf/node/393) Człowiek, który był wtedy dzieckiem i mieszkał w Człuchowie, pamiętał noc z 26 na 27. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) Może wszyscy mają rację.
+
+### Skąd się wzięło sześćdziesiąt procent
+
+Dziś pisze się zwykle, że zniszczono około 60 procent miasta. [148](https://czluchow.eu/print/pdf/node/393) Najstarszy ślad tej liczby, jaki znaleźliśmy, to artykuł na dwudziestą rocznicę, z 1965 roku. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) Nie ma w nim słowa o tym, kto i jak liczył. Inne gazety podawały 450 domów, prawie połowę albo 70 procent. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3395) [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Spisu zniszczeń z 1945 roku nie widzieliśmy.
+
+Polski robotnik wrócił do miasta 28 lutego. Zobaczył zniszczone centrum i zburzoną dzisiejszą ulicę Średnią. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929)
+
+## 1748–2007 · Sąsiedzi, których nie ma
+
+Przez prawie dwieście lat, o których wiemy, Żydzi byli sąsiadami wszystkich w tym mieście. W 1816 roku Żydem był prawie co trzeci mieszkaniec. [156](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=39) W 1940 roku nie było już gminy. [177](https://spurenimvest.de/2023/06/16/weile-johanna/) Dlatego opowiadamy o nich osobno, od początku do końca.
+
+### Szklarz, krawiec i szkolnik
+
+W 1748 roku spisano ludzi, którzy wynajmowali domy od zamku. Dzięki temu znamy żydowskich mieszkańców Człuchowa z imienia. Szklarz Lewyn Jakob płacił 12 złotych rocznie, krawiec Szmul Jakub 15, a Hyrsch Falk 24. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+Za „szkołę żydowską” gmina oddawała 24 złote. Tak nazywano wtedy synagogę. Po 12 złotych płacono za domek „na kaszorowanie”, czyli przygotowanie mięsa według przepisów religii, i za „plac za Mogielki”, to znaczy cmentarz. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Czasem czyta się, że synagoga stała tu już w 1570 roku. Źródła tej daty nie znaleźliśmy.
+
+![Szkoła, kaszorowanie, mogiełki](assets/zydzi1748.webp)
+
+Żydowscy najemcy i opłaty gminy w spisie starostwa. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### List do króla
+
+W 1772 roku w mieście żyło 217 Żydów. Mieszkańców było 812. Żydzi żyli głównie z tkania i sprzedaży sukna. [93](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=70) Nowy władca, król Prus Fryderyk II, chciał wygnać z tych ziem Żydów, którzy mieli tylko kilkaset talarów. 5 maja 1773 roku wysłannicy z Człuchowa, [Lędyczka](https://adamzorib.github.io/ledyczek/) i [Czarnego](https://adamzorib.github.io/czarne/miasto/) złożyli prośbę, żeby tego nie robił. Odpowiedź przyszła po tygodniu. Król odmówił. Dał tylko więcej czasu na załatwienie spraw przed wyjazdem. [160](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453)
+
+Ilu ludzi naprawdę musiało wyjechać, nie wiemy. Pięć lat po spisie Żydów było tu około 120, czyli prawie o połowę mniej. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+
+### Kto płaci za stajnię proboszcza
+
+W 1827 roku od Żydów żądano składki na kościoły, po połowie na ewangelicki i katolicki. Kto nie płacił, temu zabierano rzeczy. [157](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=75)
+
+W 1869 roku spór wrócił. Kupiec Leon i inni żydowscy właściciele domów mieli dołożyć się do spichlerza i stajni katolickiego proboszcza. Skargę odrzucił urząd, potem minister. Leon napisał do sejmu. Komisja jednomyślnie uznała, że to nierówne prawo, i w styczniu 1870 roku sejm wezwał rząd do zmiany. [164](https://www.digitale-sammlungen.de/de/view/bsb10517832?page=151) Nie od razu pomogło. Leon i inni żydowscy właściciele domów pisali do Berlina jeszcze w 1875 roku [162](https://www.digitale-sammlungen.de/de/view/bsb11309214?page=840) i zimą 1877/78. [163](https://www.digitale-sammlungen.de/de/view/bsb11365835?page=971)
+
+### Na drodze z Konarzyn
+
+W 1831 roku na drodze z Konarzyn zamordowano i obrabowano Arendta Williga, Żyda z Człuchowa. Sprawcę, chałupnika z Zielonej Chociny, schwytano i oddano sądowi w Chojnicach. Uciekł stamtąd z więzienia. [107](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=397)
+
+### Donos na nauczyciela
+
+Callmann Wulff uczył żydowskie dzieci. W 1827 roku tylko on miał na to pozwolenie. Rodzice narzekali, że nie rozumie Talmudu i dużo bierze. Dorabiał jako rzezak, ale mu zabroniono, więc wyjechał do Gdańska. Wrócił w 1845 roku. W pierwszy szabat uczył w synagodze i ktoś doniósł na niego policji. [159](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=135)
+
+### Chleb dla pantery
+
+12 sierpnia 1859 roku rodzina z Człuchowa poszła w Gdańsku oglądać dzikie zwierzęta. Mąż i dziecko stali przy słoniu. Kobieta podała panterze kawałek białego chleba. Pantera chwyciła ją za rękę. Panowie bili zwierzę laskami, ale pomógł dopiero dozorca z żelaznym drągiem. Kobietę zawieziono do szpitala. [161](https://www.digitale-sammlungen.de/de/view/bsb10505954?page=210) Nazwiska gazeta nie podała.
+
+![Pantera w Gdańsku](assets/pantera1859.webp)
+
+Gazeta opisuje wypadek „żydowskiej kobiety z Człuchowa”. [161](https://www.digitale-sammlungen.de/de/view/bsb10505954?page=210)
+
+### Siódmy nauczyciel
+
+W 1856 roku gmina postanowiła posyłać dzieci do szkoły miejskiej. [158](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=132) W 1876 roku burmistrz szukał siódmego nauczyciela, wyznania mojżeszowego. Miasto płaciło 750 marek, a gmina żydowska dokładała 600 za lekcje religii. [165](https://www.digitale-sammlungen.de/de/view/bsb11327940?page=742) Wyjeżdżali stąd też ludzie, którym się powiodło. N. L. Weile urodził się w Człuchowie w 1850 roku. W Berlinie w 1879 roku kupił ze wspólnikiem firmę i zrobił z niej dużą hurtownię części do pianin. [166](https://www.digitale-sammlungen.de/de/view/bsb00004267?page=178)
+
+### Rok 1900: kłamstwo
+
+11 marca 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Sprawcy nigdy nie znaleziono. Antysemici zaczęli opowiadać, że zabili go Żydzi dla krwi. To było kłamstwo, stare i już wtedy wiele razy obalone. Najwyższe komisje lekarskie orzekły, że chłopca uduszono. [174](https://www.digitale-sammlungen.de/de/view/bsb00000906?page=336) Kłamstwo wystarczyło, żeby w całej okolicy poleciały kamienie.
+
+### Pies kantora
+
+Kantor człuchowskiej gminy, Hamburger, opowiadał, że tamtej niedzieli pojechał do znajomych w Chojnicach. Na dworcu zauważył, że zginął mu pies. Wrócił, znalazł go i zdążył na wieczorny pociąg. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n8/mode/1up) Wracał z chrześcijanami. Gazeta z Gdańska nazwała ich wiarygodnymi świadkami. [170](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=111)
+
+![Wrócił po psa](assets/pies1900.webp)
+
+Gazeta „Der Gesellige” wyjaśnia, co kantor robił w Chojnicach. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n8/mode/1up)
+
+To nie pomogło. Doniesiono na niego. W Charlottenburgu, gdzie mieszkała jego rodzina, zrobiono rewizję i zabrano trzy noże. Pokazał je sam. [167](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n8/mode/1up) W sądzie komisarz policji zeznał potem, że Hamburger chodził po Chojnicach „w najniewinniejszy sposób”. [187](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=895)
+
+### Czaszka w kapeluszu
+
+18 kwietnia wieczorem banda wyrostków chodziła po Człuchowie i przez dwie godziny wykrzykiwała obelgi przeciw Żydom. Policja nie dała sobie rady. [168](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_092_260191/page/n2/mode/1up) Potem od zmroku chodziły patrole i na kilka dni trochę się uspokoiło. 22 kwietnia Żydzi z Czarnego prosili w Człuchowie urząd landrata o wojsko. [169](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1/mode/1up)
+
+24 kwietnia w rowie za synagogą znaleziono ludzką czaszkę. Od razu powstała plotka o zaginionej służącej. Tłum wybił okno wystawowe kupca Bauma i szyby w synagodze i domach. Czaszkę wystawiono w knajpie na pokaz, aż zabrała ją policja. [181](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
+
+Potem wyszło na jaw, skąd się wzięła. Znaleźli ją robotnicy. Z psoty zaszyli ją w kapelusz i podrzucili koło synagogi. [171](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=143)
+
+![Czaszka w kapeluszu](assets/czaszka1900.webp)
+
+Pismo związku do obrony przed antysemityzmem wyjaśnia, kto ją podrzucił. [171](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=143)
+
+Gazeta z Grudziądza napisała, że Żydzi dostali „małe pokwitowanie za swoje zachowanie”. [181](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up) Tak pisała zwykła, dużo czytana gazeta.
+
+### „Tego dnia urodził mi się syn”
+
+Fałszywie posądzano też człuchowskiego rzeźnika Eisenstädta. Leżał wtedy w szpitalu w Chojnicach z chorą prawą ręką, w bandażu aż do góry. Lekarz powiedział w sądzie, że nie mógł nikogo zabić. „Całkiem niemożliwe”. [186](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=738)
+
+Pytano, którego dnia przyjechał do Człuchowa. Budowniczy Johann Düran, ewangelik, spotkał go w omnibusie przy dworcu. Datę pamiętał dokładnie. „Tego dnia urodził mi się syn”. [172](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=775)
+
+Podejrzewano go potem jeszcze o fałszywe zeznanie. W 1901 roku śledztwo umorzono. Dwa lata później sam poszedł do sądu, razem z innymi oczernionymi świadkami, i 18 lipca 1903 roku wygrał. Otto Böckler, poseł do Reichstagu i dawny redaktor antysemickiej gazety, dostał 300 marek grzywny za zniesławienie. [188](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=237)
+
+### Brukiew w oknie
+
+W styczniu 1901 roku antysemici zapowiedzieli w Człuchowie wiec. W okno kupca Weilego poleciała wielka brukiew. Gmina żydowska poprosiła o pomoc prezesa rejencji. Zakazał wiecu telegramem. Burmistrz też bał się rozruchów, landrat nie. [173](https://www.digitale-sammlungen.de/de/view/bsb00000905?page=48)
+
+### Szyby jako polityka
+
+Wiosną 1925 roku grupa nacjonalistów wracała z zabawy po wyborach. Wybili w synagodze wszystkie szyby. [175](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=46) Sprawców znaleziono. Sąd w Pile umorzył jednak sprawę na mocy amnestii. Uznał, że oskarżeni należeli do nacjonalistycznej partii, więc prowadzili walkę polityczną, kiedy niszczyli własność przeciwników. Berlińskie pismo skomentowało to gorzko. Napisało, że sąd uważa gminę, która zajmuje się tylko religią, za przeciwnika politycznego. Złożono zażalenie. Wyniku nie znamy. [189](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=93)
+
+![„Bohaterska ucieczka”](assets/szyby1925.webp)
+
+Berlińskie pismo z ironią o ludziach, którzy wybili szyby synagogi. [175](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=46)
+
+### Lwy na szczycie
+
+W 1929 roku gmina przebudowała synagogę. Liczyła wtedy około stu pięćdziesięciu ludzi. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Zachowały się zdjęcia. Prosty, otynkowany dom dostał wysoki szczyt z gwiazdą Dawida, a pod nią tablice przykazań między dwoma lwami. W oknach były witraże. [196](https://fotopolska.eu/2409519,foto.html) W środku stała bogato rzeźbiona szafa na Torę. [197](https://fotopolska.eu/2414279,foto.html) Dziewięć lat później to wszystko spłonęło.
+
+### Listopad 1938
+
+W nocy z 9 na 10 listopada 1938 roku synagogę podpalono. Zniszczono żydowskie sklepy. Mężczyzn wywieziono do obozu Sachsenhausen. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Istnieje zdjęcie płonącej synagogi. Według podpisu zrobiono je do kroniki powiatowego propagandysty NSDAP. [198](https://fotopolska.eu/620609,foto.html) Nazwisk podpalaczy nie znamy.
+
+### Rodzina Weile
+
+Wśród wywiezionych byli bracia Isidor i Lachmann Weile. Wrócili przed końcem grudnia. [194](https://www.bundesarchiv.de/gedenkbuch/de1177225) [192](https://www.bundesarchiv.de/gedenkbuch/de986986) W maju 1939 roku mieszkali w Człuchowie z siostrą Margarete, z Johanną, żoną Lachmanna, i z małym bratankiem Siegfriedem, urodzonym w 1935 roku. [195](https://spurenimvest.de/2023/06/16/weile-lachmann/) Johanna przeżyła Auschwitz i marsz śmierci. W 1946 roku popłynęła do Nowego Jorku. [177](https://spurenimvest.de/2023/06/16/weile-johanna/)
+
+W lutym 1940 roku zabrano Żydów z całej okolicy do Piły. Zamknięto tam 544 osoby, część w kostnicy na cmentarzu. [177](https://spurenimvest.de/2023/06/16/weile-johanna/) Tak skończyła się gmina w Człuchowie. Ilu ludzi zabrano stąd, nie wiemy.
+
+2 kwietnia 1942 roku Isidora i Margarete wywieziono z Berlina do getta w Warszawie. [192](https://www.bundesarchiv.de/gedenkbuch/de986986) [193](https://www.bundesarchiv.de/gedenkbuch/de987033) Mały Siegfried pojechał z nimi. [177](https://spurenimvest.de/2023/06/16/weile-johanna/) Lachmanna wywieziono rok później do Auschwitz. [194](https://www.bundesarchiv.de/gedenkbuch/de1177225)
+
+### Rosa Selo
+
+Rosa Selo urodziła się w Człuchowie 4 stycznia 1873 roku. Dziewczynka o tym imieniu i nazwisku, córka kupca, chodziła tu do szkoły dla głuchoniemych. Zwolniono ją z czesnego. Ojciec dopłacał kilka marek na pomoce szkolne. Skończyła szkołę jesienią 1888 roku. [184](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=402) [185](https://www.digitale-sammlungen.de/de/view/bsb11480790?page=442) To niemal na pewno ta sama osoba.
+
+1 grudnia 1939 roku zabrano ją ze szpitala w Obrzycach. W niemieckiej księdze pamięci przy jej nazwisku stoi słowo „eutanazja”. [190](https://www.bundesarchiv.de/gedenkbuch/de960384) Tak naziści nazywali mordowanie chorych.
+
+### Inne nazwiska
+
+Laura Leibholz z domu Rothenberg i Julius Dobrin urodzili się w Człuchowie w tym samym roku, 1884. 12 stycznia 1943 roku oboje wywieziono z Berlina do Auschwitz. [178](https://www.stolpersteine-berlin.de/en/danckelmannstr/44/laura-leibholz) [191](https://www.bundesarchiv.de/gedenkbuch/de1022630) Ida Zlotnicki z domu Salinger miała 72 lata. Zamordowano ją 5 maja 1942 roku w Chełmnie nad Nerem. [179](https://www.stolpersteine-berlin.de/en/biografie/7026) Pełnej listy człuchowskich ofiar nie mamy.
+
+### Pod szkolnym podwórkiem
+
+Żydowski cmentarz leżał przy dzisiejszej alei Wojska Polskiego. W latach sześćdziesiątych zbudowano tam szkołę. Cmentarz jest pod dziedzińcem i alejkami. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82272) Uczniowie dowiedzieli się na lekcjach historii, po czym chodzą. Prawie półtora roku starali się o pamiątkę. W grudniu 2007 roku ją odsłonięto. Z [Olszanowa](https://adamzorib.github.io/olszanowo/) przywieziono głaz, a na nim umieszczono tablicę w czterech językach. [180](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82272)
+
+Nie zachowała się tu ani jedna macewa, czyli żydowski nagrobek. „Przynosimy ten jeden kamień”, powiedziała nauczycielka. [183](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+
+## 1945–1989 · Miasto od nowa
+
+W lutym 1945 roku skończył się niemiecki Schlochau. Połowa miasta leżała w gruzach. Do ruin przyjechali ludzie z Pomorza, spod Wilna i z Wołynia. Pewna śpiewaczka miesiącami nie rozpakowywała rzeczy. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3395) [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858)
+
+### Blachy na wietrze
+
+Miasto nie spłonęło tylko od walk. Tak przynajmniej zapamiętał mieszkaniec, który był tu już w czasie wojny. Same walki zniszczyły, jego zdaniem, kilka budynków. Resztę strawił ogień podkładany po zajęciu miasta: „Tam, gdzie Rosjanie popili, tam spalili”. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) To jedna relacja, spisana po pięćdziesięciu sześciu latach. Ale i gazeta z października 1945 roku pisała, że Człuchów płonął kilka dni, kiedy przechodziła armia. [200](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115231_263788)
+
+Ile zostało zniszczone, każdy liczył inaczej. Gazety podawały 450 domów, czyli „bez mała połowę”, ponad 60 procent albo 70. [208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3395) [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Józef Michalak, działacz partii PPR, przyjechał w czerwcu 1945 roku. Zapamiętał, że w pustym mieście słychać było tylko „dźwięczące, poobrywane blachy na resztkach dachów”. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745)
+
+### Kto mieszkał w mieście
+
+W połowie 1945 roku było tu 1307 Polaków i 2300 Niemców. Pod koniec roku Polaków było już 2802, a Niemców 1806. W tym jednym roku zapisano 56 urodzeń i 46 ślubów. Gazeta nie mówi, czy w mieście, czy w całym powiecie. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
+
+Najwięcej osadników przyszło z bliska, z Pomorza. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) Inni jechali z Inowrocławia, Bydgoszczy, Wileńszczyzny i Wołynia. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Transport spod Wilna miał prawie trzydzieści wagonów. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
+
+### Karabin i trzy naboje
+
+Jeden z osadników przyjechał 6 sierpnia 1945 roku. Zamieszkał w domu bez okien i drzwi. Sam je dorobił. Chciał jechać dalej, ale urzędnik mu nie pozwolił. Wysłano go na pół roku do gorzelni między Białym Borem a Szczecinkiem, żeby ją uruchomił. Rosjanie przyjeżdżali tam po spirytus. Kilka razy padły strzały. Do ochrony gorzelni dostał stary niemiecki karabin i trzy naboje. Musiał podpisać, że „żadnego Ruskiego nie zastrzeli”. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+W zakładzie energetycznym nie było pieniędzy na wypłaty. Zamiast nich ludzie dostawali spirytus z gorzelni. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929)
+
+### Śpiewaczka, która nie rozpakowywała rzeczy
+
+Helena Barańska była zawodową śpiewaczką. Z Bydgoszczy jechała tu cały dzień. Przez kilka miesięcy nie rozpakowywała rzeczy. Mąż poradził jej, żeby się czymś zajęła. Założyła zespół teatralny i wystawiła „Dzieje Polski”. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858) [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59845)
+
+Zdzisław Matyla miał dwadzieścia trzy lata. W Chojnicach koledzy odradzali mu Człuchów, bo to „zapadła dziura”. Został. Pracował przy urządzeniach radiowych na wieży zamku i z góry robił zdjęcia miasta. Po kilku latach porównał je i zobaczył, jak wszystko się zmienia. Zaczął fotografować to, co mogło zniknąć. Prowadził też kronikę miasta. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+### Snopy na plecach
+
+Podczas żniw w 1945 roku w całym powiecie było tylko trzysta koni. Snopy noszono na plecach albo wożono wózkami. Powiat chojnicki przysłał na pomoc tysiąc koni. [199](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115219_263776) Przy szosie stała młocarnia, na której dachu wyrosło żyto. „Na chwałę Bożą, a wstyd ludziom”, napisała gazeta. [201](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115238_263820)
+
+Milicja miała trzy samochody. Jeden należał podobno do starostwa. Milicja nie chciała go pożyczyć. Padły słowa, „jakimi nie posługiwał się nawet nieboszczyk Rabelais”. [200](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115231_263788) Rabelais był francuskim pisarzem i słynął z ostrego języka.
+
+### Pierwszy dzwonek
+
+We wrześniu 1945 roku do pierwszej klasy zapisano ponad dwudziestu uczniów. W niższych klasach uczyły się dzieci od siedmiu do piętnastu lat. [231](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775) W tym samym miesiącu ruszyło liceum. [231](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
+
+### Kolejka z rynku
+
+Z rynku ułożono tory i wywożono gruz wagonikami. Trwało to pięć lat. Cegły z Człuchowa wywozili też ludzie z okolicy, do Chojnic. „Tam przecież była Polska”, wyjaśniła po latach gazeta. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+### Miasto bez „ł”
+
+Nowej nazwy trzeba się było nauczyć. Pierwszy stempel na poczcie złożono z niemieckich czcionek. Nie było wśród nich „ł”, więc wyszło „Czluchow”. Na kolei używano nazwy „Słuchów”. [226](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) Urzędowo nazwę Człuchów ustalono 7 maja 1946 roku. [262](https://eli.gov.pl/eli/MP/1946/85/ogl) Mimo to w urzędowej liście z marca 1947 roku jest jeszcze „Człóchów”. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up)
+
+![Człuchów urzędowo](assets/nazwa1946.webp)
+
+Monitor Polski ustala nazwę i przymiotnik „człuchowski”. [262](https://eli.gov.pl/eli/MP/1946/85/ogl)
+
+Papieru brakowało. Część urzędowych pism powstała na niemieckich i polskich kartkach na żywność, a nawet na plakatach. [206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497)
+
+### Dwa adresy tej samej piekarni
+
+W marcu 1947 roku wydrukowano listę niemieckich firm, które przejęło państwo. Są na niej cztery człuchowskie piekarnie. Każda ma dwa adresy, stary i nowy. Arnot piekł przy „A. Hitlerstr. 3”, a po wojnie był to już adres „Żymierskiego 4”. Hase stał przy Bahnhofstraße 11, teraz Dworcowej 11. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up) Na następnej liście, z końca marca, urzędnik zostawił stację benzynową pod adresem „Człuchów, A. Hitlerstr. 46”. [246](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Pewnie przepisał go z niemieckich papierów.
+
+![Stary i nowy adres](assets/piekarnie1947.webp)
+
+Cztery piekarnie na liście firm przejętych przez państwo. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up)
+
+### Pod konwojem na dworzec
+
+Niemcy mieszkali jeszcze przy Jeziornej, Sienkiewicza i Polnej. W 1946 roku ludzie z ulicy Dworcowej widzieli z okien, jak prowadzono ich pod strażą na pociąg. „Smutny to był widok”, powiedział po latach jeden z Polaków. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929) [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
+
+### Akcja „Wisła”
+
+W 1947 roku do powiatu przywieziono 6930 osób wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Przyjechały dwadzieścia dwa transporty. Część ludzi czekała dwa tygodnie pod gołym niebem. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571) [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) We wrześniu w samym mieście mieszkało 851 rodzin polskich i 30 ukraińskich. [242](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+### Miasto, które wolało Bydgoszcz
+
+Po wojnie powiat przerzucano z województwa do województwa. Od maja 1946 roku należał do Szczecina, choć do Bydgoszczy miał znacznie bliżej. 31 marca 1949 roku Powiatowa Rada w Człuchowie zażądała powrotu do Bydgoszczy. Tak każą, napisali, historia, geografia i gospodarka. Nikt ich nie posłuchał. Rok później powiat trafił do Koszalina. [243](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+### Kino jak rudera
+
+W 1951 roku jedyne kino w mieście było „zastraszająco brudne” i przypominało „starą, opuszczoną ruderę”. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66176) Czternaście lat później kino było wciąż tylko jedno. Teatry i orkiestry „omijają Człuchów”, pisała gazeta. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66049)
+
+Ludzie radzili sobie sami. W latach sześćdziesiątych Wacław Włodarczyk grał w pojedynkę „Opowieści profesora Tutki”. Gazeta nazwała to pierwszą w kraju amatorską sceną jednego aktora. [209](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325)
+
+### Najgospodarniejsze miasto
+
+Za 1963 rok Człuchów dostał tytuł najgospodarniejszego i najpiękniejszego miasta w województwie. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) Do tego było pół miliona złotych nagrody. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Ruiny śródmieścia zniknęły na dobre dopiero w latach sześćdziesiątych. Na ich miejscu stanęły bloki, dziś uważane za „nieciekawe”. Tak pisze o nich samo miasto. [244](https://czluchow.eu/print/pdf/node/393) W 1971 roku mieszkańcy sami budowali stadion. Pracowało trzy i pół tysiąca dorosłych i półtora tysiąca młodzieży. Pewien rolnik połamał przy tym wóz. Któregoś dnia miało przyjść czterdzieści pięć osób. Zabrakło jednej, dyrektora banku. Telefonował, że odpracuje następnego dnia. [220](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71017)
+
+### Egzamin z urzędu
+
+W 1966 roku „ojcowie miasta” urzędowali tak ciasno, że interesanci nie mieli gdzie czekać. W sierpniu położono fundamenty nowego biurowca obok sądu. Pomagać mieli też uczestnicy kursów rzemieślniczych. Budowa urzędu była ich próbą na egzaminie na czeladnika. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66284)
+
+### Syrena wielką literą
+
+W czerwcu 1966 roku mieszkaniec Człuchowa napisał do gazety, że „syrena” powinna być pisana wielką literą. Chodziło o samochód. Redakcja odpowiedziała mu wykładem o ortografii. [223](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66242) Dwa lata później gazeta wydrukowała zdjęcie łabędzi. Zimę spędziły w zakładzie ogrodniczym i czekały „na wolną wodę”. [221](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68106)
+
+### Trzy godziny w hali
+
+11 września 1967 roku do Człuchowa przyjechały siatkarki reprezentacji ZSRR, wicemistrzynie olimpijskie z Tokio. Grały z Polską. [289](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66744) Mecz trwał prawie trzy godziny. Skończył się tak późno, że gazeta nie zdążyła go opisać w następnym numerze. Polki wygrały 3:2. Piąty set „rozpalił widownię”. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66749) Miasto miało wtedy prawie osiem tysięcy mieszkańców. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+### Telewizor przed telefonem
+
+W grudniu 1970 roku spis powszechny doliczył się w Człuchowie 7455 mieszkańców. Było wtedy w mieście 1395 zarejestrowanych telewizorów i tylko 147 prywatnych telefonów. Kino sprzedało w ciągu roku siedemdziesiąt tysięcy biletów. To ponad dziewięć na osobę. Po ulicach jeździły dwadzieścia cztery prywatne taksówki, a w granicach miasta wciąż było 289 gospodarstw rolnych. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+W 1968 roku miasto nagle zmalało. Z 5193 hektarów zostało 1204. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Zniknęło też 160 budynków, a rok później ubyło tysiąc mieszkańców. Najpewniej przesunięto granicę i oddano sąsiednim wsiom pola razem z domami.
+
+### Trzecia złota księga
+
+Latem 1966 roku zamek zwiedzało ponad dwieście osób dziennie, a przewodników brakowało. Goście zapełnili już dwie księgi pamiątkowe. W trzeciej podpisywali się ludzie z Dublina, Londynu i Moskwy. [222](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202)
+
+### Stacja z plastiku
+
+W lutym 1972 roku otwarto w Człuchowie pierwszą w Polsce stację benzynową z budynkiem „całkowicie z tworzyw sztucznych”. Zbudowała ją stocznia w Ustce. Zamówiono dwieście następnych. Dziennikarz miał jedną uwagę. Kto płaci w deszczu, ten moknie, więc przydałby się daszek. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
+
+### Powiat znika
+
+1 czerwca 1975 roku zniesiono powiaty. Człuchów, miasto powiatowe od czasów pruskich, przestał nim być i trafił do województwa słupskiego. [243](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+### Dwie hale, których nikt nie zamawiał
+
+W 1978 roku przywieziono do miasta części dwóch hal, każda wielkości boiska. Nikt nie umiał powiedzieć, po co. „Dają? No to brać i nie pytać, po co”. Rok później okazało się, że Człuchów ma gotowe miejsce na nową fabrykę. Latem 1980 roku ruszyła tu produkcja rur termokurczliwych, które kurczą się od ciepła i zabezpieczają kable. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589) W 2007 roku ten zakład, już jako Radpol, wszedł na giełdę. [233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053)
+
+### Kolejka
+
+Jesienią 1981 roku brakowało wszystkiego. Czytelniczka opisała w gazecie, jak wygląda stanie w kolejce. Mąż bierze na to urlop, a „ta »słaba« staruszka łokciem i siłą pierwsza dostanie się do lady”. [250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3602) Miasto miało też osobny sklep, w którym można było zrealizować kartki na mięso z poprzedniego miesiąca. [251](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3612)
+
+### Kogo razi, niech nie patrzy
+
+W 1982 roku pracownie domu kultury mieściły się w baraku. Był w takim stanie, że „PZU nie chciał go ubezpieczyć”. [235](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) Nowy dom kultury postawiono w niewiele ponad dwa lata. Pozwolenie na budowę przyszło dopiero po roku pracy. [215](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3462) Po otwarciu budynek stał pięć miesięcy nieogrzewany, bo fabryka nie przysłała pieców. [236](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3544)
+
+Na ścianie zrobiono wielki obraz ryty w tynku, wzorowany na greckiej rzeźbie. Mówiono, że ksiądz skrytykował go z ambony. Naczelniczka miasta z nim rozmawiała. Usłyszała, że „kogo malowidło razi, niech po prostu nie patrzy”. [215](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3462)
+
+### Wszyscy w bibliotece
+
+Jesienią 1981 roku domu kultury jeszcze nie było. Spotykano się w bibliotece. Pod jednym dachem zbierały się „Solidarność”, związki branżowe, weterani, PAX i „młodzi gniewni”. [224](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3617) W grudniu ogłoszono stan wojenny.
+
+### Ostatni z listy
+
+Wiosną 1983 roku na mieszkanie ze spółdzielni czekało 3200 osób. Spółdzielnia budowała sto mieszkań rocznie. Gazeta policzyła, że ostatni z listy wprowadzi się „za dwadzieścia parę lat”. Ten sam Człuchów był najlepszy w województwie w wykonywaniu planu. [284](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3806) W szkole nr 3 uczyło się wtedy 1200 dzieci, na zmiany. Ostatnia zaczynała o siedemnastej. [286](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786)
+
+### Ślady butów i kabel na wieży
+
+Pod koniec 1982 roku ktoś odwalił głaz pod ślepym oknem zamku. Odsłonił spadzisty szyb, na końcu zasypany gruzem. Milicja znalazła w glinie ślady butów o nietypowej podeszwie. „Czego tutaj szukano, nie wiadomo”, powiedział opiekun zamku. [285](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3726)
+
+W styczniu 1983 roku miłośnicy miasta obejrzeli zamek i się zmartwili. Po murze wieży szedł kabel do anteny. Nad gotyckim wejściem wisiał klosz przymocowany gipsem. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747) Dwa miesiące później zakamarki zamku przeszukiwali żołnierze. Znaleźli ludzkie szkielety i maski gazowe z pierwszej wojny. [211](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3783)
+
+### Król oddaje władzę
+
+Szkoła nr 3 nosiła imię Kazimierza Jagiellończyka. 4 marca 1985 roku na apel przyszedł sam „król” i na cały dzień oddał władzę uczniom. Dzieci podzielono na dworzan, paziów i pacholęta. W planie dnia była „godzina szczerości” z władzami województwa. [287](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3331) Cztery lata później król dostał od kuratorium kolorowy telewizor. [288](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3938)
+
+### Kino, gdy jest ciepło
+
+W listopadzie 1986 roku Człuchów był „niemal kinową pustynią”. W Czarnem i w Debrznie działały po dwa kina. Tutaj kino mieściło się w zamku i grało tylko, kiedy było ciepło, bo sali nie dało się ogrzać. [260](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470)
+
+### Pierwszy głos
+
+4 czerwca 1989 roku lokale wyborcze otwarto o szóstej rano. Kilka minut później w komisji numer 5 zagłosował pierwszy człowiek. Był to emerytowany nauczyciel. [225](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
+
+## Od 1989 · Na dnie studni
+
+Miasto odzyskało powiat, obroniło kolej i zajrzało na dno zamkowej studni. Ludzi ubywa. [269](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf) [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) [281](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_nr12_1.pdf) [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/)
+
+### Francuzi i mur pruski
+
+W 1995 roku Człuchów podpisał umowę z francuskim Conches, cztery lata później z niemieckim Uslar. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Goście z Francji chwalili miasto za to, że jest inne niż ich. U nich wszędzie stoi mur pruski, a tu „inne są mury, dachy, kolory”. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+
+### Powiat wraca
+
+1 stycznia 1999 roku Człuchów znów został miastem powiatowym. [269](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf) Pierwszy starosta, Aleksander Gappa, wspominał, że obowiązków było bardzo dużo. „Mało było jedynie pieniędzy”. [258](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59854) Rok później stopa bezrobocia w powiecie wynosiła 31 procent. To było najwięcej w całym województwie. [259](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82523)
+
+### Wstążki na kasztanach
+
+W lutym 2000 roku miasto chciało wyciąć czterdzieści kasztanowców przy ulicy Wojska Polskiego. Ludzie przywiązywali się do drzew. Na pniach zawiesili białe i czarne wstęgi, a w miejscu ściętego drzewa zapalili znicz. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59843) Tydzień później protest zapowiedzieli rowerzyści, przeciwko protestującym. Czekali na ścieżkę rowerową. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59844) W maju ktoś grał w obronie drzew na trąbce pod urzędem. [252](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59859) Ile kasztanów w końcu wycięto, nie wiemy.
+
+### Burmistrz na diecie
+
+W tym samym roku radni pokłócili się z burmistrzem Leopoldem Szrederem. W czerwcu zabrakło im jednego głosu, żeby go odwołać. W lipcu obcięli mu więc pensję do 1402 złotych brutto. [257](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) „Ja będę pracował nawet za darmo”, odpowiedział. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59872) Mieszkańcy próbowali z kolei odwołać radę. Do referendum poszły 1904 osoby, za mało, żeby było ważne. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59931)
+
+W grudniu rada zebrała się na siedem minut. Potem, na polecenie burmistrza, nie wpuszczono do ratusza klubu radnych na umówiony opłatek. Spotkali się w restauracji. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59942) [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Tuż przed świętami burmistrz stracił stanowisko. [257](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+### 548 kilometrów na rowerze
+
+W piątek 27 lipca 2001 roku o wpół do czwartej po południu z rynku wyjechało jedenaścioro rowerzystów. Jechali prawie trzydzieści jeden godzin, z kilkuminutowymi postojami. Przejechali 548 kilometrów. Najtrudniej było rano, między szóstą a ósmą, we mgle. [249](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70760)
+
+### Jeden cokół, wiele pomników
+
+W 1895 roku postawiono na dzisiejszym placu Bohaterów pomnik cesarza. Po wojnie była tam gwiazda z sierpem. 11 listopada 2001 roku stanął orzeł z brązu. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) Jeden z radnych powiedział, że wolałby same cokoły. [229](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
+
+W 2007 roku pomnik rozebrano, a potem ustawiono nowy, też z orłem. Gazeta wydrukowała zdjęcie, na którym na jego koronie siedzi gołąb. Podpis brzmiał: „Prawie jak orzeł”. [230](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264)
+
+### Gruz zamiast skarbu
+
+W sierpniu 2002 roku do zamkowych lochów zeszła wyprawa, pierwsza od kilkudziesięciu lat. Niektórzy liczyli na skarb. Kilkanaście metrów pod ziemią było „trochę śmieci i napisy na murach”. Zszedł też burmistrz. Na górę wspinał się po drabince sznurowej. [292](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67408)
+
+### Ostatni pociąg o 16.29
+
+Gazeta podała dokładną godzinę. 31 marca 2006 roku, 16.29, do Chojnic. Potem pociągów miało już nie być. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) Mieszkańcy założyli komitet, pomogli samorządowcy. W grudniu 2007 roku pociągi jeździły dalej, jeden nawet prosto do Słupska. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) Linia do [Przechlewa](https://adamzorib.github.io/przechlewo/) nie miała tyle szczęścia. Ostatni pociąg z ludźmi pojechał tam w 1991 roku. [180](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
+
+![Dworzec przed remontem](assets/dworzec2019.webp)
+
+Kwiecień 2019 roku. Zdjęcie: Urząd Miejski w Człuchowie, CC BY-SA 4.0, Wikimedia Commons. [296](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_dworzec_kolejowy_rozbi%C3%B3rka.jpg)
+
+### Obelisk i mapa
+
+W 2007 roku, sześćdziesiąt lat po akcji „Wisła”, odsłonięto w mieście obelisk. [216](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251) Grekokatolicy mają tu swoją cerkiew. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571) Na planach miasta podpisano ją kiedyś jako prawosławną. „To tak, jakby pomylić krzesło z krzesłem elektrycznym”, powiedział jeden z mieszkańców. [261](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+
+### Archeolodzy szukają śmieci
+
+Od 2008 roku na zamku kopią archeolodzy z Warszawy. Na początku jeden z nich uprzedzał, że w bramie nic ciekawego nie będzie, bo tam sprzątano, a archeolog szuka śmieci. [212](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82507) Po trzech sezonach mieli ponad sto pięćdziesiąt tysięcy znalezisk: kości, naczynia, kafle, ostrza i kule armatnie. [273](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) [274](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640) Pod półtorametrową warstwą ziemi odkryli bruk z rynsztokiem. [213](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
+W 2020 roku znaleziono prawie czterdzieści bursztynowych paciorków. Na zamku pewnie pracował ktoś, kto je wyrabiał. [276](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) W 2024 roku archeolodzy doszli na dno studni, jedenaście metrów w dół. Leżało tam nosidło murarza z XVII wieku. Zaprawa jeszcze na nim była. [281](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_nr12_1.pdf)
+
+### Muzeum w zamku
+
+Od 2013 roku muzeum mieści się w zamku, w murach dawnego kościoła ewangelickiego. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) W 2019 roku odwiedziło je ponad 35 tysięcy osób, dwa i pół raza więcej, niż miasto miało mieszkańców. [275](https://www.czluchow.eu/sites/default/files/pliki/INTERNR22019-ProstozRatusza.pdf)
+
+![Wieża i muzeum](assets/wieza2026.webp)
+
+Zdjęcie: Tournasol7, wrzesień 2026 roku, CC BY-SA 4.0, Wikimedia Commons. [294](https://commons.wikimedia.org/wiki/File:Czluchow_Castle_(12).jpg)
+
+### Trzy słuchy z królikiem
+
+W 2009 roku miasto zamówiło w mennicy własne monety. Nazwało je słuchami, od dawnej nazwy Słuchów. Przez kilka miesięcy miało być można płacić nimi w niektórych sklepach. Na monecie za trzy słuchy z jednej strony był zamek, a z drugiej królik, bo mennica biła akurat serię ze zwierzętami domowymi. [227](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347) Srebrnych, po czterdzieści słuchów, zabrakło jeszcze przed premierą. [219](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+
+### Krypta Weiherów
+
+Pod kościołem świętego Jakuba była krypta starostów z rodu Weiherów. Władze pruskie zlikwidowały ją pod koniec XVIII wieku. W 2024 roku ją odnowiono. [280](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RATUSZA_nr11%20NR%201%20-%2035%20-%202024.pdf)
+
+![Kościół świętego Jakuba](assets/jakub2018.webp)
+
+Zdjęcie: Andreas Ederus Thorunensis, CC BY-SA 4.0, Wikimedia Commons. [295](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w,_Pomerania,_Poland,_church_of_Saint_Jacob.jpg)
+
+### Dwieście osiemdziesiąt dwie osoby
+
+W 2022 roku Rosja napadła na całą Ukrainę. Do maja zgłosiły się w Człuchowie 282 osoby, które uciekły przed wojną. Dwieście trzydzieści siedem z nich zamieszkało w prywatnych domach. [278](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR7_czerwiec2022.pdf)
+
+### Krety i stulatki
+
+W 2025 roku mieszkańcy przeznaczyli 75 tysięcy złotych na boisko zniszczone przez krety. Boisko zabezpieczono „przed gryzoniami”, choć kret gryzoniem nie jest. W tym samym roku w mieście mieszkało siedem kobiet, które skończyły sto lat, i ani jeden taki mężczyzna. Ratusz policzył, że pierwszy ma szansę w 2027 roku. [283](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RATUSZA_122025-internet.pdf)
+
+### Coraz mniej ludzi
+
+W 2002 roku Człuchów miał 14 642 mieszkańców. Pod koniec 2024 roku 12 958. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) [271](https://www.polskawliczbach.pl/Czluchow) Autobusy są darmowe, kino świeci nowością, dworzec odnowiono. [279](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR8_10-internet.pdf) [282](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_062025-007.pdf) [276](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) Wieża stoi tam, gdzie stała.
+
+![Miasto z wieży](assets/rynek2014.webp)
+
+Rynek i powojenne bloki. Zdjęcie: MOs810, CC BY-SA 4.0, Wikimedia Commons. [263](https://commons.wikimedia.org/wiki/File:Czluchow_panoramy_from_castle_tower_(2).JPG)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**4 IX 1312** — Krzyżacy kupują Człuchów za 250 grzywien. [2](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=86)
+
+**16 I 1323** — Dokument wspomina pierwszego znanego komtura. Już nie żyje. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**19 VI 1348** — Przywilej dla „naszego miasta”. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**XII 1378** — Wielki mistrz na zamku. Pleban z Chojnic może zbudować tu sobie izdebkę. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**VIII 1408** — Drobne dla uczniów, najstarszy ślad szkoły. [21](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+
+**15 VII 1410** — Komtur Arnold von Baden ginie pod Grunwaldem. [26](https://www.digitale-sammlungen.de/de/view/bsb10455524?page=61)
+
+**19 VIII 1430** — List o obrabowanych posłach. [28](https://www.digitale-sammlungen.de/de/view/bsb11522974?page=1046)
+
+**1437** — Spis zamkowych książek. [16](https://www.digitale-sammlungen.de/de/view/bsb10013964?page=235)
+
+**II 1454** — Zamek poddaje się gdańszczanom. [32](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n380)
+
+**1461–1462** — Bunt burgrabiego Jurgi. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+
+**VII 1466** — Zamek zdobyty podstępem i odzyskany. [37](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646) [49](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=472)
+
+**1504** — Trzy jarmarki i targ w poniedziałek. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**około 1508** — Król wykupuje zamek z zastawu za 4000 florenów. [52](https://www.digitale-sammlungen.de/de/view/bsb12088800?page=39)
+
+**V 1526** — Król odnawia przywileje po dwóch pożarach. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1564** — Paul Elard, pierwszy ewangelicki kaznodzieja. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft48.15875721/page/n0)
+
+**1585** — Rektor szkoły dołącza do braci polskich. [62](https://www.digitale-sammlungen.de/de/view/bsb11685075?page=597)
+
+**5 VII 1599** — Kościół wraca do katolików. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+**30 VI 1617** — Zakaz dzwonienia luteranom z ratusza. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+**IV 1627** — Szwedzi zawracają milę przed miastem. [50](https://archive.org/details/theatrum-europaeum-vol-01-1662/page/n1163)
+
+**1644–1647** — Budowa kościoła parafialnego. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
+
+**30 I 1656** — Po pięciu dniach zamek poddaje się Szwedom. [47](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015)
+
+**31 X 1658** — Sąd zamkowy o procesie Gertrudy Mettags. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4)
+
+**początek 1659** — Starosta z mieszczanami odpiera Szwedów. [65](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11)
+
+**V 1748** — Spis zamku, pokój po pokoju. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+**16 VI 1758** — Przez miasto idzie rosyjska armia. Kościński podaje rok 1757. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) [68](https://www.digitale-sammlungen.de/de/view/bsb11603541?page=122)
+
+**1772** — Miasto w Prusach, orzeł nad bramą zamku. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257)
+
+**5 V 1773** — Żydzi proszą króla, żeby ich nie wyganiał. Król odmawia. [160](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453)
+
+**14 VII 1793** — Płonie prawie całe miasto. [73](https://www.digitale-sammlungen.de/de/view/bsb10014948?page=132)
+
+**13 II 1807** — Polskie wojsko w Człuchowie bierze swoich za Prusaków. [105](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6)
+
+**VI 1811** — Miasto prosi króla, żeby nie wycinał buków. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252)
+
+**15 V 1828** — Kościół ewangelicki w ruinach zamku. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
+
+**około 1844** — Wieża dostaje nowe blanki. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135)
+
+**VI 1854** — Zabójstwo na poczcie. [88](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150) [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+**1 XII 1873** — Zakład dla głuchoniemych. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
+
+**1 XI 1877** — Pierwszy pociąg do Chojnic. [119](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166)
+
+**13 XII 1889** — Ochotnicza straż pożarna. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251)
+
+**1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
+
+**24 IV 1900** — Wybite szyby w synagodze. [181](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
+
+**10 I 1920** — Nowa granica dziewięć kilometrów od miasta. [146](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
+
+**1923** — Kołdowo częścią miasta. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+
+**1926–1928** — Rozbudowa kościoła św. Jakuba. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462)
+
+**9/10 XI 1938** — Spalenie synagogi. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+
+**II 1940** — Koniec gminy żydowskiej. [177](https://spurenimvest.de/2023/06/16/weile-johanna/)
+
+**26/27 II 1945** — Miasto zajmuje 19. Armia. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+**IX 1945** — Polska szkoła i liceum. [231](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
+
+**7 V 1946** — Urzędowa nazwa Człuchów. [262](https://eli.gov.pl/eli/MP/1946/85/ogl)
+
+**1947** — Akcja „Wisła”, 22 transporty do powiatu. [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
+
+**11 IX 1967** — Siatkarki Polski wygrywają z ZSRR 3:2. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66749)
+
+**II 1972** — Stacja benzynowa z plastiku. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
+
+**1 VI 1975** — Koniec powiatu. [243](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+**1 I 1999** — Powiat wraca. [269](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf)
+
+**XII 2007** — Kamień na dawnym cmentarzu żydowskim. [183](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+
+**2013** — Muzeum w zamku. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
+
+**2024** — Archeolodzy na dnie studni. [281](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_nr12_1.pdf)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Człuchowie?
+
+*Miasto w ówczesnych granicach. Po 1923 roku razem z Kołdowem, po 1968 roku na znacznie mniejszym obszarze*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1772 | 812 | W tym 217 Żydów. [93](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=70) |
+| ok. 1800 | 1024 | [94](https://www.digitale-sammlungen.de/de/view/bsb10012519?page=287) |
+| 1816 | 1273 | [106](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n228) |
+| 1835 | 1675 | Podano w opisie prowincji. [99](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=407) |
+| 1858 | 2385 | Bez urzędowego folwarku. [100](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) |
+| 1864 | 2816 | Bez folwarku, w którym mieszkało 260 osób. [106](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n228) |
+| 1871 | 2908 | 1379 ewangelików, 1052 katolików, 477 Żydów. Domów 291. [92](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1885 | 3281 | 1588 ewangelików, 1201 katolików, 491 Żydów. [108](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1895 | 3358 | 1656 ewangelików, 1330 katolików, 367 Żydów. [109](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
+| 1905 | 3531 | 1787 ewangelików, 1499 katolików, 243 Żydów. [110](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 3616 | W tym 222 Żydów. Po polsku mówiło 41 osób, po polsku i niemiecku 35. [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1925 | 5105 | Już z Kołdowem. [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 5736 | [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 6029 | [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| poł. 1945 | 3615 | 1307 Polaków, 2300 Niemców, 8 Rosjan. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) |
+| koniec 1945 | 4611 | 2802 Polaków, 1806 Niemców, 3 Rosjan. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) |
+| 1950 | 5300 | Szacunek na koniec roku, zaokrąglony. [293](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) |
+| 1960 | 6300 | Spis powszechny, wyniki wstępne, zaokrąglone. [293](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) |
+| 1970 | 7455 | Spis powszechny. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) |
+| 2002 | 14 642 | Spis powszechny. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) |
+| 2011 | 14 628 | Spis powszechny. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) |
+| 2021 | 13 343 | Spis powszechny. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) |
+| 2024 | 12 958 | Koniec roku. [271](https://www.polskawliczbach.pl/Czluchow) |
+
+### Imiona i nazwiska
+
+**Mikołaj, syn Mikołaja z Ponieca** — sprzedał Człuchów, 1312 rok
+
+**Ludwig von Liebenzell** — pierwszy znany komtur
+
+**Mikołaj** — pisarz, potem najpewniej wójt
+
+**Konrad** — pleban z Chojnic, 1378 rok
+
+**Johann von Schönfeld** — komtur, książę potraktował go jak wroga
+
+**Arnold von Baden** — komtur, zginął pod Grunwaldem
+
+**Johann Rabe** — ostatni komtur
+
+**Kurt von Dalen i Johann Peckow** — rajcy z Gdańska, dowódcy zamku
+
+**Hans Czinkefitz** — puszkarz zamknięty w wieży
+
+**Włodek z Danaborza** — dowódca zamku, ścięty w 1467 roku
+
+**Jurga** — burgrabia, zatrzymał zamek w latach 1461–1462
+
+**Jerzy Dąbrowski** — dowódca wyciągnięty z wieży
+
+**Marcin Zitzewitz** — jeniec, który przywiózł mąkę
+
+**Stanisław Latalski** — starosta, mąż księżnej Georgii
+
+**Paul i Jan Elardowie** — pastorzy
+
+**Michał Doneraw** — proboszcz, 1617 rok
+
+**Michał Joede** — rajca, luteranin
+
+**Jan, Melchior i Jakub Weiherowie** — starostowie
+
+**Joanna Katarzyna z Radziwiłłów** — starościna, wdowa po dwóch starostach
+
+**Anna z Sanguszków Radziwiłłowa** — starościna, broniła szewców
+
+**Gertruda Mettags** — sądzona w Debrznie, 1658 rok
+
+**Michał Żychliński** — pisarz zamkowy w areszcie
+
+**Jan Borch** — ostatni starosta
+
+**Nathaniel Wraxall** — podróżnik z Anglii
+
+**Carl Kalau** — sędzia i major
+
+**Johann Christian Schemmel** — trębacz i strażnik bramy
+
+**L. P. Lewinsohn** — gospodarz „Pod Złotym Lwem”, 1838 rok
+
+**Emil Krieger** — pomocnik pocztowy, zabity w 1854 roku
+
+**Schönemann i Nax** — młynarz i kupiec, zabici w 1868 roku
+
+**Eimert** — dyrektor zakładu dla głuchoniemych
+
+**Klatt** — burmistrz, założyciel straży pożarnej
+
+**Johannes Heise** — konserwator, zmierzył zamek
+
+**Rudolf i Arnold Ley** — właściciele browaru
+
+**Albrecht von Mach** — landrat w latach 1899–1920
+
+**Albert Kather** — proboszcz, rozbudował kościół
+
+**Karl Schröder** — kierował NSDAP w powiecie
+
+**Lewyn Jakob, Szmul Jakub, Hyrsch Falk** — żydowscy najemcy domów zamkowych, 1748 rok
+
+**Callmann Wulff** — nauczyciel
+
+**Leon** — kupiec, pisał do sejmu
+
+**N. L. Weile** — kupiec z Człuchowa w Berlinie
+
+**Hamburger** — kantor, 1900 rok
+
+**Eisenstädt** — rzeźnik, wygrał z posłem
+
+**Johann Düran** — budowniczy, świadek
+
+**Isidor, Lachmann, Margarete i Siegfried Weile** — rodzina wywieziona w latach 1940–1943
+
+**Rosa Selo** — zamordowana jako chora w czasie wojny
+
+**Julius Dobrin, Laura Leibholz, Ida Zlotnicki** — ofiary Zagłady urodzone w Człuchowie
+
+**Józef Michalak** — przyjechał w czerwcu 1945 roku
+
+**Helena Barańska** — śpiewaczka, założyła teatr
+
+**Zdzisław Matyla** — fotograf i kronikarz miasta
+
+**Wacław Włodarczyk** — teatr jednego aktora
+
+**Aleksander Gappa** — pierwszy starosta po 1999 roku
+
+**Leopold Szreder** — burmistrz w latach 1998–2000
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj nazwy *Schlochau*, dawniej też *Slochow* i *Słuchów*. Uważaj: tak samo nazywał się cały powiat, *Kreis Schlochau*. Dopisek „Schlochau” w spisie nie musi więc oznaczać miasta.
+
+Katolicy należeli do parafii świętego Jakuba. Ewangelicy mają własną parafię dopiero od 1826 roku. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274) Wcześniej chodzili do kościoła w Kłodawie i Bińczu, a później przyjeżdżał pastor z Gronowa. Śluby i chrzty dawał im jednak katolicki proboszcz, więc trzeba szukać także w księgach świętego Jakuba. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Gmina żydowska przestała istnieć w 1940 roku. [177](https://spurenimvest.de/2023/06/16/weile-johanna/) Uczniów zakładu dla głuchoniemych przywożono z całej prowincji, więc ich rodziny mogły mieszkać daleko. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
+
+Wspólne pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [297](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia z lat 1945–1950, zwłaszcza rynku i kolejki z gruzem. Fotografie zakładu dla głuchoniemych i jego uczniów. Listy ludzi, którzy musieli stąd wyjechać, i tych, którzy tu przyjechali. Wspomnienia z akcji „Wisła”.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Człuchowem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Człuchów (Schlochau)
+
+Miasto między jeziorami. W 1939 roku 6029 mieszkańców. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+### Kołdowo (Kaldau)
+
+W 1923 roku włączone do miasta. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+
+### Rychnowy (Richnau)
+
+W 1885 roku pociąg wypadł tu z szyn w śnieżycy. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+
+### Ględowo (Lichtenhagen)
+
+Człuchowski dworzec stał na ziemi tej wsi. [151](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45)
+
+### Brzeźno (Dt. Briesen)
+
+Tuż przed dawną granicą odchodzi tu łukiem tor do Wierzchowa, zbudowany około 1926 roku. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau)
+
+### Las miejski (Stadtwald)
+
+W 1526 roku za drzewo wycięte bez zgody rady płaciło się trzy grzywny. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Chrząstowo (Christfelde)
+
+W 1408 roku wielki mistrz dał sześć grzywien sołtysowi i Clawsowi Wolffowi, bo byli pogorzelcami. [21](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+
+### Wierzchowo (Firchau)
+
+W 2024 roku planowano nowy tor z Człuchowa, osiem kilometrów. [280](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RATUSZA_nr11%20NR%201%20-%2035%20-%202024.pdf)
+
+**Kroniki okolicy** [Kołdowo](https://adamzorib.github.io/koldowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Człuchów na mapie z 1935 roku
+
+Zaczynamy na rynku, kończymy na dworcu po drugiej stronie wody.
+
+### Rynek i kościół św. Jakuba (Markt)
+
+W 1504 roku król pozwolił na targ w każdy poniedziałek. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Kościół zbudowano w latach 1644–1647, a powiększono w latach 1926–1928. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462) Po 1945 roku wywożono z rynku gruz wagonikami. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+### Nowy Rynek (Neumarkt)
+
+W pobliżu stała synagoga, spalona w 1938 roku. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+
+### Zamek (Schloss)
+
+Wieża i dawny kościół ewangelicki, dziś muzeum. [8](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163) [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
+
+### Lasek Luizy (Wäldchen)
+
+Dawne przedzamcze Kujawy. Spacerowała tu podobno królowa Luiza. [76](https://www.digitale-sammlungen.de/de/view/bsb11313981?page=321) [98](https://www.digitale-sammlungen.de/de/view/bsb11387261?page=54)
+
+### Kąpielisko (Badeanstalt)
+
+Na mapie z 1935 roku nad wodą, obok boisko i strzelnica. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+
+### Droga między jeziorami (Amtssee)
+
+W 1774 roku podróżny widział tu drewniany most, długi na dziewięćset stóp. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257) Gdzie dokładnie stał, nie wiemy.
+
+### Dworzec (Bahnhof)
+
+Pierwszy pociąg odjechał 1 listopada 1877 roku o 7.59. [119](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166)
+
+## Schlochau, die Stadt unter dem Turm
+
+Am 4. September 1312 kaufte der Deutsche Orden Schlochau für 250 Mark. [2](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=86) Der erste bekannte Komtur, Ludwig von Liebenzell, war im Januar 1323 schon tot. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Am 19. Juni 1348 gab Hochmeister Heinrich Dusemer „unsir stat zcu Slochow“ eine Handfeste. [13](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Bei Tannenberg fiel 1410 der Komtur Arnold von Baden. [26](https://www.digitale-sammlungen.de/de/view/bsb10455524?page=61) Im Februar 1454 ergab sich die Burg den Danzigern. [32](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n380)
+
+Bis 1772 war Schlochau Sitz polnischer Starosten. Nach dem Brand vom 14. Juli 1793 bauten die Bürger ihre Häuser mit Ziegeln aus dem Schloss wieder auf. [73](https://www.digitale-sammlungen.de/de/view/bsb10014948?page=132) [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) Der Turm blieb stehen. 1828 wurde daneben die evangelische Kirche geweiht. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
+
+1873 eröffnete die Taubstummenanstalt, am 1. November 1877 die Bahn nach Konitz. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125) [119](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166) 1900 wurden nach dem Mord von Konitz jüdische Einwohner grundlos beschuldigt und die Fenster der Synagoge eingeworfen. [181](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up) Am 9./10. November 1938 brannte die Synagoge. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Am 26. oder 27. Februar 1945 nahm die Rote Armee die Stadt ein. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+Einwohner: 2908 im Jahr 1871, 3616 im Jahr 1910, 6029 im Jahr 1939. [92](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Seit 1923 gehörte Kaldau zur Stadt. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+
+Über die Flucht 1945, die Verfolgten nach 1933 und die Namen der 1940 verschleppten Juden wissen wir sehr wenig. Berichte, Fotos und Briefe sind willkommen.
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [J. Voigt, Geschichte Preussens, t. 4, 1830](https://archive.org/details/voigt-geschichte-preussens.-bd.-4-1830/page/n294) · DE  
+   S. 287 z przypisem 1: sprzedaż dóbr Schlochau i wsi Brode za 250 grzywien; dokument wystawiony „in Slochaw” 4 IX 1312, znany z transumptów z 1412 i 1421. — Odczyt ze skanu · XII 2026
+
+2. [M. Toeppen, Historisch-comparative Geographie von Preussen, 1858](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=86) · DE  
+   S. 68: kupno Człuchowa od Mikołaja, syna hrabiego Mikołaja z Ponieca, na tle innych zakupów zakonu 1310–1316. — Odczyt ze skanu · XII 2026
+
+3. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 1 (obraz 23): dokument z Człuchowa, 16 I 1323; pierwszy znany komtur Ludwig von Liebenzell już nie żyje. — Odczyt ze skanu · XII 2026
+
+4. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 3 (obraz 25): o zaginionym przywileju Neudanku z 1325 roku z obowiązkiem pomocy przy budowie zamku. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 22](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 36–37 (obrazy 58–59): dokument z Człuchowa, 29 II 1348; wśród świadków mistrz kamieniarski, rybny i zarządca wozowni. — Odczyt ze skanu · XII 2026
+
+6. [N. G. Benwitz, Die Einweihung der früheren Schloßkirche in Schlochau, Neues allgemeines Archiv, 1836](https://www.digitale-sammlungen.de/de/view/bsb10013518?page=190) · ŁAC  
+   S. 186–187: dwa napisy z 1365 roku o poświęceniu ołtarzy i kaplicy zamkowej. — Odczyt ze skanu · XII 2026
+
+7. [N. G. Benwitz, artykuł o powiecie człuchowskim, Preußische Provinzial-Blätter, t. 3, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=31) · DE  
+   S. 7 i 25: skąd wziął się rok 1187 i co autor wiedział o budowie zamku. — Odczyt ze skanu · XII 2026
+
+8. [J. Heise, Die Bau- und Kunstdenkmäler der Provinz Westpreussen, z. 4, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163) · DE  
+   S. 391 i 393–395 (obrazy n161, n163–n165): dzieje, pomiary, plan i widok zamku. — Odczyt ze skanu · XII 2026
+
+9. [T. Torbus, Die Konventsburgen im Deutschordensland Preußen, 1998](https://www.digitale-sammlungen.de/de/view/bsb00142264?page=627) · DE  
+   S. 625–634: kalendarium, układ pomieszczeń i wieża zamku człuchowskiego. — Opracowanie wtórne · odczyt XII 2026
+
+10. [J. Voigt, Namen-Codex der Deutschen Ordens-Beamten, Królewiec 1843](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35711.126954081/page/n79) · DE  
+   S. 50–51 (obrazy n79–n80): spis komturów człuchowskich 1323–1454. — Odczyt ze skanu · XII 2026
+
+11. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 123](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 136 (obraz 158): fundacja wikarii w infirmerii św. Katarzyny na zamku, 14 XII 1378. — Odczyt ze skanu · XII 2026
+
+12. [J. Voigt, Geschichte Preussens, t. 5, 1832](https://archive.org/details/voigt-geschichte-preussens.-bd.-5-1832/page/n593) · DE  
+   S. 580 z przypisem 1: książę Warcisław napada na komtura Schönfelda na polowaniu; s. 407 i 623 o Wallenrodzie i wyprawie na Stramel w tekście maszynowym. — Odczyt ze skanu · XII 2026
+
+13. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 23, Stadt Schlochau](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 37–38 (obrazy 59–60): przywilej wielkiego mistrza Heinricha Dusemera dla miasta, Malbork, 19 VI 1348. — Odczyt ze skanu · XII 2026
+
+14. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 150](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 156 (obraz 178): odnowienie przywileju na wójtostwo miejskie dla Henryka, Malbork, 26 XII 1393. — Odczyt ze skanu · XII 2026
+
+15. [R. Kubicki, Wykaz czynszów i służb komturstwa człuchowskiego z 1446 roku, Zapiski Historyczne 82, 2017, z. 3](https://doi.org/10.15762/ZH.2017.38) · DE  
+   S. 112–123: wydanie źródła; konie, broń, proch i kuchnia zamku, czynsze miasta, wiatrak, wszystkie wsie komturstwa. — Sprawdzono ze źródłem · XII 2026
+
+16. [Die altdeutschen Handschriften zu Königsberg, Neue Preußische Provinzial-Blätter, 1861](https://www.digitale-sammlungen.de/de/view/bsb10013964?page=235) · DE  
+   S. 223: niemieckie książki na zamku człuchowskim, wyciąg z księgi urzędów. — Odczyt ze skanu · XII 2026
+
+17. [Die sächsische Weltchronik im Spiegel ihrer Handschriften, 1997](https://www.digitale-sammlungen.de/de/view/bsb00050027?page=332) · DE  
+   S. 317: pełniejszy odpis spisu trzynastu niemieckich książek z 1437 roku, za W. Ziesemerem, Das große Ämterbuch, s. 667. — Odczyt ze skanu · XII 2026
+
+18. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 180](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 190–192 (obrazy 212–214): rachunek domu zakonnego w Człuchowie za 1443 rok. — Odczyt ze skanu · XII 2026
+
+19. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=37) · DE  
+   S. 21: wójt człuchowski przywozi wielkiemu mistrzowi drzewka wiśniowe, 2 IV 1399. — Odczyt ze skanu · XII 2026
+
+20. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=401) · DE  
+   S. 385: komtur posyła wielkiemu mistrzowi dwie faseczki ryb „morenen”, 1406. — Odczyt ze skanu · XII 2026
+
+21. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) · DE  
+   S. 498: wielki mistrz w drodze przez Człuchów, sierpień 1408: pachołkowie na murze, uczniowie, pogorzelcy z Chrząstowa. — Odczyt ze skanu · XII 2026
+
+22. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=567) · DE  
+   S. 551–552 (obrazy 567–568): zjazd z księciem szczecińskim w Człuchowie przed 25 VII 1409. — Odczyt ze skanu · XII 2026
+
+23. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=521) · DE  
+   S. 321, 369, 407, 440, 505 i 585: szesnaście beczek miodu z Człuchowa do Malborka, 1404–1409. — Tekst rozpoznany maszynowo · XII 2026
+
+24. [J. Voigt, Geschichte Preussens, t. 7, 1836](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n62) · DE  
+   S. 50: komturzy człuchowski i tucholski pustoszą Krajnę i biorą Bydgoszcz, sierpień 1409. — Odczyt ze skanu · XII 2026
+
+25. [J. Długosz, S. Durink, Banderia Prutenorum, 1448](https://commons.wikimedia.org/wiki/File:Banderia_Prutenorum_1448_(41025651).jpg) · ŁAC  
+   Karta z chorągwią komturstwa i miasta Człuchowa; na Commons także jako fol. 21v. — Odczyt ze skanu · XII 2026
+
+26. [Banderia Prutenorum, wyd. F. A. Vossberg, Berlin 1849](https://www.digitale-sammlungen.de/de/view/bsb10455524?page=61) · ŁAC  
+   S. 55–56: łaciński opis chorągwi, jej wymiary i los komtura Arnolda von Baden. — Odczyt ze skanu · XII 2026
+
+27. [Scriptores rerum Prussicarum, t. 3, 1866, kontynuacja Jana z Posilge](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=331) · DE  
+   S. 321: w 1410 roku Człuchów i Chojnice nie poddały się królowi. — Odczyt ze skanu · XII 2026
+
+28. [Codex epistolaris Vitoldi, wyd. A. Prochaska, 1882, nr 1433](https://www.digitale-sammlungen.de/de/view/bsb11522974?page=1046) · DE  
+   S. 925–926: list komtura człuchowskiego o obrabowanych posłach, 19 VIII 1430. — Odczyt ze skanu · XII 2026
+
+29. [J. Voigt, Geschichte Preussens, t. 7, 1836](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n616) · DE  
+   S. 604 z przypisem 1: szkody od najazdów w Człuchowskiem policzone na 33 624 grzywny, 1432. — Odczyt ze skanu · XII 2026
+
+30. [J. Voigt, Geschichte Preussens, t. 7, 1836](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n634) · DE  
+   S. 622: wojsko husyckie krótko pod zamkiem człuchowskim, potem pod Chojnicami, lipiec 1433. — Odczyt ze skanu · XII 2026
+
+31. [M. Toeppen, Acten der Ständetage Preussens, t. 4, 1884, nr 132](https://www.digitale-sammlungen.de/de/view/bsb11635321?page=261) · DE  
+   S. 255–256: list komtura człuchowskiego z 11 I 1454 o rozmowach z radą i stanie broni na zamku w Tucholi. — Odczyt ze skanu · XII 2026
+
+32. [J. Voigt, Geschichte Preussens, t. 8, 1838](https://archive.org/details/voigt-geschichte-preussens.-bd.-8-1838/page/n380) · DE  
+   S. 367 i 372 (obrazy n375, n380): oblężenie i poddanie zamku w lutym 1454, według listu komtura i konwentu z 1 III 1454. — Odczyt ze skanu · XII 2026
+
+33. [Scriptores rerum Prussicarum, t. 3, 1866, pierwsza kontynuacja starszej kroniki wielkich mistrzów](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=677) · DE  
+   S. 667: utrata Człuchowa i śmierć komtura Rabego w Chojnicach, 1454. — Odczyt ze skanu · XII 2026
+
+34. [M. Baltzer, Zur Geschichte des Danziger Kriegswesens im 14. und 15. Jahrhundert, 1893](https://www.digitale-sammlungen.de/de/view/bsb11490221?page=23) · DE  
+   S. 18, 23, 25, 28 i 30: wyjątki z listów gdańskich dowódców pisanych z Człuchowa w 1454 roku. — Odczyt ze skanu · XII 2026
+
+35. [Paul Simson, Danzig im dreizehnjährigen Kriege von 1454–1466, Zeitschrift des Westpreußischen Geschichtsvereins 29, 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft29.11426637/page/n50) · DE  
+   S. 42 obejrzana; s. 43–44 i wcześniejsze czytane z tekstu maszynowego: gdańscy dowódcy na zamku w Człuchowie, ich ponad 50 listów, wydatki, proces. — Odczyt ze skanu · XII 2026
+
+36. [Ks. Paweł Czaplewski, Senatorowie świeccy, podskarbiowie i starostowie Prus Królewskich 1454–1772, Roczniki Towarzystwa Naukowego w Toruniu 26–28, 1921](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) · PL  
+   S. 71–77 (obrazy 97–103): starostowie człuchowscy od 1454 do 1772 roku, z odsyłaczami do Metryki Koronnej i archiwów. — Odczyt ze skanu · XII 2026
+
+37. [Scriptores rerum Prussicarum, t. 4, 1870: Johann Lindau, Geschichte des dreizehnjährigen Krieges](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646) · DE  
+   S. 596 (obraz 610) i 632–633 (obrazy 646–647): spisek Jurgi i zajęcie zamku w 1466 r., w przypisach tekst Długosza. — Odczyt ze skanu · XII 2026
+
+38. [Martin Meyer (wyd.), kronika wydarzeń europejskich z 1656 roku, druk z 1660 roku](https://www.digitale-sammlungen.de/de/view/bsb10407878?page=276) · DE  
+   S. 262–263 (obrazy 276–277): pięciodniowe oblężenie i kapitulacja zamku, styczeń 1656. — Odczyt ze skanu · XII 2026
+
+39. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, druk 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 147–149 (obrazy 165–167): lustracja starostwa człuchowskiego z 30 VI 1664, zamek i miasto. — Odczyt ze skanu · XII 2026
+
+40. [Konstanty Kościński, Człuchów. Obrazek historyczno-statystyczny z przeszłości Pomorza, Roczniki Towarzystwa Naukowego w Toruniu 14, 1907](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) · PL  
+   S. 102–164 (obraz = strona + 6): dzieje miasta, przywileje z archiwum miejskiego, cechy, młyny, kościół, duchowni. — Odczyt ze skanu · XII 2026
+
+41. [Ks. Paweł Panske (wyd.), Documenta Capitaneatus Slochoviensis (1471–1770), Fontes TNT 28, 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   Obraz = strona + 22. S. 5–6: jarmarki 1504; s. 10–12: przywilej miejski z 28 V 1526; s. 106–109: zamiana gruntów z Hoppami 1637. — Odczyt ze skanu · XII 2026
+
+42. [Źródła dziejowe, t. 23: Prusy Królewskie, rejestr poborowy z 1570 roku, wyd. I. T. Baranowski, 1911](https://jbc.bj.uj.edu.pl/dlibra/publication/798568) · ŁAC  
+   S. 216: miasto Człuchów, domy, rzemieślnicy, kotły gorzałczane, suma podatku. — Odczyt ze skanu · XII 2026
+
+43. [Hermann Freytag, Die Reformation in der Starostei Schlochau, Zeitschrift des Westpreußischen Geschichtsvereins 48, 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft48.15875721/page/n0) · DE  
+   S. 57–82: Latalski i Georgia pomorska, bracia Elardowie w Człuchowie, utrata kościołów po 1598 roku. — Odczyt ze skanu · XII 2026
+
+44. [Preußische Lieferung alter und neuer Urkunden, t. 1, 1755](https://www.digitale-sammlungen.de/de/view/bsb11097679?page=713) · DE  
+   S. 703–705: kaznodzieje luterscy w Człuchowie; s. 498–500: proces o farę w Chojnicach, w którym sądził starosta człuchowski. — Odczyt ze skanu · XII 2026
+
+45. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji i przeciwreformacji, 1925](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   Latalscy, bracia Elardowie, zwrot kościoła w 1599 roku, postanowienia starosty z 1617 roku. — Odczyt ze skanu · XII 2026
+
+46. [Inwentarz starostwa człuchowskiego z 1748 roku, Roczniki TNT 11, 1904](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
+   Obraz = strona + 10. S. 188–207: opis zamku i sprzętów; s. 208–210: miasto, przedmieście i żydowscy najemcy; s. 234–238: dochody, płace, instrukcja. — Odczyt ze skanu · XII 2026
+
+47. [Theatrum Europaeum, t. 7 (J. G. Schleder), wyd. z 1685 roku, opis 1656 roku](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015) · DE  
+   S. 917–918: oblężenie i kapitulacja zamku; s. 990: wypad Ascheberga i zdobycie Chojnic. — Odczyt ze skanu · XII 2026
+
+48. [August Uppenkamp, Geschichte der Stadt Konitz, 1873](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=27) · DE  
+   S. 22–24: wojna szwedzka, jezuici uwięzieni w Człuchowie, zaraza w Chojnicach. — Odczyt ze skanu · XII 2026
+
+49. [Codex epistolaris saeculi decimi quinti, t. 1, 1876](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=472) · ŁAC  
+   S. 234–235: list Kazimierza Jagiellończyka do Jakuba z Dębna, 1466; zajęcie i odzyskanie zamku człuchowskiego. — Odczyt ze skanu · XII 2026
+
+50. [Theatrum Europaeum, t. 1, wyd. 1662](https://archive.org/details/theatrum-europaeum-vol-01-1662/page/n1163) · DE  
+   S. 1040: nieudany marsz Streiffa i Teuffla na Człuchów, kwiecień 1627. — Odczyt ze skanu · XII 2026
+
+51. [Stanisław Przyłęcki (wyd.), Pamiętniki o Koniecpolskich, 1842](https://archive.org/details/pamitnikiokonie00konigoog/page/n28) · PL  
+   Diariusz wojska kwarcianego i przedruk „Rosprawy” z 1627 roku: obrona Człuchowa przed Szwedami. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Jost Ludwik Decjusz, De Sigismundi regis temporibus liber (1521), wyd. 1901](https://www.digitale-sammlungen.de/de/view/bsb12088800?page=39) · ŁAC  
+   S. 25: król wykupuje zamek człuchowski z zastawu za 4000 florenów. — Odczyt ze skanu · XII 2026
+
+53. [P. Brennecke, Urkunden der Stadt Pr. Friedland aus den Jahren 1650–1750, program progimnazjum w Debrznie, 1886](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) · DE  
+   S. 4–5: decyzja sądu zamkowego w Człuchowie z 31 X 1658; s. 13–17: administrator Ryck, norma z 1725 roku, spór o szewców. — Odczyt ze skanu · XII 2026
+
+54. [Michał Baliński, Tymoteusz Lipiński, Starożytna Polska, t. 1, 1843](https://polona.pl/preview/bcba7b8f-fbac-4508-9d63-95b38c7458b5) · PL  
+   S. 723: opis miasta z lustracji 1564 roku i dochód starostwa w 1765. — Odczyt ze skanu · XII 2026
+
+55. [Hirsz Leybowicz, portret Joanny Katarzyny z Radziwiłłów, Icones familiae ducalis Radivilianae, 1758 (odbitka z 1875)](https://commons.wikimedia.org/wiki/File:Jana_Kaciaryna_Wejher-La%C5%A1%C4%8Dynskaja_(Radzivi%C5%82)._%D0%AF%D0%BD%D0%B0_%D0%9A%D0%B0%D1%86%D1%8F%D1%80%D1%8B%D0%BD%D0%B0_%D0%92%D1%8D%D0%B9%D0%B3%D1%8D%D1%80-%D0%9B%D1%8F%D1%88%D1%87%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB)_(H._Lajbovi%C4%8D,_1758,_1875).jpg) · ŁAC  
+   Miedzioryt z napisem o obu mężach, starostach człuchowskich. — Odczyt ze skanu · XII 2026
+
+56. [Hirsz Leybowicz, portret Anny Katarzyny z Sanguszków Radziwiłłowej, Icones familiae ducalis Radivilianae, 1758](https://commons.wikimedia.org/wiki/File:POL_Anna_Katarzyna_Sanguszko.jpg) · ŁAC  
+   Miedzioryt, tabl. 149; starościna człuchowska 1720–1743. — Odczyt ze skanu · XII 2026
+
+57. [Hirsz Leybowicz, portret Anny Ludwiki z Mycielskich Radziwiłłowej, Icones familiae ducalis Radivilianae, 1758](https://commons.wikimedia.org/wiki/File:Hanna_Ludvika_Radzivi%C5%82_(Mycielskaja)._%D0%93%D0%B0%D0%BD%D0%BD%D0%B0_%D0%9B%D1%8E%D0%B4%D0%B2%D1%96%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB_(%D0%9C%D1%8B%D1%86%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F)_(H._Lajbovi%C4%8D,_1758).jpg) · ŁAC  
+   Miedzioryt; w napisie mąż jako starosta człuchowski. — Odczyt ze skanu · XII 2026
+
+58. [Martin Zeiler, Andere Beschreibung deß Königreichs Polen, 1657](https://www.digitale-sammlungen.de/de/view/bsb11099137?page=198) · DE  
+   S. 180: „Sluchovia, Schlochau”, zamek porównany z Malborkiem, wieści o wojnie 1656 roku. — Odczyt ze skanu · XII 2026
+
+59. [Marcin Kromer, De origine et rebus gestis Polonorum libri XXX, Bazylea 1555](https://www.digitale-sammlungen.de/de/view/bsb00091673?page=582) · ŁAC  
+   S. 568–570: podstępne zajęcie i odzyskanie zamku w 1466 roku, porównanie z Malborkiem. — Odczyt ze skanu · XII 2026
+
+60. [Wittenberger Ordiniertenbuch, t. 2: 1560–1572, wyd. 1895](https://www.digitale-sammlungen.de/de/view/bsb11828867?page=68) · ŁAC  
+   S. 34–35 nr 417: życiorys Paula Elarda; s. 166 nr 1161: Christoph Keiser „von Schluchaw”. — Odczyt ze skanu · XII 2026
+
+61. [P. Brennecke, Das älteste Schöffenbuch der Stadt Pr. Friedland, program progimnazjum w Debrznie, 1891](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13) · DE  
+   S. 10 i 13: rodzina Hoppe z Człuchowa, burmistrz Adam Hoppe w 1545 roku, daniny młyna dla zamku. — Odczyt ze skanu · XII 2026
+
+62. [Johann Matthias Schröckh, Christliche Kirchengeschichte seit der Reformation, t. 5, 1806](https://www.digitale-sammlungen.de/de/view/bsb11685075?page=597) · DE  
+   S. 597: Christoph Ostorod, rektor szkoły w „Sluchow”. — Odczyt ze skanu · XII 2026
+
+63. [Histoire du Socinianisme, 1723](https://www.digitale-sammlungen.de/de/view/bsb10004781?page=409) · FR  
+   S. 403: Christophle Ostorodus i jego wygnanie ze szkoły. — Odczyt ze skanu · XII 2026
+
+64. [Historya literatury polskiéj, t. 9, 1857](https://www.digitale-sammlungen.de/de/view/bsb10735650?page=139) · PL  
+   Krzysztof Ostorodus jako rektor szkoły ewangelickiej w Człuchowie. — Odczyt ze skanu · XII 2026
+
+65. [Historya panowania Jana Kazimierza, t. 2, 1840](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11) · PL  
+   S. 5: najazd Wirtza i obrona Człuchowa. — Odczyt ze skanu · XII 2026
+
+66. [Pamiętnik Mikołaja Jemiołowskiego, towarzysza lekkiej chorągwi, wyd. 1850](https://www.digitale-sammlungen.de/de/view/bsb10779269?page=134) · PL  
+   S. 114: nocna walka pod Chojnicami i pościg za Szwedami do Człuchowa. — Odczyt ze skanu · XII 2026
+
+67. [Książę „Panie Kochanku” w świetle własnej korespondencyi, Przegląd Polski, 1889](https://www.digitale-sammlungen.de/de/view/bsb11885870?page=283) · PL  
+   S. 258, 267, 270: marszałkowie konfederacji barskiej w Człuchowie w 1775 roku. — Odczyt ze skanu · XII 2026
+
+68. [Massłowski, Der Siebenjährige Krieg nach russischer Darstellung, t. 2, Berlin 1891](https://www.digitale-sammlungen.de/de/view/bsb11603541?page=122) · DE  
+   S. 100–103: marsz armii Fermora przez Chojnice i Tucholę w maju i czerwcu 1758 roku. — Odczyt ze skanu · XII 2026
+
+69. [N. Wraxall, Bemerkungen auf einer Reise durch das nördliche Europa, 1775](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257) · DE  
+   s. 252–255: podróżnik w zamku w Człuchowie w 1774 r., huzarzy i orzeł, rozmowa z księdzem po łacinie — Odczyt ze skanu · XII 2026
+
+70. [M. Lehmann, Preussen und die katholische Kirche seit 1640, tom 4, nr 492](https://www.digitale-sammlungen.de/de/view/bsb11370477?page=522) · DE  
+   s. 510–511: prośba ewangelickich mieszczan z 16 IV 1773 i odmowa ministra — Odczyt ze skanu · XII 2026
+
+71. [J. F. Goldbeck, Volständige Topographie des Königreichs Preussen, część 2, 1789](https://archive.org/details/10000859bsb/page/n89) · DE  
+   s. 74: 137 domów, spuszczone jezioro, rozebrany zamek, dziewięć pożarów — Odczyt ze skanu · XII 2026
+
+72. [N. G. Benwitz, opis zamku i miasta Schlochau, Preußische Provinzial-Blätter, t. 4, 1830](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) · DE  
+   S. 441–460: zamek, wieża, pożary, kościół, dzieje komturstwa. Większość stron oglądana na skanie, kilka czytanych w tekście maszynowym. — Odczyt ze skanu · XII 2026
+
+73. [Chronologische Übersicht der Geschichte Preussens, 1838](https://www.digitale-sammlungen.de/de/view/bsb10014948?page=132) · DE  
+   s. 118: pożar miasta 14 VII 1793 — Odczyt ze skanu · XII 2026
+
+74. [Dr. Adler, opis powiatu człuchowskiego, 1852](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) · DE  
+   s. 123–125: pożary, rozbiórka zamku, wieża, sąd — Odczyt ze skanu · XII 2026
+
+75. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreußen, 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n274) · DE  
+   s. 504–505: parafia ewangelicka w Człuchowie, pastorzy, pożary, wieża, dzwony — Odczyt ze skanu · XII 2026
+
+76. [F. Strehlke, Altpreußische Monatsschrift, 1875](https://www.digitale-sammlungen.de/de/view/bsb11313981?page=321) · DE  
+   s. 311–312: legenda o złotej kołysce; królowa Luiza i ocalenie wieży, Luisenhain — Odczyt ze skanu · XII 2026
+
+77. [A. C. von Holsche, Geographie und Statistik von West-, Süd- und Neu-Ostpreußen, tom 3, 1807](https://www.digitale-sammlungen.de/de/view/bsb10013244?page=122) · DE  
+   s. 110: 161 domów, 1108 mieszkańców — Odczyt ze skanu · XII 2026
+
+78. [M. von Prittwitz, Beiträge zur Geschichte des Jahres 1813, 1843](https://www.digitale-sammlungen.de/de/view/bsb10013897?page=159) · DE  
+   s. 143: porucznik zatrzymany w Człuchowie przez Kozaków, 8/9 II 1813 — Odczyt ze skanu · XII 2026
+
+79. [C. Kalau vom Hofe, Geschichte und Genealogie der Familie Kalaw, Kalau, Calow…](https://www.digitale-sammlungen.de/de/view/bsb11606761?page=122) · DE  
+   s. 94–98: sędziowie w Człuchowie, ojciec i syn; wspomnienie córki, Natalii Kalau — Odczyt ze skanu · XII 2026
+
+80. [Allgemeine Literatur-Zeitung, 1823](https://www.digitale-sammlungen.de/de/view/bsb10502089?page=122) · DE  
+   szpalta 231: na jubileusz reformacji protestanci w Człuchowie dostali zgodę na bicie w katolickie dzwony — Odczyt ze skanu · XII 2026
+
+81. [Amtsblatt der Regierung zu Marienwerder, 1831](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=522) · DE  
+   s. 352: list gończy za dwoma zbiegami z kwarantanny w Człuchowie — Odczyt ze skanu · XII 2026
+
+82. [Archiv für medizinische Erfahrung, tom 63, 1833](https://www.digitale-sammlungen.de/de/view/bsb10085010?page=341) · DE  
+   s. 329–330: powiat człuchowski jako jedyny wolny od cholery — Odczyt ze skanu · XII 2026
+
+83. [Amtsblatt der Regierung zu Marienwerder, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=282) · DE  
+   s. 240: jarmark z 13 IX przełożony na 11 X z powodu cholery — Odczyt ze skanu · XII 2026
+
+84. [Notatka prasowa „Hohes Alter”, 1833](https://www.digitale-sammlungen.de/de/view/bsb10541927?page=219) · DE  
+   śmierć 107-letniego trębacza Schemmla w Człuchowie — Odczyt ze skanu · XII 2026
+
+85. [Notatka o długowiecznych, 1836](https://www.digitale-sammlungen.de/de/view/bsb10530551?page=655) · DE  
+   trębacz Schemmel i jego 78-letnia wdowa — Odczyt ze skanu · XII 2026
+
+86. [Amtsblatt der Regierung zu Marienwerder, 1838](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=170) · DE  
+   ogłoszenie gospody „Zum goldenen Löwen” — Odczyt ze skanu · XII 2026
+
+87. [Grauenhafte Freundschaft, Criminal-Bibliothek, zeszyt 9, 1874](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7) · DE  
+   s. 3–49: morderstwo na poczcie w Człuchowie w 1854 r. i obraz miasta — Odczyt ze skanu · XII 2026
+
+88. [Coburger Zeitung, 13 VII 1854](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150) · DE  
+   szczegóły morderstwa na poczcie za „Berliner Gerichts-Zeitung” — Odczyt ze skanu · XII 2026
+
+89. [Eberhardt’s Allgemeiner Polizei-Anzeiger, 1854](https://www.digitale-sammlungen.de/de/view/bsb10767133?page=26) · DE  
+   s. 18–19, nr 63: list gończy z 25 VI 1854 za Friedrichem Mengeringiem — Odczyt ze skanu · XII 2026
+
+90. [Frankfurter Ober-Post-Amts-Zeitung, sierpień 1848](https://www.digitale-sammlungen.de/de/view/bsb10503264?page=346) · DE  
+   ogłoszenie nr 1670: list otwarty z Człuchowa z 31 VII 1848 do posła Martiny’ego; wyborcy powiatu żądają, by poseł złożył mandat — Odczyt ze skanu · XII 2026
+
+91. [Staatshaushaltsplan (budżet Prus) na 1856 r., objaśnienia wydatków na sądy](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81) · DE  
+   s. 75: spalone więzienie, więźniowie na strychu, sąd w trzech budynkach — Odczyt ze skanu · XII 2026
+
+92. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   miasto Człuchów: 291 domów, 2908 osób — Odczyt ze skanu · XII 2026
+
+93. [Zwischen polnischer Ständegesellschaft und preußischem Obrigkeitsstaat, 1995 (za M. Bärem, 1909)](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=70) · DE  
+   S. 56, przypis 46: w 1772 r. 812 mieszkańców, w tym 217 Żydów, utrzymujących się głównie z sukiennictwa i handlu suknem. — Opracowanie wtórne · odczyt XII 2026
+
+94. [L. von Baczko, Handbuch der Geschichte, Erdbeschreibung und Statistik Preussens, tom 2, 1802](https://www.digitale-sammlungen.de/de/view/bsb10012519?page=287) · DE  
+   s. 69: 143 dymy i 1024 mieszkańców, zamek „jetzt abgebrochen” — Odczyt ze skanu · XII 2026
+
+95. [Staatshaushaltsplan (budżet Prus) na 1858 r., załączniki, tom 3](https://www.digitale-sammlungen.de/de/view/bsb10518073?page=79) · DE  
+   s. 73: budowa sądu w Człuchowie za 24 200 talarów, składka miasta — Odczyt ze skanu · XII 2026
+
+96. [Magdeburgische Zeitung, koniec lutego 1860](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=698) · DE  
+   przyczyny i rozmiar nędzy w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+97. [Allgemeine Zeitung, marzec 1860](https://www.digitale-sammlungen.de/de/view/bsb10504921?page=1036) · DE  
+   korespondencja z Berlina z 1 III: dziesięć kobiet zmarło w połogu z wycieńczenia — Odczyt ze skanu · XII 2026
+
+98. [F. Schmidt, Zur Geschichte von Schlochau, Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, zeszyt 3, 1879](https://www.digitale-sammlungen.de/de/view/bsb11387261?page=54) · DE  
+   s. 47–50 i tablica IV: pożary, rozbiórka zamku, kościół, wieża, sagi; rycina wieży i kościoła — Odczyt ze skanu · XII 2026
+
+99. [Preußische Landes- und Volkskunde, 1835](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=407) · DE  
+   s. 379: 1675 mieszkańców, 8000 talarów po pożarze 1786 r., rozbiórka zamku, królowa Luiza — Odczyt ze skanu · XII 2026
+
+100. [Die Preußische Monarchie, 1858](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) · DE  
+   s. 942: 2385 mieszkańców, wieża i królowa Luiza — Odczyt ze skanu · XII 2026
+
+101. [Neue Preußische Provinzial-Blätter, seria 3, tom 9, 1864](https://www.digitale-sammlungen.de/de/view/bsb10013965?page=62) · DE  
+   s. 50: Człuchów jako jedyne miasto rejencji bez długów wojennych — Odczyt ze skanu · XII 2026
+
+102. [Königlich privilegirte Berlinische Zeitung (Vossische Zeitung), nr 286, trzeci dodatek, 7 XII 1848](https://www.digitale-sammlungen.de/de/view/bsb10505449?page=1441) · DE  
+   nekrolog: czwarty z siedmiu synów Eggertów zmarł w Człuchowie na cholerę — Odczyt ze skanu · XII 2026
+
+103. [Archiv für preußisches Strafrecht (Goltdammer), tom 18, 1870](https://www.digitale-sammlungen.de/de/view/bsb10621190?page=625) · DE  
+   s. 619–623: proces Ignaza Molskiego; zabójstwo młynarza Schönemanna i kupca Naxa z Człuchowa we wrześniu 1868 r. — Odczyt ze skanu · XII 2026
+
+104. [Druki pruskiej Izby Panów (Herrenhaus), 1856, nr 30](https://www.digitale-sammlungen.de/de/view/bsb10517895?page=268) · DE  
+   s. 4–5: petycja księdza Thamma, który mieszkał w alkowie u kupca Raua w Człuchowie — Odczyt ze skanu · XII 2026
+
+105. [J. Staszewski (wyd.), Źródła wojskowe do dziejów Pomorza w czasach Księstwa Warszawskiego, cz. 1: Zajęcie Pomorza 1806/7, 1933](https://polona.pl/preview/b76aff48-b62b-476a-b1fb-b938871f8dd6) · PL  
+   s. 283 i 290–293, nr 280, 295, 296: list płk. Garczyńskiego (11 II 1807) i dwa raporty gen. Sokolnickiego (13 II 1807) z Człuchowa — Odczyt ze skanu · XII 2026
+
+106. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n228) · DE  
+   s. 19: ludność miast 1816 i 1864; s. 142–143, nr 277 i 278: miasto i folwark Człuchów — Odczyt ze skanu · XII 2026
+
+107. [Preußische Provinzial-Blätter, 1831](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=397) · DE  
+   s. 377: zabójstwo Arendta Williga z Człuchowa na drodze — Odczyt ze skanu · XII 2026
+
+108. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+   S. 158–159, nr 5: 1770 ha, 330 domów, 3281 osób, wyznania. — Odczyt ze skanu · XII 2026
+
+109. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) · DE  
+   S. 154–155, nr 5: 350 domów, 3358 osób; budynki urzędowe i przysiółki miasta w przypisach. — Odczyt ze skanu · XII 2026
+
+110. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+   S. 110–111, nr 5: 1859,4 ha, 3531 osób, wyznania i język ojczysty. — Odczyt ze skanu · XII 2026
+
+111. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
+   S. 52–53, nr 5: 3616 osób, 344 domy; 41 osób z językiem polskim, 35 dwujęzycznych. — Odczyt ze skanu · XII 2026
+
+112. [M. Rademacher, Deutsche Verwaltungsgeschichte, powiat Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Ludność miasta 1875, 1880, 1890, 1925, 1933 i 1939. — Opracowanie wtórne · odczyt XII 2026
+
+113. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) · DE  
+   S. 77, nr 361–363: szkoła miejska 9 klas i 467 dzieci, Kaldau 3 klasy i 124, Buschwinkel 1 klasa i 36. — Odczyt ze skanu · XII 2026
+
+114. [Spis abonentów telefonicznych okręgów Bydgoszcz, Gdańsk, Gąbin, Królewiec i Koszalin, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up) · DE  
+   S. 203: centrala Schlochau, ponad 60 abonentów: urzędy, hotele, sklepy, lekarze, fabryki. — Odczyt ze skanu · XII 2026
+
+115. [Blätter für Taubstummenbildung, r. 12, nr 8 z 15 IV 1899, s. 113–115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125) · DE  
+   „Statistisches über die Provinzial-Taubstummenanstalt zu Schlochau”: 679 uczniów od 1873 do 1898 r., wiek, wyznanie, przyczyny głuchoty. — Odczyt ze skanu · XII 2026
+
+116. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracija, Moskwa 1960, rozdz. 4](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+   Walki o rejon Schlochau 24–26 II 1945, zajęcie miasta przez 19. armię. — Sprawdzono ze źródłem · XII 2026
+
+117. [Dziennik Człuchowski, 30 X 2009, „Parafia z 800-letnią historią”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462) · PL  
+   Przebudowa fary 1926–1928, zbiórka proboszcza Kathera z 1920 r. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Heimatkreis Schlochau: Kreisstadt Schlochau (W. Panknin, 2008)](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) · DE  
+   Kolej, szkoły, zakłady, ludność 1924 i 1937, kościół 1926–1928, kąpielisko „Grenzmarkbad”. — Opracowanie wtórne · odczyt XII 2026
+
+119. [Zeitung des Vereins Deutscher Eisenbahn-Verwaltungen, nr z 29 X 1877](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166) · DE  
+   Ogłoszenie Ostbahnu z 25 X 1877: otwarcie odcinka Schlochau–Konitz 1 XI 1877 i pierwszy rozkład jazdy. — Odczyt ze skanu · XII 2026
+
+120. [Amts-Blatt der Deutschen Reichs-Post- und Telegraphenverwaltung, 1877, rozporządzenie nr 205 z 26 X 1877](https://www.digitale-sammlungen.de/de/view/bsb11352351?page=588) · DE  
+   Od 1 XI 1877 pociągi Konitz–Schlochau wożą pocztę. — Odczyt ze skanu · XII 2026
+
+121. [A. Guttstadt, Krankenhaus-Lexikon für das Deutsche Reich, Berlin 1900, s. 449](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) · DE  
+   Szpital powiatowy w Schlochau: otwarcie 1 X 1892, lekarze, 52 łóżka, chorzy i budżet 1898; rzeźnia miejska; zakład głuchoniemych: 11 klas, 136 uczniów. — Odczyt ze skanu · XII 2026
+
+122. [Amtsblatt der Regierung zu Marienwerder, 1900, ogłoszenie z 28 XI 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) · DE  
+   Ogłoszenie o budowie gazowni acetylenowej w Schlochau. — Odczyt ze skanu · XII 2026
+
+123. [Öffentlicher Anzeiger do Amtsblatt Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=940) · DE  
+   29 X 1881: prawo poboru wody z Amtssee dla stacji wodnej na dworcu. — Odczyt ze skanu · XII 2026
+
+124. [Statistik der landwirtschaftlichen Unterrichtsanstalten Preußens für 1896, Berlin 1897, s. 82*](https://www.digitale-sammlungen.de/de/view/bsb11795212?page=100) · DE  
+   Szkoła zimowa w Schlochau: otwarcie 15 X 1885, opłaty, 26 uczniów, 255 absolwentów, nauczyciele, kuratorium. — Odczyt ze skanu · XII 2026
+
+125. [Jahrbuch für Acetylen und Carbid, 2, 1900, ogłoszenie](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) · DE  
+   Schlochau wśród miejskich centrali acetylenowych budowanych przez berlińską spółkę. — Odczyt ze skanu · XII 2026
+
+126. [Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, wspomnienie o R. Casparym, s. 85](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=97) · DE  
+   Zachwyt botanika nad ramienicami w Amtssee. — Odczyt ze skanu · XII 2026
+
+127. [Schriften der Naturforschenden Gesellschaft in Danzig, 7, 1891, nr 72](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=685) · DE  
+   Pomiary i opis Amtssee: powierzchnia, głębokości, plankton. — Odczyt ze skanu · XII 2026
+
+128. [Allgemeine medizinische Central-Zeitung, 1890, za „N. W. M.”](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008) · DE  
+   Otwarty grób na cmentarzu ewangelickim w Kaldau i przesąd o odwracaniu głowy zmarłego. — Odczyt ze skanu · XII 2026
+
+129. [K. Kościński, Miasto i parafia Człuchów, Roczniki TNT, 1907, s. 147–158](https://polona.pl/item-view/b67045cc-b484-4d27-8953-f6d794e4aca2?page=163) · PL  
+   Duchowni, dekanat i liczba Polaków w 1905 r., szkoła, prasa, ewangelicy. — Odczyt ze skanu · XII 2026
+
+130. [Allgemeine Zeitung, 28 IX 1880](https://www.digitale-sammlungen.de/de/view/bsb00085429?page=413) · DE  
+   Wynik wyborów uzupełniających do Reichstagu w okręgu Flatow-Schlochau. — Odczyt ze skanu · XII 2026
+
+131. [Allgemeine Zeitung nr 133, 16 V 1894](https://www.digitale-sammlungen.de/de/view/bsb00085566?page=503) · DE  
+   Wybory uzupełniające w okręgu Schlochau-Flatow i kandydat antysemitów. — Odczyt ze skanu · XII 2026
+
+132. [Reichstags-Handbuch, IX. Wahlperiode, Berlin 1934, s. 318](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) · DE  
+   Życiorys Karla Schrödera, kierownika powiatowego NSDAP i zastępcy landrata w Schlochau. — Odczyt ze skanu · XII 2026
+
+133. [American Prisoners of War in Germany, Military Intelligence Service, 1 XI 1945, Stalag 2B (przedruk Pegasus Archive)](https://www.pegasusarchive.org/pow/S2B/cSt_2B_MilInt1Nov45.htm) · EN  
+   „Company Schlochau”: 12 oddziałów roboczych i 200 amerykańskich jeńców w styczniu 1945, mąż zaufania Arnold Trautman. — Sprawdzono ze źródłem · XII 2026
+
+134. [Meßtischblatt 1:25 000, ark. 2370 Schlochau, zdjęcie 1921, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) · MAPA  
+   Miasto między jeziorami, dworzec po drugiej stronie Amts-See, granica państwa i pętla kolejowa pod Deutsch Briesen. — Odczyt ze skanu · XII 2026
+
+135. [Leuchs, Adreßbuch aller Länder der Erde, Ost- und Westpreußen, ok. 1896, s. 212–213](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=366) · DE  
+   Rzemieślnicy, kupcy, fabryki, hotele i urzędy w Schlochau. — Odczyt ze skanu · XII 2026
+
+136. [Dodatek rolniczy „Zweibrücker Zeitung”, listopad 1895, s. 184, ogłoszenie nr 372](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190) · DE  
+   Mleczarnia parowa Schlochau sprzedaje ser w paczkach pocztowych po 10 funtów. — Odczyt ze skanu · XII 2026
+
+137. [Gazeta bawarska, 28 VI 1897, depesza z Konitz z 27 VI](https://www.digitale-sammlungen.de/de/view/bsb11790281?page=599) · DE  
+   Adwokat i notariusz Tartara ze Schlochau skazany na 6 lat za sprzeniewierzenia. — Odczyt ze skanu · XII 2026
+
+138. [Konitzer Tageblatt, VII 1889, korespondencja ze Schlochau z 3 VII](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84878) · DE  
+   Koncert trębaczy ułanów w Wäldchen. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Konitzer Tageblatt, VII 1889, korespondencja ze Schlochau z 24 VII](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84896) · DE  
+   Koncert trębaczy artylerii w Wäldchen; zapowiedź dziecięcych dożynek 11 VIII. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Konitzer Tageblatt, 17 XII 1889, korespondencja ze Schlochau z 15 XII](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251) · DE  
+   Jarmark 13 XII i założenie ochotniczej straży pożarnej w sali Wolffroma. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Thorner Ostdeutsche Zeitung nr 31, 5 II 1899](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72295934) · DE  
+   2 II 1899: dwaj głuchoniemi chłopcy wpadli pod lód, jeden utonął. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Die Presse (Toruń) nr 12, 14–16 I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_012_169981) · DE  
+   Landrat von Mach odpowiada publicznie na plotki. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Die Presse (Toruń) nr 29, II 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902) · DE  
+   Berliński rzeźnik Biesold rozdaje węgiel wdowom i żonom żołnierzy. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Thorner Ostdeutsche Zeitung nr 20, 24 I 1891](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223453) · DE  
+   Licytacja dzierżawy restauracji w Wäldchen. — Tekst rozpoznany maszynowo · XII 2026
+
+145. [Thorner Ostdeutsche Zeitung nr 8, 10 I 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205037) · DE  
+   Upadłe towarzystwo ubezpieczeń bydła „Union” i długi mieszkańców Schlochau. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [M. Niendorf, Minderheiten an der Grenze. Deutsche und Polen in den Kreisen Flatow und Zempelburg 1900–1939, Wiesbaden 1997](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162) · DE  
+   S. 162–165: trzy projekty granicy z 1919 r. (żądanie polskie z 28 II, projekt aliantów z maja, traktat) i położenie Człuchowa w każdym z nich. — Opracowanie wtórne · odczyt XII 2026
+
+147. [Senkrechtluftaufnahmen Ostmitteleuropas. Bildflüge 1942–1945, Marburg 1995, s. 125–128](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=144) · DE  
+   Zdjęcie lotnicze Człuchowa z 20 II 1945, plan miasta z 1929, półkolisty obóz przy Kaldauer Straße, zdjęcie ukośne z 1929. — Odczyt ze skanu · XII 2026
+
+148. [Serwis miejski Człuchowa, historia miasta (wydruk)](https://czluchow.eu/print/pdf/node/393) · PL  
+   Optanci, 1938, jeńcy i robotnicy przymusowi, początek ewakuacji jesienią 1944, 27 II 1945 i około 60% zabudowy. — Opracowanie wtórne · odczyt XII 2026
+
+149. [Wikipedia niemiecka, hasło Kreis Schlochau](https://de.wikipedia.org/wiki/Kreis_Schlochau) · DE  
+   Lista landratów 1818–1945 i podział powiatu po 1920 r. — Opracowanie wtórne · odczyt XII 2026
+
+150. [Amts-Blatt der Deutschen Reichs-Post- und Telegraphenverwaltung, 1878, nr 3, rozporządzenie nr 6 z 15 I 1878](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=35) · DE  
+   Otwarcie odcinka Schlochau–Hammerstein 16 I 1878 i poczta wożona pociągami. — Odczyt ze skanu · XII 2026
+
+151. [Stenographische Berichte des Preußischen Hauses der Abgeordneten, 1895, Anlagen](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) · DE  
+   Dworzec Schlochau należy gminnie do Lichtenhagen; badanie po proteście wyborczym, pismo landrata z 14 VI 1894. — Odczyt ze skanu · XII 2026
+
+152. [Thorner Presse nr 12, 15 I 1885](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) · DE  
+   Pociąg z Chojnic wykolejony w śnieżycy 12 I 1885; około 20 podróżnych dojechało do Człuchowa wagonem bagażowym. — Tekst rozpoznany maszynowo · XII 2026
+
+153. [Regensburger Morgenblatt, 10 XI 1875](https://www.digitale-sammlungen.de/de/view/bsb11305591?page=929) · DE  
+   Ksiądz skazany przez sąd powiatowy w Schlochau za odprawienie cichych mszy. — Odczyt ze skanu · XII 2026
+
+154. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 360 wpisów z miejscem „Schlochau”, 266 osób, 81 poległych lub zmarłych. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+155. [Battle of Chojnice (1939), Wikipedia angielska](https://en.wikipedia.org/wiki/Battle_of_Chojnice_(1939)) · EN  
+   1 IX 1939: niemiecka 20. Dywizja Zmotoryzowana i pociąg pancerny pod Chojnicami; Człuchowa artykuł nie wymienia. — Opracowanie wtórne · odczyt XII 2026
+
+156. [M. Aschkewitz, Zur Geschichte der Juden in Westpreußen, Marburg 1967](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=39) · DE  
+   S. 29: osiedlenie po 1466, 6 domów radziwiłłowskich i 20 ½ „domów żydowskich” w 1748, liczby 1816, 1835, 1871. — Opracowanie wtórne · odczyt XII 2026
+
+157. [M. Aschkewitz, Zur Geschichte der Juden in Westpreußen, Marburg 1967](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=75) · DE  
+   S. 65: spór z 1827 r. o składkę na kościół ewangelicki i katolicki, zajęcia majątku. — Opracowanie wtórne · odczyt XII 2026
+
+158. [M. Aschkewitz, Zur Geschichte der Juden in Westpreußen, Marburg 1967](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=132) · DE  
+   S. 122: szkoła miejska 1815, 110 dzieci żydowskich w 1829, uchwała gminy z 1856. — Opracowanie wtórne · odczyt XII 2026
+
+159. [M. Aschkewitz, Zur Geschichte der Juden in Westpreußen, Marburg 1967](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=135) · DE  
+   S. 125–126: nauczyciele Callmann Wulff i Judas Jakobi, 1827–1845. — Opracowanie wtórne · odczyt XII 2026
+
+160. [Zwischen polnischer Ständegesellschaft und preußischem Obrigkeitsstaat, 1995](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453) · DE  
+   S. 435, przypisy 406–407: prośby Żydów z 5 V 1773 przeciw wydaleniu, w tym osobna z Człuchowa, Lędyczka i Czarnego, i odmowna odpowiedź z 12 V. — Odczyt ze skanu · XII 2026
+
+161. [„Regensburger Zeitung”, sierpień 1859, rubryka „Miszellen”](https://www.digitale-sammlungen.de/de/view/bsb10505954?page=210) · DE  
+   Gdańsk, 13 VIII 1859: Żydówka z Człuchowa i pantera w menażerii Renza. — Odczyt ze skanu · XII 2026
+
+162. [Pruski sejm, spis petycji, 1875](https://www.digitale-sammlungen.de/de/view/bsb11309214?page=840) · DE  
+   Nr 115: „Leon und Genossen, jüdische Hausbesitzer zu Schlochau” proszą o zniesienie nierówności w opłatach na parafie. — Odczyt ze skanu · XII 2026
+
+163. [Pruski sejm, spis petycji, sesja 1877–1878](https://www.digitale-sammlungen.de/de/view/bsb11365835?page=971) · DE  
+   Nr 308: ci sami proszą o ustawę, która zwolni ich z opłat na chrześcijańskie kościoły. — Odczyt ze skanu · XII 2026
+
+164. [Stenographische Berichte, Haus der Abgeordneten 1869/70, załączniki, druk nr 161 (komisja petycji), s. 741](https://www.digitale-sammlungen.de/de/view/bsb10517832?page=151) · DE  
+   Dziennik II nr 509: petycja kupca Leona i towarzyszy z Człuchowa z 15 XI 1869. — Odczyt ze skanu · XII 2026
+
+165. [„Allgemeine Zeitung des Judenthums”, 1876](https://www.digitale-sammlungen.de/de/view/bsb11327940?page=742) · DE  
+   Ogłoszenie magistratu (Demuth) z 20 X 1876: siódmy nauczyciel miejskiej szkoły wspólnej, wyznania mojżeszowego. — Odczyt ze skanu · XII 2026
+
+166. [„Zeitschrift für Instrumentenbau”, Lipsk 1920](https://www.digitale-sammlungen.de/de/view/bsb00004267?page=178) · DE  
+   Nekrolog N. L. Weilego, ur. 7 VIII 1850 w Człuchowie, hurtownika części do pianin w Berlinie. — Odczyt ze skanu · XII 2026
+
+167. [„Der Gesellige”, Grudziądz, nr 85 z kwietnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n8/mode/1up) · DE  
+   Wyjaśnienie pobytu Hamburgera z Człuchowa w Chojnicach 11 III: odwiedziny, zgubiony pies, powrót wieczornym pociągiem; rewizja w Charlottenburgu. — Odczyt ze skanu · XII 2026
+
+168. [„Der Gesellige”, Grudziądz, nr 92 z kwietnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_092_260191/page/n2/mode/1up) · DE  
+   Człuchów, 19 IV 1900: zajścia poprzedniego wieczoru od 21 do 23. — Odczyt ze skanu · XII 2026
+
+169. [„Der Gesellige”, Grudziądz, nr 96 z kwietnia 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n1/mode/1up) · DE  
+   Patrole w Człuchowie po zmroku; delegacja z Hammersteinu u landrata. — Odczyt ze skanu · XII 2026
+
+170. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 1900](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=111) · DE  
+   S. 106: sprawa byłego kantora gminy człuchowskiej, przedruk z „Danziger Zeitung” z 30 III 1900. — Odczyt ze skanu · XII 2026
+
+171. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 1900](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=143) · DE  
+   S. 138: czaszka zaszyta w kapeluszu przy synagodze w Człuchowie. — Odczyt ze skanu · XII 2026
+
+172. [Der Prozeß gegen Masloff und Genossen (Chojnice, 25 X – 10 XI 1900), stenogram, Berlin 1900](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=775) · DE  
+   Zeznanie powiatowego budowniczego Johanna Dürana o rzeźniku Eisenstädcie. — Odczyt ze skanu · XII 2026
+
+173. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 1901](https://www.digitale-sammlungen.de/de/view/bsb00000905?page=48) · DE  
+   S. 40: zakazane zebranie w Człuchowie 25 I 1901, brukiew w oknie kupca J. Weilego. — Odczyt ze skanu · XII 2026
+
+174. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 1902](https://www.digitale-sammlungen.de/de/view/bsb00000906?page=336) · DE  
+   Sprawa Eisenstädta: lekarz i dwie siostry zakonne przeciw, siedmiu chrześcijańskich świadków za jego wersją. — Odczyt ze skanu · XII 2026
+
+175. [„Abwehrblätter”, 1925](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=46) · DE  
+   S. 42: 5 V 1925 szyby synagogi w Człuchowie. — Odczyt ze skanu · XII 2026
+
+176. [Aus der Geschichte der jüdischen Gemeinden im deutschen Sprachraum, hasło „Schlochau”](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) · DE  
+   Zarys dziejów, liczby 1748–1941, synagoga przy Kaldauer Straße koło Nowego Rynku, 1938, 1940. — Opracowanie wtórne · odczyt XII 2026
+
+177. [Spuren im Vest, biogram Johanny Weile](https://spurenimvest.de/2023/06/16/weile-johanna/) · DE  
+   Rodzina Weile z Człuchowa: Sachsenhausen 1938, spis 17 V 1939, Piła, Neuendorf, Warszawa. Cytat z listy z 9 IV 1940. — Opracowanie wtórne · odczyt XII 2026
+
+178. [Stolpersteine in Berlin](https://www.stolpersteine-berlin.de/en/danckelmannstr/44/laura-leibholz) · DE  
+   Laura Leibholz z d. Rothenberg, ur. 23 IX 1884 w Człuchowie, wywieziona do Auschwitz 12 I 1943. — Sprawdzono ze źródłem · XII 2026
+
+179. [Stolpersteine in Berlin](https://www.stolpersteine-berlin.de/en/biografie/7026) · DE  
+   Ida Zlotnicki z d. Salinger, ur. 22 III 1870 w Człuchowie, zamordowana 5 V 1942 w Kulmhof (Chełmno). — Sprawdzono ze źródłem · XII 2026
+
+180. [„Dziennik Bałtycki”, wydanie człuchowskie, 23 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045) · PL  
+   Uczniowie Gimnazjum nr 1 chcą upamiętnić cmentarz pod własnym dziedzińcem. W tym samym numerze o zamkniętej linii Człuchów–Przechlewo–Słosinko. — Tekst rozpoznany maszynowo · XII 2026
+
+181. [„Der Gesellige”, Grudziądz, nr 97 z 27 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up) · DE  
+   Człuchów, 25 IV 1900: wieczór 24 IV, czaszka za synagogą, okno wystawowe kupca Bauma, szyby synagogi; komentarz redakcji o „pokwitowaniu”. — Odczyt ze skanu · XII 2026
+
+182. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, 30 XI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82272) · PL  
+   Zapowiedź odsłonięcia tablicy 5 XII 2007 w południe; głaz przywieziony z Olszanowa. — Tekst rozpoznany maszynowo · XII 2026
+
+183. [„Dziennik Człuchowski”, dodatek „Dziennika Bałtyckiego”, 14 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) · PL  
+   Po odsłonięciu tablicy: słowa nauczycielki, referat Wiktora Zybały. — Tekst rozpoznany maszynowo · XII 2026
+
+184. [Verhandlungen des Westpreußischen Provinzial-Landtages, 9, 1886](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=402) · DE  
+   Budżet zakładu dla głuchoniemych w Człuchowie: uczennica Rosa Selo, córka tutejszego kupca, zwolniona z czesnego. — Odczyt ze skanu · XII 2026
+
+185. [Verhandlungen des Westpreußischen Provinzial-Landtages, 11, 1888](https://www.digitale-sammlungen.de/de/view/bsb11480790?page=442) · DE  
+   Rosa Selo opuszcza zakład z końcem września 1888 r. — Odczyt ze skanu · XII 2026
+
+186. [Der Prozeß gegen Masloff und Genossen (Chojnice, 25 X – 10 XI 1900), stenogram, Berlin 1900](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=738) · DE  
+   S. 732: dr v. Lukowicz wyklucza, by Eisenstädt mógł zabić; ręka zabandażowana aż do góry. — Odczyt ze skanu · XII 2026
+
+187. [Der Prozeß gegen Masloff und Genossen (Chojnice, 25 X – 10 XI 1900), stenogram, Berlin 1900](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=895) · DE  
+   S. 889: komisarz Wehn o kantorze Hamburgerze: przebywał w Chojnicach „in harmlosester Weise”. — Odczyt ze skanu · XII 2026
+
+188. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, nr 29 z 22 VII 1903](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=237) · DE  
+   S. 229: Otto Böckler skazany 18 VII 1903 na 300 marek za zniesławienie pięciorga żydowskich świadków, w tym rzeźnika Eisenstädta z Człuchowa. — Odczyt ze skanu · XII 2026
+
+189. [„Abwehrblätter”, nr z 20 IX 1925](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=93) · DE  
+   Sąd krajowy w Pile umarza sprawę o szyby synagogi w Człuchowie na mocy amnestii. — Odczyt ze skanu · XII 2026
+
+190. [Gedenkbuch, Bundesarchiv: Rosa Selo](https://www.bundesarchiv.de/gedenkbuch/de960384) · DE  
+   Ur. 4 I 1873 w Człuchowie; zakład w Obrzycach (Meseritz-Obrawalde), 1 XII 1939 wywieziona do Kraju Warty, „Euthanasie”. — Sprawdzono ze źródłem · XII 2026
+
+191. [Gedenkbuch, Bundesarchiv: Julius Dobrin](https://www.bundesarchiv.de/gedenkbuch/de1022630) · DE  
+   Ur. 14 II 1884 w Człuchowie; Prenzlau, Berlin; 12 I 1943 Auschwitz. — Sprawdzono ze źródłem · XII 2026
+
+192. [Gedenkbuch, Bundesarchiv: Isidor Weile](https://www.bundesarchiv.de/gedenkbuch/de986986) · DE  
+   Ur. 10 VI 1883 w Człuchowie; Sachsenhausen do 20 XII 1938; 2 IV 1942 getto warszawskie. — Sprawdzono ze źródłem · XII 2026
+
+193. [Gedenkbuch, Bundesarchiv: Margarete Weile](https://www.bundesarchiv.de/gedenkbuch/de987033) · DE  
+   Ur. 21 VIII 1900 w Człuchowie; 2 IV 1942 getto warszawskie. — Sprawdzono ze źródłem · XII 2026
+
+194. [Gedenkbuch, Bundesarchiv: Lachmann Norbert Weile](https://www.bundesarchiv.de/gedenkbuch/de1177225) · DE  
+   Ur. 24 I 1894 w Człuchowie; Sachsenhausen 1938, obóz w Pile 20–23 II 1940, Neuendorf, 19 IV 1943 Auschwitz, Monowitz. — Sprawdzono ze źródłem · XII 2026
+
+195. [Spuren im Vest, biogram Lachmanna Weilego](https://spurenimvest.de/2023/06/16/weile-lachmann/) · DE  
+   Rodzice Siegfried (1852–1915) i Johanna z d. Lewinski, rodzeństwo, rolnik, żona Johanna z d. Schwarzmann. — Opracowanie wtórne · odczyt XII 2026
+
+196. [Fotografia synagogi po przebudowie w 1929 roku (Centralna Biblioteka Judaistyczna, za Fotopolska.eu)](https://fotopolska.eu/2409519,foto.html) · PL  
+   Wysoki trójkątny szczyt z gwiazdą Dawida i tablicami przykazań między lwami, okna z witrażami. — Odczyt ze skanu · XII 2026
+
+197. [Fotografia wnętrza synagogi po przebudowie w 1929 roku (Centralna Biblioteka Judaistyczna, za Fotopolska.eu)](https://fotopolska.eu/2414279,foto.html) · PL  
+   Podpis na karcie albumu: „Synagoge Schlochau (GzM.) Innenansicht nach dem Umbau 1929”. Rzeźbiona szafa na Torę. — Odczyt ze skanu · XII 2026
+
+198. [Fotografia płonącej synagogi, listopad 1938 (za Fotopolska.eu)](https://fotopolska.eu/620609,foto.html) · PL  
+   Według podpisu z kroniki Wernera Kocha, szefa propagandy w powiatowym kierownictwie NSDAP. — Odczyt ze skanu · XII 2026
+
+199. [„Ziemia Pomorska”, 15 X 1945, „Pionierzy w Człuchowskim”](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115219_263776) · PL  
+   Zboże z 5500 ha zebrane przy 300 koniach, snopy żyta noszone na plecach; w powiecie 2350 rodzin, około 10 tys. osób; 1000 koni pożyczonych z powiatu chojnickiego. — Odczyt ze skanu · XII 2026
+
+200. [„Ziemia Pomorska”, 29 X 1945, S. Ziemak, „Krajobraz człuchowski”](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115231_263788) · PL  
+   Reportaż: puste wsie, ruiny w mieście, miasto płonęło kilka dni podczas przemarszu armii, 500 koni w powiecie, spór milicji ze starostwem o samochód. — Odczyt ze skanu · XII 2026
+
+201. [„Ziemia Pomorska”, 6 XI 1945, S. Ziemak, „Drogami ziemi człuchowskiej”](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115238_263820) · PL  
+   Młocarnia porzucona przy szosie, na której dachu wzeszło żyto; osadnicy uchodzą, PUR stwierdza spadek ludności; 25 punktów szkolnych, pełne siedmioklasowe szkoły w Człuchowie i Przechlewie. — Odczyt ze skanu · XII 2026
+
+202. [„Głos Koszaliński”/„Głos Słupski”, 28 II 1965, kolumna na 20-lecie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) · PL  
+   „Ponad 60 proc. budynków”, pierwszy starosta Zych, komendant wojenny mjr G. Głazaczow (pisownia niepewna), wspomnienie Józefa Michalaka z VI 1945 r., tytuł najgospodarniejszego miasta za 1963 r. — Tekst rozpoznany maszynowo · XII 2026
+
+203. [„Dziennik Człuchowski” nr 8, 23 II 2001, „Miasto powojennych osadników” i „Człuchów. 56 lat później”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) · PL  
+   Relacje mieszkańców: noc z 26 na 27 II 1945, chłopiec i nauczyciel, PUR, gorzelnia, karabin i trzy naboje, wagoniki z gruzem. — Tekst rozpoznany maszynowo · XII 2026
+
+204. [„Dziennik Człuchowski”, 22 II 2002, „Czyn na wagę złota” i „Człuchowskie kalendarium”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
+   30 wagonów z Wileńszczyzny, wysiedlenie Niemców w 1946 r., złote monety pod piecem; J. Drążek: „czerwona szkoła”; liczby ludności 1945 za „Człuchów. Zarys dziejów”. — Tekst rozpoznany maszynowo · XII 2026
+
+205. [„Dziennik Człuchowski”, 3 III 2000, „Jubileuszowe spotkanie”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59845) · PL  
+   Spotkanie najstarszych mieszkańców w muzeum; wspomnienie H. Barańskiej, śpiewaczki z Bydgoszczy, o przyjeździe w 1945 r. — Tekst rozpoznany maszynowo · XII 2026
+
+206. [„Dziennik Człuchowski”, 7 III 2008, „Historia na kartkach żywnościowych”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497) · PL  
+   Wystawa „Człuchów w dokumentach z lat 1945–1950”: dokumenty pisane na odwrocie kartek żywnościowych i plakatów z referendum. — Tekst rozpoznany maszynowo · XII 2026
+
+207. [„Głos Pomorza”, 25 II 1989, wspomnienie robotnika przymusowego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929) · PL  
+   Robotnik przymusowy od 1941 r.: msze dla Polaków, powieszeni jeńcy, powrót 28 II 1945; elektrownia i wypłaty w spirytusie, Niemcy na ul. Jeziornej, Sienkiewicza i Polnej do 1946 r. — Tekst rozpoznany maszynowo · XII 2026
+
+208. [„Głos Pomorza”, 10 V 1985, „Z fototeki Czterdziestolecia”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3395) · PL  
+   Podpis pod zdjęciem panoramy: miasto zajęte 26 II 1945 przez 19. Armię, 450 domów w gruzach. — Tekst rozpoznany maszynowo · XII 2026
+
+209. [„Głos Pomorza”, 26 II 1985, o teatrze amatorskim](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) · PL  
+   1946: „Dzieje Polski” w Szkole Podstawowej nr 1; „Teatr jednego aktora” Wacława Włodarczyka; kabaret „Pryszczyk”; Towarzystwo Kultury Teatralnej. — Tekst rozpoznany maszynowo · XII 2026
+
+210. [„Głos Pomorza”, I 1983 (nr 9), o Towarzystwie Miłośników Ziemi Człuchowskiej](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747) · PL  
+   Wieża z kablem telewizyjnym i kloszem na gips, dwa pałacyki przy Batorego, zajazd poczty konnej, fontanna z kormoranami J. Berenta, 101 członków. — Tekst rozpoznany maszynowo · XII 2026
+
+211. [„Głos Pomorza”, 18 III 1983, „Tajemniczy zamek”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3783) · PL  
+   Żołnierze oczyszczają zamek, szkielety i maski gazowe; obraz zamku namalowany przez konserwatora Stefana Maszewskiego; plan sali koncertowej MDK. — Tekst rozpoznany maszynowo · XII 2026
+
+212. [„Dziennik Człuchowski”, 9 V 2008, o wykopaliskach](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82507) · PL  
+   Badania Uniwersytetu Warszawskiego: naczynie sprzed Krzyżaków, klucz z XVI w., fajki; poprzednie duże badania zakończone w 1971 r. — Tekst rozpoznany maszynowo · XII 2026
+
+213. [„Dziennik Człuchowski”, 31 XII 2009, „Pod lupą archeologa”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   Średniowieczny bruk z rynsztokiem pod półtorametrową warstwą gruzu, tablica poległych z kościoła ewangelickiego. — Tekst rozpoznany maszynowo · XII 2026
+
+214. [„Dziennik Człuchowski” z 9 września 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) · PL  
+   Srebra z pieca dawnej synagogi, s. 1 i 3; „15-lecie samorządu” z listą burmistrzów od 1990 roku, s. 15. — Tekst rozpoznany maszynowo · XII 2026
+
+215. [„Głos Pomorza” z listopada 1986, nr 3462 biblioteki cyfrowej](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3462) · PL  
+   Wywiad z naczelniczką miasta Zofią Ryngwelską „Człuchów nie jest »wyspą szczęśliwą«”, s. 1–2. — Tekst rozpoznany maszynowo · XII 2026
+
+216. [„Dziennik Człuchowski” z 6 lipca 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251) · PL  
+   Obchody 60. rocznicy akcji „Wisła” w Człuchowie, obelisk i msza. — Tekst rozpoznany maszynowo · XII 2026
+
+217. [„Dziennik Człuchowski” z 24 lutego 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571) · PL  
+   O parafii greckokatolickiej w Człuchowie i transportach akcji „Wisła”. — Tekst rozpoznany maszynowo · XII 2026
+
+218. [„Dziennik Człuchowski” z 3 listopada 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) · PL  
+   O Ukraińcach w powiecie człuchowskim i 22 transportach z 1947 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+219. [„Dziennik Człuchowski” z 17 kwietnia 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350) · PL  
+   Dofinansowanie rewitalizacji zamku i lokalne monety „słuchy”. — Tekst rozpoznany maszynowo · XII 2026
+
+220. [„Głos Koszaliński” z 1 maja 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71017) · PL  
+   Reportaż o budowie stadionu w czynie społecznym. — Tekst rozpoznany maszynowo · XII 2026
+
+221. [„Głos Koszaliński” z 5 marca 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68106) · PL  
+   Łabędzie zimujące w zakładzie ogrodniczym. — Tekst rozpoznany maszynowo · XII 2026
+
+222. [„Głos Koszaliński” z 2 sierpnia 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202) · PL  
+   „Kamienie mówią o historii”: turyści i złota księga zamku. — Tekst rozpoznany maszynowo · XII 2026
+
+223. [„Głos Koszaliński” z 14 czerwca 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66242) · PL  
+   Czytelnik z Człuchowa poprawia pisownię redakcji. — Tekst rozpoznany maszynowo · XII 2026
+
+224. [„Głos Pomorza” z 27 października 1981](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3617) · PL  
+   Biblioteka jako jedyne centrum kultury w mieście. — Tekst rozpoznany maszynowo · XII 2026
+
+225. [„Głos Pomorza” z 5 czerwca 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009) · PL  
+   Dzień wyborów 4 czerwca 1989 roku w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+226. [„Dziennik Człuchowski” z 11 października 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67424) · PL  
+   Zbiory filatelisty z Debrzna: „Czluchow” bez „ł” i stempel „Słuchów”. — Tekst rozpoznany maszynowo · XII 2026
+
+227. [„Dziennik Człuchowski” z 27 marca 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347) · PL  
+   Lokalne dukaty nazwane „słuchami”. — Tekst rozpoznany maszynowo · XII 2026
+
+228. [„Dziennik Człuchowski” z 30 listopada 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) · PL  
+   Trzy wcielenia pomnika przy placu Bohaterów, s. 2. — Tekst rozpoznany maszynowo · XII 2026
+
+229. [„Dziennik Człuchowski” z 28 grudnia 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
+   „Orzeł kontra sierp”: spór o pomnik; zabiedzona choinka na rynku. — Tekst rozpoznany maszynowo · XII 2026
+
+230. [„Dziennik Człuchowski” z 5 października 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264) · PL  
+   „Gołąb w koronie”, s. 8. — Tekst rozpoznany maszynowo · XII 2026
+
+231. [„Dziennik Człuchowski” z 25 marca 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775) · PL  
+   „Szkolne sześćdziesięciolatki”: dzieje SP nr 1 i liceum, s. 7. — Tekst rozpoznany maszynowo · XII 2026
+
+232. [„Dziennik Człuchowski” z 19 maja 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858) · PL  
+   Wspomnienia śpiewaczki Heleny Barańskiej, s. 9. — Tekst rozpoznany maszynowo · XII 2026
+
+233. [„Dziennik Człuchowski” z 16 marca 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
+   Rozbiórka dworku myśliwskiego w parku, s. 13. — Tekst rozpoznany maszynowo · XII 2026
+
+234. [„Dziennik Człuchowski” z 13 lipca 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
+   Lasek Luizy po wojnie i plany jego odnowy, s. 7. — Tekst rozpoznany maszynowo · XII 2026
+
+235. [„Głos Pomorza” z 13 października 1982](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) · PL  
+   Barak domu kultury, którego nie chciano ubezpieczyć, s. 6. — Tekst rozpoznany maszynowo · XII 2026
+
+236. [„Głos Pomorza” z 29 stycznia 1986, „Kiedy zawodzi producent” i „Klienci”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3544) · PL  
+   Nowy dom kultury bez pieców centralnego ogrzewania; dom towarowy „Rolnik”, s. 8. — Tekst rozpoznany maszynowo · XII 2026
+
+237. [„Głos Pomorza” z 22–23 marca 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589) · PL  
+   Reportaż o Zakładzie Urządzeń Technologicznych i rurach termokurczliwych, s. 6. — Tekst rozpoznany maszynowo · XII 2026
+
+238. [„Głos Koszaliński” z 20 marca 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66176) · PL  
+   Rubryka „Przed 15 laty »Głos« donosił”, s. 6: stan człuchowskiego kina w marcu 1951 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+239. [„Głos Koszaliński”, jesień 1965, nr 66049 biblioteki cyfrowej](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66049) · PL  
+   O kulturze w powiecie człuchowskim, s. 4: jedno kino, brak domu kultury. — Tekst rozpoznany maszynowo · XII 2026
+
+240. [„Głos Koszaliński” z 9 lutego 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499) · PL  
+   Notatka i zdjęcie pierwszej w kraju stacji CPN z tworzyw sztucznych, s. 3. — Tekst rozpoznany maszynowo · XII 2026
+
+241. [Gminny program opieki nad zabytkami miasta Człuchowa na lata 2025–2028](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) · PL  
+   Rejestr zabytków, liczba mieszkańców 2013–2023, opisy budynków, stacja CPN; s. 27–28, 39–48. — Sprawdzono ze źródłem · XII 2026
+
+242. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   Słupskie Studia Historyczne 5, tab. 1, s. 236–238: rodziny polskie i ukraińskie 14 IX 1947 r. — Sprawdzono ze źródłem · XII 2026
+
+243. [Stefan Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   Słupskie Studia Historyczne 2, s. 155–162: przynależność powiatu do województw, zniesienie powiatu. — Sprawdzono ze źródłem · XII 2026
+
+244. [Urząd Miejski w Człuchowie, historia miasta](https://czluchow.eu/print/pdf/node/393) · PL  
+   Zajęcie miasta 27 lutego 1945 roku, zniszczenie około 60 procent zabudowy. — Opracowanie wtórne · odczyt XII 2026
+
+245. [Szczeciński Dziennik Wojewódzki, nr 5 z 15 marca 1947, poz. 33](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up) · PL  
+   S. 146, nr 3716–3719: cztery piekarnie w Człuchowie, adresy niemieckie i polskie. — Odczyt ze skanu · XII 2026
+
+246. [Szczeciński Dziennik Wojewódzki, nr 6 z 29 marca 1947, poz. 35, stacje benzynowe](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
+   S. 185, nr 4795, 4799 i 4806: właściciele stacji z Człuchowa, w tym adres „A. Hitlerstr. 46”. — Odczyt ze skanu · XII 2026
+
+247. [Szczeciński Dziennik Wojewódzki, nr 6 z 29 marca 1947, poz. 35, browar](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) · PL  
+   S. 223, nr 5873: browar Rudolfa Leya, „Człóchów, Kaczochy 5”, właściciel Arnold Ley. — Odczyt ze skanu · XII 2026
+
+248. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. Dane o mieście za lata 1950–1970, w tym wyniki spisu z 1970 roku. — Odczyt ze skanu · XII 2026
+
+249. [„Dziennik Bałtycki” z 30 lipca 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70760) · PL  
+   Jedenastu człuchowskich rowerzystów, 548 km bez przerwy, s. 3. — Tekst rozpoznany maszynowo · XII 2026
+
+250. [„Głos Pomorza” z 6 października 1981](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3602) · PL  
+   Listy z Człuchowa o rabatkach przy obelisku i o kolejkach, s. 6. — Tekst rozpoznany maszynowo · XII 2026
+
+251. [„Głos Pomorza” z 20 października 1981, „Kilka opinii o zaopatrzeniu miasta”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3612) · PL  
+   Rozmowy z mieszkańcami Człuchowa o sklepach, s. 9. — Tekst rozpoznany maszynowo · XII 2026
+
+252. [„Dziennik Człuchowski” z 26 maja 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59859) · PL  
+   Sesja w sprawie wotum nieufności i gra na trąbce przed urzędem, s. 1. — Tekst rozpoznany maszynowo · XII 2026
+
+253. [„Dziennik Człuchowski” z 21 lipca 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59872) · PL  
+   „Burmistrz na diecie”, s. 1. — Tekst rozpoznany maszynowo · XII 2026
+
+254. [„Dziennik Człuchowski” z 22 września 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59931) · PL  
+   „Nieudane referendum”, s. 1–2. — Tekst rozpoznany maszynowo · XII 2026
+
+255. [„Dziennik Człuchowski” z 8 grudnia 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59942) · PL  
+   Siedmiominutowa sesja i wniosek o odwołanie burmistrza, s. 1. — Tekst rozpoznany maszynowo · XII 2026
+
+256. [„Dziennik Człuchowski” z 22 grudnia 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) · PL  
+   Opłatek radnych w restauracji „Savoy”, s. 2. — Tekst rozpoznany maszynowo · XII 2026
+
+257. [„Dziennik Człuchowski” z 29 grudnia 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) · PL  
+   Manifestacja pielęgniarek i odwołany burmistrz, s. 1. — Tekst rozpoznany maszynowo · XII 2026
+
+258. [„Dziennik Człuchowski” z 21 kwietnia 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59854) · PL  
+   Starosta Aleksander Gappa i Bronisław Luty o pierwszym roku powiatu, s. 3. — Tekst rozpoznany maszynowo · XII 2026
+
+259. [Biuletyn o rynku pracy w województwie pomorskim, I kwartał 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82523) · PL  
+   Stopa bezrobocia w powiecie człuchowskim: 31,1 procent. — Tekst rozpoznany maszynowo · XII 2026
+
+260. [„Głos Pomorza” z 24 listopada 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470) · PL  
+   „Człuchów wciąż bez kina”, s. 8. — Tekst rozpoznany maszynowo · XII 2026
+
+261. [„Dziennik Człuchowski” z 26 lutego 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+   O błędzie na planach miasta: cerkiew podpisana jako prawosławna, s. 6. — Tekst rozpoznany maszynowo · XII 2026
+
+262. [Monitor Polski, nr 44 z 1946 roku, poz. 85](https://eli.gov.pl/eli/MP/1946/85/ogl) · PL  
+   Zarządzenie z 7 maja 1946 roku o urzędowych nazwach miejscowości, s. 2: Schlochau – Człuchów, człuchowski. — Odczyt ze skanu · XII 2026
+
+263. [Fotografia rynku z wieży zamkowej, 3 października 2014](https://commons.wikimedia.org/wiki/File:Czluchow_panoramy_from_castle_tower_(2).JPG) · PL  
+   Autor MOs810, Wikimedia Commons, CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+264. [„Dziennik Człuchowski” z 15 lipca 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944) · PL  
+   Goście z Conches o architekturze Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+265. [„Dziennik Człuchowski” z 10 listopada 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) · PL  
+   Zapowiedź ostatniego pociągu osobowego, s. 1. — Tekst rozpoznany maszynowo · XII 2026
+
+266. [„Dziennik Człuchowski” z 7 grudnia 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   Rozkład jazdy pociągów od 9 grudnia 2007. — Tekst rozpoznany maszynowo · XII 2026
+
+267. [„Dziennik Człuchowski” z 18 lutego 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59843) · PL  
+   Obrona kasztanowców przy ulicy Wojska Polskiego, s. 1. — Tekst rozpoznany maszynowo · XII 2026
+
+268. [„Dziennik Człuchowski” z 25 lutego 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59844) · PL  
+   Cykliści przeciw protestowi ekologów, s. 3. — Tekst rozpoznany maszynowo · XII 2026
+
+269. [Dziennik Ustaw 1998, nr 103, poz. 652: rozporządzenie Rady Ministrów z 7 sierpnia 1998 w sprawie utworzenia powiatów](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf) · PL  
+   Powiat człuchowski z siedzibą władz w Człuchowie: miasto Człuchów i gminy Czarne, Człuchów, Debrzno, Koczała, Przechlewo i Rzeczenica. — Sprawdzono ze źródłem · XII 2026
+
+270. [City Population, miasto Człuchów, wyniki spisów z 2002, 2011 i 2021 roku](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) · PL  
+   Tabela za Głównym Urzędem Statystycznym. — Opracowanie wtórne · odczyt XII 2026
+
+271. [Polska w liczbach, Człuchów, stan na 31 grudnia 2024](https://www.polskawliczbach.pl/Czluchow) · PL  
+   12 958 mieszkańców, za Głównym Urzędem Statystycznym. — Opracowanie wtórne · odczyt XII 2026
+
+272. [„Dziennik Człuchowski” z 18 maja 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053) · PL  
+   Debiut Radpolu na giełdzie i redukcja zapisów na akcje. — Tekst rozpoznany maszynowo · XII 2026
+
+273. [„Dziennik Człuchowski” z 10 września 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82644) · PL  
+   Ponad 150 tysięcy znalezisk z zamku, s. 6. — Tekst rozpoznany maszynowo · XII 2026
+
+274. [„Dziennik Bałtycki” z 13 sierpnia 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82640) · PL  
+   Prace na zamku pod kierunkiem Michała Starskiego, s. 11. — Tekst rozpoznany maszynowo · XII 2026
+
+275. [„Prosto z Ratusza”, nr 2(26)/2019, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/INTERNR22019-ProstozRatusza.pdf) · PL  
+   Frekwencja w muzeum: 35 620 osób do końca listopada 2019 roku. — Sprawdzono ze źródłem · XII 2026
+
+276. [„Prosto z Ratusza”, nr 2(28)/2020, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) · PL  
+   Wykopaliska 2020, dworzec, książka „Człuchów wygrzebany z makulatury”. — Sprawdzono ze źródłem · XII 2026
+
+277. [„Prosto z Ratusza”, nr 2(30)/2021, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR6_009internet.pdf) · PL  
+   Wykopaliska 2021, Sala Tradycji Kolejnictwa, mural, książka o mleczarni. — Sprawdzono ze źródłem · XII 2026
+
+278. [„Prosto z Ratusza”, nr 1(31)/2022, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR7_czerwiec2022.pdf) · PL  
+   Uchodźcy z Ukrainy, statystyka stanu cywilnego za 2021 rok, album pocztówek. — Sprawdzono ze źródłem · XII 2026
+
+279. [„Prosto z Ratusza”, nr 2(32)/2022, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR8_10-internet.pdf) · PL  
+   Bezpłatna komunikacja miejska od lipca 2022 roku, s. 4. — Sprawdzono ze źródłem · XII 2026
+
+280. [„Prosto z Ratusza”, nr 1(35)/2024, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RATUSZA_nr11%20NR%201%20-%2035%20-%202024.pdf) · PL  
+   Wybory 2024, krypta Wejherów, album „Człuchowianie”, plany kolejowe. — Sprawdzono ze źródłem · XII 2026
+
+281. [„Prosto z Ratusza”, nr 2(36)/2024, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_nr12_1.pdf) · PL  
+   Stary cmentarz po renowacji, studnia zamkowa, kino. — Sprawdzono ze źródłem · XII 2026
+
+282. [„Prosto z Ratusza”, nr 1(37)/2025, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_062025-007.pdf) · PL  
+   Otwarcie kina „Uciecha” po remoncie, albumy „Człuchowianie”. — Sprawdzono ze źródłem · XII 2026
+
+283. [„Prosto z Ratusza”, nr 2(38)/2025, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RATUSZA_122025-internet.pdf) · PL  
+   Stulatki, ulica Królewska, 80-lecie szkoły nr 1, rocznica umowy z Conches. — Sprawdzono ze źródłem · XII 2026
+
+284. [„Głos Pomorza” z 20 kwietnia 1983, „Długa kolejka po mieszkanie w Człuchowie”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3806) · PL  
+   Spółdzielnia „Pomorzanka”, osiedla Piastowskie, Hanki Sawickiej i Witosa, s. 5. — Tekst rozpoznany maszynowo · XII 2026
+
+285. [„Głos Pomorza” z 10–12 grudnia 1982, „Czego szukano pod człuchowskim zamkiem?”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3726) · PL  
+   Odsłonięty szyb pod oknem zamku, s. 15. — Tekst rozpoznany maszynowo · XII 2026
+
+286. [„Głos Pomorza” z 22 marca 1983, „Uczniowie dopingują budowlanych”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) · PL  
+   Ciasnota i rozbudowa Szkoły Podstawowej nr 3, s. 11. — Tekst rozpoznany maszynowo · XII 2026
+
+287. [„Głos Pomorza” z 5 marca 1985, „Imieniny szkoły”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3331) · PL  
+   Święto Szkoły Podstawowej nr 3, s. 8. — Tekst rozpoznany maszynowo · XII 2026
+
+288. [„Głos Pomorza” z 10 marca 1989, „Imieniny szkoły”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3938) · PL  
+   Święto i początki Szkoły Podstawowej nr 3, s. 8. — Tekst rozpoznany maszynowo · XII 2026
+
+289. [„Głos Słupski” z 7 września 1967, zapowiedź meczu Polska – ZSRR](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66744) · PL  
+   Siatkarki w Człuchowie, odwołany mecz w Koszalinie, s. 8. — Tekst rozpoznany maszynowo · XII 2026
+
+290. [„Głos Słupski” z 13 września 1967, „3-godzinny pojedynek siatkarek Polski i ZSRR”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66749) · PL  
+   Relacja z meczu w człuchowskiej hali, s. 8. — Tekst rozpoznany maszynowo · XII 2026
+
+291. [„Głos Koszaliński” z 13 i 14 sierpnia 1966, „Cech Rzemiosł Różnych – ojcom miasta”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66284) · PL  
+   Budowa siedziby Prezydium Miejskiej Rady Narodowej, s. 9. — Tekst rozpoznany maszynowo · XII 2026
+
+292. [„Dziennik Człuchowski” z 9 sierpnia 2002, „Gruz zamiast skarbu”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67408) · PL  
+   Akcja „Lochy 2002”, s. 1–2. — Tekst rozpoznany maszynowo · XII 2026
+
+293. [„Rocznik Statystyczny Województwa Koszalińskiego”, 1964](https://polona.pl/preview/ba457acd-624c-49ed-bc7b-efbcc3f0b361) · PL  
+   Ludność miast w latach 1950–1963, powiat według spisu z 1960 r. i ruch naturalny, s. 8, 11, 12 i 19. — Odczyt ze skanu · XII 2026
+
+294. [Zamek w Człuchowie, zdjęcie z września 2026 roku, autor: Tournasol7, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Czluchow_Castle_(12).jpg) · PL  
+   Licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+295. [Kościół św. Jakuba w Człuchowie, zdjęcie z 2 września 2018 roku, autor: Andreas Ederus Thorunensis, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w,_Pomerania,_Poland,_church_of_Saint_Jacob.jpg) · PL  
+   Licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+296. [Dworzec kolejowy w Człuchowie, zdjęcie z 13 kwietnia 2019 roku, Urząd Miejski w Człuchowie, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_dworzec_kolejowy_rozbi%C3%B3rka.jpg) · PL  
+   Licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+297. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku, a dawną polszczyznę w cytatach zapisano dzisiejszą pisownią. Najważniejsze dokumenty obejrzeliśmy na skanach. Gazety po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Przy każdym źródle zapisano, jak je czytano. Oskarżenia Żydów o zbrodnię z 1900 roku były fałszywe i tak je opisujemy. Zdjęć lotniczych z 1945 roku i zdjęć synagogi nie pokazujemy, bo nie mamy do nich praw. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
