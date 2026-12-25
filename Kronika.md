@@ -438,6 +438,12 @@ Po wojnach z Napoleonem miasta w okolicy tonęły w długach. Grudziądz był
 
 W 1817 roku minęło trzysta lat od wystąpienia Lutra. Ewangelicy w Człuchowie nie mieli kościoła ani dzwonów. Dostali pozwolenie, żeby bić w katolickie. [80](https://www.digitale-sammlungen.de/de/view/bsb10502089?page=122) Dwieście lat wcześniej w tym samym mieście starosta zakazał luteranom dzwonić. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
 
+### Burmistrz bierze trzy egzemplarze
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki są nazwiska tych, którzy ją zamówili. Z Człuchowa zgłosili się głównie urzędnicy: landrat Leße, sekretarze Kaun i Koßak, protokolant Keiß, kapitan Marohn i kontroler podatkowy Stegemann. Burmistrz Welnitz wziął od razu trzy egzemplarze. [329](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33) Dalej na liście są jeszcze trzej: zarządca Krüger oraz panowie Hinze i Schönke. [330](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
+
+Mogli w niej przeczytać o własnym mieście. To ta kronika opowiada, że po Grunwaldzie Człuchów nie poddał się królowi. [27](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=331) Zamówiły ją też szkoły w [czterdziestu trzech wsiach](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) z naszego portalu. Szkoły z samego Człuchowa na liście nie ma.
+
 ### Schody, które kazano zasypać
 
 Król dał ewangelikom dziesięć tysięcy talarów na nowy kościół. Stanął w latach 1826–1827 w ruinach zamku, oparty o wieżę. Kiedy kopano fundamenty, robotnicy trafili na kamienne schody prowadzące w dół. Murarz chciał nimi zejść. Nie pozwolono mu. „Musiał schody zasypać”. Benwitz przypuszczał, że prowadziły do grobowców Krzyżaków. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
@@ -559,6 +565,22 @@ Ranny Nax zdążył jeszcze krzyknąć: „Dajcie no pistolety!”. Chciał prze
 ## 1871–1918 · Pociąg, gaz i cicha szkoła
 
 Po 1871 roku Człuchów dostał kolej, szpital, gaz i straż pożarną. Około 1900 roku wychodziły tu cztery gazety. Była tu też szkoła, do której przywożono głuche dzieci z całej prowincji. Miasto rosło jednak powoli. W 1871 roku miało 2908 mieszkańców, a w 1910 roku 3616. [92](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [129](https://polona.pl/item-view/b67045cc-b484-4d27-8953-f6d794e4aca2?page=163)
+
+### Urzędnik, który całował chłopów
+
+Jesienią 1873 roku landrat von Oven z Człuchowa chciał zostać posłem do pruskiego sejmu. Przeciw niemu stanęła katolicka partia Centrum. Landrat wygrał 233 głosami do 229. Zaraz potem do Berlina przyszły skargi. [325](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
+Jedna z nich dotyczyła Romanowskiego, rentmistrza, czyli urzędnika od państwowych dochodów w Człuchowie. Namawiał ludzi ze wsi, żeby poparli landrata. Podobno „całował prostych wieśniaków”, a chociaż był protestantem, zapewniał ich, że „w głębi duszy właściwie też jest katolikiem”. [325](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
+![„Schlichte Landleute geküßt”](assets/rentmistrz-1874.webp)
+
+Skarga na rentmistrza Romanowskiego w druku pruskiego sejmu. [325](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
+Komisja sejmowa odłożyła tę skargę na bok, bo nikt nie podał, czy to na kogoś podziałało. [325](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Inne sprawy kazano zbadać: [losowanie z nożem w Cierzniach](https://adamzorib.github.io/cierznie/#noz1873), [listę wyborców w Uniechowie](https://adamzorib.github.io/uniechow/#lista1873) i [obietnice dla młynarza spod Łękini](https://adamzorib.github.io/lekinia/#mlynarz). W maju 1874 roku komisja jednomyślnie uznała wybór landrata za nieważny, ale skończyła się sesja i sejm nie zdążył zagłosować. W 1875 roku von Oven dostał urząd w prowincji Hanower i stracił mandat. [326](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739)
+
+W listopadzie 1875 roku głosowano jeszcze raz. Nowy landrat, von Tepper-Laski, był elektorem [z Kołdowa](https://adamzorib.github.io/koldowo/#landrat1875), ale jego wybór unieważniono. Leo von Czarliński, właściciel majątku w Zakrzewku, dostał 234 głosy, a jego przeciwnik 231. [328](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38)
+
+Na wezwaniach poprawiono jednak datę z 23 na 24 listopada, a dzień tygodnia został stary, wtorek. Dziesięciu elektorów nie przyszło. Komisja sejmowa chciała unieważnić i te wybory, także dlatego, że poprzednie zebranie zamknięto bezprawnie. [328](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) 12 maja 1876 roku sejm kazał najpierw sprawdzić, czy ci elektorzy dostali wezwania. [327](https://www.digitale-sammlungen.de/de/view/bsb11327877?page=609)
 
 ### Szkoła dla dzieci, które nie słyszą
 
@@ -1222,6 +1244,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1820** — Rosyjski poeta zapisuje: „Pokój z kanapą”. [322](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78)
 
+**1823** — Burmistrz Welnitz zamawia trzy egzemplarze kroniki. [329](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33)
+
 **15 V 1828** — Kościół ewangelicki w ruinach zamku. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
 
 **około 1834** — Wiadomość o przerobionej misie do chrztu. [319](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
@@ -1229,6 +1253,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **około 1844** — Wieża dostaje nowe blanki. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135)
 
 **VI 1854** — Zabójstwo na poczcie. [88](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150) [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+**Jesień 1873** — Rentmistrz Romanowski zjednuje głosy dla landrata. [325](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 **1 XII 1873** — Zakład dla głuchoniemych. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
 
@@ -2493,6 +2519,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 324. [Rudolf von Gottschall, Aus meiner Jugend, Berlin 1898, s. 66](https://www.digitale-sammlungen.de/de/view/bsb11861202?page=72) · DE  
    Wspomnienie z podróży z ojcem z Moguncji do Królewca przez Wałcz, Człuchów i Chojnice, około 1839 roku. — Odczyt ze skanu · XII 2026
+
+325. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) · DE  
+   S. 1 i 3: wynik 233 do 229 i skarga na rentmistrza Romanowskiego z Człuchowa. — Odczyt ze skanu · XII 2026
+
+326. [Stenographische Berichte des Hauses der Abgeordneten, 1875, sprawozdanie o wyborach w okręgu Chojnice–Człuchów](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739) · DE  
+   Uchwała z 11 II 1874, wniosek komisji z 20 V 1874 i utrata mandatu przez landrata von Ovena 20 III 1875. — Tekst rozpoznany maszynowo · XII 2026
+
+327. [Stenographische Berichte des Hauses der Abgeordneten, posiedzenie z 12 V 1876](https://www.digitale-sammlungen.de/de/view/bsb11327877?page=609) · DE  
+   S. 1367–1370: spór o ważność wyborów z 24 XI 1875 i wniosek, żeby zbadać, czy dziesięciu nieobecnych elektorów dostało wezwania. — Tekst rozpoznany maszynowo · XII 2026
+
+328. [Haus der Abgeordneten, sesja 1876, druk nr 109, s. 720](https://www.digitale-sammlungen.de/de/view/bsb11327880?page=38) · DE  
+   Wybory z 24 XI 1875: von Czarliński 234 głosy, landrat dr Wehr 231. Unieważniony wybór landrata von Tepper-Laskiego w Kaldau. — Odczyt ze skanu · XII 2026
+
+329. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33) · DE  
+   S. XXVII: Schlochau: sekretarz Kaun, protokolant Keiß, sekretarz powiatowy Koßak, landrat Leße, kapitan Marohn, kontroler podatkowy Stegemann i burmistrz Welnitz. — Odczyt ze skanu · XII 2026
+
+330. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Amtsadministrator und Lieutenant Krüger zu Schlochau”; s. XXIX: „Hinze zu Schlochau”; s. XXXI: „Schönke zu Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
