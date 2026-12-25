@@ -594,6 +594,8 @@ Jeden ojciec był muzykiem. Podobno „mocno dmuchał” w instrument przy koł
 
 Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodziły do jednej szkoły bez względu na wyznanie. W 1898 roku było ich 136. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) Nauka trwała sześć lat, a od jesieni 1905 roku osiem. [332](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549654/page/n1)
 
+W kwietniu 1897 roku gazeta napisała o dawnym uczniu, czeladniku szewskim. Podobno odzyskał słuch i mowę tak dobrze, że komisja wojskowa uznała go za zdatnego. Jesienią miał iść do wojska. [355](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2)
+
 ![Dwadzieścia pięć lat szkoły](assets/glusi1899.webp)
 
 Pierwsze ćwierćwiecze zakładu dla głuchoniemych: 679 uczniów. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
@@ -646,6 +648,8 @@ W piątek 13 grudnia 1889 roku był jarmark przed Bożym Narodzeniem. Najlepie
 
 Obok zamku był lasek, po niemiecku *Wäldchen*. Latem 1889 roku grali tam trębacze z Torunia. W sierpniu zapowiadano dziecięce dożynki, ale nie w lasku, tylko koło nadleśnictwa Lindenberg. Pochód przez miasto miał otwierać wóz żniwny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84878) [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84896) W styczniu 1891 roku miasto szukało dzierżawcy tamtejszej restauracji. Dotychczasowy uważał kiedyś, że 240 marek to za dużo. Kiedy ktoś go przebił, zaproponował 1150. [144](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223453)
 
+Pod koniec lipca 1895 roku z Człuchowa napisano do gazety z Grudziądza, że powstanie tu całe uzdrowisko. W bukowym lasku na półwyspie miał stanąć dom zdrojowy z kąpielami, masażem i leczeniem prądem, a obok dwie wille. Miejsca miało być dla czterdziestu, pięćdziesięciu gości. Otwarcie planowano na 15 maja 1896 roku. Wcześniejsze próby się nie udały. [351](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1) Czy ta się udała, nie wiemy.
+
 ### Otwarty grób
 
 W 1890 roku na cmentarzu w Kaldau, dziś [Kołdowie](https://adamzorib.github.io/koldowo/), ktoś otworzył grób i trumnę. Głowę zmarłego oddzielono i odwrócono. Gazeta tłumaczyła to starym przesądem. Kiedy w rodzinie umierał jeden po drugim, miało to przerwać serię. [128](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
@@ -676,9 +680,27 @@ Książka adresowa z około 1896 roku wymienia browar Rudolfa Leya, młyn z p
 
 Na dole trzy wiersze człuchowskiej mleczarni. Nad nimi reklama butów dla koni. [136](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190)
 
+W maju 1895 roku Hugo Kran senior z Człuchowa zastrzegł swój pomysł jako wzór użytkowy. To prostsza ochrona niż patent. Był to wieszak na ubrania z dwoma uchwytami na kapelusze. Zamykały się razem z hakiem. [352](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_114_257344/page/n4)
+
 ### Sto marek kary za prezent
 
-W listopadzie 1896 roku kupcy z Człuchowa umówili się, że nie będą już rozdawać prezentów na Boże Narodzenie. Kto by się wyłamał, miał zapłacić sto marek. Chodziło najpewniej o upominki dla klientów. Zamierzali też wkrótce założyć własne towarzystwo. [350](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4)
+W listopadzie 1896 roku kupcy z Człuchowa umówili się, że nie będą już rozdawać prezentów na Boże Narodzenie. Kto by się wyłamał, miał zapłacić sto marek. Chodziło najpewniej o upominki dla klientów. Zamierzali też wkrótce założyć własne towarzystwo. [350](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4) Rok później towarzystwo już działało. 9 grudnia 1897 roku zabroniło członkom dawać klientom prezenty gwiazdkowe. Kara była ta sama, sto marek. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
+
+### Tysiąc ziaren ikry za trzy i pół marki
+
+Powiat miał w Człuchowie własną wylęgarnię ryb. Wiosną 1897 roku wylęgły się tam sielawy, pstrągi i liny. Część ikry sprzedano innym wylęgarniom. Tysiąc ziaren ikry pstrąga kosztował trzy i pół marki, a sielawy półtorej. Do Prus Wschodnich poszło 90 tysięcy ziaren ikry sielawy, po dwie marki za tysiąc. [355](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2)
+
+### Krzepki jak mało kto
+
+21 października 1897 roku przed sądem w Człuchowie stanął Mathias Poerschke, dawny nauczyciel bez stałego domu. Miał siedemdziesiąt lat. Nie zapłacił rachunku w gospodzie, ukradł cygara, żebrał i podał fałszywe nazwisko. Przyznał się do wszystkiego. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
+
+Z akt wynikało, że ponad trzydzieści cztery lata przesiedział w ciężkich więzieniach, a do tego dochodziły lżejsze kary. Mimo to wyglądał „tak dobrze i krzepko, jak niewielu w jego wieku”. Dostał tydzień więzienia i sześć tygodni aresztu. Potem miał trafić do zakładu poprawczego. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
+
+### Katolicy nie wstąpili
+
+10 grudnia 1897 roku założono w Człuchowie koło [stowarzyszenia dla krzewienia niemczyzny](https://adamzorib.github.io/czarne/slownik.html#hakata). Przemawiał przyjezdny z Poznania. Od razu zapisało się trzydzieści jeden osób. Przewodniczącym został pastor Böttcher, kasę wziął rektor Schulz, a protokoły miał pisać nauczyciel Bartz. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
+
+Gazeta dodała, że jedno warto zauważyć. Wszyscy katolicy, którzy byli na sali, nie wstąpili, „choć to Niemcy”. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
 
 ### Urodzeni w Człuchowie
 
@@ -687,6 +709,12 @@ Bernhard Caminer i Felix Finder urodzili się w Człuchowie, w żydowskich ro
 Detloff Klatt, syn burmistrza, urodził się tu 28 maja 1882 roku. W 1901 roku zdał maturę w Chojnicach i wybrał teologię. [306](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) Został pastorem w więzieniu. W 1926 roku wydał książkę „Das Los der Vorbestraften”, czyli „Los ludzi, którzy byli karani”. [313](https://lobid.org/gnd/124448593)
 
 O jego ojcu gazeta napisała w lutym 1907 roku. Burmistrz Klatt miał odejść na emeryturę 1 października, po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
+
+### Nowa wyspa
+
+W 1902 roku budowano w Człuchowie most kolejowy, nad samym jeziorem. Kawałek jeziora trzeba było zasypać, żeby poprowadzić po nim tor. Dno było grząskie. W kwietniu ciężar ziemi wypchnął muł do góry. Dziesięć metrów od nasypu z wody wyszła nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
+
+Kilka dni później duża część nasypu znowu zapadła się w głąb. Gazeta z Torunia napisała, że zasypywanie sprawia przedsiębiorcom „wiele trudności”. [354](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1) Najpewniej chodziło o linię do Przechlewa, którą budowano właśnie wtedy.
 
 ### Wieża widoczna z daleka
 
@@ -721,6 +749,8 @@ W połowie listopada opowiadano w Człuchowie, że Tartara zastrzelił się w�
 23 listopada rada miejska wybrała do magistratu na jego miejsce emerytowanego rektora Naucka, skarbnika kasy oszczędności. [345](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77338094/page/n1) Postanowiła też kupić za 26 tysięcy marek część jezior, która należała do panien Tartara, najpewniej jego sióstr. [347](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4) Za tyle samo adwokat kupił rok wcześniej połowę jezior. [338](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n1)
 
 Tymczasem w nocy z niedzieli na poniedziałek, 6 na 7 grudnia, siedział w wiedeńskim lokalu „Ronacher” i częstował dziewczęta szampanem. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2) Ktoś z gości widział list gończy w „Fliegende Blätter” i zawiadomił komisarza. Druga gazeta pisze, że rozpoznał go agent policji, który był na sali. Tartara zaprzeczał. Owszem, jest adwokatem, ale nazywa się inaczej. Zdradziła go wymowa. Miał przy sobie cztery tysiące marek, a więcej było zaszyte pod podszewką płaszcza. [346](https://www.digitale-sammlungen.de/de/view/bsb11787734?page=573) [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2)
+
+W marcu 1897 roku policzono jego długi. Każdy, kto mu zaufał, miał odzyskać mniej więcej jedną czwartą pieniędzy. Duże sumy stracili też ludzie z Chojnic. [358](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n1) Jego odlewnię żelaza kupiła na licytacji kasa powiatowa. Na początku czerwca sprzedała ją za tę samą cenę, 20 010 marek, kupcowi Juliusowi Neumannowi. [359](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_128_264499/page/n2)
 
 25 czerwca 1897 roku Tartara stanął przed sądem przysięgłych w Chojnicach. Uciekł 24 października. Zabrał trzy depozyty, które mu powierzono, i pieniądze z kasy, razem około 18 tysięcy marek. Chciał zacząć od nowa w Ameryce. Zostawił 81 tysięcy marek długu. Przyznał się do większości zarzutów. Szkolny kolega, adwokat Gebauer, zeznał, że Tartara nie pił i nie grał, ale zupełnie nie umiał obchodzić się z pieniędzmi. Był też „zbyt dobrym synem”. Matka i siostry miały żyć ponad stan. [343](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4)
 
@@ -937,6 +967,14 @@ Podejrzewano go potem jeszcze o fałszywe zeznanie. W 1901 roku śledztwo umo
 ### Brukiew w oknie
 
 W styczniu 1901 roku antysemici zapowiedzieli w Człuchowie wiec. W okno kupca Weilego poleciała wielka brukiew. Gmina żydowska poprosiła o pomoc prezesa rejencji. Zakazał wiecu telegramem. Burmistrz też bał się rozruchów, landrat nie. [172](https://www.digitale-sammlungen.de/de/view/bsb00000905?page=48)
+
+### Dziewczyna się znalazła
+
+Wiosną 1902 roku od żydowskiego handlarza końmi uciekła nocą służąca. Nikt nie umiał powiedzieć, gdzie jest. W mieście mówiono, że zabili ją Żydzi, dla krwi. To było to samo stare kłamstwo co w 1900 roku. „W rozgrzanej wyobraźni ludzi”, napisała gazeta z Torunia, domysł stał się faktem. Zaczęły się demonstracje przeciw Żydom. Zaczęto też wybijać okna wystawowe. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
+
+Po ponad tygodniu dziewczyna się znalazła. Była w Kamieniu, najpewniej Krajeńskim. Policja kazała to głośno ogłosić na ulicy, w niedzielę po nabożeństwie. „Człuchów znowu ma spokój”, skończyła gazeta. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
+
+**Spokój w Człuchowie** Wiadomość z Człuchowa o nowej wyspie i o służącej, która się znalazła. „Thorner Zeitung”, kwiecień 1902 roku. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
 
 ### Szyby jako polityka
 
@@ -1318,15 +1356,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
 
+**VII 1895** — Zapowiedź uzdrowiska w bukowym lasku. [351](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1)
+
 **XI 1896** — Kupcy umawiają się, że nie będą dawać prezentów na Boże Narodzenie. [350](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4)
 
 **6/7 XII 1896** — W Wiedniu zatrzymano adwokata Tartarę, który uciekł z cudzymi pieniędzmi. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2)
 
 **25 VI 1897** — Sąd w Chojnicach skazał adwokata Tartarę na sześć lat więzienia. [343](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4)
 
+**21 X 1897** — Siedemdziesięcioletni były nauczyciel przed sądem. [356](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2)
+
+**10 XII 1897** — Powstaje koło stowarzyszenia, zwanego później Hakatą. [357](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1)
+
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
 
 **III 1901** — Max Tartara zmarł w więzieniu we Wronkach. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
+
+**IV 1902** — Na jeziorze wyrasta nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
+
+**IV 1902** — Znajduje się zaginiona służąca. Żydów fałszywie oskarżano o jej śmierć. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
 
 **VI–VIII 1905** — Płoną stodoły pod słomą i dziesięć budynków przy Langestraße. [348](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1) [349](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1)
 
@@ -2665,6 +2713,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 350. [Der Gesellige, 26 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4) · DE  
    Wiadomość z Człuchowa z 24 listopada: uchwała kupców. — Odczyt ze skanu · XII 2026
+
+351. [„Der Gesellige”, Grudziądz, nr 179, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1) · DE  
+   Wiadomość z Człuchowa z 30 lipca: lasek bukowy na półwyspie, dom zdrojowy, dwie wille — Odczyt ze skanu · XII 2026
+
+352. [„Der Gesellige”, Grudziądz, nr 114, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_114_257344/page/n4) · DE  
+   Wzory użytkowe: Hugo Kran senior, wieszak na ubrania — Odczyt ze skanu · XII 2026
+
+353. [„Thorner Zeitung”, Toruń, kwiecień 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1) · DE  
+   Wiadomość z Człuchowa z 14 kwietnia: wyspa na jeziorze i zaginiona służąca — Odczyt ze skanu · XII 2026
+
+354. [„Thorner Zeitung”, Toruń, kwiecień 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1) · DE  
+   Wiadomość z Człuchowa z 21 kwietnia: nasyp kolejowy zapada się w jezioro — Odczyt ze skanu · XII 2026
+
+355. [„Der Gesellige”, Grudziądz, nr 92, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 kwietnia: dawny uczeń zakładu dla głuchoniemych i powiatowa wylęgarnia ryb — Odczyt ze skanu · XII 2026
+
+356. [„Der Gesellige”, Grudziądz, nr 250, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_250_264777/page/n2) · DE  
+   Wiadomość z Człuchowa z 21 października: były nauczyciel Mathias Poerschke przed sądem — Odczyt ze skanu · XII 2026
+
+357. [„Der Gesellige”, Grudziądz, nr 291, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_291_264832/page/n1) · DE  
+   Dwie wiadomości z Człuchowa z 10 grudnia: koło stowarzyszenia i zakaz prezentów dla klientów — Odczyt ze skanu · XII 2026
+
+358. [„Der Gesellige”, Grudziądz, nr 59, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n1) · DE  
+   Wiadomość z Chojnic z 9 marca: długi Tartary — Odczyt ze skanu · XII 2026
+
+359. [„Der Gesellige”, Grudziądz, nr 128, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_128_264499/page/n2) · DE  
+   Wiadomość z Człuchowa z 1 czerwca: sprzedaż odlewni żelaza — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
