@@ -676,6 +676,10 @@ Książka adresowa z około 1896 roku wymienia browar Rudolfa Leya, młyn z p
 
 Na dole trzy wiersze człuchowskiej mleczarni. Nad nimi reklama butów dla koni. [136](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190)
 
+### Sto marek kary za prezent
+
+W listopadzie 1896 roku kupcy z Człuchowa umówili się, że nie będą już rozdawać prezentów na Boże Narodzenie. Kto by się wyłamał, miał zapłacić sto marek. Chodziło najpewniej o upominki dla klientów. Zamierzali też wkrótce założyć własne towarzystwo. [350](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4)
+
 ### Urodzeni w Człuchowie
 
 Bernhard Caminer i Felix Finder urodzili się w Człuchowie, w żydowskich rodzinach, w 1862 i 1863 roku. Obaj zdali maturę w Szczecinku i obaj zostali lekarzami. W 1907 roku Finder leczył we Wrocławiu, a Caminer w Elberfeld nad Wupperem. [311](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n52) [312](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n54)
@@ -688,17 +692,39 @@ O jego ojcu gazeta napisała w lutym 1907 roku. Burmistrz Klatt miał odejś�
 
 W lipcu 1905 roku nauczyciel Fritz Römer stanął na górze Burgwall za [Białym Borem](https://adamzorib.github.io/bialy-bor/#roemer1905). Gołym okiem zobaczył wieżę kościoła w Człuchowie. Zapisał, że stoi około 46 kilometrów dalej. [317](https://archive.org/details/jahresbericht00veregoog/page/n45) Którego kościoła, nie napisał. Kościół ewangelicki był oparty o wieżę zamku, więc może widział właśnie ją.
 
+### Lato pożarów
+
+W czerwcu 1905 roku spłonęło w mieście siedem stodół. Trzy ostatnie, które miały jeszcze słomiane dachy, ocalały. Obok rozebrano wcześniej dwie inne i została po nich wolna przestrzeń, której ogień nie przeskoczył. Trzy tygodnie później, w środę 5 lipca wieczorem, spłonęły i one. Podejrzewano podpalenie. [348](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1)
+
+W piątek 4 sierpnia o wpół do dziesiątej rano zapaliło się przy Langestraße, po polsku ulicy Długiej. Ogień zaczął się u Flataua, który robił pantofle. Przeszedł na szewca Kundego i kowala Jürgeita. Spłonęło dziesięć budynków, a osiem rodzin zostało bez dachu. Dwie godziny później od samego żaru zajął się dach domu po drugiej stronie ulicy. Ten dom też spłonął. Strażacy ochotnicy uratowali za to sąsiedni. [349](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1)
+
 ### Dom towarowy przy rynku
 
 W 1892 roku hotelarz Janke postawił obok swojego hotelu budynek dla poczty. Pracowało w nim około trzydziestu osób. Poczta jest tam do dziś. Z tego samego roku jest szkoła miejska przy ulicy Szczecińskiej, z ozdobami z ceramiki i aulą pod drewnianym stropem. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
 
 W 1905 roku naprzeciwko kościoła stanął „Kaufhaus”, dom towarowy żydowskiego przedsiębiorcy Lewina Soldina. Ma wykusz, a na najwyższym piętrze półokrągłe okna. W 1945 roku przejęła go Spółdzielnia Spożywców „Odrodzenie”. W domu przy Królewskiej 13 wciąż są sklepy i mieszkania. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Co stało się z Soldinem, nie wiemy.
 
-### Notariusz w więzieniu
+### Szampan w Wiedniu
 
-W czerwcu 1897 roku sąd w Chojnicach skazał człuchowskiego adwokata i notariusza Tartarę na sześć lat więzienia. Sprzeniewierzył cudze pieniądze, i to wiele razy. Pisały o tym nawet gazety w Bawarii. [137](https://www.digitale-sammlungen.de/de/view/bsb11790281?page=599)
+Max Tartara zdał maturę w Chojnicach w 1872 roku i został adwokatem w Człuchowie. [308](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) Był też notariuszem i zasiadał w magistracie. Gazeta szacowała, że zarabia na czysto osiem do dziesięciu tysięcy marek rocznie. W 1895 roku kupił połowę wielkich jezior pod miastem, a w 1896 roku odlewnię żelaza Gläskego. Był miły i budził zaufanie, więc ludzie powierzali mu pieniądze. [338](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n1)
 
-Najpewniej był to Max Tartara. Maturę zdał w Chojnicach w 1872 roku, a w 1886 roku był już adwokatem w Człuchowie. [308](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44)
+Jesienią 1896 roku zniknął, a z nim jego księgi. Mówiono, że brakuje co najmniej 150 tysięcy marek. Wydało się to przez krewną z Drezna. Tartara przesłał przez nią matce cztery tysiące marek. Przekazał jej tylko, że do Człuchowa już nie wróci. Matka oddała te pieniądze na spłatę jego długów. „Nie chciała nieuczciwych pieniędzy”, pisze gazeta. [338](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n1)
+
+5 listopada sędzia śledczy z Chojnic wydał list gończy. Wydrukowały go ze zdjęciem dwa pisma satyryczne, monachijskie „Fliegende Blätter” i berliński „Kladderadatsch”. Tartara miał 44 lata, binokle i ciemne wąsy. Był jeszcze jeden znak szczególny: „mówi tak, jakby miał coś w ustach”. [341](https://www.digitale-sammlungen.de/de/view/bsb11795570?page=765) [342](https://www.digitale-sammlungen.de/de/view/bsb11787701?page=542)
+
+![List gończy](assets/tartara1896.webp)
+
+Max Tartara z Człuchowa w dodatku do pisma „Fliegende Blätter”, 4 grudnia 1896 roku. [341](https://www.digitale-sammlungen.de/de/view/bsb11795570?page=765) Skan: Bawarska Biblioteka Państwowa w Monachium.
+
+W połowie listopada opowiadano w Człuchowie, że Tartara zastrzelił się w hotelu w Rotterdamie. Przypomniano sobie też, że przed wyjazdem pożyczył na dworcu 200 marek na drogę. [339](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_271_257834/page/n1)
+
+23 listopada rada miejska wybrała do magistratu na jego miejsce emerytowanego rektora Naucka, skarbnika kasy oszczędności. [345](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77338094/page/n1) Postanowiła też kupić za 26 tysięcy marek część jezior, która należała do panien Tartara, najpewniej jego sióstr. [347](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4) Za tyle samo adwokat kupił rok wcześniej połowę jezior. [338](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n1)
+
+Tymczasem w nocy z niedzieli na poniedziałek, 6 na 7 grudnia, siedział w wiedeńskim lokalu „Ronacher” i częstował dziewczęta szampanem. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2) Ktoś z gości widział list gończy w „Fliegende Blätter” i zawiadomił komisarza. Druga gazeta pisze, że rozpoznał go agent policji, który był na sali. Tartara zaprzeczał. Owszem, jest adwokatem, ale nazywa się inaczej. Zdradziła go wymowa. Miał przy sobie cztery tysiące marek, a więcej było zaszyte pod podszewką płaszcza. [346](https://www.digitale-sammlungen.de/de/view/bsb11787734?page=573) [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2)
+
+25 czerwca 1897 roku Tartara stanął przed sądem przysięgłych w Chojnicach. Uciekł 24 października. Zabrał trzy depozyty, które mu powierzono, i pieniądze z kasy, razem około 18 tysięcy marek. Chciał zacząć od nowa w Ameryce. Zostawił 81 tysięcy marek długu. Przyznał się do większości zarzutów. Szkolny kolega, adwokat Gebauer, zeznał, że Tartara nie pił i nie grał, ale zupełnie nie umiał obchodzić się z pieniędzmi. Był też „zbyt dobrym synem”. Matka i siostry miały żyć ponad stan. [343](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4)
+
+Prokurator żądał ośmiu lat, sąd dał sześć. [343](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4) Pisały o tym nawet gazety w Bawarii. [137](https://www.digitale-sammlungen.de/de/view/bsb11790281?page=599) Tartara nie odsiedział całej kary. Zmarł w więzieniu we Wronkach na początku marca 1901 roku. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
 
 ### Trzydzieści marek za ciche msze
 
@@ -1292,7 +1318,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
 
+**XI 1896** — Kupcy umawiają się, że nie będą dawać prezentów na Boże Narodzenie. [350](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4)
+
+**6/7 XII 1896** — W Wiedniu zatrzymano adwokata Tartarę, który uciekł z cudzymi pieniędzmi. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2)
+
+**25 VI 1897** — Sąd w Chojnicach skazał adwokata Tartarę na sześć lat więzienia. [343](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4)
+
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
+
+**III 1901** — Max Tartara zmarł w więzieniu we Wronkach. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
+
+**VI–VIII 1905** — Płoną stodoły pod słomą i dziesięć budynków przy Langestraße. [348](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1) [349](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1)
 
 **II 1907** — Gazeta pisze, że burmistrz Klatt odejdzie na emeryturę po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
 
@@ -1435,6 +1471,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johannes Heise** — konserwator, zmierzył zamek
 
 **Rudolf i Arnold Ley** — właściciele browaru
+
+**Max Tartara** — adwokat i notariusz, uciekł w 1896 roku, zmarł w więzieniu w 1901 roku
 
 **Detloff Klatt** — syn burmistrza, pastor, autor książki o ludziach po wyroku
 
@@ -2588,6 +2626,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 337. [Thorner Zeitung, 16 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599336/page/n0) · DE  
    Wiadomość z Człuchowa o recytatorze, który zebrał pieniądze i odjechał. — Odczyt ze skanu · XII 2026
+
+338. [Der Gesellige (Grudziądz), nr 262, 6 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n1) · DE  
+   Zniknięcie adwokata Tartary: matka, krewna z Drezna, brakujące sumy, jeziora i odlewnia. — Odczyt ze skanu · XII 2026
+
+339. [Der Gesellige (Grudziądz), nr 271, 17 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_271_257834/page/n1) · DE  
+   Plotka o śmierci Tartary w Rotterdamie i pożyczka na dworcu. — Odczyt ze skanu · XII 2026
+
+340. [Der Gesellige (Grudziądz), nr 289, 9 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2) · DE  
+   Zatrzymanie Tartary w wiedeńskim lokalu „Ronacher”. — Odczyt ze skanu · XII 2026
+
+341. [„Fliegende Blätter” (Monachium), nr 2680, dodatek z 4 XII 1896](https://www.digitale-sammlungen.de/de/view/bsb11795570?page=765) · DE  
+   List gończy za Maxem Tartarą ze zdjęciem i opisem. Sędzia śledczy w Chojnicach, 5 XI 1896. — Odczyt ze skanu · XII 2026
+
+342. [„Kladderadatsch” (Berlin), najpewniej dodatek do nr 48 z 29 XI 1896, strona z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb11787701?page=542) · DE  
+   Ten sam list gończy z innym zdjęciem. Numer ustalony z sąsiednich stron. — Odczyt ze skanu · XII 2026
+
+343. [Thorner Presse, nr 148, czerwiec 1897](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4) · DE  
+   Proces Maxa Tartary w Chojnicach, 25 czerwca 1897 roku: ucieczka, długi, zeznanie szkolnego kolegi, wyrok. — Odczyt ze skanu · XII 2026
+
+344. [Thorner Presse, nr 63, 15 III 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5) · DE  
+   Wiadomość z Wronek z 12 marca: w tamtejszym więzieniu zmarł dawny adwokat Tartara z Człuchowa. — Odczyt ze skanu · XII 2026
+
+345. [Thorner Zeitung, 27 XI 1896](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77338094/page/n1) · DE  
+   Rada miejska w Człuchowie: jeziora panien Tartara, rektor Nauck wybrany na miejsce Tartary. „Der Gesellige” podał nazwisko Manik, najpewniej przez pomyłkę. — Odczyt ze skanu · XII 2026
+
+346. [„Münchener Bote für Stadt und Land”, 14 XII 1896, s. 3](https://www.digitale-sammlungen.de/de/view/bsb11787734?page=573) · DE  
+   Korespondencja z Wiednia z 8 XII: jak rozpoznano Tartarę. — Odczyt ze skanu · XII 2026
+
+347. [Der Gesellige (Grudziądz), nr 278, 26 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4) · DE  
+   Rada miejska z 23 listopada: jeziora panien Tartara i nowy członek magistratu. — Odczyt ze skanu · XII 2026
+
+348. [Thorner Zeitung, 9 VII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1) · DE  
+   Wiadomość z Człuchowa z 7 lipca: spłonęły ostatnie stodoły kryte słomą. — Odczyt ze skanu · XII 2026
+
+349. [Thorner Zeitung, 8 VIII 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1) · DE  
+   Wiadomość z Człuchowa z 6 sierpnia: pożar przy Langestraße. — Odczyt ze skanu · XII 2026
+
+350. [Der Gesellige, 26 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4) · DE  
+   Wiadomość z Człuchowa z 24 listopada: uchwała kupców. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
