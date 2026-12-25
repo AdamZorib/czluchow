@@ -310,7 +310,7 @@ Radziwiłłowie nie mieszkali w krzyżackich murach. Mieli obok piętrowy dom z
 
 ### Loch z okrągłą dziurą
 
-Przy bramie było więzienie. Pod nim drugie, w ziemi: „w środku okrągła dziura, do spuszczania ekscesantów”. Ekscesant to ktoś, kto narozrabiał. Obok, w domku krytym darnią, mieszkał pisarz. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+Przy bramie było więzienie. Pod nim drugie, w ziemi: „w środku okrągła dziura, do spuszczania ekscesantów”. Ekscesant to ktoś, kto narozrabiał. Obok, w domku krytym darnią, mieszkał pisarz. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Na galerii przy kaplicy był jeszcze „karcerek wązki krzyżacki”, mała cela po zakonie. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 ![„Do spuszczania Excessantów”](assets/loch1748.webp)
 
@@ -1212,6 +1212,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1835 | 1675 | Podano w opisie prowincji. [99](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=407) |
 | 1858 | 2385 | Bez urzędowego folwarku. [100](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) |
 | 1864 | 2816 | Bez folwarku, w którym mieszkało 260 osób. [106](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n228) |
+| 1867 | 2960 | [92](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1871 | 2908 | 1379 ewangelików, 1052 katolików, 477 Żydów. Domów 291. [92](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 3281 | 1588 ewangelików, 1201 katolików, 491 Żydów. [108](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 3358 | 1656 ewangelików, 1330 katolików, 367 Żydów. [109](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
@@ -1229,6 +1230,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 2011 | 14 628 | Spis powszechny. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) |
 | 2021 | 13 343 | Spis powszechny. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) |
 | 2024 | 12 958 | Koniec roku. [271](https://www.polskawliczbach.pl/Czluchow) |
+| 2025 | 12 778 | Szacunek na koniec roku. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) |
 
 ### Imiona i nazwiska
 
