@@ -194,7 +194,7 @@ Nowy dokument policzył wszystko od początku. Miasto miało 42 [włóki](https:
 
 ### Świadkowie mają 90 i 80 lat
 
-Burmistrz, który stał wtedy przed królem, to najpewniej Adam Hoppe. W 1545 roku nazwano go w Debrznie „mądrym burmistrzem z Człuchowa”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13) W 1554 roku Christoff Hoppe, zapewne krewny, musiał udowodnić przed sądem w Debrznie, że jego ojciec zapłacił za ziemię. Przyprowadził dwóch świadków. Jeden miał dziewięćdziesiąt lat, a drugi osiemdziesiąt. [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13)
+Burmistrz, który stał wtedy przed królem, to najpewniej Adam Hoppe. W 1545 roku nazwano go w [Debrznie](https://adamzorib.github.io/debrzno/) „mądrym burmistrzem z Człuchowa”. [41](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13) W 1554 roku Christoff Hoppe, zapewne krewny, musiał udowodnić przed sądem w Debrznie, że jego ojciec zapłacił za ziemię. Przyprowadził dwóch świadków. Jeden miał dziewięćdziesiąt lat, a drugi osiemdziesiąt. [61](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=13)
 
 ### Prawie jak Malbork
 
