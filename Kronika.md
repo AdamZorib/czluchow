@@ -1432,6 +1432,8 @@ Na początku 1912 roku Zachodniopruska Spółdzielnia Elektryczna chciała budo
 
 W lutym 1912 roku powstało w mieście stowarzyszenie rolników. Od razu zapisały się 22 osoby. Zimą miały być wykłady, a latem wycieczki do najlepszych gospodarstw. [425](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_049_166534/page/n5)
 
+W 1916 roku sprawa prądu wróciła. Prowincja budowała elektrownię w Gródku, po niemiecku Groddeck. Miała zasilać osiem powiatów. Człuchowski, chojnicki i tucholski najpierw nie chciały z niej korzystać. Wolały brać prąd skądinąd. Potem dogadały się z prowincją. Przyłączenie ich miało kosztować 500 000 marek. [773](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_076_169685/page/n5) Pod koniec marca 1916 roku zgodził się na to sejmik prowincji. [774](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_077_169686/page/n5) Trwała jednak wojna i brakowało miedzi na przewody. Przy elektrowni pracowali jeńcy, ale sieci nie dało się budować. [775](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_078_169687/page/n1) Kiedy prąd z Gródka tu dotarł i czy w ogóle, nie wiemy.
+
 ### Automobil i ciężarówka
 
 W lipcu 1912 roku kierowcy z wielu miast Niemiec jechali na zjazd do Sopotu. Liczyło się, kto bez awarii przejedzie najwięcej kilometrów. Jeden z Królewca pojechał aż przez Hamburg.
@@ -1512,7 +1514,7 @@ Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [115](https://ar
 
 W maju 1911 roku sąd ogłosił upadłość blacharza Roberta Adeberga. Jego majątkiem miał się zająć kupiec Rudolf Fleig. [710](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IGEOWBWD5IKHNZK6W5TGHFS5SATDLL6?issuepage=28) Taki zarządca sprzedawał, co się dało, i dzielił pieniądze między ludzi, którzy czekali na zwrot długu. To najpewniej ten sam Fleig, któremu w 1902 roku ulewa zalała piwnicę. [372](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1)
 
-4 lipca 1914 roku o jedenastej sąd ogłosił upadłość samego Fleiga. Wykazał przed sądem, że nie może płacić. Zarządcą został Mogk, najpewniej ten prawnik, który prowadził radę miejską. [711](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WWZALG3I4SNP7PBU22KCJQLR3MAFSSB4?issuepage=29) [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Cztery tygodnie później zaczęła się wojna. Sprawa ją przetrwała. Jeszcze w gazecie z 30 listopada 1918 roku sąd wyznaczał termin dla tych, którzy zgłosili się po pieniądze za późno. [712](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR5HKIBL2A2NNIBADGSZPWUF6YSL2QDE?issuepage=20)
+4 lipca 1914 roku o jedenastej sąd ogłosił upadłość samego Fleiga. Wykazał przed sądem, że nie może płacić. Zarządcą został Mogk, najpewniej ten prawnik, który prowadził radę miejską. [711](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WWZALG3I4SNP7PBU22KCJQLR3MAFSSB4?issuepage=29) [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Cztery tygodnie później zaczęła się wojna. Sprawa ją przetrwała. Fleig nie doczekał końca sprawy. Zmarł 27 sierpnia 1916 roku. Gazeta napisała, że był dawniej w magistracie i że w mieście powszechnie go lubiano. [777](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_206_169842/page/n1) Jeszcze w gazecie z 30 listopada 1918 roku sąd wyznaczał termin dla tych, którzy zgłosili się po pieniądze za późno. [712](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR5HKIBL2A2NNIBADGSZPWUF6YSL2QDE?issuepage=20)
 
 W maju 1921 roku firmę w Człuchowie wpisała Minna Fleig. [713](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) Czy była jego żoną, nie wiemy. Firmę Rudolfa wykreślono 25 kwietnia 1927 roku. [708](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J2QCCBZBYSQELCL5MYG5RIUNINBQMFHE?issuepage=28)
 
@@ -1541,6 +1543,14 @@ Trwała wojna i gazety po obu stronach służyły propagandzie. Rosyjskiego art
 ### Stulecie po cichu
 
 W listopadzie 1915 roku szkoła miejska obchodziła sto lat. Świętowano skromnie, tylko w gronie szkoły. Gazeta wyjaśniła, że to z powodu poważnych czasów. Trwała druga jesień wojny. Szkoła była stara, ale jej budynek wciąż nowy: miał dwadzieścia trzy lata. [334](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5) Stoi do dziś przy ulicy Szczecińskiej. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
+
+### Ołówkiem na wyroku
+
+August Kreklau spod Bydgoszczy kierował robotami ziemnymi. Miał w Człuchowie proces z kupcem Steinkem i przegrał. Sąd przysłał mu wyrok. Kreklau napisał na nim ołówkiem skargę, a w niej obelgi na sędziów, adwokatów i świadków. W kwietniu 1916 roku gazeta podała, że dostał za to trzy miesiące więzienia. [776](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_094_169722/page/n1) O co spierał się ze Steinkem, nie napisała.
+
+![Trzy miesiące za obelgi](assets/u_olowek1916.webp)
+
+Wiadomość z Człuchowa z 17 kwietnia 1916 roku. [776](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_094_169722/page/n1)
 
 ### Szynki landrata
 
@@ -2130,6 +2140,16 @@ W marcu 1947 roku wydrukowano listę niemieckich firm, które przejęło pańs
 
 Cztery piekarnie na liście firm przejętych przez państwo. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up)
 
+### Arnot, Teutz i Sawadzki
+
+Lista, na której są piekarnie, to „wykaz przedsiębiorstw przechodzących na własność Państwa”. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [771](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Niemieckie nazwiska są tam często przekręcone. Piekarz Arnot to najpewniej Georg Arndt. W książce telefonicznej z 1942 roku ma ten sam adres, Adolf-Hitler-Straße 3. [770](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up) [772](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n233/mode/1up)
+
+Cztery tartaki należały według wykazu do Teutza, Sawadzkiego, Knoppa i Ulricha. W styczniu 1947 roku zarządzały nimi już Lasy Państwowe. [768](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) W lutym zamiast „Teutz” wydrukowano „Theuss”. [769](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) W książce z 1942 roku są architekt Bernhard Theuß, Erich Sawatzki i H. Knop, obaj z firmą budowlaną i tartakiem, oraz H. Ulrich z tartakiem parowym. [772](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n233/mode/1up)
+
+Handel samochodami braci „Glaske” ma w wykazie adres Berliner Straße 5, a po polsku Armii Czerwonej 4/5. [771](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) W 1942 roku firma „Kraftfahrzeug-Handel”, czyli handel samochodami, była przy Straße der SA 4–5. SA to nazistowskie bojówki. To najpewniej to samo miejsce. Bracia Glaeske mieli wtedy firmę z maszynami przy Langestraße 52. [772](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n233/mode/1up) Przy Armii Czerwonej 27 było kino Hildy Schröder. [771](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) W 1942 roku kino dźwiękowe przy Querstraße 3 miał Erich Schröder. [772](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n233/mode/1up) Czy byli rodziną, nie wiemy.
+
+Na wykazach są też trzy warsztaty traktorów, młyn elektryczny, betoniarnia, żwirownia oraz skład trumien i mebli Franza Matyi przy ulicy Długiej. [769](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [770](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up)
+
 ### Akcja „Wisła”
 
 W 1947 roku do powiatu przywieziono 6930 osób wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Przyjechały dwadzieścia dwa transporty. Część ludzi czekała dwa tygodnie pod gołym niebem. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571) [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) We wrześniu w samym mieście mieszkało 851 rodzin polskich i 30 ukraińskich. [242](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
@@ -2666,7 +2686,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1915** — Stulecie szkoły miejskiej. [334](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
+**III 1916** — Sejmik prowincji zgadza się dać powiatowi prąd z Gródka. [774](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_077_169686/page/n5)
+
+**IV 1916** — Trzy miesiące więzienia za obelgi na wyroku. [776](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_094_169722/page/n1)
+
 **5 VII 1916** — Krawcy zakładają spółdzielnię. [714](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYWQMYL7BARU3J4QYBBLNFX55LGEMMWJ?issuepage=17)
+
+**27 VIII 1916** — Umiera kupiec Rudolf Fleig. [777](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_206_169842/page/n1)
 
 **31 I 1919** — Gazeta drukuje rachunek na 842 marki. Tydzień później hotelarz prostuje: było 60 marek i 20 fenigów. [491](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4D2XWLSRCWFZ63S7B35U5CS7L5RRJD4K?issuepage=5) [492](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DYGWY4TYC4NT63MTSRWAETFIJ4BTBUV?issuepage=6)
 
@@ -2763,6 +2789,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 V 1946** — Urzędowa nazwa Człuchów. [262](https://eli.gov.pl/eli/MP/1946/85/ogl)
 
 **XII 1946** — Nowojorska gazeta drukuje pytanie o rabina z Człuchowa. [547](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28)
+
+**I–III 1947** — Tartaki, młyn i warsztaty na wykazach przedsiębiorstw, które przejmuje państwo. [768](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [769](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [770](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up)
 
 **1947** — Akcja „Wisła”, 22 transporty do powiatu. [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
@@ -5382,6 +5410,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 767. [Dziennik Bydgoski, 26 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39195_186371/page/n9) · PL  
    S. 12: 35 samochodów od strony Człuchowa, minister Frank i chłopiec ze straszakiem. — Odczyt ze skanu · XII 2026
+
+768. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
+   Poz. 7, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 9, nr 1094–1097: cztery tartaki w Człuchowie, w zarządzie Lasów Państwowych. — Odczyt ze skanu · XII 2026
+
+769. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+   Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1642–1645: cztery tartaki w Człuchowie, wśród właścicieli „Theuss”; s. 49, nr 1718–1720: trzy warsztaty traktorów, ul. Kwiatowa 3 i Batorego 4 i 6. — Odczyt ze skanu · XII 2026
+
+770. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 146, nr 3716: piekarnia „Arnot”; s. 124: betoniarnia i żwirownia; s. 130, nr 3200: skład trumien i mebli Franza Matyi; s. 158, nr 4167: młyn elektryczny. — Odczyt ze skanu · XII 2026
+
+771. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni; s. 176, nr 4583: „Kraftfahrzeughandel, Glaskie”, właściciel „Gebr. Glaske”; s. 221, nr 5786: kinoteatr, Schröder Hilda. — Odczyt ze skanu · XII 2026
+
+772. [Reichs-Telefonbuch 1942, t. 5 (Raab–Zygry)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n233/mode/1up) · DE  
+   S. 228, centrala Schlochau: Arndt, Glaeske, Knop, Kraftfahrzeug-Handel, Sawatzki, Schröder, Theuß, Ulrich. — Odczyt ze skanu · XII 2026
+
+773. [„Die Presse”, Toruń, nr 76, III 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_076_169685/page/n5) · DE  
+   Obrady sejmiku prowincji: przyłączenie powiatów Chojnice, Człuchów i Tuchola do elektrowni w Gródku (Groddeck), koszty i zużycie prądu. — Odczyt ze skanu · XII 2026
+
+774. [„Die Presse”, Toruń, nr 77, III 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_077_169686/page/n5) · DE  
+   Ostatnie posiedzenie sejmiku prowincji: uchwała o przyłączeniu trzech powiatów do elektrowni w Gródku. — Odczyt ze skanu · XII 2026
+
+775. [„Die Presse”, Toruń, nr 78, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_078_169687/page/n1) · DE  
+   Sprawozdanie powiatu toruńskiego: w czasie wojny nie da się budować sieci z Gródka, bo brakuje miedzi. Przy elektrowni pracują jeńcy. — Odczyt ze skanu · XII 2026
+
+776. [„Die Presse”, Toruń, nr 94, IV 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_094_169722/page/n1) · DE  
+   Wiadomość z Człuchowa z 17 kwietnia: trzy miesiące więzienia za obrazę sędziów. — Odczyt ze skanu · XII 2026
+
+777. [„Die Presse”, Toruń, nr 206, VIII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_206_169842/page/n1) · DE  
+   Wiadomość z Człuchowa z 28 sierpnia: poprzedniego dnia zmarł kupiec Rudolf Fleig, dawny członek magistratu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
