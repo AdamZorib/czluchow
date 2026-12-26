@@ -278,10 +278,6 @@ W 1657 roku na zamku siedziało czterech jezuitów z Chojnic. Wymieniono ich 
 
 Na przełomie 1656 i 1657 roku król szwedzki wysłał spod Gdańska pułkownika Ascheberga, żeby wybadał, co robią Polacy. Ascheberg szedł całą noc i o trzeciej nad ranem uderzył na polskie oddziały stojące we wsiach pod Chojnicami. Według niemieckiej kroniki zginęło w ogniu około 2500 koni i wielu ludzi. Z łupem poszedł do Człuchowa. [47](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015) Polski żołnierz Mikołaj Jemiołowski zapamiętał to inaczej. Szwedami dowodził według niego Stenbock. O świcie to Polacy gonili Szwedów w stronę Człuchowa, „na milę albo na dwie”. [66](https://www.digitale-sammlungen.de/de/view/bsb10779269?page=134)
 
-### Obrona z mieszczanami
-
-Na początku 1659 roku szwedzki generał Wirtz wpadł do Prus „po lodach przez błota, rzeki, jeziora”. W Człuchowie omal nie złapał starosty, podkanclerzego Bogusława Leszczyńskiego. Starosta miał jednak przy sobie ludzi i „mieszczan zachęciwszy, obronił się”. [65](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11) To jedyny znany nam opis, w którym Człuchowa bronią jego mieszkańcy. Zostawiła go tylko polska strona.
-
 ### Pięć razy rządziła kobieta
 
 Jakub Weiher umarł 21 lutego 1657 roku. Starostwo zostało przy wdowie, Joannie Katarzynie z Radziwiłłów. Wyszła drugi raz za mąż, za Bogusława Leszczyńskiego, i szybko znów owdowiała. Miała więc Człuchów dwa razy, a pierwszy raz owdowiała, gdy miała około dwudziestu lat. [55](https://commons.wikimedia.org/wiki/File:Jana_Kaciaryna_Wejher-La%C5%A1%C4%8Dynskaja_(Radzivi%C5%82)._%D0%AF%D0%BD%D0%B0_%D0%9A%D0%B0%D1%86%D1%8F%D1%80%D1%8B%D0%BD%D0%B0_%D0%92%D1%8D%D0%B9%D0%B3%D1%8D%D1%80-%D0%9B%D1%8F%D1%88%D1%87%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB)_(H._Lajbovi%C4%8D,_1758,_1875).jpg) Po niej rządziły tu jeszcze trzy wdowy po Radziwiłłach: Katarzyna, siostra króla Jana Sobieskiego, Anna z Sanguszków i Anna z Mycielskich. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de)
@@ -289,6 +285,10 @@ Jakub Weiher umarł 21 lutego 1657 roku. Starostwo zostało przy wdowie, Joanni
 ![Trzy starościny](assets/starosciny1758.webp)
 
 Od lewej: Joanna Katarzyna z Radziwiłłów, Anna z Sanguszków i Anna z Mycielskich. Rytował Hirsz Leybowicz. [55](https://commons.wikimedia.org/wiki/File:Jana_Kaciaryna_Wejher-La%C5%A1%C4%8Dynskaja_(Radzivi%C5%82)._%D0%AF%D0%BD%D0%B0_%D0%9A%D0%B0%D1%86%D1%8F%D1%80%D1%8B%D0%BD%D0%B0_%D0%92%D1%8D%D0%B9%D0%B3%D1%8D%D1%80-%D0%9B%D1%8F%D1%88%D1%87%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB)_(H._Lajbovi%C4%8D,_1758,_1875).jpg) [56](https://commons.wikimedia.org/wiki/File:POL_Anna_Katarzyna_Sanguszko.jpg) [57](https://commons.wikimedia.org/wiki/File:Hanna_Ludvika_Radzivi%C5%82_(Mycielskaja)._%D0%93%D0%B0%D0%BD%D0%BD%D0%B0_%D0%9B%D1%8E%D0%B4%D0%B2%D1%96%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB_(%D0%9C%D1%8B%D1%86%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F)_(H._Lajbovi%C4%8D,_1758).jpg)
+
+### Obrona z mieszczanami
+
+Na początku 1659 roku szwedzki generał Wirtz wpadł do Prus „po lodach przez błota, rzeki, jeziora”. W Człuchowie omal nie złapał starosty, podkanclerzego Bogusława Leszczyńskiego. Starosta miał jednak przy sobie ludzi i „mieszczan zachęciwszy, obronił się”. [65](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11) To jedyny znany nam opis, w którym Człuchowa bronią jego mieszkańcy. Zostawiła go tylko polska strona.
 
 ### „Gdzie idzie o ludzkie życie”
 
@@ -312,10 +312,6 @@ W 1724 roku starościna Anna Radziwiłłowa wzięła w obronę człuchowskich
 
 Ta sama starościna pojechała do Chojnic bronić krawca Hasmanna. Hasmann mówił, że zostanie katolikiem. Potem skazano go na trzy lata wygnania, bo miał grozić burmistrzowi. Jezuici ukryli go u siebie i twierdzili, że świadkowie kłamali. Na prośbę starościny rada pozwoliła mu wrócić do pracy. [48](https://www.digitale-sammlungen.de/de/view/bsb11157816?page=27)
 
-### Człowiek na drodze
-
-W 1749 roku na publicznej drodze zginął Maciej Ostrowicki, jeździec z zamku. Zabił go Klicki, którego nazwano „szpiegiem brandenburskim”. Wpis w księdze sądowej ktoś potem przekreślił. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
-
 ### Dom z zielonymi piecami
 
 W maju 1748 roku ludzie Radziwiłła obeszli zamek pokój po pokoju i wszystko zapisali. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Dzięki nim możemy wejść do środka.
@@ -323,6 +319,10 @@ W maju 1748 roku ludzie Radziwiłła obeszli zamek pokój po pokoju i wszystk
 Od strony miasta była obrotowa zapora, nowy most i brama z dwoma łańcuchami. Furta była dębowa, „bardzo stara”, z małym okrągłym okienkiem. Dalej stała stajnia na 39 koni i słup z żelazną obręczą dla żołnierzy, którzy coś przeskrobali. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 Radziwiłłowie nie mieszkali w krzyżackich murach. Mieli obok piętrowy dom z zielonymi i białymi piecami, z oknami w ołowianych ramkach i dwiema salami. Był tam pokoik dla praczek i kuchnia ze studnią w fosie. Piecyk dla cukierników stał za drugim mostkiem, w oficynie przy starym zamku. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+
+### Człowiek na drodze
+
+W 1749 roku na publicznej drodze zginął Maciej Ostrowicki, jeździec z zamku. Zabił go Klicki, którego nazwano „szpiegiem brandenburskim”. Wpis w księdze sądowej ktoś potem przekreślił. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 ### Loch z okrągłą dziurą
 
@@ -472,13 +472,13 @@ Carl Kalau objął sąd w Człuchowie po swoim ojcu. Wcześniej był sędzią w
 
 W 1813 roku mieszczanie wystarali się dla niego o stopień majora pospolitego ruszenia, choć nigdy nie był w wojsku. Wspominał to potem z uśmiechem. Kapelusz z piórami i szpadę bardzo sobie jednak cenił. [79](https://www.digitale-sammlungen.de/de/view/bsb11606761?page=122)
 
-### Miasto bez długów
-
-Po wojnach z Napoleonem miasta w okolicy tonęły w długach. Grudziądz był winien prawie 130 tysięcy talarów, Chojnice piętnaście tysięcy. W zestawieniu wydrukowanym w 1864 roku jest zdanie, że Człuchów „nie miał wcale długów wojennych”. [101](https://www.digitale-sammlungen.de/de/view/bsb10013965?page=62) Jak to się udało, nie wyjaśniono.
-
 ### Pożyczone dzwony
 
 W 1817 roku minęło trzysta lat od wystąpienia Lutra. Ewangelicy w Człuchowie nie mieli kościoła ani dzwonów. Dostali pozwolenie, żeby bić w katolickie. [80](https://www.digitale-sammlungen.de/de/view/bsb10502089?page=122) Dwieście lat wcześniej w tym samym mieście starosta zakazał luteranom dzwonić. [45](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
+
+### Miasto bez długów
+
+Po wojnach z Napoleonem miasta w okolicy tonęły w długach. Grudziądz był winien prawie 130 tysięcy talarów, Chojnice piętnaście tysięcy. W zestawieniu wydrukowanym w 1864 roku jest zdanie, że Człuchów „nie miał wcale długów wojennych”. [101](https://www.digitale-sammlungen.de/de/view/bsb10013965?page=62) Jak to się udało, nie wyjaśniono.
 
 ### Burmistrz bierze trzy egzemplarze
 
@@ -540,6 +540,12 @@ Karl Hahlweg był synem zarządcy z Człuchowa. Kiedy w 1838 roku zdawał mat
 
 Do tej samej szkoły chodzili inni chłopcy stąd. Karl Grützmacher, syn rolnika, był przez trzydzieści sześć lat pastorem w Skokach w Wielkopolsce. [302](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n19) Gustav Wilde, syn człuchowskiego pastora, pracował trzydzieści trzy lata w jednej parafii na Pomorzu. [303](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n34)
 
+### Kwiat, który łapie muchy
+
+Nauczyciel Haub z gimnazjum w Chojnicach co roku na wiosnę chodził po okolicy z uczniami albo sam. W 1847 roku wydał spis dzikich roślin, po łacinie. Na łąkach pod Człuchowem w maju kwitł tłustosz. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) To jedna z niewielu polskich roślin, które łapią owady. Muchy przylepiają się do jej liści. [314](https://pl.wikipedia.org/wiki/T%C5%82ustosz_pospolity) Pod koniec lata kwitła tam goryczuszka, a w czerwcu gółka, dziki storczyk o purpurowych, czasem białych kwiatach. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21)
+
+W lasku na wzgórzu Luizy, tym samym, którego burmistrz nie chciał oddać, latem żółto kwitł posłonek. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) Czy te rośliny rosną tu do dziś, nie wiemy.
+
 ### Poseł ma ustąpić
 
 W 1848 roku w Niemczech pierwszy raz wybierano wspólny parlament. Powiaty człuchowski i złotowski wysłały do Frankfurtu posła Martiny’ego. Zapewniał, że nie jest republikaninem, a potem głosował ze skrajną lewicą. Wyborcy zapłacili za ogłoszenie we frankfurckiej gazecie i wezwali go, żeby ustąpił. Dodali, że i tak prawie nikt go tu nie znał. [90](https://www.digitale-sammlungen.de/de/view/bsb10503264?page=346)
@@ -547,12 +553,6 @@ W 1848 roku w Niemczech pierwszy raz wybierano wspólny parlament. Powiaty cz
 ![List otwarty do posła](assets/wyborcy1848.webp)
 
 Wyborcy z powiatu wzywają Martiny’ego, żeby ustąpił. Frankfurt, lato 1848 roku. [90](https://www.digitale-sammlungen.de/de/view/bsb10503264?page=346)
-
-### Kwiat, który łapie muchy
-
-Nauczyciel Haub z gimnazjum w Chojnicach co roku na wiosnę chodził po okolicy z uczniami albo sam. W 1847 roku wydał spis dzikich roślin, po łacinie. Na łąkach pod Człuchowem w maju kwitł tłustosz. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) To jedna z niewielu polskich roślin, które łapią owady. Muchy przylepiają się do jej liści. [314](https://pl.wikipedia.org/wiki/T%C5%82ustosz_pospolity) Pod koniec lata kwitła tam goryczuszka, a w czerwcu gółka, dziki storczyk o purpurowych, czasem białych kwiatach. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21)
-
-W lasku na wzgórzu Luizy, tym samym, którego burmistrz nie chciał oddać, latem żółto kwitł posłonek. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) Czy te rośliny rosną tu do dziś, nie wiemy.
 
 ### Trzydzieści pięć stodół
 
@@ -1110,17 +1110,17 @@ W lutym 1907 roku berlińska gazeta wydrukowała list z Człuchowa. Niedawno 
 
 Rzemieślnicy się obrazili. Ich związek miał ponad stu członków. Uchwalili, że w wyborach 25 stycznia nie zagłosują na kandydata konserwatystów. Wystawił go związek, w którego zarządzie był landrat. Autor listu drwił, że rzemieślnikom wolno już tylko płacić podatki na „pałac landrata”. Upominał się jednak tylko o Niemców. Polacy, pisał, w ogóle nie wchodzą w grę. [585](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FIGUPGGLIP7EXYMUIY3R77ICLMONVBFM?issuepage=14) Gazeta związku rolników, z którego był ten kandydat, zaznaczyła, że sprawy dobrze nie zna. Dodała jednak, że zlecenia powinny, gdzie się da, dostawać miejscowi niemieccy rzemieślnicy. [586](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTL6GSZARPAE3KQNZ2V66NWUNDCDMFEX?issuepage=1) Odpowiedzi landrata nie znamy.
 
-### Trzy dni za jedno „hurra”
-
-Kto skończył służbę w wojsku, musiał co jakiś czas stawić się na zebraniu rezerwistów. Wiosną 1907 roku w Człuchowie podliczono tam kary. Ponad sześćdziesięciu mężczyzn dostało grzywnę albo areszt, bo przeprowadzili się i nie zgłosili tego na czas. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
-
-Jeden rezerwista dostał trzy dni aresztu za coś innego. Nie krzyknął ze wszystkimi „hurra” na cześć cesarza. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1) Jak się nazywał i dlaczego milczał, gazeta nie napisała.
-
 ### Pięć tysięcy świń do Berlina
 
 Rolnicy z powiatów Człuchów i Chojnice mieli wspólną spółdzielnię. Zbierała od nich tłuste zwierzęta i wysyłała na sprzedaż. W 1906 roku były to 4924 świnie, 755 cieląt, 39 baranów i 28 sztuk bydła. Świnie sprzedawano na targu w Berlinie. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1)
 
 Nigdy wcześniej spółdzielnia nie sprzedała tak dużo. W ciągu roku liczba członków wzrosła z 1376 do 1644. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1)
+
+### Trzy dni za jedno „hurra”
+
+Kto skończył służbę w wojsku, musiał co jakiś czas stawić się na zebraniu rezerwistów. Wiosną 1907 roku w Człuchowie podliczono tam kary. Ponad sześćdziesięciu mężczyzn dostało grzywnę albo areszt, bo przeprowadzili się i nie zgłosili tego na czas. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
+
+Jeden rezerwista dostał trzy dni aresztu za coś innego. Nie krzyknął ze wszystkimi „hurra” na cześć cesarza. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1) Jak się nazywał i dlaczego milczał, gazeta nie napisała.
 
 ### Recytator odjechał z kasą
 
@@ -1412,6 +1412,12 @@ Pierwszy projekt odrzucono w Berlinie. Budowa ruszyła w kwietniu 1926 roku, 
 
 W lasku koło zamku zbudowano po wojnie kąpielisko i boisko. Kąpielisko nazwano „Grenzmarkbad”, od nowej prowincji na granicy. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) Na mapie z 1935 roku jest i jedno, i drugie, a obok strzelnica. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) W 1927 roku do szkoły miejskiej chodziło 467 dzieci: 262 ewangelickie, 197 katolickich i 8 żydowskich. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
+### Flaga w oknie korytarza
+
+Republika miała flagę czarno-czerwono-złotą. W Święto Konstytucji w 1928 roku urząd skarbowy w Człuchowie wywiesił ją z okna korytarza na najwyższym piętrze. Ministerstwo wyjaśniło później, że maszt był uszkodzony. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+
+Wcześniej berlińskie biuro, które zbierało skargi w obronie republiki, oskarżyło kierownika urzędu i jednego z inspektorów. Inspektor kierował w mieście oddziałem Stahlhelmu, prawicowego związku dawnych żołnierzy. Obaj mieli przeszkodzić w wywieszeniu flagi, pisać w godzinach pracy listy do członków związku i dawać im dodatkowe wolne na zjazdy. Ministerstwo zbadało sprawę. Zarzuty się nie potwierdziły. Inspektora i tak kazało przenieść, żeby uniknąć dalszych sporów. Dokąd, nie wiemy. Gazeta, która to opisała, stała po jego stronie. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+
 ### Osiem godzin do Uniechowa
 
 W niedzielę 20 stycznia 1929 roku, o drugiej w nocy, z Rygi ruszyli kierowcy rajdu do Monte Carlo. Przed Elblągiem kopali w śniegu osiemnaście godzin. W poniedziałek około piątej rano minęli granicę koło Chojnic. Dogonili tam Rudolfa Caracciolę, znanego kierowcę wyścigowego. Spał w wozie. Czekał, aż ludzie z auta, które stało przed nim, odkopią drogę. [504](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
@@ -1425,12 +1431,6 @@ Do [Uniechowa](https://adamzorib.github.io/uniechow/) jest stąd w linii proste
 Kierowcy rajdu do Monte Carlo przy granicy koło Człuchowa. Zdjęcie z gazety ze Stuttgartu, 24 stycznia 1929 roku. Autora nie podano. [506](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D4HYV5SBVCI74Y5LFVIIFEDTFCKLFNBC?issuepage=3)
 
 Rok później kierowcy znów jechali przez Człuchów. Uczestnik wymienił go wśród miejsc, w których się spotykali. [507](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHLPJNYO3PMS7P3EZCVP7T73TCVKL5LY?issuepage=8)
-
-### Flaga w oknie korytarza
-
-Republika miała flagę czarno-czerwono-złotą. W Święto Konstytucji w 1928 roku urząd skarbowy w Człuchowie wywiesił ją z okna korytarza na najwyższym piętrze. Ministerstwo wyjaśniło później, że maszt był uszkodzony. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
-
-Wcześniej berlińskie biuro, które zbierało skargi w obronie republiki, oskarżyło kierownika urzędu i jednego z inspektorów. Inspektor kierował w mieście oddziałem Stahlhelmu, prawicowego związku dawnych żołnierzy. Obaj mieli przeszkodzić w wywieszeniu flagi, pisać w godzinach pracy listy do członków związku i dawać im dodatkowe wolne na zjazdy. Ministerstwo zbadało sprawę. Zarzuty się nie potwierdziły. Inspektora i tak kazało przenieść, żeby uniknąć dalszych sporów. Dokąd, nie wiemy. Gazeta, która to opisała, stała po jego stronie. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
 
 ### Ognie i ogłoszenie
 
@@ -1760,6 +1760,10 @@ Monitor Polski ustala nazwę i przymiotnik „człuchowski”. [261](https://el
 
 Papieru brakowało. Część urzędowych pism powstała na niemieckich i polskich kartkach na żywność, a nawet na plakatach. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497)
 
+### Pod konwojem na dworzec
+
+Niemcy mieszkali jeszcze przy Jeziornej, Sienkiewicza i Polnej. W 1946 roku ludzie z ulicy Dworcowej widzieli z okien, jak prowadzono ich pod strażą na pociąg. „Smutny to był widok”, powiedział po latach jeden z Polaków. [206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929) [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
+
 ### Dwa adresy tej samej piekarni
 
 W marcu 1947 roku wydrukowano listę niemieckich firm, które przejęło państwo. Są na niej cztery człuchowskie piekarnie. Każda ma dwa adresy, stary i nowy. Arnot piekł przy „A. Hitlerstr. 3”, a po wojnie był to już adres „Żymierskiego 4”. Hase stał przy Bahnhofstraße 11, teraz Dworcowej 11. [244](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up) Na następnej liście, z końca marca, urzędnik zostawił stację benzynową pod adresem „Człuchów, A. Hitlerstr. 46”. [245](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) Pewnie przepisał go z niemieckich papierów.
@@ -1767,10 +1771,6 @@ W marcu 1947 roku wydrukowano listę niemieckich firm, które przejęło pańs
 ![Stary i nowy adres](assets/piekarnie1947.webp)
 
 Cztery piekarnie na liście firm przejętych przez państwo. [244](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n47/mode/1up)
-
-### Pod konwojem na dworzec
-
-Niemcy mieszkali jeszcze przy Jeziornej, Sienkiewicza i Polnej. W 1946 roku ludzie z ulicy Dworcowej widzieli z okien, jak prowadzono ich pod strażą na pociąg. „Smutny to był widok”, powiedział po latach jeden z Polaków. [206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929) [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 ### Akcja „Wisła”
 
@@ -1828,15 +1828,15 @@ W 1978 roku przywieziono do miasta części dwóch hal, każda wielkości bois
 
 Jesienią 1981 roku brakowało wszystkiego. Czytelniczka opisała w gazecie, jak wygląda stanie w kolejce. Mąż bierze na to urlop, a „ta »słaba« staruszka łokciem i siłą pierwsza dostanie się do lady”. [249](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3602) Miasto miało też osobny sklep, w którym można było zrealizować kartki na mięso z poprzedniego miesiąca. [250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3612)
 
+### Wszyscy w bibliotece
+
+Jesienią 1981 roku domu kultury jeszcze nie było. Spotykano się w bibliotece. Pod jednym dachem zbierały się „Solidarność”, związki branżowe, weterani, PAX i „młodzi gniewni”. [223](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3617) W grudniu ogłoszono stan wojenny.
+
 ### Kogo razi, niech nie patrzy
 
 W 1982 roku pracownie domu kultury mieściły się w baraku. Był w takim stanie, że „PZU nie chciał go ubezpieczyć”. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) Nowy dom kultury postawiono w niewiele ponad dwa lata. Pozwolenie na budowę przyszło dopiero po roku pracy. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3462) Po otwarciu budynek stał pięć miesięcy nieogrzewany, bo fabryka nie przysłała pieców. [235](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3544)
 
 Na ścianie zrobiono wielki obraz ryty w tynku, wzorowany na greckiej rzeźbie. Mówiono, że ksiądz skrytykował go z ambony. Naczelniczka miasta z nim rozmawiała. Usłyszała, że „kogo malowidło razi, niech po prostu nie patrzy”. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3462)
-
-### Wszyscy w bibliotece
-
-Jesienią 1981 roku domu kultury jeszcze nie było. Spotykano się w bibliotece. Pod jednym dachem zbierały się „Solidarność”, związki branżowe, weterani, PAX i „młodzi gniewni”. [223](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3617) W grudniu ogłoszono stan wojenny.
 
 ### Ostatni z listy
 
@@ -1922,6 +1922,10 @@ Od 2008 roku na zamku kopią archeolodzy z Warszawy. Na początku jeden z nic
 
 W 2020 roku znaleziono prawie czterdzieści bursztynowych paciorków. Na zamku pewnie pracował ktoś, kto je wyrabiał. [275](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) W 2024 roku archeolodzy doszli na dno studni, jedenaście metrów w dół. Leżało tam nosidło murarza z XVII wieku. Zaprawa jeszcze na nim była. [280](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_nr12_1.pdf)
 
+### Trzy słuchy z królikiem
+
+W 2009 roku miasto zamówiło w mennicy własne monety. Nazwało je słuchami, od dawnej nazwy Słuchów. Przez kilka miesięcy miało być można płacić nimi w niektórych sklepach. Na monecie za trzy słuchy z jednej strony był zamek, a z drugiej królik, bo mennica biła akurat serię ze zwierzętami domowymi. [226](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347) Srebrnych, po czterdzieści słuchów, zabrakło jeszcze przed premierą. [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+
 ### Muzeum w zamku
 
 Od 2013 roku muzeum mieści się w zamku, w murach dawnego kościoła ewangelickiego. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) W 2019 roku odwiedziło je ponad 35 tysięcy osób, dwa i pół raza więcej, niż miasto miało mieszkańców. [274](https://www.czluchow.eu/sites/default/files/pliki/INTERNR22019-ProstozRatusza.pdf)
@@ -1930,9 +1934,9 @@ Od 2013 roku muzeum mieści się w zamku, w murach dawnego kościoła ewangel
 
 Zdjęcie: Tournasol7, wrzesień 2026 roku, CC BY-SA 4.0, Wikimedia Commons. [294](https://commons.wikimedia.org/wiki/File:Czluchow_Castle_(12).jpg)
 
-### Trzy słuchy z królikiem
+### Dwieście osiemdziesiąt dwie osoby
 
-W 2009 roku miasto zamówiło w mennicy własne monety. Nazwało je słuchami, od dawnej nazwy Słuchów. Przez kilka miesięcy miało być można płacić nimi w niektórych sklepach. Na monecie za trzy słuchy z jednej strony był zamek, a z drugiej królik, bo mennica biła akurat serię ze zwierzętami domowymi. [226](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347) Srebrnych, po czterdzieści słuchów, zabrakło jeszcze przed premierą. [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+W 2022 roku Rosja napadła na całą Ukrainę. Do maja zgłosiły się w Człuchowie 282 osoby, które uciekły przed wojną. Dwieście trzydzieści siedem z nich zamieszkało w prywatnych domach. [277](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR7_czerwiec2022.pdf)
 
 ### Krypta Weiherów
 
@@ -1943,10 +1947,6 @@ Pod kościołem świętego Jakuba była krypta starostów z rodu Weiherów. Wł
 Zdjęcie: Andreas Ederus Thorunensis, CC BY-SA 4.0, Wikimedia Commons. [295](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w,_Pomerania,_Poland,_church_of_Saint_Jacob.jpg)
 
 W rejestrze zabytków są też dwa barokowe portrety trumienne z tego kościoła, czyli obrazy, które na pogrzebie przybijano do trumny. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Kogo przedstawiają, wykaz nie mówi.
-
-### Dwieście osiemdziesiąt dwie osoby
-
-W 2022 roku Rosja napadła na całą Ukrainę. Do maja zgłosiły się w Człuchowie 282 osoby, które uciekły przed wojną. Dwieście trzydzieści siedem z nich zamieszkało w prywatnych domach. [277](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR7_czerwiec2022.pdf)
 
 ### Krety i stulatki
 
