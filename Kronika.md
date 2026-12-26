@@ -696,7 +696,7 @@ Dwa pociągi dziennie do Chojnic i dwa z powrotem. [119](https://www.digitale-
 
 Dworzec stanął po drugiej stronie jeziora. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Nazywał się Schlochau, ale do miasta nie należał. Leżał na ziemi wsi Lichtenhagen, dziś [Ględowa](https://adamzorib.github.io/gledowo/), choć do niej było ponad dwa kilometry. Wyszło to na jaw, gdy sejm pruski badał skargę na wybory. [150](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) W 1881 roku kolej wystąpiła o prawo do brania z jeziora wody dla parowozów. [123](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=940)
 
-12 stycznia 1885 roku pociąg z Chojnic wypadł w śnieżycy z szyn koło [Rychnów](https://adamzorib.github.io/rychnowy/). Nikt nie ucierpiał. Około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym, jedynym, który został na torach. [151](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790)
+11 stycznia 1885 roku pociąg z Chojnic wypadł w śnieżycy z szyn koło [Rychnów](https://adamzorib.github.io/rychnowy/). Nikt nie ucierpiał. Około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym, jedynym, który został na torach. [151](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Gazeta z Torunia podała 12 stycznia, ale berlińska wydrukowała wiadomość o tym pociągu z 11 stycznia. Według niej podróżnych zabrała druga lokomotywa. [595](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2)
 
 ### „Bez żadnego interesu”
 
@@ -4367,6 +4367,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 594. [Wikipedia, „Jan Andrzej Borch”](https://pl.wikipedia.org/wiki/Jan_Andrzej_Borch) · PL  
    podkanclerzy koronny w latach 1767–1780, starosta człuchowski w latach 1771–1773 — Strona internetowa · XII 2026
+
+595. [National-Zeitung (Berlin), 12 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) · DE  
+   s. 2: wiadomość ze Szczecinka z 11 stycznia o pociągu z Chojnic wykolejonym w śniegu koło Ględowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
