@@ -702,7 +702,7 @@ W nocy z 2 na 3 lutego 1894 roku ktoś przystawił drabinę do okna sądu w 
 
 ### Jagody dla Anglii
 
-W czerwcu 1894 roku na targ w Człuchowie przyniesiono pierwsze czarne jagody. Kupcy Vansburger i Dennin handlowali nimi już rok wcześniej. Teraz wszystkie miały pojechać do Anglii. Do miasta przyszły cztery wagony samych koszy. Z przewozem kosztowały około 2000 marek. [360](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_145_246918/page/n4)
+W czerwcu 1894 roku na targ w Człuchowie przyniesiono pierwsze czarne jagody. Kupcy Vandsburger i Dennin handlowali nimi już rok wcześniej. Pierwszego gazeta zapisała „Vansburger”. Teraz wszystkie miały pojechać do Anglii. Do miasta przyszły cztery wagony samych koszy. Z przewozem kosztowały około 2000 marek. [360](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_145_246918/page/n4)
 
 Dla biednych ludzi był to dobry zarobek. Kobieta mogła dostać za dzień zbierania nawet trzy albo cztery marki, a dziecko do dwóch. [360](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_145_246918/page/n4)
 
