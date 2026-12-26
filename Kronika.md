@@ -662,15 +662,41 @@ Na początku lat osiemdziesiątych agent namówił wielu mieszczan, żeby ubezpi
 
 W piątek 13 grudnia 1889 roku był jarmark przed Bożym Narodzeniem. Najlepiej szły zabawki. O ósmej wieczorem burmistrz Klatt zebrał ludzi w sali hotelu Wolffroma. Chciał założyć ochotniczą straż pożarną. Zgłosiło się od razu ponad osiemdziesiąt osób. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251) W mieście, które tyle razy płonęło, nie trzeba było nikogo przekonywać. To już nasz domysł. Do pierwszego pożaru ochotnicy wyjechali 20 września 1890 roku, do [Dębnicy](https://adamzorib.github.io/debnica/#owczarnia1890). Zwierzęta z płonącej owczarni udało się uratować. [321](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
+Latem 1890 roku straż miała ponad pięćdziesięciu członków i cztery oddziały. Pięć towarzystw ubezpieczeń dało jej razem 275 marek. [548](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_178_232221/page/n1) 27 września po długiej chorobie umarł hotelarz Julius Wolffrom. Najpewniej to w jego hotelu zakładano straż. Miał 61 lat, był radnym i dowódcą bractwa strzeleckiego. [552](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_229_232270/page/n1) W niedzielę 16 listopada bractwo wybrało na dowódcę burmistrza Klatta. [556](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_272_232313/page/n1)
+
+13 listopada pod wieczór znowu zaalarmowano straż, bo w Dębnicy paliła się stodoła. [555](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4) Cztery dni później zapaliło się w samym mieście, u piekarza Fiehna. Spłonęły oficyna, stodoła i stajnia, a obok stajnia wdowy Laske i kręgielnia hotelarza Jankego. Ochotnicy i oddziały mieszczan kilka godzin bronili domu piekarza. Dom ocalał. Dlaczego wybuchł pożar, nie było wiadomo. [556](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_272_232313/page/n1)
+
 ### Muzyka w lasku
 
-Obok zamku był lasek, po niemiecku *Wäldchen*. Latem 1889 roku grali tam trębacze z Torunia. W sierpniu zapowiadano dziecięce dożynki, ale nie w lasku, tylko koło nadleśnictwa Lindenberg. Pochód przez miasto miał otwierać wóz żniwny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84878) [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84896) W styczniu 1891 roku miasto szukało dzierżawcy tamtejszej restauracji. Dotychczasowy uważał kiedyś, że 240 marek to za dużo. Kiedy ktoś go przebił, zaproponował 1150. [144](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223453)
+Obok zamku był lasek, po niemiecku *Wäldchen*. Latem 1889 roku grali tam trębacze z Torunia. W sierpniu zapowiadano dziecięce dożynki, ale nie w lasku, tylko koło nadleśnictwa Lindenberg. Pochód przez miasto miał otwierać wóz żniwny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84878) [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84896)
+
+Latem 1890 roku, w niedzielę 20 lipca, świętowały w lasku człuchowskie cechy, czyli związki rzemieślników. Miały razem 156 członków. Przyjechało wielu gości spoza miasta. Rektor Nauck mówił o tym, ile rzemiosło zawdzięcza cechom. [546](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_170_232213/page/n4) Pod koniec września losowano tam cielęta, 28 byczków i 17 jałówek. Towarzystwa rolnicze zamówiły je we Fryzji Wschodniej, nad Morzem Północnym. [549](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_200_232242/page/n2) Jedno kosztowało przeciętnie 165 marek. [552](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_229_232270/page/n1)
+
+W styczniu 1891 roku miasto szukało dzierżawcy tamtejszej restauracji. Dotychczasowy uważał kiedyś, że 240 marek to za dużo. Kiedy ktoś go przebił, zaproponował 1150. [144](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223453)
 
 Pod koniec lipca 1895 roku z Człuchowa napisano do gazety z Grudziądza, że powstanie tu całe uzdrowisko. W bukowym lasku na półwyspie miał stanąć dom zdrojowy z kąpielami, masażem i leczeniem prądem, a obok dwie wille. Miejsca miało być dla czterdziestu, pięćdziesięciu gości. Otwarcie planowano na 15 maja 1896 roku. Wcześniejsze próby się nie udały. [351](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1) Czy ta się udała, nie wiemy.
+
+### Uczniowie nie przychodzą
+
+Chłopcy, którzy uczyli się rzemiosła, chodzili też do szkoły dokształcającej. Latem 1890 roku większość z nich przez kilka tygodni nie przychodziła na lekcje. Gazeta pisała, że „strajkują”, tak jak w innych miastach. W sierpniu policja rozesłała im mandaty. Wszyscy się odwołali i chcieli, żeby rozstrzygnął sąd. [549](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_200_232242/page/n2) O co im chodziło i co orzekł sąd, nie wiemy.
+
+W Złotowie uczniowie przestali przychodzić 1 listopada i szkoła przestała działać. [556](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_272_232313/page/n1) W Człuchowie podobny spór wrócił w 1913 roku.
 
 ### Otwarty grób
 
 W 1890 roku na cmentarzu w Kaldau, dziś [Kołdowie](https://adamzorib.github.io/koldowo/), ktoś otworzył grób i trumnę. Głowę zmarłego oddzielono i odwrócono. Gazeta tłumaczyła to starym przesądem. Kiedy w rodzinie umierał jeden po drugim, miało to przerwać serię. [128](https://www.digitale-sammlungen.de/de/view/bsb11460743?page=1008)
+
+### Dwaj kandydaci, dwa wiece
+
+2 grudnia 1890 roku wybierano posła do parlamentu Niemiec. Kilka dni wcześniej kandydaci przedstawili się w Człuchowie. W czwartek 27 listopada mówił konserwatysta von Helldorff, a w piątek liberał Neukirch. Oba razy przyszło dużo ludzi. [557](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_282_232323/page/n1)
+
+Helldorff mówił pojednawczo. Spodobał się podobno nawet tym, którzy narzekali na drogie mięso. Neukirch krytykował podatki i na części słuchaczy zrobił wrażenie. Na koniec ludzie ostro się spierali. [557](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_282_232323/page/n1) W sobotę Neukirch był już w [Przechlewie](https://adamzorib.github.io/przechlewo/#zebranie), gdzie rozwiązano zebranie liberałów. [560](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) Wybory wygrał Helldorff. [561](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
+
+### Pięć fałszywych weksli
+
+Weksel to pisemna obietnica, że ktoś zapłaci w oznaczonym dniu. Na początku grudnia 1890 roku gazeta napisała, że handlarz skór Arndt z Człuchowa dostał pięć takich weksli. Było na nich jego nazwisko i razem 25 000 marek do zapłaty. Wszystkie były sfałszowane. [558](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_288_232329/page/n2)
+
+Gazeta pisała, że zrobił je Karl Eichler ze Schwerina, dawny wydawca gazety. Podrobił nazwiska ponad tuzina kupców. Chodziło o ponad 200 000 marek, a około 60 000 zdążył dostać. Dwa lata wcześniej Arndt miał z nim do czynienia i od razu zapłacił mu gotówką. [558](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_288_232329/page/n2) Jak skończyła się ta sprawa, nie wiemy.
 
 ### Tysiąc siedemset drzew przy szosach
 
@@ -679,6 +705,14 @@ W marcu 1891 roku gotowa była nowa szosa z Człuchowa do Debrzna. Jedna [pro
 ### Szkoła tylko na zimę
 
 W październiku 1885 roku otwarto szkołę rolniczą. Uczyła od połowy października do połowy kwietnia, kiedy w polu nie ma pracy. Kurs kosztował 20 marek. Uczniowie mieszkali u mieszczan za 30 marek miesięcznie, czyli stancja była droższa od nauki. [124](https://www.digitale-sammlungen.de/de/view/bsb11795212?page=100)
+
+W 1890 roku szkoła ogłaszała szósty kurs. Wystarczyło skończyć zwykłą szkołę. Uczono rolnictwa, leczenia zwierząt, hodowli pszczół, sadów i ryb, budowania, mierzenia pól, rachunków i chemii. Osobny przedmiot uczył pism, jakie pisze sołtys. Był też śpiew. Stancja kosztowała wtedy 24 marki miesięcznie. Zapisywał rektor Nauck. [550](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_203_232245/page/n5)
+
+![Szósty kurs](assets/u_zimowa1890.webp)
+
+Ogłoszenie zimowej szkoły rolniczej w Człuchowie z 15 sierpnia 1890 roku. Wymienia przedmioty, cenę nauki i stancji. [550](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_203_232245/page/n5)
+
+Uczyło się dwudziestu dwóch chłopców. Jesienią chodzili po okolicznych majątkach i uczyli się oceniać ziemię. Na koniec pojechali do jednego z największych majątków w powiecie, najpewniej do [Domisławia](https://adamzorib.github.io/domislaw/). [559](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2)
 
 W niedzielę 26 czerwca 1910 roku szkoła świętowała dwadzieścia pięć lat. Dawni uczniowie założyli z tej okazji związek „Agronomia”. Od razu zapisało się blisko sto osób. Przewodniczącym został dyrektor Scheringer, a jego zastępcą Semrau, właściciel majątku z [Ględowa](https://adamzorib.github.io/gledowo/). [476](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5)
 
@@ -689,6 +723,8 @@ W niedzielę 26 czerwca 1910 roku szkoła świętowała dwadzieścia pięć la
 W tym samym lesie był wtedy prawdziwy pożar. Spłonęło ponad czterdzieści mórg, czyli około dziesięciu hektarów, młodego lasu. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) Kiedy przyjechała straż z miasta, ogień ugasili już żołnierze i robotnicy kolejowi. [380](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_216_245789/page/n1) Od czego się zapaliło, nie wiedziano.
 
 ### Czternaście klas
+
+W lipcu 1890 roku rada miejska znalazła miejsce na nową szkołę. Postanowiła kupić trzy sąsiednie działki. Hotelarz Wolffrom miał dostać 3000 marek, rolnik Hamburger 3200, a kupiec Leon 500. [547](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
 
 8 sierpnia 1892 roku przed południem miasto poświęciło nową szkołę. Miała czternaście klas. Przyszli landrat Kersten, duchowni, radni, nauczyciele, dzieci i wielu mieszkańców. Rektor Nauck podziękował miastu za budynek. Na koniec wszyscy zaśpiewali „Nun danket alle Gott”, po polsku „Dziękujcie wszyscy Bogu”. [481](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_185_245937/page/n1) Starą szkołę miasto przebudowało na ratusz. [488](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_232_245988/page/n1)
 
@@ -711,6 +747,8 @@ Latem 1892 roku do granicy zbliżała się cholera z Rosji. Ludzie umierali na
 Na 4 września zapowiedziano święto kościelne dla dorosłych głuchych. Z powodu cholery zakazał go urząd landrata. [486](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_207_245962/page/n1) Takie święto odbyło się dwa lata później. [365](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_189_247441/page/n1) W tym samym miesiącu Żydzi obchodzili swój Nowy Rok. Zarząd gminy żydowskiej skrócił nabożeństwo w oba dni o dwie godziny. [487](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1)
 
 ### Dwadzieścia pięć dni w szpitalu
+
+We wrześniu 1890 roku gazeta napisała, że dla chorych w powiecie nic dotąd nie zrobiono, choć odłożono już na to 20 000 marek. [551](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2) W październiku sejmik powiatowy uchwalił, że w Człuchowie stanie szpital. Dał na niego do 67 000 marek. [554](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_249_232290/page/n1) W [Czarnem](https://adamzorib.github.io/czarne/miasto/index.html) chciano wtedy kilku mniejszych szpitali, w tym jednego u siebie. [553](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_242_232283/page/n4)
 
 1 października 1892 roku otwarto szpital powiatowy. Na domach wisiały flagi, a na ulicach były jodłowe gałęzie i bramy powitalne. Po południu pochód ruszył do szpitala. Szły w nim dwie diakonisy, czyli ewangelickie siostry, które miały pielęgnować chorych. Przyjechały z Gdańska. Przed szpitalem budowniczy powiatowy Gauger dał klucz landratowi Kerstenowi. Potem był obiad w hotelu Rutz. [488](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_232_245988/page/n1)
 
@@ -1892,7 +1930,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 XII 1889** — Ochotnicza straż pożarna. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251)
 
+**20 VII 1890** — Letnie święto człuchowskich cechów w lasku. [546](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_170_232213/page/n4)
+
+**VII 1890** — Miasto postanawia kupić trzy działki pod nową szkołę. [547](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
+
+**VIII 1890** — Uczniowie rzemiosła nie chodzą do szkoły. Policja rozsyła mandaty. [549](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_200_232242/page/n2)
+
 **20 IX 1890** — Ochotnicza straż jedzie do pierwszego pożaru, do Dębnicy. [321](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
+
+**X 1890** — Sejmik powiatowy uchwala budowę szpitala. [554](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_249_232290/page/n1)
+
+**17 XI 1890** — Pożar u piekarza Fiehna. Straż ratuje dom. [556](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_272_232313/page/n1)
+
+**27–28 XI 1890** — Helldorff i Neukirch mówią do wyborców. [557](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_282_232323/page/n1)
+
+**XII 1890** — Gazeta pisze o fałszywych wekslach z nazwiskiem Arndta. [558](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_288_232329/page/n2)
 
 **II 1891** — Raki w jeziorze wymarły. [298](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
@@ -4020,6 +4072,54 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 545. [Niemiecka Wikipedia, Paul von Hindenburg](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) · DE  
    wybór na prezydenta 26 kwietnia 1925 roku — Strona internetowa · XII 2026
+
+546. [„Der Gesellige”, Grudziądz, nr 170, 24 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_170_232213/page/n4) · DE  
+   Wiadomość z 22 lipca: letnie święto człuchowskich cechów w lasku — Odczyt ze skanu · XII 2026
+
+547. [„Der Gesellige”, Grudziądz, nr 174, 29 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1) · DE  
+   Wiadomość z 27 lipca: miasto kupuje trzy działki pod szkołę — Odczyt ze skanu · XII 2026
+
+548. [„Der Gesellige”, Grudziądz, nr 178, 2 VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_178_232221/page/n1) · DE  
+   Wiadomość z 31 lipca: pieniądze od towarzystw ubezpieczeń dla ochotniczej straży — Odczyt ze skanu · XII 2026
+
+549. [„Der Gesellige”, Grudziądz, nr 200, 28 VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_200_232242/page/n2) · DE  
+   Wiadomości z 24 sierpnia: uczniowie nie chodzą do szkoły dokształcającej, cielęta zamówione w Neustadt-Gödens we Fryzji Wschodniej — Odczyt ze skanu · XII 2026
+
+550. [„Der Gesellige”, Grudziądz, nr 203, 31 VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_203_232245/page/n5) · DE  
+   Ogłoszenie szóstego kursu zimowej szkoły rolniczej, 15 sierpnia 1890 roku — Odczyt ze skanu · XII 2026
+
+551. [„Der Gesellige”, Grudziądz, nr 222, 23 IX 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2) · DE  
+   Wiadomość z 21 września: sejmik ma mówić o budowie szpitala powiatowego — Odczyt ze skanu · XII 2026
+
+552. [„Der Gesellige”, Grudziądz, nr 229, 1 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_229_232270/page/n1) · DE  
+   Wiadomość z 28 września: śmierć hotelarza Wolffroma, losowanie cieląt w lasku — Odczyt ze skanu · XII 2026
+
+553. [„Der Gesellige”, Grudziądz, nr 242, 16 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_242_232283/page/n4) · DE  
+   Wiadomość z Czarnego z 13 października: życzenie, żeby szpitali było kilka — Odczyt ze skanu · XII 2026
+
+554. [„Der Gesellige”, Grudziądz, nr 249, 24 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_249_232290/page/n1) · DE  
+   Wiadomość z 22 października: sejmik powiatowy uchwala budowę szpitala — Odczyt ze skanu · XII 2026
+
+555. [„Der Gesellige”, Grudziądz, nr 270, 18 XI 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_270_232311/page/n4) · DE  
+   Wiadomość z 14 listopada: alarm dla straży, pożar stodoły w Dębnicy — Odczyt ze skanu · XII 2026
+
+556. [„Der Gesellige”, Grudziądz, nr 272, 20 XI 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_272_232313/page/n1) · DE  
+   Wiadomości z 18 listopada: burmistrz Klatt dowódcą bractwa, pożar u piekarza Fiehna. Obok wiadomość o szkole w Złotowie — Odczyt ze skanu · XII 2026
+
+557. [„Der Gesellige”, Grudziądz, nr 282, 2 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_282_232323/page/n1) · DE  
+   List z Człuchowa: dwaj kandydaci na posła mówią do wyborców — Odczyt ze skanu · XII 2026
+
+558. [„Der Gesellige”, Grudziądz, nr 288, 9 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_288_232329/page/n2) · DE  
+   Karl Eichler i fałszywe weksle, pięć z nich z nazwiskiem Arndta z Człuchowa — Odczyt ze skanu · XII 2026
+
+559. [„Der Gesellige”, Grudziądz, nr 289, 10 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2) · DE  
+   Wiadomość z 8 grudnia: uczniowie szkoły zimowej oceniają ziemię i oglądają majątek „Dernslaff” — Odczyt ze skanu · XII 2026
+
+560. [„Der Gesellige”, Grudziądz, nr 283, 3 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_283_232324/page/n1) · DE  
+   Wiadomość z 30 listopada: rozwiązane zebranie liberalnych wyborców — Odczyt ze skanu · XII 2026
+
+561. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) · DE  
+   Obrazy 85–86 i 898–900: kandydaci, głosy i wniosek komisji — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
