@@ -1604,6 +1604,24 @@ Ceny szły w górę. Gazeta wyliczyła, kto na tym zarabia: sprzedający i po�
 
 Wiadomość z Człuchowa z 11 grudnia 1917 roku. Od czwartego wiersza są nazwy majątków, które zmieniły właściciela. [791](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
+### Kto siedzi w lesie
+
+Wiosną 1918 roku w powiecie szukano dezertera podejrzanego o morderstwa. Nazywał się Kleinschmidt. Według wiadomości z Człuchowa z 7 maja coraz więcej ludzi mówiło, że ukrywa się w tutejszych lasach. W różnych miejscach zatrzymywano ludzi i mieli przez to dużo przykrości. Gazeta pisała, że obławy brały się ze zwykłego gadania. [806](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_108_170401/page/n1)
+
+![Polowanie na Kleinschmidta](assets/u_klein1918.webp)
+
+Wiadomość z Człuchowa z 7 maja 1918 roku. Gazeta pisze o obławach w lasach powiatu. [806](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_108_170401/page/n1)
+
+Franz Kleinschmidt pochodził z okolic Czerska. W 1915 roku służył w Toruniu. Rok później dostał urlop za dobre sprawowanie i już nie wrócił. [807](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_154_170456/page/n2) Żył w lasach i kłusował. Zarzucano mu kilka morderstw, najpierw osiem, [807](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_154_170456/page/n2) potem sześć. [809](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_197_170512/page/n1) Leśnikom spod Czerska miał grozić w listach śmiercią. Część mieszkańców mu pomagała. [809](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_197_170512/page/n1) Na początku lipca nagroda za niego wynosiła już 10 800 marek. Pisano wtedy, że ukrywa się koło Inowrocławia. [807](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_154_170456/page/n2)
+
+15 sierpnia, wcześnie rano, zastrzelił go żołnierz z batalionu strzelców w Chełmnie. Gazeta napisała, że Kleinschmidt go zaatakował. Stało się to w lesie nadleśnictwa, które po niemiecku nazywało się Hagenort. [808](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_194_170507/page/n2) Komisja sądu w Starogardzie potwierdziła, że to on. [809](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_197_170512/page/n1) Czy Kleinschmidt naprawdę ukrywał się kiedyś w powiecie człuchowskim, nie wiemy.
+
+### Komiwojażer znika
+
+15 maja 1918 roku firma Kriebel z Człuchowa zatrudniła Herberta Heise z Torunia. Miał jeździć do klientów i sprzedawać maszyny. Podawał się za inwalidę wojennego. Przez jakieś cztery tygodnie przysyłał zamówienia, a potem przestał się odzywać. [810](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_198_170513/page/n1)
+
+Według gazety jeździł jednak dalej i sprzedawał maszyny, niby w imieniu firmy. Brał zaliczkę, czasem połowę ceny, i znikał. W kilka tygodni miał tak zebrać ponad 2000 marek. Wydał je między innymi w Gdańsku, Wejherowie i Pucku. 20 sierpnia wieczorem zatrzymał go policjant z Bytowa. [810](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_198_170513/page/n1) Czy stanął przed sądem, nie wiemy.
+
 ## 1918–1945 · Miasto przy granicy
 
 W 1920 roku granica z Polską stanęła dziewięć kilometrów od miasta. Człuchów został po niemieckiej stronie, odcięty od Chojnic. Dwadzieścia pięć lat później przestał być niemiecki. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [147](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
@@ -2761,6 +2779,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1917** — Gazeta podaje, że bracia Neumann kupili lasy za około trzy miliony marek. [804](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_237_170230/page/n1)
 
 **XII 1917** — Gazeta pisze o handlu majątkami w powiecie. [791](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+
+**V 1918** — W powiecie szukają dezertera Kleinschmidta, podejrzanego o morderstwa. Gazeta pisze o obławach. [806](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_108_170401/page/n1)
+
+**20 VIII 1918** — W Bytowie zatrzymano człowieka, który miał wyłudzać zaliczki w imieniu firmy Kriebel z Człuchowa. [810](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_198_170513/page/n1)
 
 **31 I 1919** — Gazeta drukuje rachunek na 842 marki. Tydzień później hotelarz prostuje: było 60 marek i 20 fenigów. [491](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4D2XWLSRCWFZ63S7B35U5CS7L5RRJD4K?issuepage=5) [492](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DYGWY4TYC4NT63MTSRWAETFIJ4BTBUV?issuepage=6)
 
@@ -5614,6 +5636,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 805. [„Die Presse”, Toruń, nr 194, VIII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_194_170183/page/n2) · DE  
    Krzyż Żelazny pierwszej klasy dla nauczyciela Senskego. — Odczyt ze skanu · XII 2026
+
+806. [„Die Presse”, Toruń, nr 108, maj 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_I_108_170401/page/n1) · DE  
+   Wiadomość z Człuchowa z 7 maja: „Jagd auf Kleinschmidt”. — Odczyt ze skanu · XII 2026
+
+807. [„Die Presse”, Toruń, nr 154, lipiec 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_154_170456/page/n2) · DE  
+   „10 800 Mark Belohnung”: nagroda za Franza Kleinschmidta i jego służba w wojsku. — Odczyt ze skanu · XII 2026
+
+808. [„Die Presse”, Toruń, nr 194, sierpień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_194_170507/page/n2) · DE  
+   Śmierć Kleinschmidta 15 sierpnia, według wiadomości z Czerska. — Odczyt ze skanu · XII 2026
+
+809. [„Die Presse”, Toruń, nr 197, sierpień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_197_170512/page/n1) · DE  
+   Wiadomość ze Starogardu z 20 sierpnia: sześć zarzucanych morderstw i pomoc mieszkańców. — Odczyt ze skanu · XII 2026
+
+810. [„Die Presse”, Toruń, nr 198, sierpień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_198_170513/page/n1) · DE  
+   Wiadomość z Bytowa z 21 sierpnia o Herbercie Heise i firmie Kriebel z Człuchowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
