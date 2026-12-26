@@ -1604,6 +1604,10 @@ W lipcu 1939 roku pociąg z dwudziestoma trzema wagonami przywiózł 480 stud
 
 W lutym 1940 roku gazety pisały o siedemnastolatku z człuchowskiej Hitlerjugend. Zbudował model okrętu podwodnego, który sam się zanurzał. Berlińskie wydawnictwo zamówiło u niego rysunki i opis. Książka miała mieć osiem tysięcy egzemplarzy. Już w 1938 roku chłopak dostał pierwszą nagrodę na wystawie modeli w Szczecinie. [527](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LBA2AQFRMX4QNNJN5O6P77ZPFKZ635T?issuepage=3) Trwała wojna, a o tym, co drukują gazety, decydowało państwo. Nazwiska gazeta nie podała. Książki nie znaleźliśmy.
 
+![Okręt, który się zanurza](assets/u_okret1940.webp)
+
+Cała wiadomość z 17 lutego 1940 roku. Chwali „genialnego” chłopca z Hitlerjugend, bo gazety pisały wtedy to, czego chciały władze. [527](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LBA2AQFRMX4QNNJN5O6P77ZPFKZ635T?issuepage=3)
+
 ### „Dzień dobry”
 
 Ojciec pewnego chłopca był Polakiem i robił ser w miejskiej mleczarni. Syn mieszkał tu od 1940 roku i chodził do niemieckiej szkoły. Raz powiedział nauczycielowi „dzień dobry” zamiast „Heil Hitler”. Nauczyciel sięgnął po trzcinę. Chłopiec rzucił w niego piórnikiem i uciekł w pole. Rodzinę obronił sąsiad, Niemiec, który pracował w starostwie. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) Chłopiec opowiedział to jako starszy człowiek w 2001 roku.
@@ -4325,7 +4329,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    rektor z Hamburga odwiedza studentów — Odczyt ze skanu · XII 2026
 
 527. [Münsterischer Anzeiger, 17 II 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LBA2AQFRMX4QNNJN5O6P77ZPFKZ635T?issuepage=3) · DE  
-   model okrętu podwodnego zbudowany w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+   model okrętu podwodnego zbudowany w Człuchowie — Odczyt ze skanu · XII 2026
 
 528. [Deutscher Reichsanzeiger, 27 I 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) · DE  
    firmy wykreślone z rejestru sądu w Człuchowie — Odczyt ze skanu · XII 2026
