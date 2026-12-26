@@ -1094,7 +1094,17 @@ W piątek 4 sierpnia o wpół do dziesiątej rano zapaliło się przy Langestr
 
 W 1892 roku hotelarz Janke postawił obok swojego hotelu budynek dla poczty. Pracowało w nim około trzydziestu osób. Poczta jest tam do dziś. Z tego samego roku jest szkoła miejska przy ulicy Szczecińskiej, z ozdobami z ceramiki i aulą pod drewnianym stropem. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Kamień węgielny położono uroczyście 24 czerwca 1891 roku. Uczniowie słuchali przemówień, a rektor Nauck kazał im podziękować miastu pilnością, dobrym zachowaniem i okrzykiem „niech żyje”. [379](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1)
 
-W 1905 roku naprzeciwko kościoła stanął „Kaufhaus”, dom towarowy żydowskiego przedsiębiorcy Lewina Soldina. Ma wykusz, a na najwyższym piętrze półokrągłe okna. W 1945 roku przejęła go Spółdzielnia Spożywców „Odrodzenie”. W domu przy Królewskiej 13 wciąż są sklepy i mieszkania. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Co stało się z Soldinem, nie wiemy.
+W 1905 roku naprzeciwko kościoła stanął „Kaufhaus”, dom towarowy żydowskiego przedsiębiorcy Lewina Soldina. Ma wykusz, a na najwyższym piętrze półokrągłe okna. W 1945 roku przejęła go Spółdzielnia Spożywców „Odrodzenie”. W domu przy Królewskiej 13 wciąż są sklepy i mieszkania. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Co stało się z samym Lewinem Soldinem, nie wiemy.
+
+Więcej wiadomo o jego firmie. Od 16 marca 1906 roku prowadzili ją razem kupcy Alex i Max Soldinowie. [596](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YIIHZMLQGQSHFMF4XBS72QBDSJ6F7RRF?issuepage=34) Kim byli dla Lewina, gazeta nie podaje. Kiedy ktoś w powiecie bankrutował, sąd nieraz powierzał im jego majątek. Alexowi jeszcze w 1931 roku. [597](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2LRHBYFK5PHPGFVQN7X2CRTSDFXQN2IX?issuepage=25) [598](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFWZP43FQ6NKE6FNTGO22EN4ZVEJSSKF?issuepage=13) [599](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJCOIFGUQH47PYW27BFZHEGNVEP5B4FJ?issuepage=14)
+
+Alex zmarł 14 lipca 1932 roku. Jego miejsce w firmie zajął w 1933 roku kupiec Fritz Rosendorff. [600](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJYY6MXJYVKZQUM2QK2VUX7KLROJFDV5?issuepage=17) Max Soldin z Człuchowa, najpewniej ten sam kupiec, zmarł 7 sierpnia 1938 roku po długiej chorobie. Miał 64 lata. Zawiadomienie w gazecie gminy żydowskiej w Berlinie podpisała jego siostra, Amalie Sabatzky z domu Soldin. [601](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UCDBOYI2EW2A2MMT2CBPBOS5IZQGMF6O?issuepage=15) Amalie urodziła się w Człuchowie w 1867 roku i mieszkała w Berlinie. 17 sierpnia 1942 roku wywieziono ją do Theresienstadt, getta w Terezinie. Zmarła tam 8 grudnia. [602](https://www.bundesarchiv.de/gedenkbuch/en1146464)
+
+8 listopada 1938 roku urzędowa gazeta podała, że firma Lewin Soldin wygasła. W tym samym ogłoszeniu są jeszcze dwie firmy: handel końmi Leo Kirscha i handel wełną Jakoba Neumanna. Przyczyny ani dnia wykreślenia nie podano. [604](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=14) W tamtych latach naziści zmuszali Żydów do sprzedawania i zamykania firm. [603](https://de.wikipedia.org/wiki/Arisierung) Czy tak było i tutaj, nie wiemy. O prześladowaniu Żydów w mieście piszemy w rozdziale Listopad 1938.
+
+![„Erloschen”, czyli wygasły](assets/u_soldin1938.webp)
+
+Całe ogłoszenie sądu w Człuchowie o trzech firmach, urzędowa gazeta z 8 listopada 1938 roku. Na końcu jest firma Lewin Soldin. [604](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=14)
 
 ### Kto mówił po polsku
 
@@ -1412,6 +1422,22 @@ Pierwszy projekt odrzucono w Berlinie. Budowa ruszyła w kwietniu 1926 roku, 
 
 W lasku koło zamku zbudowano po wojnie kąpielisko i boisko. Kąpielisko nazwano „Grenzmarkbad”, od nowej prowincji na granicy. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) Na mapie z 1935 roku jest i jedno, i drugie, a obok strzelnica. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) W 1927 roku do szkoły miejskiej chodziło 467 dzieci: 262 ewangelickie, 197 katolickich i 8 żydowskich. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
+### Dom towarowy Rosendorffa
+
+W październiku 1922 roku sąd wpisał do rejestru firmę kupca Alexandra Rosendorffa. [605](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=23) Od maja 1925 roku nazywała się „Kaufhaus Alexander Rosendorff”. „Kaufhaus” to dom towarowy. [606](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46QKW4OIN4ELWWUWOG7TAIGYYDKOLPIX?issuepage=25) W którym domu był ten sklep, nie wiemy.
+
+25 stycznia 1926 roku, o szóstej wieczorem, sąd ogłosił jego upadłość. Majątkiem miał się zająć Alex Soldin, współwłaściciel firmy Lewin Soldin. [607](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YK6HFIBVHHC7CX3F5LJCZRJBHIANE7SR?issuepage=24) [596](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YIIHZMLQGQSHFMF4XBS72QBDSJ6F7RRF?issuepage=34) W czerwcu przyjęto układ z wierzycielami, a 29 lipca sąd zamknął sprawę. [608](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W4PNALUP76LJDCVKI6O4KYHAMQIL6AGX?issuepage=18) Sześć lat później, w kwietniu 1932 roku, Rosendorff znowu musiał szukać układu. [609](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OKKSOZXS3WLQZRYBSG7X7KWDV2CKEBKP?issuepage=20)
+
+25 listopada 1937 roku sąd wykreślił firmę z rejestru. Tej jesieni zniknęło z niego siedem firm. Przyczyny ogłoszenie nie podaje. [528](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) Czy Fritz Rosendorff, wspólnik Soldinów, był krewnym Alexandra, też nie wiemy.
+
+### Czarna lista
+
+8 listopada 1928 roku urzędowa gazeta powiatu wydrukowała uchwałę miejscowego związku lekarzy. [613](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6) Kto mimo upomnień nie płacił lekarzowi, miał trafić na „czarną listę”. Lekarze ze związku nie mogli go potem leczyć, „także w nagłych wypadkach”, dopóki nie zapłacił. [610](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BNKB4ATHNEQYEWHLS77ECOD33CURP7ZC?issuepage=10) [611](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEB45ZAQZQX5CNWIADPI7VGOFISINMHI?issuepage=9)
+
+Pisały o tym gazety daleko od Człuchowa. Jedna z Nadrenii stwierdziła, że takie uchwały nie są powodem do chluby. [610](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BNKB4ATHNEQYEWHLS77ECOD33CURP7ZC?issuepage=10) Gazeta socjaldemokratów zapytała w tytule: „Pomocnik czy człowiek interesu?”. Przyznała jednak, że wielu lekarzom samym trudno się utrzymać. [611](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEB45ZAQZQX5CNWIADPI7VGOFISINMHI?issuepage=9)
+
+O uchwałę zapytano w pruskim sejmie. Minister opieki społecznej odpowiedział w styczniu 1929 roku, że chodzi tylko o ludzi, których stać na zapłatę. [612](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KUG5CUXEJ65DYY775IVCKA3BZWQN6AP5?issuepage=2) [613](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6) Związek lekarzy też to ogłosił. [613](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6) Gazety z 1928 roku, które go krytykowały, o takim zastrzeżeniu nie wspomniały. [610](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BNKB4ATHNEQYEWHLS77ECOD33CURP7ZC?issuepage=10) [611](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEB45ZAQZQX5CNWIADPI7VGOFISINMHI?issuepage=9) Minister kazał też przypomnieć lekarzom, że za odmowę pomocy w nagłym wypadku może ich ukarać lekarski sąd honorowy. [612](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KUG5CUXEJ65DYY775IVCKA3BZWQN6AP5?issuepage=2) [613](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6) Czy kogoś wpisano na listę, nie wiemy.
+
 ### Flaga w oknie korytarza
 
 Republika miała flagę czarno-czerwono-złotą. W Święto Konstytucji w 1928 roku urząd skarbowy w Człuchowie wywiesił ją z okna korytarza na najwyższym piętrze. Ministerstwo wyjaśniło później, że maszt był uszkodzony. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
@@ -1465,6 +1491,26 @@ Karl Schröder urodził się w 1897 roku w leśniczówce Braunhirsch. Był to
 W 1933 roku został przewodniczącym rady miejskiej, posłem do Reichstagu i zastępcą landrata. Sam to wszystko podał w swoim życiorysie. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) Jedno nazwisko człowieka usuniętego z urzędu znamy. 6 kwietnia 1933 roku nowe władze odesłały landrata Jülliga w tymczasowy stan spoczynku. [514](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GO7QEV4GB6MX2F7ALKNBQ2AV55ZZP3R3?issuepage=2) Jesienią landratem został Schröder. [515](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8) Kogo w Człuchowie pobito albo zamknięto, nie wiemy. To nie znaczy, że takich ludzi nie było. Nie znamy też wyników wyborów w samym mieście.
 
 W październiku 1936 roku Schröder pracował już w Sulechowie i został odesłany w tymczasowy stan spoczynku. Dlaczego, gazeta nie podała. [516](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YANYTBU44GJQMNZCKN6HW7XVBAJLI5B?issuepage=4) W listopadzie do Człuchowa przeniesiono z Lübben landrata von Alvenslebena. [517](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8) Wiosną 1940 roku dostał powiat Minden. [518](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIIYEAAZQYQIPFJEJIQCHIIU4MUDO7MZ?issuepage=12)
+
+### Gazeta dla każdej szkoły
+
+Inspektor szkolny kazał wszystkim szkołom powiatu zamawiać od 1 września 1935 roku pismo „Die HJ”. Była to gazeta Hitlerjugend, organizacji nazistów dla młodzieży. Szkoły w miastach miały brać po dwa egzemplarze. Inspektor napisał, że gazetę ma czytać każdy nauczyciel, żeby dokładnie wiedzieć, czego chce Hitlerjugend. [614](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3)
+
+![Gazeta z polecenia](assets/u_hj1935.webp)
+
+Cała wiadomość z 4 września 1935 roku o poleceniu inspektora szkolnego. Nagłówek po polsku: „Wszystkie szkoły powiatu Człuchów muszą mieć bojowe pismo Hitlerjugend”. [614](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3)
+
+Znamy to z dwóch gazet katolickich. Pierwsza wychodziła w Dreźnie, a prasa w Niemczech była wtedy pod kontrolą państwa. [614](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3) Druga, „Der deutsche Weg”, [615](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVZ7O4CVWYQQZURTCYAMWJ5UONDZL2JT?issuepage=5) wychodziła w Holandii. Założył ją ksiądz, który uciekł z Niemiec w 1934 roku. [616](https://de.wikipedia.org/wiki/Friedrich_Muckermann) Nazwiska inspektora nie podały.
+
+### Szynki i cygara
+
+10 listopada 1937 roku zaczął się w Pile duży proces o łapówki. Oskarżono dwudziestu przedsiębiorców i kierowników firm, dwunastu urzędników, głównie z kolei, i dwie kobiety. Śledztwo zaczęło się od innego przedsiębiorcy i od Lonkowskiego, inspektora budowlanego w powiecie człuchowskim. [618](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCGIUA3SWZSNYPK3BENLRML7WTCU6DGM?issuepage=8) Lonkowskiego skazano wcześniej, na trzy lata ciężkiego więzienia. [620](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EFBC533J52KXUZHZHU7EV2T4MFQPPIZ?issuepage=8) Kiedy, nie wiemy.
+
+Płacił mu Hornung, przedsiębiorca ze Szczecinka i główny oskarżony. W zamian jego firma dostawała w pierwszej kolejności zlecenia na drogi w powiecie. [620](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EFBC533J52KXUZHZHU7EV2T4MFQPPIZ?issuepage=8) Inna gazeta wyliczyła, że powiatowy inspektor, najpewniej właśnie Lonkowski, dostał po trochu 7873 marki. Do tego doszły sarnie udźce, gęsi na święta, szynki, słodycze i cygara, razem za tysiąc marek. [617](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SVWCY6ODXUL4OBUS3UKCZBRVHGIMR76B?issuepage=2)
+
+Oskarżeni mówili, że dawali pieniądze tylko „z grzeczności”. [617](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SVWCY6ODXUL4OBUS3UKCZBRVHGIMR76B?issuepage=2) Hornung tłumaczył, że ratował firmę przed bankructwem. [620](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EFBC533J52KXUZHZHU7EV2T4MFQPPIZ?issuepage=8) 24 lutego 1938 roku zapadł wyrok. Najwyższa kara to cztery i pół roku ciężkiego więzienia dla jednego z tych, którzy brali pieniądze. Ośmiu oskarżonych uniewinniono. Jaką karę dostał Hornung, gazeta nie podała. [619](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FC6KMZMWW72XWS3KTKAHR36X6BT52F3F?issuepage=6)
+
+Prasa była wtedy pod kontrolą państwa. Pisała o tej sprawie jako o dowodzie na zepsucie republiki sprzed Hitlera. [619](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FC6KMZMWW72XWS3KTKAHR36X6BT52F3F?issuepage=6) Tymczasem firma Hornunga płaciła łapówki także po 1933 roku. [617](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SVWCY6ODXUL4OBUS3UKCZBRVHGIMR76B?issuepage=2)
 
 ### Czterdzieści wsi naraz
 
@@ -2260,7 +2306,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1923** — Kołdowo częścią miasta. [148](https://de.wikipedia.org/wiki/Kreis_Schlochau)
 
+**25 I 1926** — Upadłość domu towarowego Rosendorffa. W lipcu sąd zamyka sprawę. [607](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YK6HFIBVHHC7CX3F5LJCZRJBHIANE7SR?issuepage=24) [608](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W4PNALUP76LJDCVKI6O4KYHAMQIL6AGX?issuepage=18)
+
 **1926–1928** — Rozbudowa kościoła św. Jakuba. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462)
+
+**8 XI 1928** — Lekarze ogłaszają czarną listę dłużników. [613](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6)
 
 **21 I 1929** — Uczestnicy rajdu do Monte Carlo odkopują drogę za Człuchowem. [504](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
 
@@ -2280,9 +2330,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1933** — Landratem zostaje Schröder, szef NSDAP w powiecie. [515](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8)
 
+**1 IX 1935** — Każda szkoła w powiecie ma zamawiać gazetę Hitlerjugend. [614](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3)
+
+**10 XI 1937** — W Pile zaczyna się proces o łapówki. Śledztwo wyszło od sprawy inspektora budowlanego z Człuchowa. [618](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCGIUA3SWZSNYPK3BENLRML7WTCU6DGM?issuepage=8)
+
 **XII 1937** — Prąd w ponad czterdziestu miejscowościach powiatu. [519](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DNM3MBE4FMDO3WPERDMSYKFTFF2U2FU?issuepage=2)
 
+**24 II 1938** — Wyrok w procesie o łapówki w Pile. [619](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FC6KMZMWW72XWS3KTKAHR36X6BT52F3F?issuepage=6)
+
 **12 VI 1938** — Kamień węgielny pod dom Hitlerjugend. Uroczystość nadaje radio. [520](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOMRMHCEJE7R7W7FIY5OGILLQTEIVHTU?issuepage=6)
+
+**8 XI 1938** — Gazeta podaje, że firma Lewin Soldin wygasła. [604](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=14)
 
 **9/10 XI 1938** — Spalenie synagogi. [175](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
@@ -2291,6 +2349,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 VIII 1939** — Pochód pięciuset studentów po żniwach. [525](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4PJSG6PEMXSUFPE74RLBWOKISIVOBON?issuepage=7)
 
 **II 1940** — Koniec gminy żydowskiej. [176](https://spurenimvest.de/2023/06/16/weile-johanna/)
+
+**8 XII 1942** — W getcie w Terezinie umiera Amalie Sabatzky z domu Soldin, urodzona w Człuchowie. [602](https://www.bundesarchiv.de/gedenkbuch/en1146464)
 
 **VIII 1943** — Gestapo ogłasza, że zabiera majątek Hanny Jahn. [536](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1)
 
@@ -2445,6 +2505,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Heidsieck** — pełnił obowiązki landrata, zginął w wyścigu w 1920 roku
 
 **Rudolf Caracciola** — kierowca, utknął w śniegu
+
+**Alexander Rosendorff** — kupiec, właściciel domu towarowego
+
+**Alex i Max Soldinowie** — kupcy, od 1906 roku prowadzili firmę Lewin Soldin
 
 **Karl Schröder** — kierował NSDAP w powiecie
 
@@ -4370,6 +4434,84 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 595. [National-Zeitung (Berlin), 12 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2) · DE  
    s. 2: wiadomość ze Szczecinka z 11 stycznia o pociągu z Chojnic wykolejonym w śniegu koło Ględowa — Odczyt ze skanu · XII 2026
+
+596. [Deutscher Reichsanzeiger, 28 III 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YIIHZMLQGQSHFMF4XBS72QBDSJ6F7RRF?issuepage=34) · DE  
+   S. 34: firmę Lewin Soldin prowadzą od 16 marca Alex i Max Soldinowie. — Odczyt ze skanu · XII 2026
+
+597. [Deutscher Reichsanzeiger, 21 VI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2LRHBYFK5PHPGFVQN7X2CRTSDFXQN2IX?issuepage=25) · DE  
+   S. 25: Alex Soldin zarządza majątkiem upadłej firmy. — Tekst rozpoznany maszynowo · XII 2026
+
+598. [Deutscher Reichsanzeiger, 30 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFWZP43FQ6NKE6FNTGO22EN4ZVEJSSKF?issuepage=13) · DE  
+   S. 13: to samo zadanie dostaje Max Soldin. — Tekst rozpoznany maszynowo · XII 2026
+
+599. [Deutscher Reichsanzeiger, 10 XI 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJCOIFGUQH47PYW27BFZHEGNVEP5B4FJ?issuepage=14) · DE  
+   S. 14: Alex Soldin jeszcze raz zarządza majątkiem upadłej firmy. — Tekst rozpoznany maszynowo · XII 2026
+
+600. [Deutscher Reichsanzeiger, 24 VII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJYY6MXJYVKZQUM2QK2VUX7KLROJFDV5?issuepage=17) · DE  
+   S. 17: Alex Soldin zmarł 14 lipca 1932 roku. Jego miejsce w firmie zajmuje Fritz Rosendorff. — Odczyt ze skanu · XII 2026
+
+601. [Jüdisches Gemeindeblatt (Berlin), 14 VIII 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UCDBOYI2EW2A2MMT2CBPBOS5IZQGMF6O?issuepage=15) · DE  
+   S. 15: Max Soldin z Człuchowa zmarł 7 sierpnia. — Odczyt ze skanu · XII 2026
+
+602. [Bundesarchiv, księga ofiar, Amalie Sabatzky](https://www.bundesarchiv.de/gedenkbuch/en1146464) · EN  
+   z domu Soldin, ur. 1 VII 1867 w Człuchowie, zm. 8 XII 1942 w Theresienstadt — Strona internetowa · XII 2026
+
+603. [Niemiecka Wikipedia, „Arisierung”](https://de.wikipedia.org/wiki/Arisierung) · DE  
+   przejmowanie i zamykanie żydowskich firm w nazistowskich Niemczech — Strona internetowa · XII 2026
+
+604. [Deutscher Reichsanzeiger, 8 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=14) · DE  
+   S. 14: wygasły firmy Leo Kirsch, Jakob Neumann i Lewin Soldin. — Odczyt ze skanu · XII 2026
+
+605. [Deutscher Reichsanzeiger, 18 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=23) · DE  
+   S. 23: sąd wpisał w październiku firmę kupca Alexandra Rosendorffa. — Odczyt ze skanu · XII 2026
+
+606. [Deutscher Reichsanzeiger, 25 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46QKW4OIN4ELWWUWOG7TAIGYYDKOLPIX?issuepage=25) · DE  
+   S. 25: firma nazywa się teraz „Kaufhaus Alexander Rosendorff”. — Odczyt ze skanu · XII 2026
+
+607. [Deutscher Reichsanzeiger, 30 I 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YK6HFIBVHHC7CX3F5LJCZRJBHIANE7SR?issuepage=24) · DE  
+   S. 24: upadłość domu towarowego, zarządca Alex Soldin. — Odczyt ze skanu · XII 2026
+
+608. [Deutscher Reichsanzeiger, 6 VIII 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W4PNALUP76LJDCVKI6O4KYHAMQIL6AGX?issuepage=18) · DE  
+   S. 18: układ z 19 czerwca, koniec sprawy 29 lipca. — Odczyt ze skanu · XII 2026
+
+609. [Deutscher Reichsanzeiger, 30 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OKKSOZXS3WLQZRYBSG7X7KWDV2CKEBKP?issuepage=20) · DE  
+   S. 20: nowe postępowanie w sprawie układu z wierzycielami. — Odczyt ze skanu · XII 2026
+
+610. [Langenberger Zeitung, 20 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BNKB4ATHNEQYEWHLS77ECOD33CURP7ZC?issuepage=10) · DE  
+   S. 10: treść uchwały lekarzy i krytyka. — Tekst rozpoznany maszynowo · XII 2026
+
+611. [Harzer Volksstimme, 9 XII 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEB45ZAQZQX5CNWIADPI7VGOFISINMHI?issuepage=9) · DE  
+   S. 9: „Pomocnik czy człowiek interesu?”. Gazeta socjaldemokratów. — Tekst rozpoznany maszynowo · XII 2026
+
+612. [Kölnische Zeitung, 22 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KUG5CUXEJ65DYY775IVCKA3BZWQN6AP5?issuepage=2) · DE  
+   S. 2: pytanie w sejmie i odpowiedź ministra. — Tekst rozpoznany maszynowo · XII 2026
+
+613. [Hörder Volksblatt, 30 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6) · DE  
+   S. 6: data ogłoszenia uchwały i pełniejsza odpowiedź ministra. — Tekst rozpoznany maszynowo · XII 2026
+
+614. [Sächsische Volkszeitung, 4 IX 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3) · DE  
+   S. 3: polecenie inspektora szkolnego. Gazeta katolicka. — Odczyt ze skanu · XII 2026
+
+615. [Der deutsche Weg, 15 IX 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVZ7O4CVWYQQZURTCYAMWJ5UONDZL2JT?issuepage=5) · DE  
+   S. 5: to samo polecenie. Katolicki tygodnik wydawany w Holandii. — Tekst rozpoznany maszynowo · XII 2026
+
+616. [Niemiecka Wikipedia, Friedrich Muckermann](https://de.wikipedia.org/wiki/Friedrich_Muckermann) · DE  
+   jezuita, uciekł do Holandii w lipcu 1934 roku i założył tam „Der Deutsche Weg” — Strona internetowa · XII 2026
+
+617. [Ostfriesische Tageszeitung, 12 XI 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SVWCY6ODXUL4OBUS3UKCZBRVHGIMR76B?issuepage=2) · DE  
+   S. 2: początek procesu w Pile. Gazeta partii nazistowskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+618. [Saale-Zeitung, 10 XI 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCGIUA3SWZSNYPK3BENLRML7WTCU6DGM?issuepage=8) · DE  
+   S. 8: kogo oskarżono i jak zaczęło się śledztwo. Prasa pod kontrolą państwa. — Tekst rozpoznany maszynowo · XII 2026
+
+619. [Neue Mannheimer Zeitung, 25 II 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FC6KMZMWW72XWS3KTKAHR36X6BT52F3F?issuepage=6) · DE  
+   S. 6: wyrok w procesie w Pile. Prasa pod kontrolą państwa. — Tekst rozpoznany maszynowo · XII 2026
+
+620. [Saale-Zeitung, 13 XI 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EFBC533J52KXUZHZHU7EV2T4MFQPPIZ?issuepage=8) · DE  
+   S. 8: zeznania Hornunga, nazwisko i kara inspektora z Człuchowa. Prasa pod kontrolą państwa. — Tekst rozpoznany maszynowo · XII 2026
+
+621. [Sächsische Elbzeitung, 17 IV 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M5R2Z2I6I2PFYC7BCMJ6FFR4A4WHA4DV?issuepage=3) · DE  
+   S. 3: lokomotywa przyjechała do Człuchowa bez wagonów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
