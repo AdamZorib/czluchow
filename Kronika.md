@@ -1690,7 +1690,7 @@ Karl Schröder urodził się w 1897 roku w leśniczówce Braunhirsch. Był to
 
 W 1933 roku został przewodniczącym rady miejskiej, posłem do Reichstagu i zastępcą landrata. Sam to wszystko podał w swoim życiorysie. [133](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) Jedno nazwisko człowieka usuniętego z urzędu znamy. 6 kwietnia 1933 roku nowe władze odesłały landrata Jülliga w tymczasowy stan spoczynku. [515](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GO7QEV4GB6MX2F7ALKNBQ2AV55ZZP3R3?issuepage=2) Jesienią landratem został Schröder. [516](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8) Kogo w Człuchowie pobito albo zamknięto, nie wiemy. To nie znaczy, że takich ludzi nie było. Nie znamy też wyników wyborów w samym mieście.
 
-W październiku 1936 roku Schröder pracował już w Sulechowie i został odesłany w tymczasowy stan spoczynku. Dlaczego, gazeta nie podała. [517](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YANYTBU44GJQMNZCKN6HW7XVBAJLI5B?issuepage=4) W listopadzie do Człuchowa przeniesiono z Lübben landrata von Alvenslebena. [518](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8) Wiosną 1940 roku dostał powiat Minden. [519](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIIYEAAZQYQIPFJEJIQCHIIU4MUDO7MZ?issuepage=12)
+W październiku 1936 roku Schröder pracował już w Sulechowie i został odesłany w tymczasowy stan spoczynku. Dlaczego, gazeta nie podała. [517](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YANYTBU44GJQMNZCKN6HW7XVBAJLI5B?issuepage=4) W listopadzie do Człuchowa przeniesiono z Lübben landrata von Alvenslebena. [518](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8) Niemiecka Wikipedia podaje, że zastępował landrata już od czerwca 1935 roku, a w 1936 roku tymczasowo kierował też NSDAP w powiecie. [761](https://de.wikipedia.org/wiki/Udo_von_Alvensleben_(Politiker)) Wiosną 1940 roku dostał powiat Minden. [519](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIIYEAAZQYQIPFJEJIQCHIIU4MUDO7MZ?issuepage=12)
 
 ### Gazeta dla każdej szkoły
 
@@ -1730,6 +1730,12 @@ W lipcu 1939 roku pociąg z dwudziestoma trzema wagonami przywiózł 480 stud
 
 13 sierpnia było w Człuchowie zebranie. Potem pięciuset studentów przeszło w pochodzie przed zastępcą przywódcy organizacji studentów. Jeden z nich napisał, że był dumny, bo pomagał w „wielkich zadaniach” Hitlera. [526](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4PJSG6PEMXSUFPE74RLBWOKISIVOBON?issuepage=7)
 
+### Policzyć okna
+
+Na początku 1939 roku Gerard Wojciechowski, młody szewc z Konarzyn, zaczął zbierać dla polskiego wywiadu wiadomości o niemieckim wojsku. Mieszkał po polskiej stronie granicy, ale w Człuchowie miał krewnych. Mógł więc mówić, że jedzie w odwiedziny. Na próbę kazano mu policzyć okna w tutejszym starostwie. [762](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
+
+28 czerwca zatrzymano go na granicy. Przyjechało po niego gestapo z Człuchowa. Dwa tygodnie siedział w tutejszym areszcie. Przesłuchiwano go trzy razy, a na noc zakładano mu kajdanki. Nie przyznał się. Potem zawieziono go do więzienia w Berlinie. W grudniu został uniewinniony, ale go nie wypuszczono. Trafił do obozów koncentracyjnych Sachsenhausen i Dachau. Przeżył. [762](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Piszemy o nim też w kronice [Dąbrowy](https://adamzorib.github.io/dabrowa/#agent1939).
+
 ### Wrzesień 1939
 
 1 września niemieckie wojsko szło z tych stron na Chojnice. [155](https://en.wikipedia.org/wiki/Battle_of_Chojnice_(1939)) O samym Człuchowie w tym dniu nic pewnego nie znaleźliśmy. Jeszcze we wrześniu szły przez miasto kolumny polskich jeńców do obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/). [244](https://czluchow.eu/print/pdf/node/393)
@@ -1756,6 +1762,12 @@ Polscy jeńcy roznosili wśród Polaków tajne gazetki. Ktoś ich najpewniej zdr
 
 W styczniu 1945 roku do obozu w Czarnem należała też grupa robocza „Schlochau”. Było w niej dwustu amerykańskich jeńców w dwunastu oddziałach. W rozmowach z Niemcami reprezentował ich Arnold Trautman. [134](https://www.pegasusarchive.org/pow/S2B/cSt_2B_MilInt1Nov45.htm)
 
+### Dwa kucyki i klacz
+
+7 lutego 1945 roku front stał już niedaleko, ale z Człuchowa wciąż jeździły pociągi. Tylko blisko, i nikt nie umiał powiedzieć, czy będzie przesiadka. Zapisała to kobieta, która uciekała spod Bydgoszczy i utknęła w [Debrznie](https://adamzorib.github.io/debrzno/#dziennik1945). Przywieźli ją żołnierze ciężarówką, razem z innymi uciekinierami. W komendanturze, czyli wojskowym urzędzie miasta, też nic pewnego jej nie powiedziano. [759](https://archive.org/details/courage_202505)
+
+Na dworcu spotkała trzy kobiety. Chciały wyjechać pociągiem i nie wiedziały, co zrobić z końmi i wozem. Ona nie miała koni, bo zabrali je radzieccy żołnierze. Kupiła dwa kucyki i klacz, a wóz dołożono jej za darmo. O zakupie opowiedziała już z pamięci, bo zapiski w tym miejscu się urywają. [759](https://archive.org/details/courage_202505)
+
 ### Ostatnie zdjęcie
 
 20 lutego 1945 roku, około południa, nad miastem przeleciał samolot i zrobił zdjęcia. Rynek i ulice wyglądają na nich na całe. Na jeziorze leży chyba lód. [148](https://www.digitale-sammlungen.de/de/view/bsb00093288?page=144) Zdjęć nie pokazujemy, bo nie mamy do nich praw.
@@ -1766,7 +1778,7 @@ Na jednym z nich, przy szosie do Kołdowa, widać półkole baraków wokół pu
 
 24 lutego ruszyła radziecka 19. Armia. Pod Człuchowem broniono się szczególnie zacięcie. Niemcy uderzyli na nią pułkiem piechoty i osiemnastoma czołgami i działami pancernymi. Walka trwała cztery godziny. [117](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Dzień później Rosjanie byli już nad jeziorem, na skraju miasta. [117](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
-Kiedy weszli do środka? Radziecka historia tej bitwy podaje 26 lutego. [117](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Miasto obchodzi rocznicę 27 lutego. [244](https://czluchow.eu/print/pdf/node/393) Człowiek, który był wtedy dzieckiem i mieszkał w Człuchowie, pamiętał noc z 26 na 27. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) Może wszyscy mają rację.
+Kiedy weszli do środka? Radziecka historia tej bitwy podaje 26 lutego. [117](http://militera.lib.ru/h/zavialov_kalyadin/04.html) Miasto obchodzi rocznicę 27 lutego. [244](https://czluchow.eu/print/pdf/node/393) Człowiek, który był wtedy dzieckiem i mieszkał w Człuchowie, pamiętał noc z 26 na 27. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) Może wszyscy mają rację. 27 lutego wieczorem Człuchów wymieniono w Moskwie w rozkazie o zdobytych miastach, razem z Czarnem, Rzeczenicą, Białym Borem i Bobolicami. [760](https://archive.org/details/194550_6300)
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mieszkańców Człuchowa, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. To dentysta, doktor Johannes Schrammen, elektromonter Fritz Roeck, ślusarz maszynowy Aloysius Weiland, robotnik leśny Otto Bartmann i rolnicy Paul Gabriel i Bernhard Wolff. Mieli około czterdziestu lat, dentysta 48. Ślad po trzech z nich urywa się w samym mieście. [301](https://archive.org/details/vc-vermiss/page/n4)
 
@@ -2030,6 +2042,8 @@ W połowie 1945 roku było tu 1307 Polaków i 2300 Niemców. Pod koniec roku 
 
 Najwięcej osadników przyszło z bliska, z Pomorza. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) Inni jechali z Inowrocławia, Bydgoszczy, Wileńszczyzny i Wołynia. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Transport spod Wilna miał prawie trzydzieści wagonów. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
+Kto wtedy rządził? Gazeta z 1965 roku pisze, że pierwszym starostą, czyli szefem powiatu, był Zych, który przyjechał z Warszawy. Imienia nie podała. Po nim był magister Alojzy Kowalski. Zaraz po zajęciu miasta był tu też radziecki komendant wojenny, major Głazaczow. Pisownia nazwiska jest niepewna. Gazeta chwaliła go, że szybko uruchomił młyn i piekarnię. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) W 1965 roku o radzieckim wojsku wolno było pisać tylko dobrze. Kto był pierwszym burmistrzem, nie wiemy.
+
 ### Karabin i trzy naboje
 
 Jeden z osadników przyjechał 6 sierpnia 1945 roku. Zamieszkał w domu bez okien i drzwi. Sam je dorobił. Chciał jechać dalej, ale urzędnik mu nie pozwolił. Wysłano go na pół roku do gorzelni między Białym Borem a Szczecinkiem, żeby ją uruchomił. Rosjanie przyjeżdżali tam po spirytus. Kilka razy padły strzały. Do ochrony gorzelni dostał stary niemiecki karabin i trzy naboje. Musiał podpisać, że „żadnego Ruskiego nie zastrzeli”. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
@@ -2041,6 +2055,8 @@ W zakładzie energetycznym nie było pieniędzy na wypłaty. Zamiast nich ludzi
 Helena Barańska była zawodową śpiewaczką. Z Bydgoszczy jechała tu cały dzień. Przez kilka miesięcy nie rozpakowywała rzeczy. Mąż poradził jej, żeby się czymś zajęła. Założyła zespół teatralny i wystawiła „Dzieje Polski”. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858) [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59845)
 
 Zdzisław Matyla miał dwadzieścia trzy lata. W Chojnicach koledzy odradzali mu Człuchów, bo to „zapadła dziura”. Został. Pracował przy urządzeniach radiowych na wieży zamku i z góry robił zdjęcia miasta. Po kilku latach porównał je i zobaczył, jak wszystko się zmienia. Zaczął fotografować to, co mogło zniknąć. Prowadził też kronikę miasta. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+Zimą 1945/1946 roku, koło północy, niedaleko ulicy Dworcowej wybuchł pożar. W mieście nie było żadnego sprzętu do gaszenia, a jezioro zamarzło. Kobiety pobiegły tam z wiadrami i ktoś wyrąbał dziurę w lodzie. Barańska załatwiła wóz z beczką na wodę, ciągnięty przez konie. Potem weszła na piętro palącego się domu i wyniosła kilkumiesięczne dziecko. Mieszkało u niej około tygodnia, a ona została jego matką chrzestną. Po latach dostała za to medal. Opowiedziała to gazecie w 2000 roku. [232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59858)
 
 ### Snopy na plecach
 
@@ -2124,7 +2140,7 @@ W czerwcu 1966 roku mieszkaniec Człuchowa napisał do gazety, że „syrena�
 
 W grudniu 1970 roku spis powszechny doliczył się w Człuchowie 7455 mieszkańców. Było wtedy w mieście 1395 zarejestrowanych telewizorów i tylko 147 prywatnych telefonów. Kino sprzedało w ciągu roku siedemdziesiąt tysięcy biletów. To ponad dziewięć na osobę. Po ulicach jeździły dwadzieścia cztery prywatne taksówki, a w granicach miasta wciąż było 289 gospodarstw rolnych. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
-W 1968 roku miasto nagle zmalało. Z 5193 hektarów zostało 1204. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Zniknęło też 160 budynków, a rok później ubyło tysiąc mieszkańców. Najpewniej przesunięto granicę i oddano sąsiednim wsiom pola razem z domami.
+1 stycznia 1969 roku miasto nagle zmalało. Z 5193 hektarów zostało 1204. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Rząd przesunął granicę i oddał pola i lasy sąsiednim gromadom, czyli ówczesnym małym gminom. Najwięcej dostało Chrząstowo. Przeszło do niego dziesięć miejscowości, które wcześniej należały do miasta: Dąbki, Gozdnica, [Kołdowo](https://adamzorib.github.io/koldowo/), Murzynowo, Nowosiółki, Piaskowo, [Sieroczyn](https://adamzorib.github.io/sieroczyn/), Skórzewo, Śniaty i Zbrzyca. [758](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) Miastu ubyło 160 budynków i około tysiąca mieszkańców. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Tego samego dnia zmniejszono też [Debrzno](https://adamzorib.github.io/debrzno/#mniejsze1969). [758](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 ### Trzecia złota księga
 
@@ -2196,7 +2212,7 @@ W lutym 2000 roku miasto chciało wyciąć czterdzieści kasztanowców przy ul
 
 ### Burmistrz na diecie
 
-W tym samym roku radni pokłócili się z burmistrzem Leopoldem Szrederem. W czerwcu zabrakło im jednego głosu, żeby go odwołać. W lipcu obcięli mu więc pensję do 1402 złotych brutto. [257](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) „Ja będę pracował nawet za darmo”, odpowiedział. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59872) Mieszkańcy próbowali z kolei odwołać radę. Do referendum poszły 1904 osoby, za mało, żeby było ważne. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59931)
+W tym samym roku radni pokłócili się z burmistrzem Leopoldem Szrederem. W czerwcu zabrakło im jednego głosu, żeby go odwołać. [257](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) W lipcu obcięli mu więc pensję do 1402 złotych brutto. „Ja będę pracował nawet za darmo”, odpowiedział. [253](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59872) Mieszkańcy próbowali z kolei odwołać radę. Do referendum poszły 1904 osoby, za mało, żeby było ważne. [254](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59931)
 
 W grudniu rada zebrała się na siedem minut. Potem, na polecenie burmistrza, nie wpuszczono do ratusza klubu radnych na umówiony opłatek. Spotkali się w restauracji. [255](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59942) [256](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59944) Tuż przed świętami burmistrz stracił stanowisko. [257](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
@@ -2678,6 +2694,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1938** — Rodzina Leibholzów na liście osób, którym odebrano obywatelstwo. [536](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FKP4JHS47B2JLSF3NW5SCQA3FLA4Z5UH?issuepage=1)
 
+**28 VI 1939** — Aresztowanie Gerarda Wojciechowskiego. Dwa tygodnie siedzi w Człuchowie. [762](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
+
 **13 VIII 1939** — Pochód pięciuset studentów po żniwach. [526](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4PJSG6PEMXSUFPE74RLBWOKISIVOBON?issuepage=7)
 
 **II 1940** — Koniec gminy żydowskiej. [177](https://spurenimvest.de/2023/06/16/weile-johanna/)
@@ -2698,6 +2716,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1943** — Gestapo ogłasza, że zabiera majątek Hanny Jahn. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1)
 
+**7 II 1945** — Z Człuchowa jeszcze jeżdżą pociągi. [759](https://archive.org/details/courage_202505)
+
 **26/27 II 1945** — Miasto zajmuje 19. Armia. [117](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
 
 **IX 1945** — Polska szkoła i liceum. [231](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
@@ -2711,6 +2731,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1947** — Akcja „Wisła”, 22 transporty do powiatu. [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
 **11 IX 1967** — Siatkarki Polski wygrywają z ZSRR 3:2. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66749)
+
+**1 I 1969** — Miasto traci Kołdowo, Sieroczyn i osiem innych miejscowości. [758](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 **II 1972** — Stacja benzynowa z plastiku. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
 
@@ -2730,7 +2752,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Ile osób mieszkało w Człuchowie?
 
-*Miasto w ówczesnych granicach. Po 1923 roku razem z Kołdowem, po 1968 roku na znacznie mniejszym obszarze*
+*Miasto w ówczesnych granicach. Po 1923 roku razem z Kołdowem, od 1969 roku na znacznie mniejszym obszarze*
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
@@ -2906,9 +2928,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Käthe i Hans Leibholz, Edith Landshut, Hanna Jahn** — urodzeni w Człuchowie, w spisach urzędowej gazety
 
+**Gerard Wojciechowski** — szewc z Konarzyn, pracował dla polskiego wywiadu
+
 **Zander i Bertha Kirsch, Fritz Honig** — poszukiwani po wojnie
 
 **Józef Michalak** — przyjechał w czerwcu 1945 roku
+
+**Zych i Alojzy Kowalski** — pierwsi starostowie po 1945 roku
+
+**major Głazaczow** — pierwszy radziecki komendant
 
 **Helena Barańska** — śpiewaczka, założyła teatr
 
@@ -2942,7 +2970,7 @@ Miasto między jeziorami. W 1939 roku 6029 mieszkańców. [135](http://maps.ma
 
 ### Kołdowo (Kaldau)
 
-W 1923 roku włączone do miasta. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+W 1923 roku włączone do miasta. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) Od 1 stycznia 1969 roku znów poza miastem. [758](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
 ### Rychnowy (Richnau)
 
@@ -5288,6 +5316,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 757. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
    S. 22: podział żydowskiego związku pomocy z siedzibą w Pile, ważny od 24 września 1937 roku. Schlochau jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
+
+758. [Dziennik Ustaw 1968, nr 45, poz. 331](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) · PL  
+   S. 511–513: rozporządzenie z 10 grudnia 1968 roku o zmianie granic miast, punkt 2 o Człuchowie. Obowiązywało od 1 stycznia 1969 roku. — Odczyt ze skanu · XII 2026
+
+759. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, około 1980 roku](https://archive.org/details/courage_202505) · DE  
+   S. 37 (plik courage_sh03): dziennik podpisany Anita M., wpis z 7 lutego 1945 roku o dworcu w Człuchowie. — Odczyt ze skanu · XII 2026
+
+760. [„Prawda”, Moskwa, nr 50, 28 II 1945](https://archive.org/details/194550_6300) · RU  
+   S. 1: rozkaz z 27 lutego 1945 roku z listą pięciu zdobytych miast — Tekst rozpoznany maszynowo · XII 2026
+
+761. [Wikipedia niemiecka, hasło Udo von Alvensleben (Politiker)](https://de.wikipedia.org/wiki/Udo_von_Alvensleben_(Politiker)) · DE  
+   Od czerwca 1935 roku zastępca landrata w Człuchowie, od listopada 1936 roku landrat, do kwietnia 1940 roku — Opracowanie wtórne · odczyt XII 2026
+
+762. [K. Tyborski, Krótka działalność agenta wywiadu z Konarzyn, „Osorya” nr 2 (5), 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) · PL  
+   S. 16–17: Gerard Wojciechowski, zadania w 1939 roku, areszt w Człuchowie i dalsze losy — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
