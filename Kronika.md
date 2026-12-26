@@ -608,6 +608,8 @@ W kwietniu 1897 roku gazeta napisała o dawnym uczniu, czeladniku szewskim. P
 
 2 września 1900 roku do Człuchowa zjechało 250 dorosłych głuchych. Było wśród nich osiem małżeństw. W kościele odprawiono dla nich nabożeństwo z komunią, a potem wszyscy zjedli razem obiad w restauracji w lasku. [415](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_206_260882/page/n4)
 
+Takie święto zapowiedziano też na 14 sierpnia 1910 roku. Kto chciał jechać tańszym biletem, musiał napisać do dyrektora zakładu. Podawał nazwisko, zawód, wyznanie i stację, z której ruszy. [478](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_164_165291/page/n1)
+
 ![Dwadzieścia pięć lat szkoły](assets/glusi1899.webp)
 
 Pierwsze ćwierćwiecze zakładu dla głuchoniemych: 679 uczniów. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
@@ -677,6 +679,8 @@ W marcu 1891 roku gotowa była nowa szosa z Człuchowa do Debrzna. Jedna [pro
 ### Szkoła tylko na zimę
 
 W październiku 1885 roku otwarto szkołę rolniczą. Uczyła od połowy października do połowy kwietnia, kiedy w polu nie ma pracy. Kurs kosztował 20 marek. Uczniowie mieszkali u mieszczan za 30 marek miesięcznie, czyli stancja była droższa od nauki. [124](https://www.digitale-sammlungen.de/de/view/bsb11795212?page=100)
+
+W niedzielę 26 czerwca 1910 roku szkoła świętowała dwadzieścia pięć lat. Dawni uczniowie założyli z tej okazji związek „Agronomia”. Od razu zapisało się blisko sto osób. Przewodniczącym został dyrektor Scheringer, a jego zastępcą Semrau, właściciel majątku z [Ględowa](https://adamzorib.github.io/gledowo/). [476](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5)
 
 ### Hurra pod lasem
 
@@ -832,6 +836,8 @@ Doktor Kersten był landratem, czyli starostą, przez ponad jedenaście lat. By�
 
 W powiecie go żałowano. Wydział powiatowy ogłosił w gazecie, że cały powiat bardzo ubolewa nad tą stratą. Napisał, że Kersten tak samo traktował biednych i bogatych. [402](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_218_259463/page/n4) Założył spółkę, która sprzedawała bydło rolników i miała już prawie tysiąc członków. [407](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_305_259551/page/n1) Na pożegnalny prezent zebrano 2500 marek. [405](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_250_259494/page/n4) Bez pracy nie został długo. 24 listopada rada Torunia wybrała go na pierwszego burmistrza. Dostał 29 głosów, a toruński burmistrz Stachowitz pięć. [406](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_278_259522/page/n1)
 
+Przed wyborem kilku radnych z Torunia przyjechało do Człuchowa, żeby o niego wypytać. Usłyszeli, że w powiecie bardzo go lubią. Rządził Toruniem ponad dziesięć lat. Zmarł tam 26 maja 1910 roku. Miał 52 lata. [477](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_122_165235/page/n1)
+
 ### Cielę i pies
 
 Jesienią 1899 roku leśnikowi miejskiemu Schröderowi z zabudowań pod Człuchowem padły szczenięta suki myśliwskiej. Suka zaczęła chodzić do obory i karmić cielę. Robiła to przez cztery tygodnie. [408](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521/page/n4)
@@ -982,11 +988,43 @@ W lipcu 1908 roku w Jeziorze Człuchowskim topili się dwaj chłopcy, którzy
 
 Na przełomie 1909 i 1910 roku teatr Wünsche grał w Człuchowie przez dziesięć tygodni. Bilety dobrze się sprzedawały, ale aktorzy prawie nie dostawali pieniędzy. 11 stycznia pani Wünsche potajemnie wyjechała. Aktorzy zostali w wielkiej biedzie. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) Co było z nimi dalej, nie wiemy.
 
-We wrześniu tego samego roku miasto wybrało nowego burmistrza. Z trzech ostatnich kandydatów wygrał Ziegert z Tegla pod Berlinem. Wcześniej był kontrolerem w kasie. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) W lipcu 1912 roku miastem kierował tymczasowo Hinz. Następny burmistrz był już wybrany, ale czekał na zatwierdzenie. Potem Hinz miał pojechać do [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca), też w zastępstwie. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_160_166645/page/n1) Co stało się z Ziegertem, nie wiemy.
+### Ponad sto trzydzieści podań
+
+Wiosną 1910 roku burmistrzem Człuchowa był doktor Strauß, z wykształcenia prawnik. W kwietniu Krosno Odrzańskie, po niemiecku Krossen, wybrało go na swojego burmistrza. Wygrał 12 głosami do 10. [470](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_094_165119/page/n5) Strauß chciał jednak zostać w Człuchowie, jeśli dostanie podwyżkę. [469](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1) Czy rada się zgodziła, gazeta nie napisała. 1 lipca wyjechał. [473](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_202_165329/page/n5)
+
+W czerwcu miasto ogłosiło, ile dostanie następca: 3000 marek na początek, a co trzy lata o 300 więcej, aż do 3900. Do tego mieszkanie za darmo i ogród. [471](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_145_165266/page/n1) W lipcu gazeta pisała o 136 podaniach, [472](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_176_165303/page/n1) w sierpniu o 131. [473](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_202_165329/page/n5) Najlepszych szukało pięciu radnych. [472](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_176_165303/page/n1) Zostało trzech i każdy miał się pokazać osobiście. [473](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_202_165329/page/n5)
+
+We wrześniu wygrał kontroler kasy z Tegla pod Berlinem. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) W listopadzie naczelnik rejencji go zatwierdził. [474](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_273_165421/page/n1) Wrześniowa gazeta nazywa go Ziegert, [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) listopadowa Arno Ziegler. [474](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_273_165421/page/n1) Urząd i miejsce się zgadzają, więc to najpewniej ten sam człowiek, a w druku jest pomyłka. Która forma jest dobra, nie wiemy.
+
+![Ziegert czy Ziegler?](assets/u_burmistrz1910.webp)
+
+Dwie wiadomości z Człuchowa. We wrześniu nowy burmistrz nazywa się Ziegert, w listopadzie Ziegler. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) [474](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_273_165421/page/n1)
+
+W lipcu 1912 roku miastem kierował tymczasowo Hinz. Następny burmistrz był już wybrany, ale czekał na zatwierdzenie. Potem Hinz miał pojechać do [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca), też w zastępstwie. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_160_166645/page/n1) Możliwe, że to ten sam Hinz, który w 1910 roku zastępował burmistrza [Debrzna](https://adamzorib.github.io/debrzno/#matz1912). Imienia gazeta nie podała. Nie wiemy, kiedy i dlaczego odszedł burmistrz z Tegla.
+
+### Piec pod ziemią
+
+Wiosną 1910 roku robotnicy kopali piwnicę u kupca B. Soldina. Głęboko w ziemi trafili na dobrze zbudowany piec. Dawniej prowadziły do niego podziemne korytarze. W palenisku leżały zardzewiałe strzemiona, noże, narzędzie podobne do topora i kilofa oraz inne rzeczy z żelaza. Obok były kości i popiół. Gazeta przypuszczała, że wszystko pochodzi z czasów krzyżackich. [475](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_105_165218/page/n5)
+
+![„Eine gut eingerichtete Ofenanlage”](assets/u_piec1910.webp)
+
+Po polsku: dobrze urządzony piec. Wiadomość z Człuchowa z 3 maja. [475](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_105_165218/page/n5)
+
+Gdzie kopano, gazeta nie napisała. Pięć lat wcześniej Lewin Soldin postawił dom towarowy naprzeciwko kościoła. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Czy byli rodziną, nie wiemy.
+
+### Woda z jeziora
+
+Jesienią 1910 roku wielu ludzi w Człuchowie zachorowało na tyfus. W październiku gazeta podała, skąd to się najpewniej wzięło. Ludzie pili wodę z jeziora, a do jeziora spływały brudy z rzeźni. Gazeta dodała, że zrobiono już to, co trzeba. [479](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_238_165375/page/n5) Co dokładnie zrobiono i ilu było chorych, nie napisała.
+
+### Dom od pastora
+
+1 listopada 1910 roku wieczorem ewangelicy poświęcili w Człuchowie nowy dom gminny. Zrobił to superintendent Barkowski z [Debrzna](https://adamzorib.github.io/debrzno/). Miały tam być lekcje przed konfirmacją, spotkania młodzieży i wieczory dla rodzin. [480](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5)
+
+Dom zbudował za własne pieniądze pastor Böttcher. Gminie wynajął go tanio. [480](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5) To najpewniej ten sam pastor, który w 1899 roku ratował w jeziorze aktora. [388](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_164_259409/page/n1) Gdzie stał ten dom, gazeta nie napisała.
 
 ### Strzemiona pod paleniskiem
 
-W styczniu 1911 roku gazeta napisała o znalezisku z Człuchowa. Pod starym paleniskiem leżały halabardy, topory z młotem po drugiej stronie, strzemiona i części broni palnej. Gazeta uznała, że to rzeczy z czasów rycerzy. Wszystko dostało miasto. [452](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) W jakim domu było palenisko i gdzie ta broń jest dzisiaj, nie wiemy.
+W styczniu 1911 roku gazeta napisała o znalezisku z Człuchowa. Pod starym paleniskiem leżały halabardy, topory z młotem po drugiej stronie, strzemiona i części broni palnej. Gazeta uznała, że to rzeczy z czasów rycerzy. Wszystko dostało miasto. [452](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) Może chodziło o piec u kupca Soldina. Tam też były strzemiona i coś podobnego do topora. Domu ani nazwiska gazeta tym razem nie podała, więc pewności nie ma. Gdzie ta broń jest dzisiaj, nie wiemy.
 
 W kwietniu gazeta doniosła o czymś dużo starszym. Na południowym zboczu wzgórza Kaffkenberg miał ziemię rolnik Spors, mieszczanin z Człuchowa. Odsłonięto tam pradawny grób z trzema urnami. Ktoś obszedł się z nimi nieostrożnie i wszystkie się potłukły. [453](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_095_166192/page/n5)
 
@@ -1800,7 +1838,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 I 1910** — Pani Wünsche potajemnie wyjeżdża i zostawia aktorów bez pieniędzy. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
 
-**IX 1910** — Miasto wybiera Ziegerta na burmistrza. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
+**IV 1910** — Krosno Odrzańskie wybiera na burmistrza doktora Straußa z Człuchowa. [470](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_094_165119/page/n5)
+
+**V 1910** — Gazeta pisze o piecu, który znaleziono głęboko pod ziemią u kupca Soldina. [475](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_105_165218/page/n5)
+
+**26 VI 1910** — Szkoła rolnicza ma dwadzieścia pięć lat. Dawni uczniowie zakładają związek „Agronomia”. [476](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5)
+
+**IX 1910** — Rada wybiera na burmistrza kontrolera kasy z Tegla. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
+
+**X 1910** — Tyfus w mieście. Gazeta wskazuje na wodę z jeziora. [479](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_238_165375/page/n5)
+
+**1 XI 1910** — Poświęcenie domu gminnego ewangelików. [480](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5)
 
 **I 1911** — Gazeta pisze o starej broni spod paleniska. [452](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
 
@@ -1991,6 +2039,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Max Tartara** — adwokat i notariusz, uciekł w 1896 roku, zmarł w więzieniu w 1901 roku
 
 **Detloff Klatt** — syn burmistrza, pastor, autor książki o ludziach po wyroku
+
+**Strauß** — burmistrz do lipca 1910 roku
+
+**Ziegert albo Arno Ziegler** — burmistrz wybrany we wrześniu 1910 roku
 
 **Bernhard Caminer i Felix Finder** — urodzeni w Człuchowie w latach sześćdziesiątych XIX wieku
 
@@ -3535,6 +3587,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 468. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
    Wiadomość z Człuchowa z 10 maja: mieszkańcy usuwają paliki planowanej kolei Człuchów–Słosinko — Odczyt ze skanu · XII 2026
+
+469. [„Die Presse”, Toruń, nr 89, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1) · DE  
+   Wiadomość z Człuchowa z 14 kwietnia: burmistrz Strauß wybrany w Krośnie Odrzańskim, chce podwyżki — Odczyt ze skanu · XII 2026
+
+470. [„Die Presse”, Toruń, nr 94, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_094_165119/page/n5) · DE  
+   Wiadomość z Człuchowa z 20 kwietnia: Krosno Odrzańskie wybrało Straußa 12 głosami do 10 — Odczyt ze skanu · XII 2026
+
+471. [„Die Presse”, Toruń, nr 145, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_145_165266/page/n1) · DE  
+   Wiadomość z Człuchowa z 21 czerwca: ogłoszenie o wolnym miejscu burmistrza — Odczyt ze skanu · XII 2026
+
+472. [„Die Presse”, Toruń, nr 176, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_176_165303/page/n1) · DE  
+   Wiadomość z Człuchowa z 27 lipca: 136 podań — Odczyt ze skanu · XII 2026
+
+473. [„Die Presse”, Toruń, nr 202, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_202_165329/page/n5) · DE  
+   Wiadomość z Człuchowa z 26 sierpnia: 131 podań, trzech kandydatów, wyjazd Straußa — Odczyt ze skanu · XII 2026
+
+474. [„Die Presse”, Toruń, nr 273, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_273_165421/page/n1) · DE  
+   Wiadomość z Człuchowa z 20 listopada: Arno Ziegler zatwierdzony na burmistrza — Odczyt ze skanu · XII 2026
+
+475. [„Die Presse”, Toruń, nr 105, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_105_165218/page/n5) · DE  
+   Wiadomość z Człuchowa z 3 maja: piec pod ziemią u kupca Soldina — Odczyt ze skanu · XII 2026
+
+476. [„Die Presse”, Toruń, nr 150, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) · DE  
+   Wiadomość z Człuchowa z 27 czerwca: dwadzieścia pięć lat szkoły rolniczej — Odczyt ze skanu · XII 2026
+
+477. [„Die Presse”, Toruń, nr 122, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_122_165235/page/n1) · DE  
+   Nekrolog doktora Kerstena z życiorysem i zawiadomienie rodziny — Odczyt ze skanu · XII 2026
+
+478. [„Die Presse”, Toruń, nr 164, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_164_165291/page/n1) · DE  
+   Wiadomość z Człuchowa z 14 lipca: zapowiedź święta kościelnego dla głuchych — Odczyt ze skanu · XII 2026
+
+479. [„Die Presse”, Toruń, nr 238, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_238_165375/page/n5) · DE  
+   Wiadomość z Człuchowa z 7 października: tyfus i woda z jeziora — Odczyt ze skanu · XII 2026
+
+480. [„Die Presse”, Toruń, nr 261, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5) · DE  
+   Wiadomość z Człuchowa z 2 listopada: nowy dom gminny ewangelików — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
