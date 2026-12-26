@@ -1048,6 +1048,18 @@ Rzemieślnicy opowiedzieli gazecie, skąd wziął się strajk. Wiosną 1912 rok
 
 Po polsku: siedmiomiesięczny strajk szkolny, udany. Głos ze zjazdu rzemieślników. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6)
 
+### Cechy tracą egzaminy
+
+Na tym samym zjeździe w Kwidzynie mówiono o cechach, czyli związkach majstrów. Cechy egzaminowały uczniów, którzy kończyli naukę. Przewodniczący podał, że około 50 cechów straciło to prawo. Były wśród nich cechy z Człuchowa i [Czarnego](https://adamzorib.github.io/czarne/miasto/). [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6) Których zawodów, gazeta nie pisze.
+
+![„Darunter die in Tuchel, Schlochau”](assets/u_cechy1913.webp)
+
+Po polsku: wśród nich te w Tucholi i Człuchowie. Chodzi o cechy bez prawa do egzaminów. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6)
+
+Głos zabrał Kirstein z Człuchowa. Przyznał, że obok dobrych komisji są też złe. Jego zdaniem nie wolno jednak odbierać prawa od razu, bez ostrzeżenia. Przedstawiciel z Gdańska podał powód: niekorzystny raport wysłannika ministra. Według raportu egzaminatorzy czasem nie przychodzili albo bardzo się spóźniali. Zjazd jednogłośnie zaprotestował przeciw odbieraniu tego prawa. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6)
+
+W styczniu 1913 roku pisano, że Kirstein z magistratu przeniósł się do Wąbrzeźna. [448](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Czy w Kwidzynie mówił ten sam człowiek, nie wiemy. Nie wiemy też, czy cechy odzyskały prawo do egzaminów.
+
 ### Czterdziestu uczniów
 
 Zimowa szkoła rolnicza działała dalej. Jej dyrektor Scheringer zmarł najpóźniej w marcu 1912 roku. 26 marca wspomniano go w Gdańsku na zebraniu izby rolniczej. Wszyscy wstali, żeby uczcić jego pamięć. [442](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_074_166559/page/n1) 23 października 1913 roku zaczął się nowy kurs. Przyszło na niego czterdziestu uczniów. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
@@ -1747,6 +1759,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1913** — Strajkuje prawie trzy czwarte uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9)
 
 **5 X 1913** — Rzemieślnicy mówią, że strajk trwał siedem miesięcy i się udał. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6)
+
+**5 X 1913** — Kirstein z Człuchowa broni w Kwidzynie cechów, które straciły prawo do egzaminów. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6)
 
 **23 X 1913** — Szkoła zimowa zaczyna kurs, uczniów jest czterdziestu. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
 
@@ -3387,7 +3401,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Człuchowa z 25 lutego: wykłady dla rolników — Odczyt ze skanu · XII 2026
 
 451. [„Die Presse”, Toruń, nr 235, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6) · DE  
-   Sprawozdanie ze zjazdu rzemieślników w Kwidzynie 5 października (początek na stronie n5): jak skończył się strajk w Człuchowie — Odczyt ze skanu · XII 2026
+   Sprawozdanie ze zjazdu rzemieślników w Kwidzynie 5 października (początek na stronie n5): jak skończył się strajk w Człuchowie i które cechy straciły prawo do egzaminów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
