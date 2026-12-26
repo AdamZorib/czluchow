@@ -14,7 +14,7 @@ Czasem podaje się rok 1187. W 1830 roku Benwitz z Chojnic powtórzył za sta
 
 ### Pierwszy komtur
 
-W styczniu 1323 roku Prus o imieniu Mylosz dostał w Człuchowie dokument na dziesięć łanów ziemi. Miał za to stawiać się konno i w pancerzu, gdy wezwą go bracia z zamku. Dokument wspomina Ludwika von Liebenzell, „niegdyś komtura w Człuchowie, świętej pamięci”. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) mieszkał więc tutaj najpóźniej na początku lat dwudziestych XIV wieku.
+W styczniu 1323 roku Prus o imieniu Mylosz dostał w Człuchowie dokument na dziesięć łanów ziemi. Miał za to stawiać się konno i w pancerzu, gdy wezwą go bracia z zamku. Ta ziemia leżała w Mąkowie, koło [Dębnicy](https://adamzorib.github.io/debnica/#mankowo1323). [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dokument wspomina Ludwika von Liebenzell, „niegdyś komtura w Człuchowie, świętej pamięci”. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) mieszkał więc tutaj najpóźniej na początku lat dwudziestych XIV wieku.
 
 Kiedy zaczęto budowę, nie wiemy. W 1325 roku ludzie, którym nadano ziemię w jednej z nowych wsi, mieli obowiązek pomagać „przy budowie naszego domu w Człuchowie”. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1348 roku świadkiem umowy był na zamku brat Jan z Frankfurtu, „mistrz od kamieni”. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Budowa pewnie jeszcze wtedy trwała.
 
