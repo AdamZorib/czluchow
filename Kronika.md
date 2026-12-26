@@ -1200,7 +1200,7 @@ Najstarszym członkiem był właściciel browaru Ley. Dostał dyplom. Potem w l
 
 ### Druga linia
 
-1 września 1902 roku ruszył pierwszy kawałek nowej kolei. Szyny zaczęto układać 9 czerwca. [748](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_138_163987/page/n4) Tor prowadził z Człuchowa przez [Kiełpin](https://adamzorib.github.io/kielpin/) i [Polnicę](https://adamzorib.github.io/polnica/) do Ciecholew. Miał ponad siedemnaście kilometrów. Na razie wożono nim tylko towary, całymi wagonami. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
+1 września 1902 roku ruszył pierwszy kawałek nowej kolei. Szyny zaczęto układać 9 czerwca. [748](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_138_163987/page/n4) Tor prowadził z Człuchowa przez [Kiełpin](https://adamzorib.github.io/kielpin/) i [Polnicę](https://adamzorib.github.io/polnica/) do stacji Zechlau koło [Sąpolna](https://adamzorib.github.io/sapolno/#ulrichsdorf1928). Miał ponad siedemnaście kilometrów. Na razie wożono nim tylko towary, całymi wagonami. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
 
 Od 1 listopada jeździły też pociągi z podróżnymi, już na całej linii, przez [Przechlewo](https://adamzorib.github.io/przechlewo/#kolej) aż do Słosinka. [699](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [700](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J5TVGHWHLUS5AHXRNA55NL6ZXWGAG7K7?issuepage=1) [750](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Sześć lat wcześniej komisja chciała zacząć tę linię w Brzeźnie, a nie w Człuchowie. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
@@ -2522,7 +2522,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21–22 VI 1902** — Zjazd gimnastyków i dwadzieścia pięć lat miejscowego towarzystwa. [746](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_146_163997/page/n4)
 
-**1 IX 1902** — Rusza kolej z Człuchowa do Ciecholew, na razie dla towarów. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
+**1 IX 1902** — Rusza kolej z Człuchowa do stacji Zechlau koło Sąpolna, na razie dla towarów. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
 
 **1 XI 1902** — Otwarcie ostatniego odcinka kolei przez Przechlewo. Rusza ruch pasażerów. [751](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [750](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
@@ -5108,7 +5108,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: Kersten dostał 275 z 539 głosów, Wolszlegier 200, Gehrt 64. — Odczyt ze skanu · XII 2026
 
 698. [Deutscher Reichsanzeiger, 30 VIII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1) · DE  
-   S. 1: od 1 września odcinek Człuchów–Ciecholewy, 17,60 km, tylko dla towarów. — Odczyt ze skanu · XII 2026
+   S. 1: od 1 września odcinek od Człuchowa do stacji Zechlau koło Sąpolna, 17,60 km, tylko dla towarów. — Odczyt ze skanu · XII 2026
 
 699. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
    S. 28: od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
@@ -5267,7 +5267,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
 
 751. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
-   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli Ciecholewy–Nowa Brda: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
+   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli od stacji Zechlau (później Ulrichsdorf) do Nowej Brdy: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
 
 752. [„Die Presse”, Toruń, nr 302, 25 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_302_164289/page/n4) · DE  
    Wiadomość z Chojnic z 22 grudnia: wyrok na dyrektora teatru Konrada Niedta — Odczyt ze skanu · XII 2026
