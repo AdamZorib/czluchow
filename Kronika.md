@@ -3201,7 +3201,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 205. [„Dziennik Człuchowski”, 7 III 2008, „Historia na kartkach żywnościowych”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497) · PL  
    Wystawa „Człuchów w dokumentach z lat 1945–1950”: dokumenty pisane na odwrocie kartek żywnościowych i plakatów z referendum. — Tekst rozpoznany maszynowo · XII 2026
 
-206. [„Głos Pomorza”, 25 II 1989, wspomnienie robotnika przymusowego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929) · PL  
+206. [„Głos Pomorza”, 1 III 1989, nr 51, wspomnienie robotnika przymusowego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3929) · PL  
    Robotnik przymusowy od 1941 r.: msze dla Polaków, powieszeni jeńcy, powrót 28 II 1945; elektrownia i wypłaty w spirytusie, Niemcy na ul. Jeziornej, Sienkiewicza i Polnej do 1946 r. — Tekst rozpoznany maszynowo · XII 2026
 
 207. [„Głos Pomorza”, 10 V 1985, „Z fototeki Czterdziestolecia”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3395) · PL  
