@@ -1836,6 +1836,12 @@ Ludzie radzili sobie sami. W latach sześćdziesiątych Wacław Włodarczyk gra
 
 Za 1963 rok Człuchów dostał tytuł najgospodarniejszego i najpiękniejszego miasta w województwie. [201](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) Do tego było pół miliona złotych nagrody. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) Ruiny śródmieścia zniknęły na dobre dopiero w latach sześćdziesiątych. Na ich miejscu stanęły bloki, dziś uważane za „nieciekawe”. Tak pisze o nich samo miasto. [243](https://czluchow.eu/print/pdf/node/393) W 1971 roku mieszkańcy sami budowali stadion. Pracowało trzy i pół tysiąca dorosłych i półtora tysiąca młodzieży. Pewien rolnik połamał przy tym wóz. Któregoś dnia miało przyjść czterdzieści pięć osób. Zabrakło jednej, dyrektora banku. Telefonował, że odpracuje następnego dnia. [219](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71017)
 
+### Motocykle w parku
+
+W sierpniu 2001 roku gazeta opisała historię tutejszego motocrossu, czyli wyścigów motocykli po wertepach. Pierwsze zawody w okolicy odbyły się w 1954 roku w [Dębnicy](https://adamzorib.github.io/debnica/#motocross1954). W Człuchowie ścigano się najpierw w parku. Około 1964 roku powstał tor przy ulicy Kamiennej. W latach siedemdziesiątych zawodnicy z Człuchowa należeli do najlepszych w Polsce. [626](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
+W latach osiemdziesiątych zabrakło wyników i pod koniec dekady tor przestał istnieć. Wrócił pod koniec lat dziewięćdziesiątych, na rocznicę praw miejskich. Pierwsze od dwudziestu lat zawody obejrzało około trzech tysięcy osób. [626](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Całą tę historię znamy tylko z jednego, życzliwego artykułu.
+
 ### Egzamin z urzędu
 
 W 1966 roku „ojcowie miasta” urzędowali tak ciasno, że interesanci nie mieli gdzie czekać. W sierpniu położono fundamenty nowego biurowca obok sądu. Pomagać mieli też uczestnicy kursów rzemieślniczych. Budowa urzędu była ich próbą na egzaminie na czeladnika. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66284)
@@ -1957,6 +1963,10 @@ Gazeta podała dokładną godzinę. 31 marca 2006 roku, 16.29, do Chojnic. Pote
 ![Dworzec przed remontem](assets/dworzec2019.webp)
 
 Kwiecień 2019 roku. Zdjęcie: Urząd Miejski w Człuchowie, CC BY-SA 4.0, Wikimedia Commons. [296](https://commons.wikimedia.org/wiki/File:Cz%C5%82uch%C3%B3w_dworzec_kolejowy_rozbi%C3%B3rka.jpg)
+
+W 2008 roku komitet zarzucał staroście, że zespół do spraw kolei, o którym mówił rok wcześniej, w ogóle nie istnieje. Starosta Aleksander Gappa odpowiadał, że jego rolę pełnią wójtowie i burmistrzowie, a na linii Chojnice–Szczecinek przybyła para pociągów. [622](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82541)
+
+W grudniu 2009 roku gazeta podała, że poranny pociąg do Chojnic, o 5.56, przestanie jeździć w soboty i niedziele. Tylko on dawał wtedy rano przesiadkę do Trójmiasta. Komitet mówił, że jeżdżą nim studenci i ludzie do pracy. W zamian dodano pociąg w południe. Urzędnik z Gdańska tłumaczył, że w weekend to lepsza pora. [623](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) Protest poparli burmistrzowie Człuchowa i Czarnego, wójt i sołtysi wsi przy torach. [624](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) Kolej w Gdyni zgadzała się na powrót pociągu w soboty. W niedziele nie, bo rano jeździło nim kilkanaście osób, a w południe ponad dwa razy więcej. W Szczecinie odmówiono całkiem, bo w dni świąteczne jeździło nim mało ludzi i nikt stamtąd się nie skarżył. W lutym 2010 roku komitet interweniował w ministerstwie. [625](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608) Jak się to skończyło, nie wiemy.
 
 ### Obelisk i mapa
 
@@ -2375,6 +2385,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1999** — Powiat wraca. [268](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf)
 
 **XII 2007** — Kamień na dawnym cmentarzu żydowskim. [182](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+
+**XII 2009** — Gazeta: z rozkładu znika poranny pociąg w soboty i niedziele. [623](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
 
 **2013** — Muzeum w zamku. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
 
@@ -4512,6 +4524,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 621. [Sächsische Elbzeitung, 17 IV 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M5R2Z2I6I2PFYC7BCMJ6FFR4A4WHA4DV?issuepage=3) · DE  
    S. 3: lokomotywa przyjechała do Człuchowa bez wagonów. — Odczyt ze skanu · XII 2026
+
+622. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 VIII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82541) · PL  
+   S. 13: spór komitetu obrony linii kolejowych ze starostą. — Tekst rozpoznany maszynowo · XII 2026
+
+623. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) · PL  
+   S. 1: koniec porannego pociągu w weekendy. — Tekst rozpoznany maszynowo · XII 2026
+
+624. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) · PL  
+   S. 6: protest komitetu, burmistrzów, wójta i sołtysów, odpowiedź urzędnika. — Tekst rozpoznany maszynowo · XII 2026
+
+625. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82608) · PL  
+   S. 4: stanowiska kolei i urzędów w Gdyni i Szczecinie. — Tekst rozpoznany maszynowo · XII 2026
+
+626. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001, nr 31 (144)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
+   S. 9: historia człuchowskiego motocrossu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
