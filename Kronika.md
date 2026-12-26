@@ -1916,7 +1916,9 @@ Za „szkołę żydowską” gmina oddawała 24 złote. Tak nazywano wtedy synag
 
 W 1772 roku w mieście żyło 217 Żydów. Mieszkańców było 812. Żydzi żyli głównie z tkania i sprzedaży sukna. [94](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=70) Nowy władca, król Prus Fryderyk II, chciał wygnać z tych ziem Żydów, którzy mieli tylko kilkaset talarów. 5 maja 1773 roku wysłannicy z Człuchowa, [Lędyczka](https://adamzorib.github.io/ledyczek/) i [Czarnego](https://adamzorib.github.io/czarne/miasto/) złożyli prośbę, żeby tego nie robił. Odpowiedź przyszła po tygodniu. Król odmówił. Dał tylko więcej czasu na załatwienie spraw przed wyjazdem. [160](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453)
 
-Ilu ludzi naprawdę musiało wyjechać, nie wiemy. Pięć lat po spisie Żydów było tu około 120, czyli prawie o połowę mniej. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+Ilu ludzi naprawdę musiało wyjechać, nie wiemy. W 1773 roku całe miasto liczyło 553 osoby, a w 1777 roku 597. Żydów było wtedy 118, prawie o połowę mniej niż pięć lat wcześniej. [811](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Czy za każdym razem liczono tak samo, nie wiemy.
+
+W 1777 roku Żydem był prawie co piąty mieszkaniec. W szesnastu miastach z tego zestawienia nie ma większego udziału, choć dla jednego z nich brakuje liczby Żydów. [811](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380)
 
 ### Wezwany do domu na ślub
 
@@ -2522,6 +2524,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 V 1773** — Żydzi proszą króla, żeby ich nie wyganiał. Król odmawia. [160](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=453)
 
+**1777** — Miasto ma 597 mieszkańców, w tym 118 Żydów. [811](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380)
+
 **1786** — Pierwszy z dwóch wielkich pożarów miasta. [73](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
 
 **14 VII 1793** — Płonie prawie całe miasto. [74](https://www.digitale-sammlungen.de/de/view/bsb10014948?page=132)
@@ -2933,6 +2937,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1772 | 812 | W tym 217 Żydów. [94](https://www.digitale-sammlungen.de/de/view/bsb00142266?page=70) |
+| 1773 | 553 | [811](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
+| 1777 | 597 | W tym 118 Żydów. [811](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) |
 | ok. 1800 | 1024 | [95](https://www.digitale-sammlungen.de/de/view/bsb10012519?page=287) |
 | 1816 | 1273 | [107](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n228) |
 | 1835 | 1675 | Podano w opisie prowincji. [100](https://www.digitale-sammlungen.de/de/view/bsb10013868?page=407) |
@@ -5651,6 +5657,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 810. [„Die Presse”, Toruń, nr 198, sierpień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_198_170513/page/n1) · DE  
    Wiadomość z Bytowa z 21 sierpnia o Herbercie Heise i firmie Kriebel z Człuchowa. — Odczyt ze skanu · XII 2026
+
+811. [A. Groth, Die pommerellischen Kleinstädte in den Jahren 1777–1778, „Zeitschrift für Ostmitteleuropa-Forschung” 54, 2005](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) · DE  
+   S. 364, tabela 4: ludność szesnastu miast w 1773 i 1777 roku, z liczbą Żydów. Na podstawie pruskich akt. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
