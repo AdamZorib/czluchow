@@ -252,6 +252,16 @@ Theatrum Europaeum, wielka kronika wojen, opisuje marsz na „Schlochaw” w kw
 
 Konstanty Kościński napisał w 1907 roku, że Szwedzi spalili wtedy Człuchów. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Źródła nie podał. Ani niemieckie, ani polskie relacje z 1627 roku nic o tym nie mówią. [50](https://archive.org/details/theatrum-europaeum-vol-01-1662/page/n1163) [51](https://archive.org/details/pamitnikiokonie00konigoog/page/n28)
 
+### Pod gołym niebem
+
+Dwa lata później cesarz przysłał królowi Polski pomoc przeciw Szwedom. 31 maja 1629 roku feldmarszałek Arnim stanął z dziesięcioma tysiącami ludzi w Czarnem. Czekali tam na niego polscy komisarze. Zapytali, czemu przyprowadził tak mało, skoro obiecał dwadzieścia tysięcy. Odpowiedział, że najpierw musi wiedzieć, czy dostanie żołd za trzy miesiące, jedzenie i paszę. [562](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3P3G45UL5XDVHILMEVO5ZCA4INLALK3?issuepage=4) Inna wiadomość liczyła jego wojsko na piętnaście tysięcy. [563](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OMFUMPX7I43OK4WAUPOCQHMP7ZQ4SDAV?issuepage=1)
+
+![Umowa z marszałkiem](assets/u_marszalek1629.webp)
+
+Cztery punkty umowy z Arnimem i marsz przez „Schlochawa”. Gazeta z Monachium, czerwiec 1629 roku. [562](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3P3G45UL5XDVHILMEVO5ZCA4INLALK3?issuepage=4)
+
+Zapłacono mu za dwa miesiące i spisano umowę. Pierwszy punkt mówił, że żołnierze mają zostać pod gołym niebem, a nie w miastach i wsiach. Potem marszałek ruszył do Człuchowa, a stamtąd do Chojnic. Dalej chciał iść prosto na Toruń. [562](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3P3G45UL5XDVHILMEVO5ZCA4INLALK3?issuepage=4) Czy w Człuchowie dotrzymano pierwszego punktu, gazeta nie mówi. O umowie więcej opowiada [kronika Czarnego](https://adamzorib.github.io/czarne/miasto/#arnim29). Według jej źródeł wojsko wyszło stamtąd już 14 i 15 maja. Skąd ta różnica, nie wiemy.
+
 ### Pięć dni w styczniu
 
 Zimą 1656 roku Szwedzi zajęli prawie całe Prusy Królewskie. Poza Gdańskiem po polskiej stronie zostały tylko trzy twierdze: Malbork, Puck i Człuchów. Zamek bronił się pięć dni. 30 stycznia poddał się pułkownikowi Weissensteinowi. [47](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015)
@@ -285,6 +295,12 @@ Od lewej: Joanna Katarzyna z Radziwiłłów, Anna z Sanguszków i Anna z Myc
 31 października 1658 roku sąd na zamku zajął się sprawą z Debrzna. Tamtejszy sędzia sądził Gertrudę Mettags, kobietę z ludu. Do pomocy wziął trzech prostych mieszczan, a pominął rajców. Rada się poskarżyła. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4)
 
 Zarzut zapisano po łacinie tak dziwnie, że pewnie jest w nim błąd. Najpewniej chodziło o czary albo truciznę. Zamek nie ukarał sędziego. Kazał mu jednak dobrać rajcę i dwóch starszych mieszczan, bo tam, gdzie idzie o ludzkie życie, „trzeba wiele namysłu i rady”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Co się stało z Gertrudą, nie wiemy.
+
+### Konfederaci biorą starostwo
+
+Na początku 1662 roku gazeta w Monachium podała wiadomość znad Odry. Konfederaci usuwali w Polsce dawnych urzędników z dóbr królewskich i kościelnych, także z ceł. Na ich miejsce dawali swoich, którzy mieli się rozliczać przed nimi. W nawiasie dopisano, że „opanowali też starostwo Schlochaw”, czyli człuchowskie. [564](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZ3HZGPGKFGAJ7UHL5CN7I4SEQF44FJI?issuepage=3) Konfederaci to było wojsko, któremu nie wypłacono żołdu. W 1661 roku związało się, żeby wymusić zapłatę. [593](https://pl.wikipedia.org/wiki/Zwi%C4%85zek_%C5%9Awi%C4%99cony)
+
+Duchowni, wojewodowie i senatorowie obiecali zwerbować dla króla niemieckich żołnierzy. Miejsca zbiórki wyznaczono na Kaszubach i na Pomorzu Gdańskim. Konfederaci już ruszyli w tamtą stronę, żeby je rozbić. [564](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZ3HZGPGKFGAJ7UHL5CN7I4SEQF44FJI?issuepage=3) Jak długo trzymali starostwo, nie wiemy.
 
 ### „Drewniane, żadnej nie mające municji”
 
@@ -346,6 +362,16 @@ W 1760 roku w Toruniu wychodził tygodnik. W 1913 roku ktoś przejrzał sta
 
 Posłaniec człuchowski z 1760 roku w artykule z października 1913 roku. „Poln. Friedland” na końcu to Debrzno. [444](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_249_168495/page/n4)
 
+### Dwudziesta pieczęć
+
+W marcu 1767 roku szlachta innych wyznań niż katolickie zawiązała w Toruniu konfederację. Chciała odzyskać dawne prawa. Opiekę obiecali jej caryca Rosji i król Prus. Jej marszałek kilka razy pisał do miast, żeby się przyłączyły. [565](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BII75E3WX4OSJBK3FKBOCNRVAFMOCIKB?issuepage=1)
+
+Człuchów przystąpił razem z innymi mniejszymi miastami. Akt podpisano 26 maja 1767 roku w Gniewie. Burmistrzowie i rady obiecali oddać sprawie „mienie i krew”. Zastrzegli, że zostają wierni królowi i że prawa katolików mają być nienaruszone. Na końcu jest spis dwudziestu pieczęci. Człuchów stoi ostatni. Są tam też Chojnice, [Debrzno](https://adamzorib.github.io/debrzno/), [Biały Bór](https://adamzorib.github.io/bialy-bor/) i [Czarne](https://adamzorib.github.io/czarne/miasto/). Nowe Miasto w ostatniej chwili nie przyłożyło pieczęci. Jego wysłannicy powiedzieli, że nie mają wystarczających pełnomocnictw. Tuchola nie przystąpiła wcale. [566](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2) Kto zdecydował o tym w Człuchowie, akt nie mówi.
+
+![Spis pieczęci](assets/u_pieczecie1767.webp)
+
+Dwadzieścia miast, na końcu „Schlochau”. „Reichs-Post-Reuter”, 28 lipca 1767 roku. [566](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
+
 ### Od szewca do dziedzica
 
 Jan Jerzy Joede, zapewne szewc, urodził się w 1687 roku w pobliskiej wsi, a ożenił z córką człuchowskiego burmistrza Teskego. Ich syn Piotr był budowniczym Radziwiłła. Wnuk został w 1796 roku burmistrzem, kupił dobra i podpisywał się „von Joeden-Koniecpolski”. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy szewc był potomkiem rajcy, który w 1617 roku czytał sąsiadom luterańskie kazania, nie wiemy.
@@ -353,6 +379,8 @@ Jan Jerzy Joede, zapewne szewc, urodził się w 1687 roku w pobliskiej wsi, a
 ### Ostatni starosta
 
 W 1771 roku starostwo dostał podkanclerzy Jan Borch. Nacieszył się nim rok. We wrześniu 1772 roku pruscy urzędnicy zapisali jako starostę kogoś innego, Karola Radziwiłła. Radziwiłł upomniał się w Berlinie o Człuchów. Miał trzy miesiące, żeby złożyć przysięgę pruskiemu królowi. Nie złożył. [36](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de)
+
+Latem 1771 roku gazety w Hamburgu i Kolonii pisały trochę inaczej. Majątki ministrów były w czasie niepokojów zagrożone i król chciał im to wynagrodzić. „Piękne starostwo” człuchowskie dostali razem dwaj podkanclerze, koronny i litewski. Miało dawać dziesięć tysięcy dukatów rocznie. Nazwisk nie podano. [567](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUJPNMZ7PKHJ4J2TPR5R5L6HJZG6MZS6?issuepage=3) [568](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PVNTERDUSMAEOC5E7VZ4LW7D2GPA67E5?issuepage=2) Podkanclerzym koronnym był wtedy Borch. [594](https://pl.wikipedia.org/wiki/Jan_Andrzej_Borch) O drugim nic więcej nie wiemy.
 
 Jeszcze na początku 1775 roku siedziało w Człuchowie kilku marszałków [konfederacji barskiej](https://adamzorib.github.io/czarne/slownik.html#bar). Radziwiłł wysłał im z Wenecji listy do carycy Katarzyny i króla Fryderyka. Mieli je przekazać dalej. Zatrzymali je, a książę „strofował ich za to”. [67](https://www.digitale-sammlungen.de/de/view/bsb11885870?page=283)
 
@@ -393,6 +421,12 @@ Kronika wydarzeń: 14 lipca spłonął Człuchów, zginęło dwoje ludzi. [73](h
 Mieszczanie nie mieli z czego się budować. Władze pozwoliły im brać za darmo cegły z zamku. Zniknęły mury, budynki i kościół zamkowy, „w brutalny sposób”, jak napisał doktor Adler. Zostawiono wieżę. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135) [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
 
 Cegły brali nie tylko mieszczanie. Już w 1789 roku Goldbeck zanotował, że zamek rozebrano „przed kilku laty”, a z cegieł postawiono budynki królewskiego urzędu. [71](https://archive.org/details/10000859bsb/page/n89) Brało więc i państwo, i pogorzelcy. Kto zaczął, nie wiadomo. W ten sposób w starych domach Człuchowa mogą do dziś tkwić cegły Krzyżaków.
+
+### Rakarnia na sprzedaż
+
+Zimą 1801 roku berlińska gazeta drukowała ogłoszenie rady miejskiej Chojnic. Na licytację szedł tamtejszy urząd kata. Miał go w dziedzicznej dzierżawie Carl Ludwig Bockenhäuser, który umarł. Do urzędu należały też rakarnie w siedmiu miastach, czyli miejsca, gdzie zdejmowano skóry z padłych zwierząt. Jedna z nich była w Człuchowie. [569](https://www.deutsche-digitale-bibliothek.de/newspaper/item/REY3OMI7JZZYITOWU5ZZ6ZZQSS6IGRTI?issuepage=14)
+
+Był też dom i kawałek ziemi w [Czarnem](https://adamzorib.github.io/czarne/miasto/) oraz dom w Tucholi. Wycenę pomógł zrobić kat Bockenhäuser z Torunia, o tym samym nazwisku. Licytacje wyznaczono na listopad 1800 roku oraz na styczeń i marzec 1801 roku. [569](https://www.deutsche-digitale-bibliothek.de/newspaper/item/REY3OMI7JZZYITOWU5ZZ6ZZQSS6IGRTI?issuepage=14) Kto wygrał, nie wiemy.
 
 ### Królowa Luiza i wieża
 
@@ -474,6 +508,12 @@ Wiadomość o śmierci trębacza Schemmela. [84](https://www.digitale-sammlunge
 
 W ewangelickim kościele była stara metalowa misa do chrztu. Taką samą miał kościół w [Pietrzykowie](https://adamzorib.github.io/pietrzykowo/#misa1834). Około 1834 roku miłośnicy historii z Chojnic zapisali, że „z nieznanych powodów” kazano nadać jej nowocześniejszy kształt. To, co było w niej dawne, całkiem zniknęło. [319](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
 
+### Dwadzieścia pięć strzałów
+
+3 sierpnia 1837 roku król Prus miał urodziny. W Człuchowie o świcie oddano dwadzieścia pięć strzałów z moździerzy. W południe był obiad w sali towarzystwa „Ressource”, którą przystroiły miejscowe panie. Przyszli znaczniejsi mieszkańcy, urzędnicy i wysłannicy innych miast, a z powiatu wielu właścicieli majątków i duchownych. [571](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVEUEFINUMNM7C56LHOB7JFH4GIIJ63?issuepage=9)
+
+Landrat mówił, ile Prusy zawdzięczają królowi. Potem zagrały trąby i kotły. Wieczorem był bal. Tak opisał to ktoś, kto podpisał się jedną literą S. Zapewniał, że wszyscy mieli w oczach łzy radości. [571](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVEUEFINUMNM7C56LHOB7JFH4GIIJ63?issuepage=9) Innego opisu tego dnia nie znamy.
+
 ### Pod Złotym Lwem
 
 W lutym 1838 roku L. P. Lewinsohn zaprosił podróżnych do nowej gospody „Pod Złotym Lwem”. Stała na końcu miasta od strony Chojnic, naprzeciw poczty i tuż przy bitej drodze. Gospodarz obiecywał „rzetelną i szybką obsługę”. [86](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=170)
@@ -514,6 +554,16 @@ Nauczyciel Haub z gimnazjum w Chojnicach co roku na wiosnę chodził po okolic
 
 W lasku na wzgórzu Luizy, tym samym, którego burmistrz nie chciał oddać, latem żółto kwitł posłonek. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) Czy te rośliny rosną tu do dziś, nie wiemy.
 
+### Trzydzieści pięć stodół
+
+Wieczorem 7 marca 1850 roku, w czasie wielkiej wichury, zapaliła się stodoła. W tej samej minucie ogień przeskoczył na rząd stodół naprzeciwko, a stamtąd na drugą stronę szosy. W dwie godziny spłonęło trzydzieści pięć stodół, a w większości z nich całe zapasy zboża i paszy. [572](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVH3HFEH4ZXWE4AKSERUWHFU2ZWAJ7BH?issuepage=4)
+
+![Magistrat prosi o pomoc](assets/u_ogien1850.webp)
+
+Prośba człuchowskiego magistratu z 15 marca 1850 roku. „Berlinische Nachrichten”, 20 marca 1850 roku. [572](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVH3HFEH4ZXWE4AKSERUWHFU2ZWAJ7BH?issuepage=4)
+
+Budynki były ubezpieczone „niewiarygodnie nisko”, a zapasy wcale. Wiele rodzin zostało bez zboża na chleb i na siew. 15 marca magistrat poprosił o pomoc w berlińskiej gazecie. Podziękował też żołnierzom z kompanii, która stała wtedy w mieście. Wynosili paszę i burzyli budynki, żeby ogień nie poszedł dalej. [572](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVH3HFEH4ZXWE4AKSERUWHFU2ZWAJ7BH?issuepage=4) Czytelnicy gazety przysłali osiemnaście talarów i kilka srebrnych groszy. [573](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6XFM2XBDPEEHOFBN3SG5GDNKHFPRC2L6?issuepage=6)
+
 ### Ksiądz w alkowie
 
 Ksiądz Thamm z Debrzna od lat kłócił się z biskupem. W 1853 roku był wikarym w Człuchowie, a od lutego 1854 roku nie miał gdzie mieszkać. Wynajął tu w końcu alkowę, czyli wnękę na łóżko w cudzym mieszkaniu. Płacił za nią kupcowi Rau dziesięć srebrnych groszy miesięcznie. Miał 61 lat. Pisał skargi do ministra i do papieża. [104](https://www.digitale-sammlungen.de/de/view/bsb10517895?page=268) Znamy tylko jego wersję.
@@ -550,15 +600,27 @@ Zachował się też list gończy. Sąd wysłał go już 25 czerwca, dzień po za
 
 W 1855 roku zaplanowano nowy gmach sądu za 16 950 talarów. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81) Potem plan zmieniono i cena urosła do 24 200. Miasto i ludzie z okolicy obiecali dołożyć 2681, częściowo w materiałach. Państwo płaciło po kawałku. Na sam rok 1858 trzeba było jeszcze dziesięciu tysięcy. [95](https://www.digitale-sammlungen.de/de/view/bsb10518073?page=79)
 
-Potrzeba była pilna. Dawne więzienie spłonęło. Więźniów trzymano na strychach, w walącym się więzieniu miejskim i w dawnym areszcie z trzema małymi celami. Jednej z nich nie dało się ogrzać. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81)
+Potrzeba była pilna. Dawne więzienie spłonęło. Więźniów trzymano na strychach, w walącym się więzieniu miejskim i w dawnym areszcie z trzema małymi celami. Jednej z nich nie dało się ogrzać. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81) Już we wrześniu 1852 roku wybuchła w więzieniu cholera. Więźniów sądu było przeciętnie około czterdziestu. Siedzieli w pięciu celach razem z więźniami miasta i urzędu dóbr. Dawne więzienie, jak pisała gazeta, spłonęło trzy lata wcześniej. [574](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJ7BPGVEKPZS3HYMSAQKLX6WDPPVIVAL?issuepage=2)
 
 ### Zimą 1860 roku
 
 Rok 1859 przyniósł suszę, grad, przymrozki i szarańczę. Zimą w powiecie zaczął się głód. „Bezrolni żebrzą półnadzy w sąsiednich powiatach”, pisała gazeta z Magdeburga. [96](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=698) Prywatny list, wydrukowany w marcu, mówił o dziesięciu kobietach, które w ciągu dwóch tygodni umarły w połogu z wycieńczenia. Tego samego dnia półurzędowa gazeta uspokajała, że epidemii tyfusu nie będzie. [97](https://www.digitale-sammlungen.de/de/view/bsb10504921?page=1036)
 
-### Zginął w pojedynku
+### Zegarmistrz pisze list
 
-Johannes Martins, syn urzędnika, urodził się w Człuchowie w 1841 roku. 26 marca 1863 roku zdał maturę w Szczecinku i pojechał do Berlina studiować prawo. Zginął 2 listopada tego samego roku w pojedynku. Miał dwadzieścia dwa lata. [304](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n39) Z kim się pojedynkował i o co poszło, spis nie mówi.
+Latem 1860 roku gazety w Augsburgu i Norymberdze wydrukowały kawałek listu otwartego z Człuchowa, czyli takiego, który mogą przeczytać wszyscy. Napisał go zegarmistrz B. Flachmann do innego rzemieślnika. „Dawniej to, co powiedziała wysoka osoba, brano za Ewangelię. Dziś pozwalamy sobie nad tym pomyśleć, a nawet trochę wątpić”. [575](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2Q3ZJAHJ2V7N3QPO5XEJXMJ7EBQ5WRP?issuepage=3) [576](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDH57UL4JW62POH3O74C7P2WO2USG2MN?issuepage=4)
+
+![List zegarmistrza](assets/u_zegarmistrz1860.webp)
+
+List Flachmanna w gazecie z Norymbergi, 12 lipca 1860 roku. [575](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2Q3ZJAHJ2V7N3QPO5XEJXMJ7EBQ5WRP?issuepage=3)
+
+Flachmann porównywał ludzi po ich pracy. Uczeń kupca, który skręca papierowe torebki, nie stoi wyżej od ucznia szewca. Ten nie stoi wyżej od chłopaka, który naprawia sobie trzonek łopaty. Urzędnik pocztowy nie jest lepszy od czeladnika stolarza, a kupiec, który sprzedaje śledzia, od rzemieślnika. „Mądry rzemieślnik może się równać z każdym”. [575](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2Q3ZJAHJ2V7N3QPO5XEJXMJ7EBQ5WRP?issuepage=3) Gazety dały listowi tytuł „Inteligencja w stanie robotniczym”. Gdzie list ukazał się najpierw, nie wiemy.
+
+### Pojedynek w Berlinie
+
+Johannes Martins, syn urzędnika, urodził się w Człuchowie w 1841 roku. 26 marca 1863 roku zdał maturę w Szczecinku i pojechał do Berlina studiować prawo. Miał dwadzieścia dwa lata, kiedy stanął do pojedynku. Spis uczniów podaje, że zginął 2 listopada tego samego roku. [304](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n39) Ojciec napisał co innego. 2 listopada oficer postrzelił syna z pistoletu, a syn zmarł 21 listopada w berlińskim szpitalu Bethanien. Według ojca studiował nie prawo, tylko na wydziale filozoficznym. [577](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWKPCUFFZ4YLKKBW5Y2TETK2HQXFXCPO?issuepage=7)
+
+Syn dał słowo, że będzie milczał, i nic ojcu nie powiedział. Ojciec, urzędnik z [Ględowa](https://adamzorib.github.io/gledowo/#pytania) pod Człuchowem, ogłosił więc w gazecie pięć pytań. Pytał, kto strzelał i o co poszło w lokalu Sommera. [577](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWKPCUFFZ4YLKKBW5Y2TETK2HQXFXCPO?issuepage=7) Wszystkie pytania są w kronice Ględowa. Czy ktoś mu odpowiedział, nie wiemy.
 
 ### Jarmark musi poczekać
 
@@ -990,6 +1052,12 @@ W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano ko
 
 Ogłoszenie miasta z 28 listopada 1900 roku. Podpisał burmistrz Klatt. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564)
 
+### „A drzwi i tak będą”
+
+W 1901 roku miasto rozliczało remont ratusza. Na nowe drzwi rada dała 150 marek. Burmistrz sam przekroczył tę sumę o 125. Uważał, że mu wolno, bo oszczędził na innych pracach. Cały remont nie kosztował więcej, niż uchwalono. [592](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZKKPOYFR4CO6BPOGIA5AW2B2IUGCAUU?issuepage=2)
+
+Radni byli innego zdania. Oszczędności nie wolno było według nich tak po prostu przerzucać. Nie chcieli zapłacić tych 125 marek. „A drzwi i tak będą”, powiedział burmistrz. Radni oddali sprawę prezesowi rejencji, czyli urzędnikowi, który stał nad powiatem. Ten przyznał im rację. [592](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZKKPOYFR4CO6BPOGIA5AW2B2IUGCAUU?issuepage=2) Nazwiska burmistrza gazeta nie podała. Kto w końcu zapłacił, nie wiemy.
+
 ### Obraz za trzy i pół marki
 
 Jesienią 1901 roku dwaj obcy jeździli po wsiach powiatu człuchowskiego. Wóz z jednym koniem zostawiali przed karczmą i chodzili od domu do domu. Sprzedawali powieść „Tajemnice Londynu”. Co tydzień miały przychodzić dwa cienkie zeszyty, po dwadzieścia fenigów każdy. Pierwsze mieli ze sobą, w ponad dwóch tysiącach egzemplarzy.
@@ -1036,6 +1104,12 @@ Historyk Konstanty Kościński podał inne liczby. W całej parafii, razem ze w
 
 Polacy mieli jednak własnych kandydatów. W 1880 roku na Polaka głosowało w okręgu 4589 osób, w 1894 roku 3506. [130](https://www.digitale-sammlungen.de/de/view/bsb00085429?page=413) [131](https://www.digitale-sammlungen.de/de/view/bsb00085566?page=503) Okręg obejmował też powiat złotowski, więc to nie są głosy samego Człuchowa.
 
+### „Nie są w stanie”
+
+W lutym 1907 roku berlińska gazeta wydrukowała list z Człuchowa. Niedawno zlecono tam budowę nowego skrzydła starostwa za 120 tysięcy marek. Landrat von Mach napisał w warunkach, że stolarkę, zamki, sztukaterie i malowanie dostaną dobre firmy z zewnątrz, bo miejscowi „nie są w stanie tych prac wykonać”. [585](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FIGUPGGLIP7EXYMUIY3R77ICLMONVBFM?issuepage=14)
+
+Rzemieślnicy się obrazili. Ich związek miał ponad stu członków. Uchwalili, że w wyborach 25 stycznia nie zagłosują na kandydata konserwatystów. Wystawił go związek, w którego zarządzie był landrat. Autor listu drwił, że rzemieślnikom wolno już tylko płacić podatki na „pałac landrata”. Upominał się jednak tylko o Niemców. Polacy, pisał, w ogóle nie wchodzą w grę. [585](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FIGUPGGLIP7EXYMUIY3R77ICLMONVBFM?issuepage=14) Gazeta związku rolników, z którego był ten kandydat, zaznaczyła, że sprawy dobrze nie zna. Dodała jednak, że zlecenia powinny, gdzie się da, dostawać miejscowi niemieccy rzemieślnicy. [586](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTL6GSZARPAE3KQNZ2V66NWUNDCDMFEX?issuepage=1) Odpowiedzi landrata nie znamy.
+
 ### Trzy dni za jedno „hurra”
 
 Kto skończył służbę w wojsku, musiał co jakiś czas stawić się na zebraniu rezerwistów. Wiosną 1907 roku w Człuchowie podliczono tam kary. Ponad sześćdziesięciu mężczyzn dostało grzywnę albo areszt, bo przeprowadzili się i nie zgłosili tego na czas. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
@@ -1060,6 +1134,12 @@ W lipcu 1908 roku w Jeziorze Człuchowskim topili się dwaj chłopcy, którzy
 
 Na przełomie 1909 i 1910 roku teatr Wünsche grał w Człuchowie przez dziesięć tygodni. Bilety dobrze się sprzedawały, ale aktorzy prawie nie dostawali pieniędzy. 11 stycznia pani Wünsche potajemnie wyjechała. Aktorzy zostali w wielkiej biedzie. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) Co było z nimi dalej, nie wiemy.
 
+### Człuchowski lasek w Berlinie
+
+Kto wyjechał do Berlina, mógł tam spotkać swoich. W styczniu 1903 roku „Związek człuchowian w Berlinie” zapraszał na drugą rocznicę założenia. Miały być występy i tańce, bilet kosztował pięćdziesiąt fenigów. W zaproszeniu osobno wymieniono panie urodzone w Człuchowie. [587](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ROR6QPEI5UC2NJP2OWKHEOX7GI6FIYTX?issuepage=7)
+
+W 1910 roku działało w Berlinie towarzystwo pomocy rodaków z miasta Człuchowa. Miało jeden cel: wspierać biednych krajan. Spotykało się w sobotę po pierwszym dniu miesiąca w cukierni J. Dobrina. [589](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IBEVLOM4F3MF6X3IQ3LECFHDTXUQN2BP?issuepage=22) Na 12 lutego zapowiedziało w Domu Artystów zabawę pod tytułem „Święto strzeleckie w człuchowskim lasku”. [588](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYVQFRY5OTWJOPPMTZ3OYRYVXZLQPXOE?issuepage=29) Czy to ten sam związek co w 1903 roku, nie wiemy.
+
 ### Ponad sto trzydzieści podań
 
 Wiosną 1910 roku burmistrzem Człuchowa był doktor Strauß, z wykształcenia prawnik. W kwietniu Krosno Odrzańskie, po niemiecku Krossen, wybrało go na swojego burmistrza. Wygrał 12 głosami do 10. [470](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_094_165119/page/n5) Strauß chciał jednak zostać w Człuchowie, jeśli dostanie podwyżkę. [469](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_089_165114/page/n1) Czy rada się zgodziła, gazeta nie napisała. 1 lipca wyjechał. [473](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_202_165329/page/n5)
@@ -1073,6 +1153,16 @@ We wrześniu wygrał kontroler kasy z Tegla pod Berlinem. [423](https://archive
 Dwie wiadomości z Człuchowa. We wrześniu nowy burmistrz nazywa się Ziegert, w listopadzie Ziegler. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) [474](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_273_165421/page/n1)
 
 W lipcu 1912 roku miastem kierował tymczasowo Hinz. Następny burmistrz był już wybrany, ale czekał na zatwierdzenie. Potem Hinz miał pojechać do [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca), też w zastępstwie. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_160_166645/page/n1) Możliwe, że to ten sam Hinz, który w 1910 roku zastępował burmistrza [Debrzna](https://adamzorib.github.io/debrzno/#matz1912). Imienia gazeta nie podała. Nie wiemy, kiedy i dlaczego odszedł burmistrz z Tegla.
+
+### Straż na pierwszego maja
+
+1 maja 1910 roku wypadł w niedzielę. Socjaldemokraci zwołali na czwartą po południu zebranie pod gołym niebem, pierwsze takie w mieście. W południe burmistrz kazał ogłosić z dzwonkiem na ulicach, że wszyscy, którzy mają obowiązek gasić pożary, stawią się na ćwiczenia. Też o czwartej. Kto nie przyjdzie, zapłaci pięć marek. [590](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XR3DHLHR7M6T2DRU3J7ZOYB3VDNPSIDH?issuepage=3)
+
+![Straż przeciw majówce](assets/u_majowka1910.webp)
+
+„Ćwiczenia straży przeciw świętu majowemu”, taki tytuł dała gazeta „Vorwärts”, 5 maja 1910 roku. [590](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XR3DHLHR7M6T2DRU3J7ZOYB3VDNPSIDH?issuepage=3)
+
+Gazeta socjaldemokratów pisała, że wielu mieszkańców nie pamiętało ćwiczeń straży w niedzielne popołudnie. Pisała też, że na zebranie i tak przyszło dużo ludzi. [590](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XR3DHLHR7M6T2DRU3J7ZOYB3VDNPSIDH?issuepage=3) Co mówił na to burmistrz, nie podała.
 
 ### Piec pod ziemią
 
@@ -1253,6 +1343,14 @@ Po polsku: jedna z pierwszych ofiar. Wiadomość z Człuchowa z 7 sierpnia 19
 W lutym 1915 roku berliński rzeźnik, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902)
 
 W sobotę 20 lutego 1915 roku w gospodzie Jahnkego uczono rolników o nawozach. Przyszło dużo ludzi, także wiejscy nauczyciele i leśnicy. Mówił Endemann z Gdańska, szef rolniczego biura do spraw nawozów azotowych. Po południu tłumaczył, jak gospodarstwa mają się przygotować na „angielski plan zagłodzenia”. Na koniec pokazano na świetlnych obrazach, jak się robi sztuczny nawóz. [450](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1)
+
+### Cztery siostry szpitalne
+
+W pierwszych miesiącach wojny były w Człuchowie cztery obce siostry szpitalne, dwie Rosjanki i dwie Czarnogórki. Przedtem, najpewniej, trzymano je w Czarnem. Potem pojechały do Rosji. Jedna z nich, Czarnogórka Pawlowitsch, opowiedziała o Niemczech rosyjskiej gazecie. Skarżyła się, że żołnierze i lekarze źle je traktowali, że je oszukiwano i że cierpiały biedę. [591](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VTY5RKMVA7KMVAWDOYUKOYJKYR7XJZMM?issuepage=2)
+
+W kwietniu 1915 roku odpowiedziała jej w Berlinie gazeta bliska rządowi. Według niej siostry kłamały. W Człuchowie mieszkały w mieszkaniu burmistrza i dobrze jadły. Chodziły po mieście i okolicy, robiły zakupy, pisały dużo listów i mogły dzwonić z ratusza. Żonie woźnego, u której jadły, mówiły, że chętnie zostałyby do końca wojny. Dziękowały też Weilemu, który był wtedy zastępcą burmistrza. [591](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VTY5RKMVA7KMVAWDOYUKOYJKYR7XJZMM?issuepage=2)
+
+Trwała wojna i gazety po obu stronach służyły propagandzie. Rosyjskiego artykułu nie widzieliśmy. Kto mówił prawdę, nie wiemy.
 
 ### Stulecie po cichu
 
@@ -1454,6 +1552,12 @@ W 1827 roku od Żydów żądano składki na kościoły, po połowie na ewangel
 
 W 1869 roku spór wrócił. Kupiec Leon i inni żydowscy właściciele domów mieli dołożyć się do spichlerza i stajni katolickiego proboszcza. Skargę odrzucił urząd, potem minister. Leon napisał do sejmu. Komisja jednomyślnie uznała, że to nierówne prawo, i w styczniu 1870 roku sejm wezwał rząd do zmiany. [163](https://www.digitale-sammlungen.de/de/view/bsb10517832?page=151) Nie od razu pomogło. Leon i inni żydowscy właściciele domów pisali do Berlina jeszcze w 1875 roku [161](https://www.digitale-sammlungen.de/de/view/bsb11309214?page=840) i zimą 1877/78. [162](https://www.digitale-sammlungen.de/de/view/bsb11365835?page=971)
 
+### Wezwany do domu na ślub
+
+Tobias Asche urodził się w Krotoszynie. W ósmym roku życia słuchał już wykładów rabina w Gdańsku. Potem był w Sępólnie i krótko w Lesznie. Trzy lata uczył się w Bratysławie, a następne trzy w Pradze, u sławnego rabina Ezechiela Landaua. Z Pragi wezwali go rodzice, którzy mieszkali w Człuchowie. Miał się ożenić. [570](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5MFJJPHDJMSGO233HZMXHAMZ7UATYMS?issuepage=6)
+
+Proponowano mu miejsce rabina, ale za każdym razem odmawiał i uczył się dalej. Czy mieszkał wtedy w Człuchowie, wspomnienie nie mówi. Zgodził się dopiero w 1806 roku i siedemnaście lat był rabinem w Sępólnie. Sąd w Kwidzynie często prosił go o opinie. Kiedy umarła mu żona, wrócił do Krotoszyna. Zmarł tam 1 grudnia 1827 roku. [570](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5MFJJPHDJMSGO233HZMXHAMZ7UATYMS?issuepage=6)
+
 ### Na drodze z Konarzyn
 
 W 1831 roku na drodze z Konarzyn zamordowano i obrabowano Arendta Williga, Żyda z Człuchowa. Sprawcę, chałupnika z Zielonej Chociny, schwytano i oddano sądowi w Chojnicach. Uciekł stamtąd z więzienia. [107](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=397)
@@ -1507,6 +1611,12 @@ Potem wyszło na jaw, skąd się wzięła. Znaleźli ją robotnicy. Z psoty zas
 Pismo związku do obrony przed antysemityzmem wyjaśnia, kto ją podrzucił. [170](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=143)
 
 Gazeta z Grudziądza napisała, że Żydzi dostali „małe pokwitowanie za swoje zachowanie”. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up) Tak pisała zwykła, dużo czytana gazeta.
+
+### Kamienie w dzień jarmarku
+
+W czwartek 31 maja 1900 roku był w Człuchowie jarmark. Tego dnia napadnięto na Żydów. Powodu gazety nie podały. Najpewniej szło o to samo kłamstwo, że Żydzi zabili w Chojnicach gimnazjalistę. Gazeta z Gdańska pisała, że wrzask, huk i brzęk szkła trwały godzinami. Kamienie wielkie jak głowa rozbijały szyby wystaw, choć były zasłonięte okiennicami i żaluzjami. Rzucano też w okna mieszkań na górze. [582](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUM4COSQYT6T3PFSDAPE2XXCDT7CBXLN?issuepage=2) Szkody liczono na ponad tysiąc marek. Prokuratorowi zgłoszono dwadzieścia kilka osób. Do dalszych rozruchów, według gazety, nie dopuścił landrat. [583](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKALGR2ENOGLQEBRZCUCIWOGYMZ2A4IG?issuepage=4)
+
+Na początku sierpnia ośmiu mieszkańców Człuchowa stało przed sądem w Chojnicach. Mieli od dziewiętnastu do trzydziestu pięciu lat. Sąd nie znalazł przeciw nim dowodów i wszystkich uniewinnił. [584](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZH7BMDKLXKE3TJPLORSWAINA7LGKWR6F?issuepage=2) Czy ukarano kogoś innego, nie wiemy.
 
 ### „Tego dnia urodził mi się syn”
 
@@ -1778,9 +1888,15 @@ W piątek 27 lipca 2001 roku o wpół do czwartej po południu z rynku wyjec
 
 ### Jeden cokół, wiele pomników
 
-Jesienią 1894 roku w Człuchowie zebrano już dość pieniędzy, żeby zacząć robić pomnik cesarza Wilhelma I. Miał stanąć w najładniejszym miejscu miasta, na starym cmentarzu ewangelickim, obsadzonym już zielenią. Zaplanowano trzy metry brązu na cokole z piaskowca, a na cokole portrety cesarza Fryderyka III, Bismarcka i Moltkego. Chciano go odsłonić 22 marca 1895 roku, w urodziny Wilhelma I. [363](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_236_247775/page/n2) W styczniu 1895 roku miasto przejęło cmentarz od parafii, właśnie pod pomnik. [377](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_014_257244/page/n5) Na początku marca kładziono fundament. [378](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_057_257287/page/n2) Czy zdążono na czas, nie wiemy.
+Jesienią 1894 roku w Człuchowie zebrano już dość pieniędzy, żeby zacząć robić pomnik cesarza Wilhelma I. Miał stanąć w najładniejszym miejscu miasta, na starym cmentarzu ewangelickim, obsadzonym już zielenią. Zaplanowano trzy metry brązu na cokole z piaskowca, a na cokole portrety cesarza Fryderyka III, Bismarcka i Moltkego. Chciano go odsłonić 22 marca 1895 roku, w urodziny Wilhelma I. [363](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_236_247775/page/n2) W styczniu 1895 roku miasto przejęło cmentarz od parafii, właśnie pod pomnik. [377](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_014_257244/page/n5) Na początku marca kładziono fundament. [378](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_057_257287/page/n2)
 
-Pomnik stanął w 1895 roku na dzisiejszym placu Bohaterów. Po wojnie była tam gwiazda z sierpem. 11 listopada 2001 roku stanął orzeł z brązu. [227](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) Jeden z radnych powiedział, że wolałby same cokoły. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
+Zdążono. Pomnik odsłonięto 22 marca 1895 roku. Cokół nie był jednak z piaskowca, ale z bawarskiego sjenitu, twardego kamienia podobnego do granitu. Z tyłu umieszczono napis. Pomnik wystawiły powiat i miasto. [578](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJMRYETILLRBLVPIUCWWBJ6FWLZH2VFY?issuepage=3) [579](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOX3GTSV3ZSWGFN642HFI5UEVPK5AWPJ?issuepage=6) W listopadzie 1907 roku gazety podały, że ktoś zniszczył napis „Ukochanemu bohaterskiemu cesarzowi wdzięczne miasto Człuchów”. Wykuł z niego trzydzieści dwie litery. Miasto wyznaczyło nagrodę za schwytanie sprawców. [580](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O467XXOY7AVB4AZ7MHVFUOGBDGU2UTGM?issuepage=5) [581](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EX3G3RMK7C2TS2KWPNRRPKRFDKXF3VZG?issuepage=6) Czy ich znaleziono, nie wiemy.
+
+![Odsłonięcie pomnika](assets/u_pomnik1895.webp)
+
+Wiadomość z 22 marca 1895 roku w „Norddeutsche Allgemeine Zeitung”. [578](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJMRYETILLRBLVPIUCWWBJ6FWLZH2VFY?issuepage=3)
+
+Miejsce, gdzie stał, to dzisiejszy plac Bohaterów. Po wojnie była tam gwiazda z sierpem. 11 listopada 2001 roku stanął orzeł z brązu. [227](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) Jeden z radnych powiedział, że wolałby same cokoły. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 W 2007 roku pomnik rozebrano, a potem ustawiono nowy, też z orłem. Gazeta wydrukowała zdjęcie, na którym na jego koronie siedzi gołąb. Podpis brzmiał: „Prawie jak orzeł”. [229](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82264)
 
@@ -1886,6 +2002,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1627** — Szwedzi zawracają milę przed miastem. [50](https://archive.org/details/theatrum-europaeum-vol-01-1662/page/n1163)
 
+**V–VI 1629** — Cesarski marszałek Arnim idzie z wojskiem przez Człuchów do Chojnic. Chce iść dalej na Toruń. [562](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3P3G45UL5XDVHILMEVO5ZCA4INLALK3?issuepage=4)
+
 **1644–1647** — Budowa kościoła parafialnego. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 **30 I 1656** — Po pięciu dniach zamek poddaje się Szwedom. [47](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015)
@@ -1894,11 +2012,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **początek 1659** — Starosta z mieszczanami odpiera Szwedów. [65](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11)
 
+**I 1662** — Gazeta pisze, że konfederaci zajęli starostwo człuchowskie. [564](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZ3HZGPGKFGAJ7UHL5CN7I4SEQF44FJI?issuepage=3)
+
 **V 1748** — Spis zamku, pokój po pokoju. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 **16 VI 1758** — Przez miasto idzie rosyjska armia. Kościński podaje rok 1757. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) [68](https://www.digitale-sammlungen.de/de/view/bsb11603541?page=122)
 
 **1760** — Z Torunia chodzi z listami „posłaniec człuchowski”. [444](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_249_168495/page/n4)
+
+**26 V 1767** — W Gniewie dwadzieścia mniejszych miast, wśród nich Człuchów, przystępuje do konfederacji toruńskiej. [566](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2)
 
 **1772** — Miasto w Prusach, orzeł nad bramą zamku. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257)
 
@@ -1918,9 +2040,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **około 1834** — Wiadomość o przerobionej misie do chrztu. [319](https://www.digitale-sammlungen.de/de/view/bsb10013302?page=29)
 
+**3 VIII 1837** — Miasto świętuje urodziny króla: strzały, obiad i bal. [571](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVEUEFINUMNM7C56LHOB7JFH4GIIJ63?issuepage=9)
+
 **około 1844** — Wieża dostaje nowe blanki. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135)
 
+**7 III 1850** — W dwie godziny płonie trzydzieści pięć stodół. [572](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVH3HFEH4ZXWE4AKSERUWHFU2ZWAJ7BH?issuepage=4)
+
 **VI 1854** — Zabójstwo na poczcie. [88](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150) [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+
+**21 XI 1863** — W Berlinie umiera student Martins, postrzelony w pojedynku. [577](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWKPCUFFZ4YLKKBW5Y2TETK2HQXFXCPO?issuepage=7)
 
 **Jesień 1873** — Rentmistrz Romanowski zjednuje głosy dla landrata. [325](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
@@ -1972,6 +2100,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 VIII 1894** — Miasto uchwala podatek od psów, piwa, zabaw, fortepianów i rowerów. [366](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_205_247458/page/n5)
 
+**22 III 1895** — Odsłonięcie pomnika cesarza Wilhelma I. [578](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJMRYETILLRBLVPIUCWWBJ6FWLZH2VFY?issuepage=3)
+
 **VII 1895** — Zapowiedź uzdrowiska w bukowym lasku. [351](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1)
 
 **25 III 1896** — Mieszkańcy chcą, żeby nowa kolej wychodziła z Człuchowa. [383](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
@@ -2018,6 +2148,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1900** — Gazeta: ludzie usuwają paliki nowej kolei. [468](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4)
 
+**31 V 1900** — W dzień jarmarku tłum wybija szyby u Żydów. [582](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUM4COSQYT6T3PFSDAPE2XXCDT7CBXLN?issuepage=2) [584](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZH7BMDKLXKE3TJPLORSWAINA7LGKWR6F?issuepage=2)
+
 **15 VI 1900** — Nowa straż gasi pierwszy pożar. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
 
 **2 IX 1900** — Zjazd 250 dorosłych głuchych. [415](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_206_260882/page/n4)
@@ -2030,6 +2162,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1901** — Max Tartara zmarł w więzieniu we Wronkach. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
 
+**VI 1901** — Gazeta pisze o sporze burmistrza z radnymi o drzwi ratusza. [592](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZKKPOYFR4CO6BPOGIA5AW2B2IUGCAUU?issuepage=2)
+
 **IX 1901** — Oszuści sprzedają powieść po wsiach. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_252_163911/page/n4)
 
 **IV 1902** — Na jeziorze wyrasta nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
@@ -2040,13 +2174,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1907** — Gazeta pisze, że burmistrz Klatt odejdzie na emeryturę po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
 
+**II 1907** — Gazeta pisze o sporze rzemieślników z landratem o budowę skrzydła starostwa. [585](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FIGUPGGLIP7EXYMUIY3R77ICLMONVBFM?issuepage=14)
+
 **IV 1907** — Rezerwista idzie do aresztu, bo nie krzyknął „hurra” na cześć cesarza. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
+
+**XI 1907** — Gazety piszą, że ktoś wykuł trzydzieści dwie litery z napisu na pomniku cesarza. [580](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O467XXOY7AVB4AZ7MHVFUOGBDGU2UTGM?issuepage=5)
 
 **VII 1908** — Wilhelm Meier ratuje z jeziora dwóch chłopców. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
 
 **11 I 1910** — Pani Wünsche potajemnie wyjeżdża i zostawia aktorów bez pieniędzy. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
 
 **IV 1910** — Krosno Odrzańskie wybiera na burmistrza doktora Straußa z Człuchowa. [470](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_094_165119/page/n5)
+
+**1 V 1910** — Zebranie socjaldemokratów i ćwiczenia straży o tej samej godzinie. [590](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XR3DHLHR7M6T2DRU3J7ZOYB3VDNPSIDH?issuepage=3)
 
 **V 1910** — Gazeta pisze o piecu, który znaleziono głęboko pod ziemią u kupca Soldina. [475](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_105_165218/page/n5)
 
@@ -2105,6 +2245,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1914** — Fabrykant Fiehn umiera po wypadku. Rozwoził rozkazy mobilizacyjne. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
 
 **20 II 1915** — Wykłady dla rolników w gospodzie Jahnkego. [450](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1)
+
+**IV 1915** — Niemiecka gazeta odpowiada na skargę sióstr szpitalnych trzymanych w Człuchowie. [591](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VTY5RKMVA7KMVAWDOYUKOYJKYR7XJZMM?issuepage=2)
 
 **XI 1915** — Stulecie szkoły miejskiej. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
@@ -2270,6 +2412,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Emil Krieger** — pomocnik pocztowy, zabity w 1854 roku
 
+**B. Flachmann** — zegarmistrz, autor listu z 1860 roku
+
+**Johannes Martins** — student urodzony w Człuchowie, zmarł po pojedynku w 1863 roku
+
 **Schönemann i Nax** — młynarz i kupiec, zabici w 1868 roku
 
 **Eimert** — dyrektor zakładu dla głuchoniemych
@@ -2303,6 +2449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Karl Schröder** — kierował NSDAP w powiecie
 
 **Lewyn Jakob, Szmul Jakub, Hyrsch Falk** — żydowscy najemcy domów zamkowych, 1748 rok
+
+**Tobias Asche** — rabin, jego rodzice mieszkali w Człuchowie
 
 **Callmann Wulff** — nauczyciel
 
@@ -4120,6 +4268,105 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 561. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) · DE  
    Obrazy 85–86 i 898–900: kandydaci, głosy i wniosek komisji — Odczyt ze skanu · XII 2026
+
+562. [Wochentliche Ordinari Zeitung, Monachium, VI 1629](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q3P3G45UL5XDVHILMEVO5ZCA4INLALK3?issuepage=4) · DE  
+   umowa z marszałkiem Arnimem i marsz przez Człuchów, wiadomość z Gdańska z 4 czerwca, w portalu pod datą 18 maja — Odczyt ze skanu · XII 2026
+
+563. [Wochentliche Ordinari Zeitung, Monachium, VI 1629, inny numer](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OMFUMPX7I43OK4WAUPOCQHMP7ZQ4SDAV?issuepage=1) · DE  
+   liczba wojska pod Czarnem, wiadomość z Torunia z 29 maja, w portalu pod datą 29 maja — Tekst rozpoznany maszynowo · XII 2026
+
+564. [Mercurij Relation, Monachium, I 1662](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZ3HZGPGKFGAJ7UHL5CN7I4SEQF44FJI?issuepage=3) · DE  
+   konfederaci zajmują starostwo człuchowskie — Odczyt ze skanu · XII 2026
+
+565. [Reichs-Post-Reuter, Altona, 24 VII 1767](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BII75E3WX4OSJBK3FKBOCNRVAFMOCIKB?issuepage=1) · DE  
+   akt mniejszych miast Prus, początek — Tekst rozpoznany maszynowo · XII 2026
+
+566. [Reichs-Post-Reuter, Altona, 28 VII 1767](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJZXT7M7ZNKC3J5J2A42SNJGVSL4P4NG?issuepage=2) · DE  
+   akt mniejszych miast Prus, dokończenie i spis pieczęci — Odczyt ze skanu · XII 2026
+
+567. [Hamburgische Neue Zeitung, 6 VII 1771](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUJPNMZ7PKHJ4J2TPR5R5L6HJZG6MZS6?issuepage=3) · DE  
+   starostwo człuchowskie dla dwóch podkanclerzy — Odczyt ze skanu · XII 2026
+
+568. [Reichs-Ober-Post-Amts-Zeitung, Kolonia, 16 VII 1771](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PVNTERDUSMAEOC5E7VZ4LW7D2GPA67E5?issuepage=2) · DE  
+   ta sama wiadomość o starostwie — Tekst rozpoznany maszynowo · XII 2026
+
+569. [Berlinische Nachrichten, 5 II 1801](https://www.deutsche-digitale-bibliothek.de/newspaper/item/REY3OMI7JZZYITOWU5ZZ6ZZQSS6IGRTI?issuepage=14) · DE  
+   licytacja urzędu kata w Chojnicach — Odczyt ze skanu · XII 2026
+
+570. [Berlinische Nachrichten, 9 II 1828](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q5MFJJPHDJMSGO233HZMXHAMZ7UATYMS?issuepage=6) · DE  
+   wspomnienie o rabinie Tobiasie Aschem — Odczyt ze skanu · XII 2026
+
+571. [Berlinische Nachrichten, 11 VIII 1837](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVEUEFINUMNM7C56LHOB7JFH4GIIJ63?issuepage=9) · DE  
+   urodziny króla w Człuchowie — Odczyt ze skanu · XII 2026
+
+572. [Berlinische Nachrichten, 20 III 1850](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVH3HFEH4ZXWE4AKSERUWHFU2ZWAJ7BH?issuepage=4) · DE  
+   prośba o pomoc po pożarze i podziękowanie dla żołnierzy — Odczyt ze skanu · XII 2026
+
+573. [Berlinische Nachrichten, 7 V 1850](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6XFM2XBDPEEHOFBN3SG5GDNKHFPRC2L6?issuepage=6) · DE  
+   suma zebrana dla pogorzelców — Tekst rozpoznany maszynowo · XII 2026
+
+574. [National-Zeitung, 25 IX 1852](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJ7BPGVEKPZS3HYMSAQKLX6WDPPVIVAL?issuepage=2) · DE  
+   cholera w człuchowskim więzieniu — Odczyt ze skanu · XII 2026
+
+575. [Nürnberger Beobachter, 12 VII 1860](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2Q3ZJAHJ2V7N3QPO5XEJXMJ7EBQ5WRP?issuepage=3) · DE  
+   list zegarmistrza z Człuchowa — Odczyt ze skanu · XII 2026
+
+576. [Augsburger Anzeigeblatt, 24 VI 1860](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDH57UL4JW62POH3O74C7P2WO2USG2MN?issuepage=4) · DE  
+   ten sam list zegarmistrza — Tekst rozpoznany maszynowo · XII 2026
+
+577. [Berlinische Nachrichten, 27 XI 1863](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWKPCUFFZ4YLKKBW5Y2TETK2HQXFXCPO?issuepage=7) · DE  
+   ojciec pyta o pojedynek syna — Odczyt ze skanu · XII 2026
+
+578. [Norddeutsche Allgemeine Zeitung, 22 III 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WJMRYETILLRBLVPIUCWWBJ6FWLZH2VFY?issuepage=3) · DE  
+   odsłonięcie pomnika Wilhelma I — Odczyt ze skanu · XII 2026
+
+579. [Staatsbürger-Zeitung, 23 III 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TOX3GTSV3ZSWGFN642HFI5UEVPK5AWPJ?issuepage=6) · DE  
+   ta sama wiadomość o pomniku — Odczyt ze skanu · XII 2026
+
+580. [Tägliche Rundschau, 14 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O467XXOY7AVB4AZ7MHVFUOGBDGU2UTGM?issuepage=5) · DE  
+   litery skute z pomnika — Odczyt ze skanu · XII 2026
+
+581. [Nachrichten für Stadt und Amt Elsfleth, 16 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EX3G3RMK7C2TS2KWPNRRPKRFDKXF3VZG?issuepage=6) · DE  
+   uszkodzony napis na pomniku — Tekst rozpoznany maszynowo · XII 2026
+
+582. [General-Anzeiger für Halle, 9 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUM4COSQYT6T3PFSDAPE2XXCDT7CBXLN?issuepage=2) · DE  
+   napad na Żydów w Człuchowie, za gazetą z Gdańska — Tekst rozpoznany maszynowo · XII 2026
+
+583. [Freiberger Anzeiger und Tageblatt, 8 VI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKALGR2ENOGLQEBRZCUCIWOGYMZ2A4IG?issuepage=4) · DE  
+   rozruchy w dniu jarmarku — Odczyt ze skanu · XII 2026
+
+584. [National-Zeitung, 3 VIII 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZH7BMDKLXKE3TJPLORSWAINA7LGKWR6F?issuepage=2) · DE  
+   ośmiu oskarżonych uniewinnionych — Odczyt ze skanu · XII 2026
+
+585. [National-Zeitung, 12 II 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FIGUPGGLIP7EXYMUIY3R77ICLMONVBFM?issuepage=14) · DE  
+   list z Człuchowa o budowie skrzydła starostwa — Odczyt ze skanu · XII 2026
+
+586. [Deutsche Tageszeitung, 14 II 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTL6GSZARPAE3KQNZ2V66NWUNDCDMFEX?issuepage=1) · DE  
+   głos gazety rolników o tej samej sprawie — Tekst rozpoznany maszynowo · XII 2026
+
+587. [Berliner Morgen-Zeitung, 3 I 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ROR6QPEI5UC2NJP2OWKHEOX7GI6FIYTX?issuepage=7) · DE  
+   zabawa związku człuchowian w Berlinie — Odczyt ze skanu · XII 2026
+
+588. [Berliner Tageblatt, 8 II 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYVQFRY5OTWJOPPMTZ3OYRYVXZLQPXOE?issuepage=29) · DE  
+   zabawa „w człuchowskim lasku” — Odczyt ze skanu · XII 2026
+
+589. [Berliner Morgen-Zeitung, 30 X 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IBEVLOM4F3MF6X3IQ3LECFHDTXUQN2BP?issuepage=22) · DE  
+   spotkania w cukierni Dobrina — Odczyt ze skanu · XII 2026
+
+590. [Vorwärts, 5 V 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XR3DHLHR7M6T2DRU3J7ZOYB3VDNPSIDH?issuepage=3) · DE  
+   ćwiczenia straży w dniu zebrania — Odczyt ze skanu · XII 2026
+
+591. [Dresdner Nachrichten, 19 IV 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VTY5RKMVA7KMVAWDOYUKOYJKYR7XJZMM?issuepage=2) · DE  
+   niemiecka odpowiedź na skargę sióstr — Odczyt ze skanu · XII 2026
+
+592. [Königsberger Hartungsche Zeitung, 12 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZKKPOYFR4CO6BPOGIA5AW2B2IUGCAUU?issuepage=2) · DE  
+   spór burmistrza z radnymi o drzwi ratusza — Odczyt ze skanu · XII 2026
+
+593. [Wikipedia, „Związek Święcony”](https://pl.wikipedia.org/wiki/Zwi%C4%85zek_%C5%9Awi%C4%99cony) · PL  
+   konfederacja wojska z 1661 roku i zaległy żołd — Strona internetowa · XII 2026
+
+594. [Wikipedia, „Jan Andrzej Borch”](https://pl.wikipedia.org/wiki/Jan_Andrzej_Borch) · PL  
+   podkanclerzy koronny w latach 1767–1780, starosta człuchowski w latach 1771–1773 — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
