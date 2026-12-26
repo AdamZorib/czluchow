@@ -1074,7 +1074,7 @@ Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [114](https://ar
 
 ### Wojna z daleka
 
-Front pierwszej wojny nigdy tu nie doszedł. W niemieckich listach strat jest 266 osób z dopiskiem „Schlochau”, z tego 81 zabitych lub zmarłych. [153](https://doi.org/10.5281/zenodo.18330751) Część mogła pochodzić z powiatu, a nie z miasta.
+Front pierwszej wojny nigdy tu nie doszedł. W niemieckich listach strat jest 266 osób z dopiskiem „Schlochau”, z tego 81 zabitych lub zmarłych. [153](https://doi.org/10.5281/zenodo.18330751) Część mogła pochodzić z powiatu, a nie z miasta. Co najmniej trzech z tych zabitych najpewniej przeżyło. Albert Sieg ze 141. pułku piechoty był w styczniu 1916 roku na liście jeńców. Hermann Wehner z 3. rezerwowego pułku piechoty był w kwietniu 1915 roku na liście rannych, ponad dwa miesiące po wiadomości o śmierci. Paul Kolatzki wrócił w lutym 1918 roku. [153](https://doi.org/10.5281/zenodo.18330751)
 
 Na początku sierpnia 1914 roku fabrykant Fiehn z Człuchowa rozwoził samochodem rozkazy mobilizacyjne, czyli wezwania do wojska. Miał wypadek i zmarł od jego skutków. Gazeta nazwała go jedną z pierwszych ofiar wojny. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
 
