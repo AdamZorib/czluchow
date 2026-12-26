@@ -714,7 +714,7 @@ W 1894 roku gazeta dwa razy wymieniła pudełko na torty z Człuchowa na liś
 
 30 sierpnia 1894 roku magistrat i radni uchwalili pięć nowych podatków. Od 1 kwietnia 1895 roku miasto miało brać pieniądze od psów, zabaw, piwa, fortepianów i rowerów. [366](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_205_247458/page/n5)
 
-W tym samym roku miasto chciało też mieć szkołę dla nauczycieli. W lutym szkolne władze prowincji zapytały, czy zbuduje ją za własne pieniądze, na dziewięćdziesięciu uczniów. Państwo płaciłoby 4500 marek czynszu rocznie. Podobno magistrat się zgodził. [367](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_034_246685/page/n4) Śladu po takiej szkole nie znaleźliśmy. Pewnie nic z tego nie wyszło.
+W tym samym roku miasto chciało też mieć szkołę dla nauczycieli. W lutym szkolne władze prowincji zapytały, czy zbuduje ją za własne pieniądze, na dziewięćdziesięciu uczniów. Państwo płaciłoby 4500 marek czynszu rocznie. Podobno magistrat się zgodził. [367](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_034_246685/page/n4) Śladu po takiej szkole nie znaleźliśmy. W 1900 roku otwarto za to preparandę, czyli szkołę, która dopiero przygotowywała do seminarium. [466](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_249_260928/page/n4)
 
 ### Browar, młyn i cygara
 
@@ -869,6 +869,22 @@ W kwietniu postanowili więc kupować towary u jednego sklepikarza, który da 
 Miasto nie miało wtedy zorganizowanej straży, choć w 1889 roku założono ochotniczą. Co się z nią stało, nie wiemy. Każdy ratował i gasił na własną rękę, bez planu, napisała gazeta. W grudniu u Lipskiego było tak samo. Teraz, najpewniej przy Długiej, czeladnik szewski wszedł na dach płonącego domu i spadł. Złamał nogę i poranił głowę, ale przeżył. [417](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_077_260176/page/n4)
 
 23 kwietnia na tej samej ulicy znowu spłonęły dwie stajnie, wdowy Schöneberg i rolnika Ostrowitzkiego. Podejrzewano, że podpalił je zwolniony parobek. [418](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n2) Czy to prawda, nie wiemy.
+
+### Szkoła szuka uczniów
+
+15 sierpnia 1899 roku rada miejska postanowiła zbudować dom dla preparandy. Tak nazywała się szkoła, która przygotowywała chłopców do seminarium nauczycielskiego. Miała być katolicka. Budynek miał kosztować najwyżej 50 tysięcy marek, a państwo miało go od miasta wynająć. Miał być gotowy 1 kwietnia 1901 roku. Do tego czasu lekcje miały być w wolnych klasach szkoły miejskiej. [463](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n4) Pod koniec stycznia 1900 roku gazeta podała, że miasto kupiło pod budowę ziemię stolarza Mertinsa za 1200 marek. Leżała przy szosie berlińskiej i drodze do Debrzna. [464](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513431/page/n1)
+
+Na budynek nie czekano. Szkołę otwarto 1 kwietnia 1900 roku, tak jak planowano. [466](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_249_260928/page/n4) Na pierwszy egzamin przyszło siedemnastu chłopców, a przyjęto czternastu. W klasie miało być trzydziestu. Muzyki miał na razie uczyć Kulerski z [Kołdowa](https://adamzorib.github.io/koldowo/). [465](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Trzeba było trzech egzaminów, żeby zebrać dwudziestu sześciu uczniów. [466](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_249_260928/page/n4)
+
+Wiosną 1902 roku chciano otworzyć nową klasę. Na egzamin przyszło pięciu chłopców. Dwóch przyjęto, ale od razu do starszej klasy. Do nowej nie trafił nikt. Gazeta napisała, że winne są niskie pensje nauczycieli. [467](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n2)
+
+### Paliki w polu
+
+Wiosną 1900 roku kolej z Człuchowa przez [Przechlewo](https://adamzorib.github.io/przechlewo/#kolej) do Słosinka była tylko rzędem palików. Gazeta pisała, że ludzie, przez których ziemię miał iść tor, prawie stale je zaorują albo usuwają. Dlatego początek budowy przesuwano już kilka razy, teraz najwcześniej na jesień. Urzędnik, który zastępował landrata, wezwał sołtysów i zarządców majątków, żeby zgłaszali winnych. [468](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Czy kogoś ukarano, nie wiemy.
+
+![„Über deren Grundstücke die Linie führt”](assets/u_preparanda1900.webp)
+
+Po polsku: przez których ziemię idzie linia. Jedna wiadomość mówi najpierw o preparandzie, a potem o palikach. [468](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4)
 
 ### Pierwszy wyjazd
 
@@ -1730,6 +1746,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 VIII 1899** — Berlińskie dzieci wracają z wakacji w Człuchowie. [398](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_185_259430/page/n4)
 
+**15 VIII 1899** — Rada miejska postanawia zbudować dom dla preparandy. [463](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n4)
+
 **17 VIII 1899** — Dwa samochody z Paryża do Petersburga nocują w Człuchowie. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n2)
 
 **VIII 1899** — Cesarz przyjmuje tytuł króla strzelców. [390](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4)
@@ -1748,7 +1766,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 III 1900** — Pożar przy ulicy Długiej. Każdy gasi na własną rękę. [417](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_077_260176/page/n4)
 
+**1 IV 1900** — Otwarcie preparandy. [466](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_249_260928/page/n4)
+
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
+
+**V 1900** — Gazeta: ludzie usuwają paliki nowej kolei. [468](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4)
 
 **15 VI 1900** — Nowa straż gasi pierwszy pożar. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
 
@@ -3495,6 +3517,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 462. [„Die Presse”, Toruń, nr 301, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n5) · DE  
    Wiadomość z Człuchowa z 20 grudnia: śmierć dyrektora szkoły rolniczej — Odczyt ze skanu · XII 2026
+
+463. [„Der Gesellige”, Grudziądz, nr 193, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_193_259438/page/n4) · DE  
+   Wiadomości z Człuchowa z 15 i 16 sierpnia: rada miejska postanawia zbudować preparandę — Odczyt ze skanu · XII 2026
+
+464. [„Thorner Zeitung”, Toruń, nr 25, 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513431/page/n1) · DE  
+   Wiadomość z Człuchowa z 28 stycznia: miasto kupuje ziemię stolarza Mertinsa — Odczyt ze skanu · XII 2026
+
+465. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
+   Wiadomość z Człuchowa z 10 maja: drugi egzamin do preparandy, Kulerski nauczycielem muzyki — Odczyt ze skanu · XII 2026
+
+466. [„Der Gesellige”, Grudziądz, nr 249, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_249_260928/page/n4) · DE  
+   Wiadomość z Człuchowa z 22 października: 26 uczniów po trzech egzaminach — Odczyt ze skanu · XII 2026
+
+467. [„Thorner Zeitung”, Toruń, nr 98, 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n2) · DE  
+   Artykuł o braku kandydatów na nauczycieli: nikt nie trafił do nowej klasy w Człuchowie — Odczyt ze skanu · XII 2026
+
+468. [„Der Gesellige”, Grudziądz, nr 110, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) · DE  
+   Wiadomość z Człuchowa z 10 maja: mieszkańcy usuwają paliki planowanej kolei Człuchów–Słosinko — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
