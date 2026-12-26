@@ -460,6 +460,8 @@ O wieży opowiadano legendę. Pod blankami wystaje kamień zwany szewskim stoł
 
 Druga legenda mówi o skarbie. Zarządca zamku znalazł w murze złoto i kołyskę z czystego złota. Skarb zataił, ale kołyskę podarował księciu Radziwiłłowi, gdy urodziło mu się dziecko. Tak się zdradził. Reszta skarbu leży podobno na dnie jeziora. [77](https://www.digitale-sammlungen.de/de/view/bsb11313981?page=321)
 
+W lipcu 1970 roku gazeta opowiedziała jeszcze jedną legendę. Piorun strącił do jeziora szczyt zamkowej wieży, a z nim trzy dzwony: miedziany, srebrny i złoty. Wydobyć je mógł tylko ktoś obcy, urodzony w niedzielę. Zjawił się taki młodzieniec, ale miedzianego i srebrnego nie chciał, bo czekał na złoty. Usłyszał wtedy: „Kto nie ceni tego, co małe, nie wart jest tego, co wielkie”. Wszystkie trzy dzwony zniknęły. [790](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70536)
+
 ### Dziura w wieży
 
 Do wieży nie dało się wejść z ziemi. Dawne drzwi były około czterdziestu stóp nad ziemią, czyli na wysokości czwartego piętra. W 1807 roku ktoś wykuł na dole otwór wielkości małych drzwi. Mur ma w tym miejscu czternaście stóp grubości. [73](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553) Chodziło o to, żeby dostać się do środka. Kto kazał to zrobić, Benwitz nie napisał.
@@ -2088,6 +2090,12 @@ Najwięcej osadników przyszło z bliska, z Pomorza. [202](https://bibliotekac
 
 Kto wtedy rządził? Gazeta z 1965 roku pisze, że pierwszym starostą, czyli szefem powiatu, był Zych, który przyjechał z Warszawy. Imienia nie podała. Po nim był magister Alojzy Kowalski. Zaraz po zajęciu miasta był tu też radziecki komendant wojenny, major Głazaczow. Pisownia nazwiska jest niepewna. Gazeta chwaliła go, że szybko uruchomił młyn i piekarnię. [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65745) W 1965 roku o radzieckim wojsku wolno było pisać tylko dobrze. Kto był pierwszym burmistrzem, nie wiemy.
 
+### Dwa granaty w łazience
+
+W 2007 roku mieszkanka Człuchowa opowiedziała gazecie o swoim domu przy ulicy Szczecińskiej. Jej rodzice przyjechali do miasta w kwietniu 1945 roku. Ojciec był tu już wcześniej i dom bardzo mu się spodobał. Kiedy dojechała reszta rodziny, był splądrowany, a w łazience leżały dwa granaty. Ani milicja, ani wojskowi nie chcieli ich zabrać. W końcu ojciec wziął po jednym do każdej ręki i zaniósł do jeziora. [778](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) Kiedy dokładnie, gazeta nie podała.
+
+Po 35 latach pod krzakiem jaśminu znalazł się jeszcze pocisk, ale ten zabrali już saperzy. Dom miał kiedyś ustąpić miejsca domowi kultury, więc rodzina mogła go wykupić dopiero po czterdziestu latach. Na jego ogromnym ogrodzie stanęły bloki i w 2007 roku właściciele żartowali, że ich lokatorzy mieszkają „w naszym ogródku”. [778](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
+
 ### Karabin i trzy naboje
 
 Jeden z osadników przyjechał 6 sierpnia 1945 roku. Zamieszkał w domu bez okien i drzwi. Sam je dorobił. Chciał jechać dalej, ale urzędnik mu nie pozwolił. Wysłano go na pół roku do gorzelni między Białym Borem a Szczecinkiem, żeby ją uruchomił. Rosjanie przyjeżdżali tam po spirytus. Kilka razy padły strzały. Do ochrony gorzelni dostał stary niemiecki karabin i trzy naboje. Musiał podpisać, że „żadnego Ruskiego nie zastrzeli”. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
@@ -2162,6 +2170,12 @@ W 1947 roku do powiatu przywieziono 6930 osób wysiedlonych w [akcji „Wisł
 
 Po wojnie powiat przerzucano z województwa do województwa. Od maja 1946 roku należał do Szczecina, choć do Bydgoszczy miał znacznie bliżej. 31 marca 1949 roku Powiatowa Rada w Człuchowie zażądała powrotu do Bydgoszczy. Tak każą, napisali, historia, geografia i gospodarka. Nikt ich nie posłuchał. Rok później powiat trafił do Koszalina. [243](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
+### Babki od zamawiania chorób
+
+W 1945 roku w szpitalu powiatowym pracowało dwóch lekarzy. Około 1950 roku na wsiach powstały trzy izby porodowe i wiele punktów, w których przyjmował felczer, czyli ktoś, kto nie był lekarzem, ale umiał leczyć prostsze choroby. [779](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347)
+
+Wydziałem zdrowia w powiecie kierował wtedy syn chłopa z Wileńszczyzny. Na zebraniach powtarzał, że trzeba pomagać w ujawnianiu „cudotwórczych” babek od zamawiania chorób, czyli leczenia zaklęciami, nawet jeśli ktoś narazi się przez to swojej wsi. Kobiety namawiał, żeby rodziły w izbach porodowych. „Felczera nie przeciwstawiało się lekarzowi, lecz znachorce”, napisała gazeta w 1966 roku. W październiku tamtego roku powiat świętował dwudziestolecie swojej służby zdrowia i dał mu dyplom. [779](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347)
+
 ### Kino jak rudera
 
 W 1951 roku jedyne kino w mieście było „zastraszająco brudne” i przypominało „starą, opuszczoną ruderę”. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66176) Czternaście lat później kino było wciąż tylko jedno. Teatry i orkiestry „omijają Człuchów”, pisała gazeta. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66049)
@@ -2178,6 +2192,12 @@ W sierpniu 2001 roku gazeta opisała historię tutejszego motocrossu, czyli wy
 
 W latach osiemdziesiątych zabrakło wyników i pod koniec dekady tor przestał istnieć. Wrócił pod koniec lat dziewięćdziesiątych, na rocznicę praw miejskich. Pierwsze od dwudziestu lat zawody obejrzało około trzech tysięcy osób. [633](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Całą tę historię znamy tylko z jednego, życzliwego artykułu.
 
+### Autobus z napisem „bufet”
+
+W lipcu 1965 roku gazeta z Koszalina opisała ośrodki dla turystów. Ten nad Jeziorem Rychnowskim pochwaliła za domki na sto miejsc, plażę, pomosty, kajaki i brodziki dla dzieci. Gorzej było z jedzeniem. Podawał je „obskurny, wybrakowany autobus” z napisem „bufet”. Obok stało kilkanaście stolików pod „anemicznymi parasolami”. [780](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883)
+
+Na parkingu stały samochody z Łodzi, Wrocławia i Krakowa, ale większość miejsc w domkach była wolna. Gazeta uznała, że mało kto w kraju wie o ośrodku. Przy szosach z południa nie było ani jednej tablicy, która by o nim mówiła. [780](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883)
+
 ### Egzamin z urzędu
 
 W 1966 roku „ojcowie miasta” urzędowali tak ciasno, że interesanci nie mieli gdzie czekać. W sierpniu położono fundamenty nowego biurowca obok sądu. Pomagać mieli też uczestnicy kursów rzemieślniczych. Budowa urzędu była ich próbą na egzaminie na czeladnika. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66284)
@@ -2186,6 +2206,12 @@ W 1966 roku „ojcowie miasta” urzędowali tak ciasno, że interesanci nie m
 
 W czerwcu 1966 roku mieszkaniec Człuchowa napisał do gazety, że „syrena” powinna być pisana wielką literą. Chodziło o samochód. Redakcja odpowiedziała mu wykładem o ortografii. [223](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66242) Dwa lata później gazeta wydrukowała zdjęcie łabędzi. Zimę spędziły w zakładzie ogrodniczym i czekały „na wolną wodę”. [221](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68106)
 
+### Tysiąc lat w dwie godziny
+
+W 1966 roku państwo świętowało tysiąc lat Polski i budowało szkoły zwane „tysiąclatkami”. Człuchowska była jeszcze w budowie, kiedy w sobotę 18 czerwca dostała imię Kazimierza Jagiellończyka. Za tego króla, pięćset lat wcześniej, zawarto z Krzyżakami pokój w Toruniu. Przed szkołą śpiewały dzieci, a grała im orkiestra górnicza, która przyjechała aż spod Rybnika. [781](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66273) Szkołę oddano do użytku 1 września. [782](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66294) Jej dziedziniec leży na dawnym cmentarzu żydowskim. [783](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) To do niej w 1985 roku przyszedł „król”. [784](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497)
+
+Potem młodzież szła przez miasto w korowodzie i przez dwie godziny pokazywała historię Polski, od Lecha, Czecha i Rusa do czasów współczesnych. Strojów były, jak pisze gazeta, tysiące. Zapewniała też, że tak pomysłowego święta młodzieży w województwie jeszcze nie widziała. Tego samego dnia otwarto w mieście przychodnię, która miała 25 gabinetów i pracowni. [781](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66273)
+
 ### Trzecia złota księga
 
 Latem 1966 roku zamek zwiedzało ponad dwieście osób dziennie, a przewodników brakowało. Goście zapełnili już dwie księgi pamiątkowe. W trzeciej podpisywali się ludzie z Dublina, Londynu i Moskwy. [222](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202)
@@ -2193,6 +2219,12 @@ Latem 1966 roku zamek zwiedzało ponad dwieście osób dziennie, a przewodnik�
 ### Trzy godziny w hali
 
 11 września 1967 roku do Człuchowa przyjechały siatkarki reprezentacji ZSRR, wicemistrzynie olimpijskie z Tokio. Grały z Polską. [289](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66744) Mecz trwał prawie trzy godziny. Skończył się tak późno, że gazeta nie zdążyła go opisać w następnym numerze. Polki wygrały 3:2. Piąty set „rozpalił widownię”. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66749) Miasto miało wtedy prawie osiem tysięcy mieszkańców. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+### Straszny wierszyk
+
+W 1969 roku na skarpie pod zamkiem stał pomniczek z czerwonego piaskowca, z orłem „o dosyć nietypowych kształtach” i małymi zniczami po bokach. Wyryto na nim wiersz: „Ojczyzno! Twej potęgi zrąb / i schyłek twych tragicznych dni / Wyryte przez dziejowy ząb / w tych murach lud przekazał ci”. [785](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70032)
+
+We wrześniu gazeta przepisała go w całości pod tytułem „Straszny wierszyk”. „Skóra na oglądającym cierpnie”, napisała. Wiersz uznała za nieudolny, a przez „dziejowy ząb ryjący w murach” zaliczyła go do „mini-makabresek”. Prosiła, żeby napis zlikwidować i wziąć coś z Norwida, Mickiewicza albo Słowackiego. [785](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70032) Kto ułożył wiersz i co się stało z pomniczkiem, nie wiemy.
 
 ### Telewizor przed telefonem
 
@@ -2207,6 +2239,14 @@ W lutym 1972 roku otwarto w Człuchowie pierwszą w Polsce stację benzynow�
 ### Powiat znika
 
 1 czerwca 1975 roku zniesiono powiaty. Człuchów, miasto powiatowe od czasów pruskich, przestał nim być i trafił do województwa słupskiego. [243](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+### Muzeum na cztery spusty
+
+Pierwszą izbę muzealną urządzono w Człuchowie w 1911 roku, na polecenie starosty. W dwóch salach starostwa pokazywano głównie zabytki archeologiczne, podarowane przez miejscowych zbieraczy. Po drugiej wojnie światowej zbiory zostały zniszczone i rozproszone. [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
+
+W 1963 roku, kiedy do jezior spływały miejskie ścieki, miłośnicy ziemi człuchowskiej zaplanowali jedyne w Polsce muzeum ochrony środowiska. [788](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W 1964 roku otwarto w zamku izbę muzealną. [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Rok później reporterzy zastali salę historii w wieży zamkniętą „na cztery spusty”. [780](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883) W 1970 roku na wzgórzu koło zamku stało stare działo, może z wojen Napoleona, które niszczyły „czas i dzieci”. Miało być pierwszym eksponatem muzeum ciężkiego sprzętu bojowego. [786](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70546) Rok później mówiono już o muzeum walki człowieka z człowiekiem i o amfiteatrze jak w starożytnej Grecji. [787](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71080)
+
+Muzeum regionalne powołano 2 stycznia 1976 roku. Mieściło się w miejskim dworze z XIX wieku. [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Gazeta z 1985 roku podaje rok 1975. Wśród zbiorów wymienia miniaturę „Bitwy pod Grunwaldem”, którą w 1946 roku znaleziono w ruinach domu przy rynku. [788](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W zamku jest od 2013 roku. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
 
 ### Dwie hale, których nikt nie zamawiał
 
@@ -2800,13 +2840,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Akcja „Wisła”, 22 transporty do powiatu. [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
+**24 VII 1965** — Gazeta chwali ośrodek nad jeziorem i gani jego bufet w autobusie. [780](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883)
+
+**18 VI 1966** — Budowana szkoła „tysiąclatka” dostaje imię, a przez miasto idzie korowód z historią Polski. [781](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66273)
+
+**7 X 1966** — Dwudziestolecie służby zdrowia w powiecie. [779](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347)
+
 **11 IX 1967** — Siatkarki Polski wygrywają z ZSRR 3:2. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66749)
 
 **1 I 1969** — Miasto traci Kołdowo, Sieroczyn i osiem innych miejscowości. [758](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
+**21 IX 1969** — Gazeta drukuje „straszny wierszyk” z pomniczka pod zamkiem. [785](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70032)
+
 **II 1972** — Stacja benzynowa z plastiku. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
 
 **1 VI 1975** — Koniec powiatu. [243](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+**2 I 1976** — Powstaje muzeum regionalne. [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
 **1 I 1999** — Powiat wraca. [269](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf)
 
@@ -5446,6 +5496,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 777. [„Die Presse”, Toruń, nr 206, VIII 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_206_169842/page/n1) · DE  
    Wiadomość z Człuchowa z 28 sierpnia: poprzedniego dnia zmarł kupiec Rudolf Fleig, dawny członek magistratu. — Odczyt ze skanu · XII 2026
+
+778. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) · PL  
+   S. 2: „Zmieniały się ulice, dom pozostał”, wspomnienia małżeństwa z domu przy ulicy Szczecińskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+779. [Głos Słupski, 14 X 1966, nr 246](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347) · PL  
+   S. 4: „Dwudziestolecie »ludzi w bieli«”, o służbie zdrowia w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+780. [Głos Koszaliński, 24 VII 1965, nr 176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883) · PL  
+   S. 7: ocena ośrodków dla turystów, o Człuchowie uwagi o wieży i o ośrodku nad jeziorem. — Tekst rozpoznany maszynowo · XII 2026
+
+781. [Głos Słupski, 20 VI 1966, nr 146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66273) · PL  
+   S. 1 i 3: nadanie imienia budowanej szkole „tysiąclatce”, korowód i otwarcie przychodni w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+782. [Głos Słupski, 2 IX 1966, nr 210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66294) · PL  
+   S. 1: 1 września oddano do użytku „tysiąclatkę” w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+783. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
+   S. 2: cmentarz żydowski leżał na terenie dziedzińca i alejek przed Gimnazjum nr 1, dawną „tysiąclatką”. — Tekst rozpoznany maszynowo · XII 2026
+
+784. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497) · PL  
+   S. 11: Gimnazjum nr 1 działa w budynku dawnej Szkoły Podstawowej nr 3 imienia Kazimierza Jagiellończyka. — Tekst rozpoznany maszynowo · XII 2026
+
+785. [Głos Koszaliński, 21 IX 1969, nr 250](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70032) · PL  
+   S. 5: „Straszny wierszyk”, z całym czterowierszem z pomniczka pod zamkiem. — Tekst rozpoznany maszynowo · XII 2026
+
+786. [Głos Słupski, 28 VII 1970, nr 208](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70546) · PL  
+   S. 6: podpis pod zdjęciem działa koło zamku w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+787. [Głos Koszaliński, 19 VI 1971, nr 170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71080) · PL  
+   S. 7: artykuł o kłopotach Towarzystwa Miłośników Ziemi Człuchowskiej i o planach dla zamku. — Tekst rozpoznany maszynowo · XII 2026
+
+788. [Głos Pomorza, 27 II 1985, nr 49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) · PL  
+   S. 4: „Zaproszenie do Muzeum”, o zbiorach i początkach muzeum w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+789. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
+   S. 2: „Jubileusz muzeum”, dyrektorka o początkach muzeum w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+790. [Głos Słupski, 14 VII 1970, nr 194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70536) · PL  
+   S. 5: legenda o trzech dzwonach z człuchowskiego zamku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
