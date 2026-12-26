@@ -1654,6 +1654,10 @@ Zamykanie tych spraw trwało latami. We wrześniu 1931 roku spółdzielnia roln
 
 Sprawę banku zamknięto 8 grudnia 1931 roku. [732](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCBJSXC4KBRZCBJC44EFM2RSJDGB332D?issuepage=15) Ile odzyskali ludzie, którzy trzymali w nim pieniądze, nie wiemy.
 
+### Lokomotywa bez wagonów
+
+W kwietniu 1928 roku gazeta w Saksonii opisała nieuwagę kolejarzy. Do Człuchowa jechał pociąg z Miastka. Wagony stanęły w polu przed stacją, a lokomotywa pojechała dalej sama. Maszynista zauważył to dopiero przy wjeździe na stację i wrócił po wagony. Którego dnia to było, z gazety nie wiemy. [628](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M5R2Z2I6I2PFYC7BCMJ6FFR4A4WHA4DV?issuepage=3)
+
 ### Czarna lista
 
 8 listopada 1928 roku urzędowa gazeta powiatu wydrukowała uchwałę miejscowego związku lekarzy. [620](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6) Kto mimo upomnień nie płacił lekarzowi, miał trafić na „czarną listę”. Lekarze ze związku nie mogli go potem leczyć, „także w nagłych wypadkach”, dopóki nie zapłacił. [617](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BNKB4ATHNEQYEWHLS77ECOD33CURP7ZC?issuepage=10) [618](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEB45ZAQZQX5CNWIADPI7VGOFISINMHI?issuepage=9)
@@ -2713,6 +2717,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1926–1928** — Rozbudowa kościoła św. Jakuba. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462)
 
 **6 II 1928** — Upadłość spółdzielni rolników. [725](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19)
+
+**17 IV 1928** — Gazeta: do miasta przyjechała lokomotywa bez wagonów. [628](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M5R2Z2I6I2PFYC7BCMJ6FFR4A4WHA4DV?issuepage=3)
 
 **8 XI 1928** — Lekarze ogłaszają czarną listę dłużników. [620](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6)
 
