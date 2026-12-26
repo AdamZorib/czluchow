@@ -486,6 +486,12 @@ W 1813 roku mieszczanie wystarali się dla niego o stopień majora pospoliteg
 
 W 1817 roku minęło trzysta lat od wystąpienia Lutra. Ewangelicy w Człuchowie nie mieli kościoła ani dzwonów. Dostali pozwolenie, żeby bić w katolickie. [81](https://www.digitale-sammlungen.de/de/view/bsb10502089?page=122) Dwieście lat wcześniej w tym samym mieście starosta zakazał luteranom dzwonić. [46](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3)
 
+### Własny powiat
+
+Po rozbiorze Człuchów należał do dużego powiatu chojnickiego. 1 kwietnia 1818 roku Prusy utworzyły nowy powiat, człuchowski. Weszło do niego pięć miast: Człuchów, Biały Bór, Czarne, Debrzno i Lędyczek. Urząd landrata, czyli starosty, był w Człuchowie. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+
+Latem 1823 roku rząd szukał dzierżawcy [folwarku pod miastem](https://adamzorib.github.io/koldowo/#dzierzawa1823). Zachwalał w gazecie miłe położenie: tuż obok jest miasto, a w nim landrat, leśna inspekcja i poczta. [693](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) Landratem był wtedy Leße. [330](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33) W sierpniu 1831 roku król dał mu to samo stanowisko w powiecie wejherowskim. [694](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YQ7SOUQNFNBK25NAEJOAPTY5F6PDEYL?issuepage=1)
+
 ### Miasto bez długów
 
 Po wojnach z Napoleonem miasta w okolicy tonęły w długach. Grudziądz był winien prawie 130 tysięcy talarów, Chojnice piętnaście tysięcy. W zestawieniu wydrukowanym w 1864 roku jest zdanie, że Człuchów „nie miał wcale długów wojennych”. [102](https://www.digitale-sammlungen.de/de/view/bsb10013965?page=62) Jak to się udało, nie wyjaśniono.
@@ -608,7 +614,7 @@ W dniu pogrzebu Kriegera Mengering grał w karty w hotelu w Nakle, z urzęd
 
 ### W trzcinie
 
-Dozorca więzienia w Człuchowie wyprowadzał Mengeringa na spacer. Pewnego dnia więzień przeskoczył mur. Godzinami stał w trzcinie jeziora, a mieszczanie szukali go z latarniami. Uszedł do znajomego na wieś. Ten przyjął go życzliwie i posłał po żandarma do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). [88](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+Dozorca więzienia w Człuchowie wyprowadzał Mengeringa na spacer. Pewnego dnia więzień przeskoczył mur. Godzinami stał w trzcinie jeziora, a mieszczanie szukali go z latarniami. Uszedł do znajomego na wieś. Ten przyjął go życzliwie i posłał po żandarma do Rzeczenicy. [88](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
 
 3 kwietnia 1855 roku sąd w Chojnicach skazał go na śmierć. Wyrok wykonano latem. [88](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7) Mówiono, że ojciec poprosił króla o pozwolenie, żeby sam mógł zastrzelić syna i zdjąć hańbę z nazwiska. Autor, który to spisał, zastrzegł, że w aktach tego nie ma. [88](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7) Tę historię znamy z listu w gazecie z 1854 roku i z opowiadania wydanego dwadzieścia lat później. Opowiadanie jest ubarwione, więc szczegóły z niego trzeba brać ostrożnie.
 
@@ -691,6 +697,8 @@ W kwietniu 1897 roku gazeta napisała o dawnym uczniu, czeladniku szewskim. P
 Rok później, 25 sierpnia 1901 roku, spotkali się znowu. Wielu przyjechało z daleka. [645](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_201_163785/page/n4) Trzy miesiące wcześniej dyrektor Karl Eimert złożył przysięgę jako tłumacz głuchych. Miał pomagać we wszystkich urzędach stanu cywilnego rejencji. [646](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_118_163690/page/n4)
 
 Takie święto zapowiedziano też na 14 sierpnia 1910 roku. Kto chciał jechać tańszym biletem, musiał napisać do dyrektora zakładu. Podawał nazwisko, zawód, wyznanie i stację, z której ruszy. [479](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_164_165291/page/n1)
+
+Pod koniec lutego 1912 roku sejmik prowincji zgodził się na dodatkowy kurs w zakładzie, bo uczniów przybyło. Wprowadzano wtedy obowiązek szkolny dla dzieci głuchych i niewidomych. [426](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_051_166536/page/n5)
 
 ![Dwadzieścia pięć lat szkoły](assets/glusi1899.webp)
 
@@ -844,6 +852,8 @@ W sierpniu 1892 roku ksiądz Hasse był proboszczem w Człuchowie od dwudzies
 
 Dwa dni później była uroczysta msza. Po południu wielki pochód przeszedł przez miasto do lasku. Były tam przemowy, śpiew, muzyka i tańce. [483](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_191_245943/page/n1)
 
+Nowy proboszcz, Melz, przyjechał do Człuchowa w poniedziałek 23 marca 1896 roku. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
+
 ### Strach przed cholerą
 
 Latem 1892 roku do granicy zbliżała się cholera z Rosji. Ludzie umierali na nią także w Hamburgu. [487](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_207_245962/page/n1) O chorych w Człuchowie wiadomości nie znamy, ale miasto pilnowało czystości. W połowie sierpnia komisje prawie codziennie sprawdzały podwórza. Ulice i rynsztoki polewano środkami, które zabijają zarazki. Na podwórzach było na ogół czysto. [486](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_193_245945/page/n1)
@@ -910,7 +920,7 @@ W maju 1895 roku Hugo Kran senior z Człuchowa zastrzegł swój pomysł jako 
 
 W marcu 1896 roku minister obiecał kolej przez północno-wschodnią część powiatu. 23 marca zebrała się komisja z dyrektorem kolei z Gdańska i landratem. Uznała, że dworzec w Człuchowie leży źle, bo dookoła są duże jeziora. Tor miał się zaczynać w [Brzeźnie](https://adamzorib.github.io/brzezno/). [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
-Dwa dni później burmistrz Klatt opowiedział o tym mieszkańcom. Przyszło ich bardzo dużo. Mówiono, że bez Człuchowa kolej się nie opłaci i że znaleziono już dobrą drogę przez jezioro. Zebranie wybrało ludzi, którzy mieli walczyć o dworzec. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) Najpewniej dopięli swego. W 1902 roku budowano tor właśnie w Człuchowie, przez jezioro. [355](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1)
+Dwa dni później burmistrz Klatt opowiedział o tym mieszkańcom. Przyszło ich bardzo dużo. Mówiono, że bez Człuchowa kolej się nie opłaci i że znaleziono już dobrą drogę przez jezioro. Zebranie wybrało ludzi, którzy mieli walczyć o dworzec. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) Udało się. W 1902 roku nowa linia ruszyła właśnie z Człuchowa. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
 
 ### Sto marek kary za prezent
 
@@ -1008,6 +1018,12 @@ Człuchowskie bractwo strzeleckie co roku wybierało króla. Zostawał nim ten, 
 
 28 maja 1901 roku królem strzelców został krawiec Poch. Tuż za nim byli kupiec Gatz i krawiec Sawatzki. Zanim wszyscy wyszli na strzelanie, srebrny medal dostał Bartoczeck, który miał w Człuchowie rybołówstwo. Należał do bractwa od dwudziestu pięciu lat. [643](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_125_163697/page/n4)
 
+### Poseł wybrany dwa razy
+
+3 listopada 1898 roku w Chojnicach wybierano dwóch posłów do pruskiego sejmu. Głosowali elektorzy, czyli ludzie wybrani wcześniej przez mieszkańców. O drugie miejsce walczyli człuchowski landrat Kersten i ksiądz Gehrt. Najpierw ogłoszono, że wygrał ksiądz, 259 do 253. Potem policzono głosy jeszcze raz i wyszedł remis. Zarządzono nowe głosowanie, ale kilku elektorów już wyszło. Kersten wygrał 258 do 254. [695](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14)
+
+Przegrani napisali skargę do Berlina. Komisja sejmu uznała, że źle ogłoszono wynik i niesłusznie skreślono część elektorów, między innymi z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#wybory1873). [695](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) 21 marca 1899 roku sejm unieważnił wybór Kerstena. 5 czerwca głosowano znowu. [696](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) Kersten dostał 275 z 539 głosów i wygrał. [697](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XINYA2I4ZWOJBSIPKRDY6WWMYT7J4BJR?issuepage=2) Niecałe trzy miesiące później stracił urząd landrata, ale z innego powodu.
+
 ### Starosta głosował przeciw
 
 Doktor Kersten był landratem, czyli starostą, przez ponad jedenaście lat. Był też posłem do sejmu w Berlinie. Latem 1899 roku rząd chciał zbudować wielki kanał przez środek Niemiec. Kersten głosował przeciw. Na przełomie sierpnia i września stracił urząd, tak jak wielu innych starostów, którzy zagłosowali tak samo. [405](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4) [408](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_305_259551/page/n1)
@@ -1022,7 +1038,7 @@ Jesienią 1899 roku leśnikowi miejskiemu Schröderowi z zabudowań pod Człuc
 
 ### Telefon bez dworca
 
-W listopadzie 1899 roku działały już w Człuchowie telefony. Trwało to dłużej, niż planowano, bo kolej nie chciała podłączyć dworca. Mieszkańcy, którzy zamówili telefon, napisali więc do dyrekcji kolei w Gdańsku. Pomogło. Dworzec miał dostać telefon 1 kwietnia 1900 roku. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_273_259517/page/n4)
+Książka adresowa z około 1896 roku podaje, że w Człuchowie była już stacja telefoniczna. [136](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=366) W listopadzie 1899 roku gotowa była sieć dla mieszkańców. Trwało to dłużej, niż planowano, bo kolej nie chciała podłączyć dworca. Mieszkańcy, którzy zamówili telefon, napisali więc do dyrekcji kolei w Gdańsku. Pomogło. Dworzec miał dostać telefon 1 kwietnia 1900 roku. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_273_259517/page/n4)
 
 ### Pożar w spichlerzu
 
@@ -1150,7 +1166,7 @@ Kto dopłacił od razu trzy i pół marki, miał z ostatnim, dwudziestym czwar
 
 W 1902 roku budowano w Człuchowie most kolejowy, nad samym jeziorem. Kawałek jeziora trzeba było zasypać, żeby poprowadzić po nim tor. Dno było grząskie. W kwietniu ciężar ziemi wypchnął muł do góry. Dziesięć metrów od nasypu z wody wyszła nowa wyspa. [354](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
 
-Kilka dni później duża część nasypu znowu zapadła się w głąb. Gazeta z Torunia napisała, że zasypywanie sprawia przedsiębiorcom „wiele trudności”. [355](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1) Najpewniej chodziło o linię do Przechlewa, którą budowano właśnie wtedy.
+Kilka dni później duża część nasypu znowu zapadła się w głąb. Gazeta z Torunia napisała, że zasypywanie sprawia przedsiębiorcom „wiele trudności”. [355](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528863/page/n1) Najpewniej chodziło o linię do Przechlewa, którą otwarto jesienią.
 
 ### Kreska w spisie wyborców
 
@@ -1161,6 +1177,12 @@ Dzień przed wyborami spis podpisał burmistrz. Potem ktoś zaskarżył wybór d
 ### Sikawki pompują z piwnic
 
 5 czerwca 1902 roku nad Człuchowem przez kilka godzin lało. Spadł też grad wielkości wiśni. Rury pod ulicami nie pomieściły wody i wlała się do piwnic. U kupców Haasego i R. Fleiga wypompowywano ją strażackimi sikawkami. Fleig oceniał szkodę na kilka tysięcy marek i chciał, żeby zapłaciło miasto. [372](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1) Czy zapłaciło, nie wiemy.
+
+### Druga linia
+
+1 września 1902 roku ruszył pierwszy kawałek nowej kolei. Tor prowadził z Człuchowa przez [Kiełpin](https://adamzorib.github.io/kielpin/) i [Polnicę](https://adamzorib.github.io/polnica/) do Ciecholew. Miał ponad siedemnaście kilometrów. Na razie wożono nim tylko towary, całymi wagonami. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
+
+Od 1 listopada miały jeździć też pociągi z podróżnymi, już na całej linii, przez [Przechlewo](https://adamzorib.github.io/przechlewo/#kolej) aż do Słosinka. [699](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [700](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J5TVGHWHLUS5AHXRNA55NL6ZXWGAG7K7?issuepage=1) Sześć lat wcześniej komisja chciała zacząć tę linię w Brzeźnie, a nie w Człuchowie. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
 
 ### Nagroda za sprawców
 
@@ -2246,6 +2268,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1811** — Miasto prosi króla, żeby nie wycinał buków. [234](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252)
 
+**1 IV 1818** — Powstaje powiat człuchowski, a Człuchów jest jego siedzibą. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+
 **X 1820** — Rosyjski poeta zapisuje: „Pokój z kanapą”. [323](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78)
 
 **1823** — Burmistrz Welnitz zamawia trzy egzemplarze kroniki. [330](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33)
@@ -2340,6 +2364,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 IX 1898** — Pierwsze święto rowerzystów, w nocy włamania do kościoła i synagogi. [375](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n8) [376](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n4)
 
+**3 XI 1898** — Landrat Kersten wygrywa wybory do sejmu, w marcu unieważnione. [695](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) [696](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
+
 **12 VII 1899** — Pastor Böttcher ratuje w jeziorze aktora. [389](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_164_259409/page/n1)
 
 **7 VIII 1899** — Berlińskie dzieci wracają z wakacji w Człuchowie. [399](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_185_259430/page/n4)
@@ -2402,6 +2428,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1902** — Znajduje się zaginiona służąca. Żydów fałszywie oskarżano o jej śmierć. [354](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
 
+**1 IX 1902** — Rusza kolej z Człuchowa do Ciecholew, na razie dla towarów. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
+
 **31 V 1903** — W nocy ktoś niszczy drzewa i krzewy. Landrat daje sto marek nagrody. [657](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_130_164317/page/n4)
 
 **25 VI 1903** — Antysemita Böckler wygrywa drugą turę wyborów z Polakiem Komierowskim. [660](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1)
@@ -2412,7 +2440,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1907** — Gazeta pisze o sporze rzemieślników z landratem o budowę skrzydła starostwa. [592](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FIGUPGGLIP7EXYMUIY3R77ICLMONVBFM?issuepage=14)
 
-**IV 1907** — Rezerwista idzie do aresztu, bo nie krzyknął „hurra” na cześć cesarza. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
+**IV 1907** — Gazeta pisze o rezerwiście, który dostał trzy dni aresztu, bo nie krzyknął „hurra” na cześć cesarza. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
 
 **XI 1907** — Gazety piszą, że ktoś wykuł trzydzieści dwie litery z napisu na pomniku cesarza. [587](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O467XXOY7AVB4AZ7MHVFUOGBDGU2UTGM?issuepage=5)
 
@@ -4947,6 +4975,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 692. [„Der Gesellige”, Grudziądz, nr 244, X 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1) · DE  
    Wiadomość z Człuchowa z 16 października: posiedzenie sądu rozjemczego. — Odczyt ze skanu · XII 2026
+
+693. [Berlinische Nachrichten, 26 VIII 1823](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3FET25JGS6C3IJOWITM6YIBTZ675VGN?issuepage=15) · DE  
+   S. 15: ogłoszenie o dzierżawie. Człuchów to siedziba landrata, leśnej inspekcji i stacja poczty. — Odczyt ze skanu · XII 2026
+
+694. [Berlinische Nachrichten, 25 VIII 1831](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3YQ7SOUQNFNBK25NAEJOAPTY5F6PDEYL?issuepage=1) · DE  
+   S. 1: król przenosi landrata Leßego z Człuchowa do powiatu Neustadt, czyli wejherowskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+695. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2277](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
+   Sprawozdanie komisji o wyborach z 3 listopada 1898 roku: 259 do 253, potem remis, na końcu 258 do 254. — Odczyt ze skanu · XII 2026
+
+696. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
+   Landrat Kersten: wybór unieważniony 21 marca 1899 roku, wybrany znowu 5 czerwca. — Odczyt ze skanu · XII 2026
+
+697. [Gladbacher Volkszeitung, 6 VI 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XINYA2I4ZWOJBSIPKRDY6WWMYT7J4BJR?issuepage=2) · DE  
+   S. 2: Kersten dostał 275 z 539 głosów, Wolszlegier 200, Gehrt 64. — Odczyt ze skanu · XII 2026
+
+698. [Deutscher Reichsanzeiger, 30 VIII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1) · DE  
+   S. 1: od 1 września odcinek Człuchów–Ciecholewy, 17,60 km, tylko dla towarów. — Odczyt ze skanu · XII 2026
+
+699. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   S. 28: od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+700. [Deutscher Reichsanzeiger, 31 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J5TVGHWHLUS5AHXRNA55NL6ZXWGAG7K7?issuepage=1) · DE  
+   S. 1: urząd kolejowy o ostatnim odcinku linii Człuchów–Słosinko, 18,65 km. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
