@@ -798,6 +798,8 @@ Latem 1899 roku biblioteka ludowa w Człuchowie miała 260 książek. Wiele z�
 
 5 listopada nauczyciele zaprosili mieszkańców na muzykę, wykład i taniec elfów. Przyszło ponad pięćset osób. Wielu odesłano od drzwi, bo zabrakło miejsc. Zebrano około siedemdziesięciu marek dla biblioteki ludowej. [393](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_263_259507/page/n4)
 
+W czerwcu 1912 roku Lettau nagle zmarł w Człuchowie na serce. Gazeta napisała, że przez wiele lat doglądał szkół w powiecie i że wielu ludzi go lubiło. [426](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_139_166624/page/n1)
+
 ### Dwa automobile z Paryża
 
 17 sierpnia 1899 roku pod wieczór wjechały do Człuchowa dwa samochody na benzynę. Jechały z Paryża do Petersburga. Tego dnia miały dotrzeć jeszcze do Starogardu, ale w jednym coś się zepsuło. Podróżni przenocowali w hotelu Kraga. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n2)
@@ -882,6 +884,12 @@ W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano ko
 
 Ogłoszenie miasta z 28 listopada 1900 roku. Podpisał burmistrz Klatt. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564)
 
+### Obraz za trzy i pół marki
+
+Jesienią 1901 roku dwaj obcy jeździli po wsiach powiatu człuchowskiego. Wóz z jednym koniem zostawiali przed karczmą i chodzili od domu do domu. Sprzedawali powieść „Tajemnice Londynu”. Co tydzień miały przychodzić dwa cienkie zeszyty, po dwadzieścia fenigów każdy. Pierwsze mieli ze sobą, w ponad dwóch tysiącach egzemplarzy.
+
+Kto dopłacił od razu trzy i pół marki, miał z ostatnim, dwudziestym czwartym zeszytem dostać obraz olejny w ozdobnej ramie. Zeszyty szybko się rozeszły. Kto dopłacił, dostawał poświadczenie po angielsku. Potem obcy już się nie odezwali. Listy do wydawcy w Berlinie wracały, bo jego nazwisko było zmyślone. Miesiąc później gazeta ostrzegła przed oszustami. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_252_163911/page/n4) Ilu ludzi dało się nabrać, nie wiemy.
+
 ### Nowa wyspa
 
 W 1902 roku budowano w Człuchowie most kolejowy, nad samym jeziorem. Kawałek jeziora trzeba było zasypać, żeby poprowadzić po nim tor. Dno było grząskie. W kwietniu ciężar ziemi wypchnął muł do góry. Dziesięć metrów od nasypu z wody wyszła nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
@@ -938,6 +946,70 @@ Nigdy wcześniej spółdzielnia nie sprzedała tak dużo. W ciągu roku liczba 
 
 W 1907 roku do Człuchowa przyjechał artysta z Berlina, który występował z recytacjami. Chciał urządzić wieczór w stowarzyszeniu miłośników poezji żydowskiej. Prawie wszystkie rodziny żydowskie w mieście wpłaciły mu sporą zaliczkę, bo obiecał sprowadzić z Berlina dobrego pianistę. Odjechał z pieniędzmi. W czerwcu gazeta napisała, że ciągle nie wrócił. [337](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599336/page/n0)
 
+### Dwaj uczniowie rzeźnika
+
+W lipcu 1908 roku w Jeziorze Człuchowskim topili się dwaj chłopcy, którzy uczyli się na rzeźników. Uratował ich czeladnik rzeźnicki Wilhelm Meier z Człuchowa. Sam mocno ryzykował przy tym życie. Medal za ratowanie życia dostał dopiero na początku 1912 roku. Mieszkał już wtedy pod Berlinem. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
+
+### Dyrektorka zniknęła po cichu
+
+Na przełomie 1909 i 1910 roku teatr Wünsche grał w Człuchowie przez dziesięć tygodni. Bilety dobrze się sprzedawały, ale aktorzy prawie nie dostawali pieniędzy. 11 stycznia pani Wünsche potajemnie wyjechała. Aktorzy zostali w wielkiej biedzie. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) Co było z nimi dalej, nie wiemy.
+
+We wrześniu tego samego roku miasto wybrało nowego burmistrza. Z trzech ostatnich kandydatów wygrał Ziegert z Tegla pod Berlinem. Wcześniej był kontrolerem w kasie. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
+
+### „Panie nauczycielu, masz ogień?”
+
+Pod koniec 1911 roku gazeta opisała zabawną historię z wioski pod Człuchowem. W klasie byli pierwszacy, którzy zaczęli szkołę na Wielkanoc. Jeden chłopiec usiadł z boku i nie patrzył ani w prawo, ani w lewo. Na pytania nie odpowiadał. Nauczyciel myślał, że jest chory.
+
+Nagle chłopiec wyjął z kieszeni fajkę nabitą tytoniem. „Panie nauczycielu, masz ogień?”, zapytał. Potem przyznał, że palił już nieraz i że fajka bardzo mu smakuje. Nie mógł zrozumieć, czemu nauczyciel nie chce mu pomóc. [438](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n6) Której wsi to dotyczy, gazeta nie napisała.
+
+### Farma w spadku
+
+Na początku 1912 roku murarz Rehwinkel z Człuchowa dostał wielki spadek z Ameryki: dużą farmę bez długów i 50 000 marek. Wyjechał tam z rodziną. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5) Po kim dziedziczył i jak im się potem wiodło, nie wiemy.
+
+### Prąd, który nie doszedł
+
+W styczniu 1910 roku dziedzic Scheunemann z [Dąbrowy](https://adamzorib.github.io/dabrowa/) poprowadził w Człuchowie zebranie. Przyszło dużo ludzi. Chcieli założyć spółdzielnię, która dostarczy im prąd. Inżynier Samborn z Gdańska opowiedział, jak jedna duża elektrownia może zasilać całą okolicę. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
+
+Na początku 1912 roku Zachodniopruska Spółdzielnia Elektryczna chciała budować taką elektrownię. Cztery powiaty, w tym człuchowski, były gotowe ręczyć za odsetki od 2,6 miliona marek. Pod koniec lutego sejmik prowincji zgodził się wziąć na siebie czwartą część tej gwarancji. [425](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_051_166536/page/n5) Mimo to 11 czerwca 1912 roku spółdzielnię rozwiązano na zebraniu w Człuchowie. Doradzili to jej zarząd i rada nadzorcza. Za było 44 głosy, przeciw 9. [427](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n4) Dlaczego, gazeta nie napisała. Czy to była ta sama spółdzielnia, o której mówiono w 1910 roku, nie wiemy.
+
+W lutym 1912 roku powstało w mieście stowarzyszenie rolników. Od razu zapisały się 22 osoby. Zimą miały być wykłady, a latem wycieczki do najlepszych gospodarstw. [424](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_049_166534/page/n5)
+
+### Automobil i ciężarówka
+
+W lipcu 1912 roku kierowcy z wielu miast Niemiec jechali na zjazd do Sopotu. Liczyło się, kto bez awarii przejedzie najwięcej kilometrów. Jeden z Królewca pojechał aż przez Hamburg.
+
+Baron von Korff, prezes automobilklubu z Królewca, sam prowadził swój wóz. Pod Człuchowem zderzył się z ciężarówką. Oba samochody były rozbite, ale prawie nikomu nic się nie stało. Tylko szofer barona miał rozcięte palce. Drugi wypadek na tym zjeździe był cięższy. Samochód z Gdańska uderzył najpewniej pod Chojnicami w płot z podkładów kolejowych i wyrzuciło z niego ludzi. Pracownik stoczni miał pękniętą czaszkę i podwójnie złamane udo. Jeden numer gazety nazwał go Max Woll, następny Paul Moll. [428](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_158_166643/page/n2) [429](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_159_166644/page/n9)
+
+Trzynaście lat wcześniej w Człuchowie nocowali automobiliści z Paryża.
+
+### Różdżka na podwórzu hotelu
+
+W lutym 1912 roku Max Ewald sprzedał hotel „Deutsches Haus” komuś z Koszalina. Dostał 75 000 marek. [424](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_049_166534/page/n5)
+
+Latem do miasta przyjechał różdżkarz z Tuczna. Szukał wody na podwórzach szpitala i hotelu. W obu miejscach powiedział, że jest 45 do 50 metrów pod ziemią. Hotelarz kazał wiercić. 11 lipca 1912 roku, na głębokości 47 metrów, trafiono na obfite źródło. [430](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_163_166648/page/n5) Czy w szpitalu też wiercono, gazeta nie napisała.
+
+### Miesiąc za obrazę procesji
+
+W lipcu 1912 roku sąd w Chojnicach skazał Friedricha Pagelsa ze Szczecinka na miesiąc więzienia. Pagels jeździł po kraju i sprzedawał towary. Podczas procesji w Człuchowie ciężko obraził kościelne zwyczaje. [431](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n1) Co powiedział i kiedy była ta procesja, gazeta nie podała.
+
+### Fryzjer jedzie za księciem
+
+We wrześniu 1912 roku następca tronu Wilhelm przez osiem dni ćwiczył z wojskiem w tych stronach. Mieszkał przeważnie na poligonie pod [Czarnem](https://adamzorib.github.io/czarne/miasto/). Już w pierwszych dniach się przeziębił. Po ćwiczeniach siedział więc w pokoju, unikał wizyt i jadł u siebie.
+
+W piątek 13 września poprowadził swoich huzarów do ćwiczebnej bitwy. Noc spędził w [Debrznie](https://adamzorib.github.io/debrzno/). [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) W sobotę wojska walczyły na niby pod [Chrząstowem](https://adamzorib.github.io/chrzastowo/), a książę przyjechał do Człuchowa. Zamieszkał w budynku starostwa, u landrata von Macha. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Poprzedni numer tej samej gazety podał, że przeniósł się tu już w piątek. [432](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1) Druga wiadomość jest dokładniejsza, więc trzymamy się jej.
+
+W Czarnem księcia obsługiwał fryzjer Schröder. Sam był kiedyś huzarem przybocznym. Teraz kazano mu jechać za księciem do Człuchowa i zostać z nim przez następne dni. [432](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
+
+W sobotę wieczorem miasto świętowało. Paliły się światła w urzędach i prywatnych domach. Gdy zapadł zmrok, z wieży kościoła ewangelickiego i z ruin zamku strzelały fajerwerki. Potem wieża stała w kolorowych ogniach, widocznych z daleka. W niedzielę wieczorem był jeszcze jeden pokaz, na Heumarkt, czyli rynku siennym, tuż przy starostwie. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+### Klasa bez uczniów
+
+Chłopcy, którzy uczyli się rzemiosła u majstrów, musieli też chodzić do szkoły dokształcającej. W styczniu 1913 roku majstrowie z Człuchowa ich tam nie puszczali. Chcieli, żeby lekcje były o innej porze. Mówili, że nie mają z uczniów pomocy.
+
+Związek rzemieślników zagroził, że wyrzuci każdego majstra, który pośle ucznia do szkoły. Obiecał też, że zapłaci za sprawy w sądzie, jeśli majstrowie je przegrają. Szkoła stała prawie pusta. Pruski minister handlu wysłał w tej sprawie pismo do Kwidzyna. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1) 27 stycznia do szkoły dalej nie chodziło 45 uczniów. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_025_168271/page/n5)
+
+Rzemieślnicy opowiedzieli gazecie, skąd wziął się strajk. Wiosną 1912 roku zmieniono godziny lekcji. Niektórzy chłopcy siedzieli odtąd w szkole cztery godziny bez przerwy. Majstrowie prosili o zmianę i obiecano im ją. Potem usłyszeli: „Teraz nie da się tego zrobić”. W lutym do strajku dołączyło kilku kupców. Nie przychodziło już prawie trzech na czterech uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9) Jak to się skończyło, nie wiemy.
+
 ### Numer pierwszy ma browar
 
 W 1914 roku telefon numer 1 miał browar Leya w Kołdowie, wtedy jeszcze osobnej wsi. Hotel Wolffrom miał trójkę, młyn braci Neumann siódemkę, a apteka „Pod Łabędziem” siedemnastkę. Do zakładu głuchoniemych dzwoniło się pod 27. [114](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
@@ -948,7 +1020,11 @@ Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [114](https://ar
 
 ### Wojna z daleka
 
-Front pierwszej wojny nigdy tu nie doszedł. W niemieckich listach strat jest 266 osób z dopiskiem „Schlochau”, z tego 81 zabitych lub zmarłych. [153](https://doi.org/10.5281/zenodo.18330751) Część mogła pochodzić z powiatu, a nie z miasta. W lutym 1915 roku berliński rzeźnik, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902)
+Front pierwszej wojny nigdy tu nie doszedł. W niemieckich listach strat jest 266 osób z dopiskiem „Schlochau”, z tego 81 zabitych lub zmarłych. [153](https://doi.org/10.5281/zenodo.18330751) Część mogła pochodzić z powiatu, a nie z miasta.
+
+Na początku sierpnia 1914 roku fabrykant Fiehn z Człuchowa rozwoził samochodem rozkazy mobilizacyjne, czyli wezwania do wojska. Miał wypadek i zmarł od jego skutków. Gazeta nazwała go jedną z pierwszych ofiar wojny. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
+
+W lutym 1915 roku berliński rzeźnik, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902)
 
 ### Stulecie po cichu
 
@@ -1582,6 +1658,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1901** — Max Tartara zmarł w więzieniu we Wronkach. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
 
+**IX 1901** — Oszuści sprzedają powieść po wsiach. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_252_163911/page/n4)
+
 **IV 1902** — Na jeziorze wyrasta nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
 
 **IV 1902** — Znajduje się zaginiona służąca. Żydów fałszywie oskarżano o jej śmierć. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
@@ -1591,6 +1669,28 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1907** — Gazeta pisze, że burmistrz Klatt odejdzie na emeryturę po prawie trzydziestu latach pracy. [334](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
 
 **IV 1907** — Rezerwista idzie do aresztu, bo nie krzyknął „hurra” na cześć cesarza. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599228/page/n1)
+
+**VII 1908** — Wilhelm Meier ratuje z jeziora dwóch chłopców. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
+
+**11 I 1910** — Pani Wünsche potajemnie wyjeżdża i zostawia aktorów bez pieniędzy. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
+
+**IX 1910** — Miasto wybiera Ziegerta na burmistrza. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
+
+**II 1912** — Murarz Rehwinkel dziedziczy farmę w Ameryce. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
+
+**11 VI 1912** — Koniec spółdzielni elektrycznej. [427](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n4)
+
+**VII 1912** — Baron von Korff zderza się z ciężarówką. [429](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_159_166644/page/n9)
+
+**11 VII 1912** — Woda tam, gdzie wskazał różdżkarz. [430](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_163_166648/page/n5)
+
+**14 IX 1912** — Następca tronu nocuje u landrata. Fajerwerki z ruin zamku. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+**I 1913** — Majstrowie nie puszczają uczniów do szkoły. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1)
+
+**II 1913** — Strajkuje prawie trzy czwarte uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9)
+
+**VIII 1914** — Fabrykant Fiehn umiera po wypadku. Rozwoził rozkazy mobilizacyjne. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
 
 **XI 1915** — Stulecie szkoły miejskiej. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
@@ -3136,6 +3236,63 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 421. [„Der Gesellige”, Grudziądz, nr 180, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_180_259425/page/n4) · DE  
    Wiadomość z Człuchowa z 1 sierpnia: kradzieże chłopca z Berlina — Odczyt ze skanu · XII 2026
+
+422. [„Die Presse”, Toruń, nr 14, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) · DE  
+   Wiadomość z Człuchowa z 12 stycznia: spółdzielnia elektryczna i teatr Wünsche — Odczyt ze skanu · XII 2026
+
+423. [„Die Presse”, Toruń, nr 219, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) · DE  
+   Wiadomość z Człuchowa z 16 września: wybór burmistrza — Odczyt ze skanu · XII 2026
+
+424. [„Die Presse”, Toruń, nr 49, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_049_166534/page/n5) · DE  
+   Dwie wiadomości z Człuchowa z 25 lutego: sprzedaż hotelu i nowe stowarzyszenie rolników — Odczyt ze skanu · XII 2026
+
+425. [„Die Presse”, Toruń, nr 51, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_051_166536/page/n5) · DE  
+   Obrady sejmiku prowincji: gwarancja powiatów dla elektrowni — Odczyt ze skanu · XII 2026
+
+426. [„Die Presse”, Toruń, nr 139, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_139_166624/page/n1) · DE  
+   Wiadomość z Człuchowa z 11 czerwca: śmierć Lettaua — Odczyt ze skanu · XII 2026
+
+427. [„Die Presse”, Toruń, nr 143, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n4) · DE  
+   Wiadomość z Człuchowa z 12 czerwca: koniec spółdzielni elektrycznej — Odczyt ze skanu · XII 2026
+
+428. [„Die Presse”, Toruń, nr 158, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_158_166643/page/n2) · DE  
+   Wiadomość z Chojnic z 8 lipca: samochód z Gdańska uderza w płot — Odczyt ze skanu · XII 2026
+
+429. [„Die Presse”, Toruń, nr 159, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_159_166644/page/n9) · DE  
+   Zjazd gwiaździsty do Sopotu i wypadek pod Człuchowem — Odczyt ze skanu · XII 2026
+
+430. [„Die Presse”, Toruń, nr 163, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_163_166648/page/n5) · DE  
+   Wiadomość z Człuchowa z 11 lipca: różdżkarz z Tuczna — Odczyt ze skanu · XII 2026
+
+431. [„Die Presse”, Toruń, nr 173, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_173_166658/page/n1) · DE  
+   Wiadomość z Człuchowa z 19 lipca: wyrok za obrazę procesji — Odczyt ze skanu · XII 2026
+
+432. [„Die Presse”, Toruń, nr 218, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1) · DE  
+   Relacja z manewrów: następca tronu od Czarnego do Człuchowa — Odczyt ze skanu · XII 2026
+
+433. [„Die Presse”, Toruń, nr 18, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1) · DE  
+   Wiadomość z Człuchowa z 19 stycznia: strajk w szkole dla uczniów rzemiosła — Odczyt ze skanu · XII 2026
+
+434. [„Die Presse”, Toruń, nr 25, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_025_168271/page/n5) · DE  
+   Wiadomość z Człuchowa z 27 stycznia: 45 uczniów nie chodzi do szkoły — Odczyt ze skanu · XII 2026
+
+435. [„Die Presse”, Toruń, nr 252, 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_252_163911/page/n4) · DE  
+   Wiadomość z powiatu z 24 października: oszuści sprzedają powieść — Odczyt ze skanu · XII 2026
+
+436. [„Die Presse”, Toruń, nr 219, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) · DE  
+   Relacja z manewrów i wiadomość z Gdańska: następca tronu i fajerwerki w Człuchowie — Odczyt ze skanu · XII 2026
+
+437. [„Die Presse”, Toruń, nr 185, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5) · DE  
+   Wiadomość z Człuchowa z 7 sierpnia: śmierć fabrykanta Fiehna — Odczyt ze skanu · XII 2026
+
+438. [„Die Presse”, Toruń, nr 1, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n6) · DE  
+   Wiadomość z Człuchowa z 28 grudnia: pierwszak z fajką — Odczyt ze skanu · XII 2026
+
+439. [„Die Presse”, Toruń, nr 32, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5) · DE  
+   Wiadomości z Człuchowa, najpewniej z 5 i 6 lutego: spadek z Ameryki i medal za ratowanie życia. Gazeta wydrukowała przy obu „Januar”, czyli styczeń, ale sąsiednie wiadomości są z 2 i 5 lutego — Odczyt ze skanu · XII 2026
+
+440. [„Die Presse”, Toruń, nr 45, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9) · DE  
+   Wiadomość z Człuchowa z 18 lutego: strajk trwa, przyczyny — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
