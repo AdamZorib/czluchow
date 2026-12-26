@@ -1112,7 +1112,7 @@ Po polsku: wielki spadek. W ostatnich wierszach murarz z rodziną wyjeżdża d
 
 ### Apteka na dwa lata
 
-W lutym 1912 roku gazeta napisała, że Schleußner sprzedał aptekę w Człuchowie za 225 000 marek. Miał ją tylko dwa lata i zarobił na sprzedaży 36 000. Kupił ją ktoś spoza miasta. Nazwiska gazeta nie podała. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4) Rachunek trochę się nie zgadza. Wychodziłoby, że sam zapłacił 189 000 marek. W styczniu 1910 roku ta sama gazeta pisała, że Schleußner z Wrocławia dał za aptekę 195 000. Sprzedał mu ją Oppel, który półtora roku wcześniej zapłacił 150 000. [541](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_024_165049) Dwa dni później przyszła podobna wiadomość z [Lędyczka](https://adamzorib.github.io/ledyczek/#apteka1912). Tam apteka kosztowała trzy razy mniej. [446](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
+W lutym 1912 roku gazeta napisała, że Schleußner sprzedał aptekę w Człuchowie za 225 000 marek. Miał ją tylko dwa lata i zarobił na sprzedaży 36 000. Kupił ją ktoś spoza miasta. Nazwiska gazeta nie podała. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4) Rachunek trochę się nie zgadza. Wychodziłoby, że sam zapłacił 189 000 marek. W styczniu 1910 roku ta sama gazeta pisała, że Schleußner z Wrocławia dał za aptekę 195 000. Sprzedał mu ją Oppel, który półtora roku wcześniej zapłacił 150 000. [542](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_024_165049) Dwa dni później przyszła podobna wiadomość z [Lędyczka](https://adamzorib.github.io/ledyczek/#apteka1912). Tam apteka kosztowała trzy razy mniej. [446](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
 
 ![„Die Apotheke in Schlochau”](assets/u_apteka1912c.webp)
 
@@ -1292,9 +1292,9 @@ Rok później kierowcy znów jechali przez Człuchów. Uczestnik wymienił go w�
 
 ### Flaga w oknie korytarza
 
-Republika miała flagę czarno-czerwono-złotą. W Święto Konstytucji w 1928 roku urząd skarbowy w Człuchowie wywiesił ją z okna korytarza na najwyższym piętrze. Ministerstwo wyjaśniło później, że maszt był uszkodzony. [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+Republika miała flagę czarno-czerwono-złotą. W Święto Konstytucji w 1928 roku urząd skarbowy w Człuchowie wywiesił ją z okna korytarza na najwyższym piętrze. Ministerstwo wyjaśniło później, że maszt był uszkodzony. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
 
-Wcześniej berlińskie biuro, które zbierało skargi w obronie republiki, oskarżyło kierownika urzędu i jednego z inspektorów. Inspektor kierował w mieście oddziałem Stahlhelmu, prawicowego związku dawnych żołnierzy. Obaj mieli przeszkodzić w wywieszeniu flagi, pisać w godzinach pracy listy do członków związku i dawać im dodatkowe wolne na zjazdy. Ministerstwo zbadało sprawę. Zarzuty się nie potwierdziły. Inspektora i tak kazało przenieść, żeby uniknąć dalszych sporów. Dokąd, nie wiemy. Gazeta, która to opisała, stała po jego stronie. [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+Wcześniej berlińskie biuro, które zbierało skargi w obronie republiki, oskarżyło kierownika urzędu i jednego z inspektorów. Inspektor kierował w mieście oddziałem Stahlhelmu, prawicowego związku dawnych żołnierzy. Obaj mieli przeszkodzić w wywieszeniu flagi, pisać w godzinach pracy listy do członków związku i dawać im dodatkowe wolne na zjazdy. Ministerstwo zbadało sprawę. Zarzuty się nie potwierdziły. Inspektora i tak kazało przenieść, żeby uniknąć dalszych sporów. Dokąd, nie wiemy. Gazeta, która to opisała, stała po jego stronie. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
 
 ### Ognie i ogłoszenie
 
@@ -1494,7 +1494,7 @@ Po ponad tygodniu dziewczyna się znalazła. Była w Kamieniu, najpewniej Kraje
 
 Wiosną 1925 roku grupa nacjonalistów wracała z zabawy po wyborach. Wybili w synagodze wszystkie szyby. [174](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=46) Sprawców znaleziono. Sąd w Pile umorzył jednak sprawę na mocy amnestii. Uznał, że oskarżeni należeli do nacjonalistycznej partii, więc prowadzili walkę polityczną, kiedy niszczyli własność przeciwników. Berlińskie pismo skomentowało to gorzko. Napisało, że sąd uważa gminę, która zajmuje się tylko religią, za przeciwnika politycznego. Złożono zażalenie. Wyniku nie znamy. [188](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=93)
 
-Zabawę urządzono na cześć Paula von Hindenburga, dowódcy z czasów wojny. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7) 26 kwietnia 1925 roku wybrano go na prezydenta. [544](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) Gazeta z Kolonii nazwała sprawców ludźmi spod znaku swastyki. Odezwał się też związek żydowskich żołnierzy frontowych. Napisał, że oni też zawsze patrzyli na Hindenburga z szacunkiem i zaufaniem. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7)
+Zabawę urządzono na cześć Paula von Hindenburga, dowódcy z czasów wojny. [544](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7) 26 kwietnia 1925 roku wybrano go na prezydenta. [545](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) Gazeta z Kolonii nazwała sprawców ludźmi spod znaku swastyki. Odezwał się też związek żydowskich żołnierzy frontowych. Napisał, że oni też zawsze patrzyli na Hindenburga z szacunkiem i zaufaniem. [544](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7)
 
 ![„Bohaterska ucieczka”](assets/szyby1925.webp)
 
@@ -1534,19 +1534,19 @@ Jesienią 1937 roku sąd w Człuchowie wykreślił z rejestru siedem firm. By
 
 Ogłoszenie sądu w Człuchowie ze stycznia 1938 roku. Pod słowem „Erloschen”, po polsku „wygasły”, są firmy, które zniknęły z rejestru. [528](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19)
 
-Od lipca 1933 roku niemieckie państwo mogło odebrać obywatelstwo tym, którzy wyjechali za granicę, a potem zabrać ich majątek. Nazwiska drukowano w urzędowej gazecie „Reichsanzeiger”. Najpierw byli to przeciwnicy Hitlera, później głównie Żydzi. [536](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit)
+Od lipca 1933 roku niemieckie państwo mogło odebrać obywatelstwo tym, którzy wyjechali za granicę, a potem zabrać ich majątek. Nazwiska drukowano w urzędowej gazecie „Reichsanzeiger”. Najpierw byli to przeciwnicy Hitlera, później głównie Żydzi. [537](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit)
 
-W takich listach są ludzie urodzeni w Człuchowie. W grudniu 1938 roku była tam Käthe Leibholz, lat 32, i Hans Leibholz, lat 29. Na tej samej liście jest Willi Leibholz, urodzony w Czarnem. Käthe, Hansa i Gertrud, urodzoną w Chojnicach, wpisano jako jego rodzinę. Willi i Gertrud to najpewniej ich rodzice. [529](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FKP4JHS47B2JLSF3NW5SCQA3FLA4Z5UH?issuepage=1) W marcu 1939 roku doszedł Alex Neumann, [530](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NB7JZ2DOGCG62IYYBPHKRYP5MWTIJHOH?issuepage=1) a w 1940 roku Leo Schmul, Helmut Dobrin i Anna Gerson z domu Eisenstaedt. [531](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SZDBAKQHP6XRA7MGS2C4EEEF4TH7JN4J?issuepage=2) [532](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC2OD74GUTJW4J4EEJNQ4CFV7MQQPN37?issuepage=1) [533](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RM2JEI3PV5IWMNAU7WIWRYTIOOY6ZWHP?issuepage=1) W lipcu 1941 roku była to Edith Landshut z domu Neumann. Obok niej są Joseph, Frank i Vera Landshutowie, najpewniej mąż i dzieci. [534](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2)
+W takich listach są ludzie urodzeni w Człuchowie. W grudniu 1938 roku była tam Käthe Leibholz, lat 32, i Hans Leibholz, lat 29. Na tej samej liście jest Willi Leibholz, urodzony w Czarnem. Käthe, Hansa i Gertrud, urodzoną w Chojnicach, wpisano jako jego rodzinę. Willi i Gertrud to najpewniej ich rodzice. [529](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FKP4JHS47B2JLSF3NW5SCQA3FLA4Z5UH?issuepage=1) W marcu 1939 roku doszedł Alex Neumann, [530](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NB7JZ2DOGCG62IYYBPHKRYP5MWTIJHOH?issuepage=1) a w 1940 roku Leo Schmul, Helmut Dobrin i Anna Gerson z domu Eisenstaedt. [531](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SZDBAKQHP6XRA7MGS2C4EEEF4TH7JN4J?issuepage=2) [532](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC2OD74GUTJW4J4EEJNQ4CFV7MQQPN37?issuepage=1) [533](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RM2JEI3PV5IWMNAU7WIWRYTIOOY6ZWHP?issuepage=1) W lipcu 1941 roku była to Edith Landshut z domu Neumann. Obok niej są Joseph, Frank i Vera Landshutowie, najpewniej mąż i dzieci. [534](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2) W 1923 roku Edith Landshut z domu Neumann i kupiec Josef Landshut, najpewniej ci sami ludzie, zakładali w Człuchowie spółkę akcyjną razem z Juliusem Neumannem, właścicielem firmy Bracia Neumann. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23) Pisze o tym [kronika Ględowa](https://adamzorib.github.io/gledowo/#neumann1923).
 
-Przy nazwiskach z lat wojny stoją dopisane imiona „Israel” i „Sara”. Od stycznia 1939 roku Żydzi musieli ich używać. [537](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) Neumannowie, Leibholzowie, Dobrinowie i Eisenstädtowie są też w innych rozdziałach tej kroniki. Kto był z kim spokrewniony, nie wiemy. Dokąd ci ludzie wyjechali i czy przeżyli, z gazety też się nie dowiemy.
+Przy nazwiskach z lat wojny stoją dopisane imiona „Israel” i „Sara”. Od stycznia 1939 roku Żydzi musieli ich używać. [538](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) Neumannowie, Leibholzowie, Dobrinowie i Eisenstädtowie są też w innych rozdziałach tej kroniki. Kto był z kim spokrewniony, nie wiemy. Dokąd ci ludzie wyjechali i czy przeżyli, z gazety też się nie dowiemy.
 
-W sierpniu 1943 roku gestapo ogłosiło, że zabiera majątek, który zostawiło pięć osób. Jedną z nich była Hanna Jahn z domu Ries, urodzona w Człuchowie 7 października 1860 roku. Wcześniej mieszkała w Berlinie. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) Na te same przepisy powoływano się, gdy zabierano majątek Żydom czekającym na wywózkę do getta w Terezinie. [536](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Co stało się z Hanną Jahn, nie wiemy.
+W sierpniu 1943 roku gestapo ogłosiło, że zabiera majątek, który zostawiło pięć osób. Jedną z nich była Hanna Jahn z domu Ries, urodzona w Człuchowie 7 października 1860 roku. Wcześniej mieszkała w Berlinie. [536](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) Na te same przepisy powoływano się, gdy zabierano majątek Żydom czekającym na wywózkę do getta w Terezinie. [537](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Co stało się z Hanną Jahn, nie wiemy.
 
 ### Szukają się przez Nowy Jork
 
-Po wojnie „Aufbau”, gazeta niemieckich Żydów w Nowym Jorku, drukowała długie listy poszukiwanych. W sierpniu 1945 roku ktoś z Aleksandrii w Egipcie szukał Zandera i Berthy Kirschów z Człuchowa albo ich krewnych. Pisał w imieniu Hermanna Kirscha. [538](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7OBSAOJL3HSFFXBY6HWDVM3UHU4ZY74K?issuepage=19)
+Po wojnie „Aufbau”, gazeta niemieckich Żydów w Nowym Jorku, drukowała długie listy poszukiwanych. W sierpniu 1945 roku ktoś z Aleksandrii w Egipcie szukał Zandera i Berthy Kirschów z Człuchowa albo ich krewnych. Pisał w imieniu Hermanna Kirscha. [539](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7OBSAOJL3HSFFXBY6HWDVM3UHU4ZY74K?issuepage=19)
 
-W grudniu 1946 roku pewien doktor z Frankfurtu szukał rabina, który był w Człuchowie od 1933 do 1936 roku. Nazwiska rabina nie podał. [539](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28) Dwa tygodnie później szukano Fritza Honiga. Mieszkał w Człuchowie, potem w Berlinie. Ogłoszenie dał ktoś z Nowego Jorku w imieniu znajomego z São Paulo w Brazylii. [540](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OAOEHGMVXKCTMVM6HETAUYLEBULUVZ?issuepage=27) Czy ktokolwiek się odnalazł, nie wiemy.
+W grudniu 1946 roku pewien doktor z Frankfurtu szukał rabina, który był w Człuchowie od 1933 do 1936 roku. Nazwiska rabina nie podał. [540](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28) Dwa tygodnie później szukano Fritza Honiga. Mieszkał w Człuchowie, potem w Berlinie. Ogłoszenie dał ktoś z Nowego Jorku w imieniu znajomego z São Paulo w Brazylii. [541](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OAOEHGMVXKCTMVM6HETAUYLEBULUVZ?issuepage=27) Czy ktokolwiek się odnalazł, nie wiemy.
 
 ### Pod szkolnym podwórkiem
 
@@ -2070,7 +2070,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 I 1929** — Uczestnicy rajdu do Monte Carlo odkopują drogę za Człuchowem. [504](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
 
-**III 1929** — Ministerstwo przenosi urzędnika skarbowego, który kierował w mieście Stahlhelmem. [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+**III 1929** — Ministerstwo przenosi urzędnika skarbowego, który kierował w mieście Stahlhelmem. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
 
 **VII 1929** — Minister: na polityczne wezwania nie ma miejsca w urzędowej gazecie powiatu. [509](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OETQMVDZX4TPOQXUCPGCNKUHNN3NPCKR?issuepage=2)
 
@@ -2098,7 +2098,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1940** — Koniec gminy żydowskiej. [176](https://spurenimvest.de/2023/06/16/weile-johanna/)
 
-**VIII 1943** — Gestapo ogłasza, że zabiera majątek Hanny Jahn. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1)
+**VIII 1943** — Gestapo ogłasza, że zabiera majątek Hanny Jahn. [536](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1)
 
 **26/27 II 1945** — Miasto zajmuje 19. Armia. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
 
@@ -2108,7 +2108,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 V 1946** — Urzędowa nazwa Człuchów. [261](https://eli.gov.pl/eli/MP/1946/85/ogl)
 
-**XII 1946** — Nowojorska gazeta drukuje pytanie o rabina z Człuchowa. [539](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28)
+**XII 1946** — Nowojorska gazeta drukuje pytanie o rabina z Człuchowa. [540](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28)
 
 **1947** — Akcja „Wisła”, 22 transporty do powiatu. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
@@ -3988,34 +3988,37 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 534. [Deutscher Reichsanzeiger, 4 VII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2) · DE  
    lista z rodziną Landshut — Odczyt ze skanu · XII 2026
 
-535. [Deutscher Reichsanzeiger, 13 VIII 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) · DE  
+535. [Deutscher Reichsanzeiger, 30 VII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23) · DE  
+   spółka akcyjna Juliusa Neumanna i lista założycieli — Odczyt ze skanu · XII 2026
+
+536. [Deutscher Reichsanzeiger, 13 VIII 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) · DE  
    gestapo zabiera majątek Hanny Jahn — Odczyt ze skanu · XII 2026
 
-536. [Niemiecka Wikipedia, ustawa o odbieraniu obywatelstwa](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) · DE  
+537. [Niemiecka Wikipedia, ustawa o odbieraniu obywatelstwa](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) · DE  
    ustawa z 14 lipca 1933 roku i jej skutki — Strona internetowa · XII 2026
 
-537. [Niemiecka Wikipedia, rozporządzenie o imionach](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) · DE  
+538. [Niemiecka Wikipedia, rozporządzenie o imionach](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) · DE  
    nakaz imion „Israel” i „Sara” od stycznia 1939 roku — Strona internetowa · XII 2026
 
-538. [Aufbau, Nowy Jork, 3 VIII 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7OBSAOJL3HSFFXBY6HWDVM3UHU4ZY74K?issuepage=19) · DE  
+539. [Aufbau, Nowy Jork, 3 VIII 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7OBSAOJL3HSFFXBY6HWDVM3UHU4ZY74K?issuepage=19) · DE  
    poszukiwani Zander i Bertha Kirsch — Tekst rozpoznany maszynowo · XII 2026
 
-539. [Aufbau, Nowy Jork, 27 XII 1946](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28) · DE  
+540. [Aufbau, Nowy Jork, 27 XII 1946](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28) · DE  
    poszukiwany rabin z Człuchowa — Tekst rozpoznany maszynowo · XII 2026
 
-540. [Aufbau, Nowy Jork, 10 I 1947](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OAOEHGMVXKCTMVM6HETAUYLEBULUVZ?issuepage=27) · DE  
+541. [Aufbau, Nowy Jork, 10 I 1947](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OAOEHGMVXKCTMVM6HETAUYLEBULUVZ?issuepage=27) · DE  
    poszukiwany Fritz Honig — Tekst rozpoznany maszynowo · XII 2026
 
-541. [Die Presse, Toruń, 1910 nr 24](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_024_165049) · DE  
+542. [Die Presse, Toruń, 1910 nr 24](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_024_165049) · DE  
    sprzedaż apteki w Człuchowie w styczniu 1910 roku — Odczyt ze skanu · XII 2026
 
-542. [Erzgebirgischer Volksfreund, 20 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2) · DE  
+543. [Erzgebirgischer Volksfreund, 20 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2) · DE  
    skarga na urząd skarbowy w Człuchowie i odpowiedź ministerstwa — Tekst rozpoznany maszynowo · XII 2026
 
-543. [Kölnische Zeitung, 18 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7) · DE  
+544. [Kölnische Zeitung, 18 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7) · DE  
    głos żydowskich żołnierzy frontowych po wybiciu szyb — Tekst rozpoznany maszynowo · XII 2026
 
-544. [Niemiecka Wikipedia, Paul von Hindenburg](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) · DE  
+545. [Niemiecka Wikipedia, Paul von Hindenburg](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) · DE  
    wybór na prezydenta 26 kwietnia 1925 roku — Strona internetowa · XII 2026
 
 ## O opracowaniu
