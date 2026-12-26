@@ -286,15 +286,15 @@ Jakub Weiher umarł 21 lutego 1657 roku. Starostwo zostało przy wdowie, Joanni
 
 Od lewej: Joanna Katarzyna z Radziwiłłów, Anna z Sanguszków i Anna z Mycielskich. Rytował Hirsz Leybowicz. [55](https://commons.wikimedia.org/wiki/File:Jana_Kaciaryna_Wejher-La%C5%A1%C4%8Dynskaja_(Radzivi%C5%82)._%D0%AF%D0%BD%D0%B0_%D0%9A%D0%B0%D1%86%D1%8F%D1%80%D1%8B%D0%BD%D0%B0_%D0%92%D1%8D%D0%B9%D0%B3%D1%8D%D1%80-%D0%9B%D1%8F%D1%88%D1%87%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB)_(H._Lajbovi%C4%8D,_1758,_1875).jpg) [56](https://commons.wikimedia.org/wiki/File:POL_Anna_Katarzyna_Sanguszko.jpg) [57](https://commons.wikimedia.org/wiki/File:Hanna_Ludvika_Radzivi%C5%82_(Mycielskaja)._%D0%93%D0%B0%D0%BD%D0%BD%D0%B0_%D0%9B%D1%8E%D0%B4%D0%B2%D1%96%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D0%B7%D1%96%D0%B2%D1%96%D0%BB_(%D0%9C%D1%8B%D1%86%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F)_(H._Lajbovi%C4%8D,_1758).jpg)
 
-### Obrona z mieszczanami
-
-Na początku 1659 roku szwedzki generał Wirtz wpadł do Prus „po lodach przez błota, rzeki, jeziora”. W Człuchowie omal nie złapał starosty, podkanclerzego Bogusława Leszczyńskiego. Starosta miał jednak przy sobie ludzi i „mieszczan zachęciwszy, obronił się”. [65](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11) To jedyny znany nam opis, w którym Człuchowa bronią jego mieszkańcy. Zostawiła go tylko polska strona.
-
 ### „Gdzie idzie o ludzkie życie”
 
 31 października 1658 roku sąd na zamku zajął się sprawą z Debrzna. Tamtejszy sędzia sądził Gertrudę Mettags, kobietę z ludu. Do pomocy wziął trzech prostych mieszczan, a pominął rajców. Rada się poskarżyła. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4)
 
 Zarzut zapisano po łacinie tak dziwnie, że pewnie jest w nim błąd. Najpewniej chodziło o czary albo truciznę. Zamek nie ukarał sędziego. Kazał mu jednak dobrać rajcę i dwóch starszych mieszczan, bo tam, gdzie idzie o ludzkie życie, „trzeba wiele namysłu i rady”. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4) Co się stało z Gertrudą, nie wiemy.
+
+### Obrona z mieszczanami
+
+Na początku 1659 roku szwedzki generał Wirtz wpadł do Prus „po lodach przez błota, rzeki, jeziora”. W Człuchowie omal nie złapał starosty, podkanclerzego Bogusława Leszczyńskiego. Starosta miał jednak przy sobie ludzi i „mieszczan zachęciwszy, obronił się”. [65](https://www.digitale-sammlungen.de/de/view/bsb10779246?page=11) To jedyny znany nam opis, w którym Człuchowa bronią jego mieszkańcy. Zostawiła go tylko polska strona.
 
 ### Konfederaci biorą starostwo
 
@@ -319,10 +319,6 @@ W maju 1748 roku ludzie Radziwiłła obeszli zamek pokój po pokoju i wszystk
 Od strony miasta była obrotowa zapora, nowy most i brama z dwoma łańcuchami. Furta była dębowa, „bardzo stara”, z małym okrągłym okienkiem. Dalej stała stajnia na 39 koni i słup z żelazną obręczą dla żołnierzy, którzy coś przeskrobali. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 Radziwiłłowie nie mieszkali w krzyżackich murach. Mieli obok piętrowy dom z zielonymi i białymi piecami, z oknami w ołowianych ramkach i dwiema salami. Był tam pokoik dla praczek i kuchnia ze studnią w fosie. Piecyk dla cukierników stał za drugim mostkiem, w oficynie przy starym zamku. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
-
-### Człowiek na drodze
-
-W 1749 roku na publicznej drodze zginął Maciej Ostrowicki, jeździec z zamku. Zabił go Klicki, którego nazwano „szpiegiem brandenburskim”. Wpis w księdze sądowej ktoś potem przekreślił. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 ### Loch z okrągłą dziurą
 
@@ -349,6 +345,10 @@ Mieszczanin Zemrog przyszedł do komisarzy ze skargą. Dawny administrator zabra
 ### Pisarz w areszcie
 
 Na końcu komisarze poprosili o rachunki. Pisarz Michał Żychliński ich nie miał. Te, które przygotował, były „podległe i fałszywe”. Kazano go zamknąć i nie wypuszczać, „aż dowodne i sprawiedliwe rachunki wyprowadzi”. W żelaznej skrzyni leżało 5640 złotych. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Czy pisarz się doliczył, nie wiemy. Dziewięć lat wcześniej Michał Żychliński, zapewne ten sam, jako notariusz zamkowego sądu, karał chłopów ze [Strzeczony](https://adamzorib.github.io/strzeczona/) za pobicie miejskiego strażnika pól. [53](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=4)
+
+### Człowiek na drodze
+
+W 1749 roku na publicznej drodze zginął Maciej Ostrowicki, jeździec z zamku. Zabił go Klicki, którego nazwano „szpiegiem brandenburskim”. Wpis w księdze sądowej ktoś potem przekreślił. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
 ### Dziesięć rosyjskich pułków
 
