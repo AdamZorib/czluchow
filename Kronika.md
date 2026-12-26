@@ -1776,11 +1776,11 @@ W nocy z 9 na 10 listopada 1938 roku synagogę podpalono. Zniszczono żydowsk
 
 ### Rodzina Weile
 
-Wśród wywiezionych byli bracia Isidor i Lachmann Weile. Wrócili przed końcem grudnia. [193](https://www.bundesarchiv.de/gedenkbuch/de1177225) [191](https://www.bundesarchiv.de/gedenkbuch/de986986) W maju 1939 roku mieszkali w Człuchowie z siostrą Margarete, z Johanną, żoną Lachmanna, i z małym bratankiem Siegfriedem, urodzonym w 1935 roku. [194](https://spurenimvest.de/2023/06/16/weile-lachmann/) Johanna przeżyła Auschwitz i marsz śmierci. W 1946 roku popłynęła do Nowego Jorku. [176](https://spurenimvest.de/2023/06/16/weile-johanna/)
+Wśród wywiezionych byli bracia Isidor i Lachmann Weile. Wrócili przed końcem grudnia. [193](https://www.bundesarchiv.de/gedenkbuch/de1177225) [191](https://www.bundesarchiv.de/gedenkbuch/de986986) W maju 1939 roku mieszkali w Człuchowie z siostrą Margarete, z Johanną, żoną Lachmanna, i z małym bratankiem. [194](https://spurenimvest.de/2023/06/16/weile-lachmann/) Johanna przeżyła Auschwitz i marsz śmierci. W 1946 roku popłynęła do Nowego Jorku. [176](https://spurenimvest.de/2023/06/16/weile-johanna/)
 
 W lutym 1940 roku zabrano Żydów z całej okolicy do Piły. Zamknięto tam 544 osoby, część w kostnicy na cmentarzu. [176](https://spurenimvest.de/2023/06/16/weile-johanna/) Tak skończyła się gmina w Człuchowie. Ilu ludzi zabrano stąd, nie wiemy.
 
-2 kwietnia 1942 roku Isidora i Margarete wywieziono z Berlina do getta w Warszawie. [191](https://www.bundesarchiv.de/gedenkbuch/de986986) [192](https://www.bundesarchiv.de/gedenkbuch/de987033) Mały Siegfried pojechał z nimi. [176](https://spurenimvest.de/2023/06/16/weile-johanna/) Lachmanna wywieziono rok później do Auschwitz. [193](https://www.bundesarchiv.de/gedenkbuch/de1177225)
+2 kwietnia 1942 roku Isidora i Margarete wywieziono z Berlina do getta w Warszawie. [191](https://www.bundesarchiv.de/gedenkbuch/de986986) [192](https://www.bundesarchiv.de/gedenkbuch/de987033) Wywieziono z nimi małego bratanka. [176](https://spurenimvest.de/2023/06/16/weile-johanna/) Przedtem mieszkali w Zielenzig, dzisiejszym Sulęcinie. Według listy odtworzonej po latach pociąg odjechał dopiero 3 kwietnia. [656](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) Lachmanna wywieziono rok później do Auschwitz. [193](https://www.bundesarchiv.de/gedenkbuch/de1177225)
 
 ### Rosa Selo
 
@@ -1807,6 +1807,54 @@ W takich listach są ludzie urodzeni w Człuchowie. W grudniu 1938 roku był
 Przy nazwiskach z lat wojny stoją dopisane imiona „Israel” i „Sara”. Od stycznia 1939 roku Żydzi musieli ich używać. [538](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) Neumannowie, Leibholzowie, Dobrinowie i Eisenstädtowie są też w innych rozdziałach tej kroniki. Kto był z kim spokrewniony, nie wiemy. Dokąd ci ludzie wyjechali i czy przeżyli, z gazety też się nie dowiemy.
 
 W sierpniu 1943 roku gestapo ogłosiło, że zabiera majątek, który zostawiło pięć osób. Jedną z nich była Hanna Jahn z domu Ries, urodzona w Człuchowie 7 października 1860 roku. Wcześniej mieszkała w Berlinie. [536](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) Na te same przepisy powoływano się, gdy zabierano majątek Żydom czekającym na wywózkę do getta w Terezinie. [537](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Co stało się z Hanną Jahn, nie wiemy.
+
+### Przez Piłę i Poznań
+
+Pełnej listy ludzi zabranych z Człuchowa w lutym 1940 roku nie znamy. Kilka list z tamtych lat pokazuje jednak drogę ludzi, którzy się tu urodzili. Gdzie mieszkali przed lutym, listy nie mówią.
+
+11 marca 165 osób wywieziono z Piły do obozu przejściowego Główna w Poznaniu. 2 kwietnia część z nich wywieziono stamtąd rannym pociągiem. Na liście tego wyjazdu są siostry Frieda i Erna Hirsch oraz Jenny Abraham. [654](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Frieda i Jenny miały po pięćdziesiąt lat, Erna czterdzieści sześć. [657](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html)
+
+6 kwietnia o piątej rano następną grupę wywieziono z obozu autobusami. Pierwszy na liście jest Felix Neumann, rocznik 1882. Druga jest jego siostra, Hedwig Aris. [654](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Hedwig pochodziła z Człuchowa. W grudniu 1905 roku berlińska gazeta wydrukowała wiadomość o jej zaręczynach z Jacobem Arisem. Podpisali ją rodzice obojga. Rodzicami Hedwig byli Jacob i Amalie Neumannowie z Człuchowa. [659](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYXBCZ5HJ4IBFQQDDJUECRFB6XE6TXYJ?issuepage=10)
+
+![„Um 5 Uhr früh mit Autobussen”](assets/u_glowna1940.webp)
+
+Po polsku: o piątej rano autobusami. Początek listy ludzi wywiezionych 6 kwietnia 1940 roku z obozu przejściowego w Poznaniu. Pierwszy jest Felix Neumann, druga jego siostra Hedwig Aris. [654](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html)
+
+Frieda, Erna i Jenny trafiły do Radinkendorf koło Beeskow. [657](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Był tam „żydowski dom pracy”, w którym gestapo więziło ludzi wypędzonych z domów. [655](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) Mieszkała tam też Helene Grunow z domu Zander. 14 kwietnia 1942 roku wszystkie cztery wywieziono do getta w Warszawie. Na liście tego samego transportu są jeszcze Frieda Sinasohn z domu Zander, z Prenzlau, i Isidor Schwarz z Teltow. Cała szóstka urodziła się w Człuchowie. Późniejszych wiadomości o nich nie znaleźliśmy. Listę odtworzono po latach z innych dokumentów. [657](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html)
+
+Żona Isidora Schwarza, Selma, urodziła się najpewniej w [Kołdowie](https://adamzorib.github.io/koldowo/#weidt1942). Wywieziono ją razem z nim. [657](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html)
+
+Gmina żydowska zniknęła też z sądowego rejestru. Jej zarządem był Felix Neumann, najpewniej ten sam człowiek. Sąd zapisał, że nie może on pełnić tej funkcji. Powodu nie podał. 5 lipca 1940 roku Zrzeszenie Żydów w Niemczech wyznaczyło na jego miejsce doktora Bruna Schönfelda z Berlina. 22 lipca gminę rozwiązano. [660](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJO6S6TYSKXOLLUXWAK2IQMZRKO236G2?issuepage=16) Neumanna wywieziono kilka miesięcy wcześniej. [654](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Co stało się potem z nim i z Hedwig, nie wiemy.
+
+![„Die Vereinigung ist aufgelöst”](assets/u_gmina1940.webp)
+
+Sąd w Człuchowie ogłasza, że 22 lipca 1940 roku rozwiązano gminę żydowską. Gazeta urzędowa z 28 września 1940 roku. [660](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJO6S6TYSKXOLLUXWAK2IQMZRKO236G2?issuepage=16)
+
+Inna droga prowadziła przez Szczecin. W lutym 1940 roku niemiecka policja wywiozła stamtąd Żydów pod Lublin. Rok później rada żydowska w Lublinie spisała ich nazwiska. Są wśród nich dwie osoby urodzone w Człuchowie. Emma Borchard była wdową i mieszkała w Szczecinie. Max Caspary był kupcem z Kołczewa na wyspie Wolin. Jego żona Margarete zmarła w Lublinie już 18 marca 1940 roku. Emma i Max trafili do getta w Piaskach. Max zmarł tam w październiku 1941 roku. Jeden spis podaje dzień 20, drugi 26. Co stało się z Emmą, lista nie mówi. [658](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
+### Urodzeni w Człuchowie
+
+Wielu ludzi wyjechało z Człuchowa dużo wcześniej. Mieszkali w Berlinie i w innych niemieckich miastach. Dziś przed niektórymi domami leżą w chodniku kamienie z ich nazwiskami. Z opisów tych kamieni znamy ich życie.
+
+Georg Oppel, urodzony w 1875 roku w żydowskiej rodzinie, był socjaldemokratą i radnym w Berlinie. Kierował urzędem pracy. 29 marca 1933 roku bojówkarze z SA zabrali go z biura do więzienia Columbia-Haus. Bili go tam pejczami i listwami. Uszkodzili mu nerki. Nie mógł już pracować. Zmarł 16 marca 1936 roku. Opisała to po wojnie jego żona Olga. [661](https://www.stolpersteine-berlin.de/de/gasteiner-str/11/georg-oppel)
+
+Moritz i Isidor Dobrinowie byli synami Philippa, handlarza końmi. Moritz urodził się w 1872 roku, Isidor w 1876. Matka miała na imię Minna. Obaj zostali cukiernikami w Berlinie. Moritz otworzył pierwszy lokal w 1896 roku, a potem miał sześć kawiarni. Bracia współzakładali synagogę w dzielnicy Grunewald. [662](https://www.stolpersteine-berlin.de/de/hagenstrasse/19/helene-dobrin) Czy cukiernia J. Dobrina, w której spotykali się człuchowianie, należała do Isidora, nie wiemy. W listopadzie 1938 roku zniszczono lokale Moritza. Potem musiał sprzedać dom. [662](https://www.stolpersteine-berlin.de/de/hagenstrasse/19/helene-dobrin)
+
+5 sierpnia 1942 roku Moritza i jego żonę Helene wywieziono do getta w Terezinie, po niemiecku Theresienstadt. Moritz pracował w piekarni. Helene zmarła tam w kwietniu 1944 roku. 3 lutego 1945 roku Moritz znalazł się w pociągu, którym 1200 więźniów wyjechało do Szwajcarii. Zmarł w 1951 roku w Londynie. [662](https://www.stolpersteine-berlin.de/de/hagenstrasse/19/helene-dobrin) Isidora i jego żonę Rosalie wywieziono 12 stycznia 1943 roku do Auschwitz i tam zamordowano. W Berlinie mieszkał jeszcze drugi Isidor Dobrin, urodzony w Człuchowie w 1875 roku. Jego też wywieziono do Auschwitz. [663](https://www.stolpersteine-berlin.de/de/koenigsalle/34/isidor-dobrin)
+
+Alex, Ernestine, Bertha i Leopold Groß byli dziećmi kupca Louisa Großa i Rochle z domu Weile. Alex prowadził w Berlinie sklep z bielizną razem z żoną Rosą. Ona też była z Człuchowa. Jej ojciec Julius Salinger był tu mistrzem piekarskim. W czasie pogromu sklep splądrowano i włamano się do ich mieszkania. 13 stycznia 1942 roku wywieziono ich do Rygi i zamordowano. [664](https://www.stolpersteine-berlin.de/de/biografie/4829) Ernestine Jellinek była krawcową. Berthę London zmuszono w Berlinie do pracy. Mieszkały razem. Do Rygi wywieziono je sześć dni po bracie i też zamordowano. Ostatni ślad Ernestine to spis robotnic przymusowych w getcie z sierpnia 1942 roku. [665](https://www.stolpersteine-berlin.de/de/schonhauser-allee/174/ernestine-jellinek) [666](https://www.stolpersteine-berlin.de/de/schonhauser-allee/174/bertha-london) Leopolda wywieziono 29 listopada 1942 roku do Auschwitz i zamordowano. [665](https://www.stolpersteine-berlin.de/de/schonhauser-allee/174/ernestine-jellinek)
+
+Max Freundlich miał w Człuchowie przy rynku sklep z tkaninami i dodatkami do szycia. Około 1860 roku założył go jego ojciec Alexander. Po 1933 roku sklep bojkotowano. W 1937 roku Max musiał go sprzedać. Z synami Walterem i Wilhelmem przeniósł się do Berlina. Miał 78 lat, kiedy wywieziono go do Terezina. Zmarł tam 10 września 1942 roku. Jego młodszy brat miał na imię Hermann. [669](https://www.stolpersteine-berlin.de/de/biografie/154) To najpewniej ten sam kupiec, który w 1913 roku był w radzie miejskiej. [448](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Wilhelma wywieziono do Auschwitz 3 lutego 1943 roku, a miesiąc później Waltera z żoną Irmą. Wszystkich troje tam zamordowano. [671](https://www.stolpersteine-berlin.de/de/altonaer-str/26/wilhelm-freundlich) [670](https://www.stolpersteine-berlin.de/de/altonaer-str/26/walter-freundlich)
+
+Charlotte Heimann, córka handlarza Mosesa Heymanna, po śmierci męża prowadziła z córkami w Berlinie sklep papierniczy. Musiały go zamknąć. Latem 1942 roku zamknięto ją w punkcie zbiorczym przed wywózką. Napisała stamtąd prośbę, żeby pozwolono jej zostać z córkami. List się zachował. Odmówiono jej. 31 sierpnia 1942 roku wywieziono ją do Terezina. Zmarła szesnaście dni później. Miała 76 lat. Córki, Amalie i Toni, zamordowano w Auschwitz. [668](https://www.stolpersteine-berlin.de/de/gorlitzer-strasse/42/charlotte-heimann)
+
+Samuel Neumann był maklerem na giełdzie w Berlinie. Najpóźniej po listopadzie 1938 roku musiał oddać kartę wstępu na giełdę, a jego firmę zamknięto. W 1939 roku stracił też mieszkanie. Zmarł w Szpitalu Żydowskim 16 listopada 1942 roku, niedługo przed planowaną wywózką. [667](https://www.stolpersteine-berlin.de/de/mommsenstrrasse/6/samuel-neumann) Heinrich Selbiger był żołnierzem w pierwszej wojnie. Potem uczył w Berlinie historii i hebrajskiego w szkole gminy żydowskiej. 9 grudnia 1942 roku wywieziono go do Auschwitz i tam zamordowano. [672](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Baumschulenweg)
+
+Bracia Max i Willy Abrahamowie, synowie Nathana, mieli dom towarowy w Rheydt, dziś części Mönchengladbach. W 1927 roku go sprzedali. Maxa wywieziono w październiku 1941 roku do getta w Łodzi, a 15 maja 1942 roku zamordowano w Chełmnie nad Nerem. Willy’ego wywieziono w grudniu 1941 roku do Rygi. Zamordowano go w styczniu 1942 roku w obozie Salaspils. [673](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_M%C3%B6nchengladbach_%E2%80%93_Stadtbezirk_Nord) Kupca Sally’ego Weilego z Schönebeck zamknięto w 1938 roku w Buchenwaldzie. W lutym 1943 roku wywieziono go z Berlina do Auschwitz i zamordowano. [674](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Sch%C3%B6nebeck_(Elbe)) [675](https://www.statistik-des-holocaust.de/list_ger_ber_ot30.html) Georga Eisenstaedta z Köthen wywieziono z żoną Grete do Warszawy, w tym samym transporcie co kobiety z Radinkendorf. Według Wikipedii urodził się w Człuchowie, [676](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_K%C3%B6then_(Anhalt)) ale lista z 1942 roku podaje Köthen. [677](https://www.statistik-des-holocaust.de/list_ger_mid_420414.html)
+
+Niektórzy przeżyli. Johanne Schäfer z domu Riess, córka rzeźnika, była szwaczką. Jej mąż nie był Żydem i to ją najpierw chroniło. Umarł w 1939 roku, ale jej nie wywieziono. Zmarła w Berlinie w 1947 roku. Jej brata Karla wywieziono w 1943 roku do Terezina, a potem do Auschwitz i zamordowano. [678](https://www.stolpersteine-berlin.de/de/muhsamstrasse/68/johanne-schafer) Heinz Ehrenberg, syn kantora, urodził się w Człuchowie w 1912 roku. W 1933 roku musiał przerwać studia medyczne i też został kantorem. Po pogromie zamknięto go w Buchenwaldzie. W 1939 roku uciekł z żoną do Anglii, a rok później do Ameryki. Był kantorem w synagodze w Nowym Jorku. [679](https://de.wikipedia.org/wiki/Henry_Ehrenberg)
+
+To nie jest pełna lista. Ilu ludzi urodzonych w Człuchowie zamordowano, nie wiemy.
 
 ### Szukają się przez Nowy Jork
 
@@ -2448,7 +2496,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1940** — Koniec gminy żydowskiej. [176](https://spurenimvest.de/2023/06/16/weile-johanna/)
 
+**2 IV 1940** — Frieda i Erna Hirsch i Jenny Abraham, urodzone w Człuchowie, wywiezione z obozu przejściowego w Poznaniu. [654](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html)
+
+**6 IV 1940** — Felix Neumann i jego siostra Hedwig Aris wywiezieni z obozu przejściowego w Poznaniu. [654](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html)
+
+**22 VII 1940** — Rozwiązano gminę żydowską w Człuchowie. [660](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJO6S6TYSKXOLLUXWAK2IQMZRKO236G2?issuepage=16)
+
+**14 IV 1942** — Do getta w Warszawie wywieziono sześć osób urodzonych w Człuchowie. [657](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html)
+
+**5 VIII 1942** — Z Berlina do Terezina wywieziono cukiernika Moritza Dobrina. [662](https://www.stolpersteine-berlin.de/de/hagenstrasse/19/helene-dobrin)
+
 **8 XII 1942** — W getcie w Terezinie umiera Amalie Sabatzky z domu Soldin, urodzona w Człuchowie. [602](https://www.bundesarchiv.de/gedenkbuch/en1146464)
+
+**12 I 1943** — Z Berlina do Auschwitz wywieziono cukiernika Isidora Dobrina. [663](https://www.stolpersteine-berlin.de/de/koenigsalle/34/isidor-dobrin)
 
 **VIII 1943** — Gestapo ogłasza, że zabiera majątek Hanny Jahn. [536](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1)
 
@@ -2630,11 +2690,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Johann Düran** — budowniczy, świadek
 
-**Isidor, Lachmann, Margarete i Siegfried Weile** — rodzina wywieziona w latach 1940–1943
+**Isidor, Lachmann i Margarete Weile** — rodzeństwo wywiezione w latach 1940–1943
 
 **Rosa Selo** — zamordowana jako chora w czasie wojny
 
 **Julius Dobrin, Laura Leibholz, Ida Zlotnicki** — ofiary Zagłady urodzone w Człuchowie
+
+**Frieda i Erna Hirsch, Jenny Abraham, Helene Grunow, Frieda Sinasohn, Isidor Schwarz** — urodzeni w Człuchowie, w 1942 roku wywiezieni do getta w Warszawie
+
+**Emma Borchard i Max Caspary** — urodzeni w Człuchowie, wywiezieni ze Szczecina pod Lublin
+
+**Felix Neumann i Hedwig Aris** — rodzeństwo z Człuchowa, on był ostatnim zarządem gminy żydowskiej
+
+**Georg Oppel** — radny w Berlinie, pobity w 1933 roku przez SA
+
+**Moritz i Isidor Dobrinowie** — cukiernicy w Berlinie
+
+**Alex i Rosa Groß, Ernestine Jellinek, Bertha London** — urodzeni w Człuchowie, zamordowani po wywózce do Rygi
+
+**Heinrich Selbiger, Samuel Neumann, Charlotte Heimann, Max, Walter i Wilhelm Freundlichowie** — ofiary Zagłady urodzone w Człuchowie
+
+**Max i Willy Abrahamowie, Sally Weile** — kupcy urodzeni w Człuchowie, ofiary Zagłady
+
+**Johanne Schäfer i Heinz Ehrenberg** — urodzeni w Człuchowie, przeżyli
 
 **Käthe i Hans Leibholz, Edith Landshut, Hanna Jahn** — urodzeni w Człuchowie, w spisach urzędowej gazety
 
@@ -4708,6 +4786,84 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 653. [„Die Presse”, Toruń, nr 150, 30 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) · DE  
    Wynik drugiej tury w okręgu Człuchów-Złotów — Odczyt ze skanu · XII 2026
+
+654. [Statistik des Holocaust, rejencja pilska 1940](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+   zestawienie z 9 kwietnia 1940 roku o ludziach zebranych w Pile i listy wyjazdów z obozu Główna w Poznaniu — Odczyt ze skanu · XII 2026
+
+655. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+   „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
+
+656. [Lista wywiezionych do Warszawy, 3 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot12.html) · DE  
+   Isidor, Margarete i małoletni bratanek Weile, przed wywózką w Zielenzig, dziś Sulęcin; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+657. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+   Jenni Abraham, Helene Grunow, Erna i Frieda Hirsch, Frieda Sinasohn, Isidor Schwarz, urodzeni w Człuchowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+658. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   poz. 106 i 135: Emma Borchard i Max Caspary, urodzeni w Człuchowie; lista rady żydowskiej w Lublinie z lutego 1941 roku i spisy zmarłych — Odczyt ze skanu · XII 2026
+
+659. [„Berliner Tageblatt”, 28 XII 1905, s. 10](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YYXBCZ5HJ4IBFQQDDJUECRFB6XE6TXYJ?issuepage=10) · DE  
+   zaręczyny Hedwig Neumann z Człuchowa i Jacoba Arisa; rodzice Hedwig: Jacob i Amalie Neumannowie — Odczyt ze skanu · XII 2026
+
+660. [„Deutscher Reichsanzeiger”, 28 IX 1940, s. 16](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJO6S6TYSKXOLLUXWAK2IQMZRKO236G2?issuepage=16) · DE  
+   sąd w Człuchowie: gmina żydowska, zarząd Felix Neumann, rozwiązanie 22 lipca 1940 roku — Odczyt ze skanu · XII 2026
+
+661. [Kamienie pamięci w Berlinie, Georg Oppel](https://www.stolpersteine-berlin.de/de/gasteiner-str/11/georg-oppel) · DE  
+   radny z Berlina, ur. 1875 w Człuchowie; relacja żony z 1952 roku — Strona internetowa · XII 2026
+
+662. [Kamienie pamięci w Berlinie, Moritz i Helene Dobrin](https://www.stolpersteine-berlin.de/de/hagenstrasse/19/helene-dobrin) · DE  
+   cukiernik, ur. 1872 w Człuchowie; Theresienstadt, Szwajcaria, Londyn — Strona internetowa · XII 2026
+
+663. [Kamienie pamięci w Berlinie, Isidor Dobrin](https://www.stolpersteine-berlin.de/de/koenigsalle/34/isidor-dobrin) · DE  
+   cukiernik, ur. 1876 w Człuchowie; wspomnienie wnuka; także drugi Isidor Dobrin, ur. 1875 w Człuchowie — Strona internetowa · XII 2026
+
+664. [Kamienie pamięci w Berlinie, Rosa i Alex Groß](https://www.stolpersteine-berlin.de/de/biografie/4829) · DE  
+   sklep z bielizną przy Augsburger Straße, wywiezieni do Rygi 13 stycznia 1942 roku — Strona internetowa · XII 2026
+
+665. [Kamienie pamięci w Berlinie, Ernestine Jellinek](https://www.stolpersteine-berlin.de/de/schonhauser-allee/174/ernestine-jellinek) · DE  
+   z domu Groß, ur. 1877 w Człuchowie, krawcowa — Strona internetowa · XII 2026
+
+666. [Kamienie pamięci w Berlinie, Bertha London](https://www.stolpersteine-berlin.de/de/schonhauser-allee/174/bertha-london) · DE  
+   z domu Groß, ur. 1879 w Człuchowie — Strona internetowa · XII 2026
+
+667. [Kamienie pamięci w Berlinie, Samuel Neumann](https://www.stolpersteine-berlin.de/de/mommsenstrrasse/6/samuel-neumann) · DE  
+   makler giełdowy, ur. 1864 w Człuchowie — Strona internetowa · XII 2026
+
+668. [Kamienie pamięci w Berlinie, Charlotte Heimann](https://www.stolpersteine-berlin.de/de/gorlitzer-strasse/42/charlotte-heimann) · DE  
+   z domu Heymann, ur. 1866 w Człuchowie; prośba, by mogła zostać z córkami — Strona internetowa · XII 2026
+
+669. [Kamienie pamięci w Berlinie, Max Freundlich](https://www.stolpersteine-berlin.de/de/biografie/154) · DE  
+   kupiec, ur. 1863 w Człuchowie, zmarł w Theresienstadt — Strona internetowa · XII 2026
+
+670. [Kamienie pamięci w Berlinie, Walter Freundlich](https://www.stolpersteine-berlin.de/de/altonaer-str/26/walter-freundlich) · DE  
+   kupiec, syn Maxa, ur. 1897 w Człuchowie, zamordowany w Auschwitz 28 IV 1943 — Strona internetowa · XII 2026
+
+671. [Kamienie pamięci w Berlinie, Wilhelm Freundlich](https://www.stolpersteine-berlin.de/de/altonaer-str/26/wilhelm-freundlich) · DE  
+   kupiec, syn Maxa, ur. 1900 w Człuchowie, wywieziony do Auschwitz — Strona internetowa · XII 2026
+
+672. [Wikipedia, kamienie pamięci w Berlinie-Baumschulenweg](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Berlin-Baumschulenweg) · DE  
+   Heinrich Selbiger, nauczyciel, ur. 1884 w Człuchowie; za opracowaniem o kamieniach w dzielnicy Treptow-Köpenick z 2008 roku i niemiecką Księgą pamięci — Strona internetowa · XII 2026
+
+673. [Wikipedia, kamienie pamięci w Mönchengladbach](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_M%C3%B6nchengladbach_%E2%80%93_Stadtbezirk_Nord) · DE  
+   Max i Willy Abraham, właściciele domu towarowego do 1927 roku, urodzeni w Człuchowie; za niemiecką Księgą pamięci i Yad Vashem — Strona internetowa · XII 2026
+
+674. [Wikipedia, kamienie pamięci w Schönebeck](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Sch%C3%B6nebeck_(Elbe)) · DE  
+   Sally Weile, kupiec, ur. 1886 w Człuchowie; za niemiecką Księgą pamięci — Strona internetowa · XII 2026
+
+675. [Wywózka z Berlina do Auschwitz, 26 II 1943](https://www.statistik-des-holocaust.de/list_ger_ber_ot30.html) · DE  
+   w pociągu było sześć osób z Schönebeck — Strona internetowa · XII 2026
+
+676. [Wikipedia, kamienie pamięci w Köthen](https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_K%C3%B6then_(Anhalt)) · DE  
+   Georg Gerson Eisenstaedt, ur. 1886, według niemieckiej Księgi pamięci w Człuchowie — Strona internetowa · XII 2026
+
+677. [Lista wywiezionych z Magdeburga i Anhaltu do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_mid_420414.html) · DE  
+   poz. 207: Georg Eisenstedt, ur. 19 III 1886, jako miejsce urodzenia wpisano Köthen — Odczyt ze skanu · XII 2026
+
+678. [Kamienie pamięci w Berlinie, Johanne Schäfer](https://www.stolpersteine-berlin.de/de/muhsamstrasse/68/johanne-schafer) · DE  
+   z domu Riess, ur. 1867 w Człuchowie, przeżyła; jej brat Karl zamordowany w Auschwitz — Strona internetowa · XII 2026
+
+679. [Wikipedia, Henry Ehrenberg](https://de.wikipedia.org/wiki/Henry_Ehrenberg) · DE  
+   kantor, ur. 1912 w Człuchowie, zmarł 1993 w Nowym Jorku; za leksykonem emigrantów z 1983 roku — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
