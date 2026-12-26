@@ -718,6 +718,14 @@ Dworzec stanął po drugiej stronie jeziora. [135](http://maps.mapywig.org/m/Ger
 
 11 stycznia 1885 roku pociąg z Chojnic wypadł w śnieżycy z szyn koło [Rychnów](https://adamzorib.github.io/rychnowy/). Nikt nie ucierpiał. Około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym, jedynym, który został na torach. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Gazeta z Torunia podała 12 stycznia, ale berlińska wydrukowała wiadomość o tym pociągu z 11 stycznia. Według niej podróżnych zabrała druga lokomotywa. [602](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2)
 
+### Chorzy lekarze
+
+W maju 1884 roku gazeta podała, że lekarze w Człuchowie leżą chorzy na tyfus. Pielęgnowały ich diakonisy z Gdańska, czyli ewangelickie siostry opiekujące się chorymi. Pomoc lekarską dla miasta sprowadzano z Chojnic. [688](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTLGVW6FINUTF7XRPFDL2PVGG6XPDKWE?issuepage=8) Ilu ludzi w mieście chorowało i czy lekarze wyzdrowieli, gazeta nie podała.
+
+![Chorzy lekarze](assets/u_tyfus1884.webp)
+
+O Człuchowie są ostatnie dwa zdania: lekarze chorują na tyfus, pomoc przychodzi z Chojnic. Maj 1884 roku. [688](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTLGVW6FINUTF7XRPFDL2PVGG6XPDKWE?issuepage=8)
+
 ### „Bez żadnego interesu”
 
 W latach osiemdziesiątych XIX wieku przyjechał tu Johannes Heise, który spisywał zabytki prowincji. O mieście napisał krótko. Rynek jest duży, ale domy „małe i nieznaczące”. Całe miasto jest „bez żadnego interesu architektonicznego”. Zamek narysował i zmierzył. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163)
@@ -757,6 +765,12 @@ Latem 1890 roku, w niedzielę 20 lipca, świętowały w lasku człuchowskie c
 W styczniu 1891 roku miasto szukało dzierżawcy tamtejszej restauracji. Dotychczasowy uważał kiedyś, że 240 marek to za dużo. Kiedy ktoś go przebił, zaproponował 1150. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223453)
 
 Pod koniec lipca 1895 roku z Człuchowa napisano do gazety z Grudziądza, że powstanie tu całe uzdrowisko. W bukowym lasku na półwyspie miał stanąć dom zdrojowy z kąpielami, masażem i leczeniem prądem, a obok dwie wille. Miejsca miało być dla czterdziestu, pięćdziesięciu gości. Otwarcie planowano na 15 maja 1896 roku. Wcześniejsze próby się nie udały. [352](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_179_257464/page/n1) Czy ta się udała, nie wiemy.
+
+### Tysiąc marek dla biednych
+
+W niedzielę 17 sierpnia 1890 roku był w Człuchowie kiermasz dla biednych z miasta i okolicy. Zebrano około tysiąca marek. [689](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_194_232236/page/n2)
+
+Na 22 października zapowiadano w mieście złote wesele. Arnemann, dawny kierownik poczty, i jego żona byli małżeństwem od pięćdziesięciu lat. W służbie państwa pół wieku minęło mu już w 1884 roku. [690](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_240_232281/page/n1) Imienia żony gazeta nie podała.
 
 ### Uczniowie nie przychodzą
 
@@ -799,6 +813,12 @@ Uczyło się dwudziestu dwóch chłopców. Jesienią chodzili po okolicznych maj
 3 kwietnia 1901 roku egzamin końcowy znowu zdawało dwudziestu dwóch uczniów. Niektórzy dostali potem pracę jako zarządcy w majątkach. Inni wrócili do gospodarstw rodziców. [654](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_082_163654/page/n1)
 
 W niedzielę 26 czerwca 1910 roku szkoła świętowała dwadzieścia pięć lat. Dawni uczniowie założyli z tej okazji związek „Agronomia”. Od razu zapisało się blisko sto osób. Przewodniczącym został dyrektor Scheringer, a jego zastępcą Semrau, właściciel majątku z [Ględowa](https://adamzorib.github.io/gledowo/). [477](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5)
+
+### Murarz w sądzie
+
+W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego dla powiatu. Siedzibą był Człuchów. Sąd rozstrzygał spory o renty dla starych i niezdolnych do pracy robotników. Przewodniczył asesor Landmann, urzędnik z Kwidzyna. Ławników było dwudziestu, dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [691](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
+
+Z miasta było czterech głównych ławników. Kupiec Emil Block zasiadał wśród pracodawców. Ubezpieczonych reprezentowali murarz Friedrich Winter, brygadzista murarzy Theodor Zigelski i robotnik Karl Rutz. Człuchowianami byli też wszyscy zastępcy ławników od pracodawców, razem dziesięciu, między innymi rzeźnik, krawiec i szewcy. [691](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) W piątek 14 października 1892 roku sąd obradował w Człuchowie pod kierunkiem Landmanna. Załatwił czternaście odwołań. [692](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1) Kto wygrał, gazeta nie napisała.
 
 ### Hurra pod lasem
 
@@ -1467,6 +1487,8 @@ Rachunek w berlińskiej gazecie „Der Reichsbote” z 13 lutego 1919 roku. S
 28 lutego 1919 roku polska delegacja w Paryżu zażądała granicy „na zachód od miast Złotów i Człuchów”. Miasto miało więc być polskie. W maju zwycięskie państwa narysowały inną linię. Człuchów zostawał w Niemczech, ale kolej z Piły do Chojnic dostawała Polska. W ostatecznym traktacie Niemcy zatrzymały także kolej. [147](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
 Traktat zaczął działać 10 stycznia 1920 roku. Od powiatu odpadł kawałek na północnym wschodzie, między innymi [Konarzyny](https://adamzorib.github.io/konarzyny/). [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) Co mówili o tym mieszkańcy Człuchowa, nie wiemy. Żadnej relacji nie znaleźliśmy.
+
+Wzdłuż nowej granicy ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała na nowo jego skraj. Biegł zachodnią stroną Człuchowa. [687](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Całe miasto leżało więc w pasie.
 
 ### Trzech landratów w trzy lata
 
@@ -2250,6 +2272,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XI 1877** — Pierwszy pociąg do Chojnic. [120](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166)
 
+**V 1884** — Lekarze chorują na tyfus. Pomoc przyjeżdża z Chojnic. [688](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTLGVW6FINUTF7XRPFDL2PVGG6XPDKWE?issuepage=8)
+
 **13 XII 1889** — Ochotnicza straż pożarna. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251)
 
 **20 VII 1890** — Letnie święto człuchowskich cechów w lasku. [553](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_170_232213/page/n4)
@@ -2257,6 +2281,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1890** — Miasto postanawia kupić trzy działki pod nową szkołę. [554](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
 
 **VIII 1890** — Uczniowie rzemiosła nie chodzą do szkoły. Policja rozsyła mandaty. [556](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_200_232242/page/n2)
+
+**17 VIII 1890** — Kiermasz dla biednych. [689](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_194_232236/page/n2)
 
 **20 IX 1890** — Ochotnicza straż jedzie do pierwszego pożaru, do Dębnicy. [322](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_222_232263/page/n2)
 
@@ -2269,6 +2295,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1890** — Gazeta pisze o fałszywych wekslach z nazwiskiem Arndta. [565](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_288_232329/page/n2)
 
 **II 1891** — Raki w jeziorze wymarły. [299](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
+**V 1891** — Skład sądu do spraw rent. [691](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
 **24 VI 1891** — Kamień węgielny szkoły miejskiej. [380](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1)
 
@@ -4901,6 +4929,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 686. [Wikipedia, Henry Ehrenberg](https://de.wikipedia.org/wiki/Henry_Ehrenberg) · DE  
    kantor, ur. 1912 w Człuchowie, zmarł 1993 w Nowym Jorku; za leksykonem emigrantów z 1983 roku — Strona internetowa · XII 2026
+
+687. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
+
+688. [Der Reichsbote, 21 V 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTLGVW6FINUTF7XRPFDL2PVGG6XPDKWE?issuepage=8) · DE  
+   S. 8: lekarze w Człuchowie chorzy na tyfus. — Odczyt ze skanu · XII 2026
+
+689. [„Der Gesellige”, Grudziądz, nr 194, VIII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_194_232236/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 sierpnia: kiermasz dla biednych. — Odczyt ze skanu · XII 2026
+
+690. [„Der Gesellige”, Grudziądz, nr 240, X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_240_232281/page/n1) · DE  
+   Wiadomość z Człuchowa z 12 października: złote wesele Arnemannów. — Odczyt ze skanu · XII 2026
+
+691. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: skład sądu rozjemczego w Człuchowie. — Odczyt ze skanu · XII 2026
+
+692. [„Der Gesellige”, Grudziądz, nr 244, X 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_244_246000/page/n1) · DE  
+   Wiadomość z Człuchowa z 16 października: posiedzenie sądu rozjemczego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
