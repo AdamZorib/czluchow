@@ -710,7 +710,7 @@ Pierwsze ćwierćwiecze zakładu dla głuchoniemych: 679 uczniów. [116](https:/
 
 Synowie nauczycieli zakładu chodzili do gimnazjum w Chojnicach. Maturę zdali tam Franz Spohn w 1894 roku, Karl Eimert, syn dyrektora, w 1901 roku i Walter Nagorsen w 1902 roku. [306](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_001_217387/page/n36) [307](https://archive.org/details/kpbc.umk.pl.587_konitz_konigliches_1901_001_211662/page/n16) [308](https://archive.org/details/kpbc.umk.pl.588_konitz_konigliches_1902_001_211684/page/n28)
 
-W czasie pierwszej wojny światowej nauczyciel głuchoniemych Senske z Człuchowa był podporucznikiem i dowodził kompanią. W sierpniu 1917 roku gazeta podała, że dostał Krzyż Żelazny pierwszej klasy. [804](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_194_170183/page/n2)
+W czasie pierwszej wojny światowej nauczyciel głuchoniemych Senske z Człuchowa był podporucznikiem i dowodził kompanią. W sierpniu 1917 roku gazeta podała, że dostał Krzyż Żelazny pierwszej klasy. [805](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_194_170183/page/n2)
 
 ### Trzeci chłopiec
 
@@ -1528,7 +1528,7 @@ Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [115](https://ar
 
 W maju 1911 roku sąd ogłosił upadłość blacharza Roberta Adeberga. Jego majątkiem miał się zająć kupiec Rudolf Fleig. [708](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IGEOWBWD5IKHNZK6W5TGHFS5SATDLL6?issuepage=28) Taki zarządca sprzedawał, co się dało, i dzielił pieniądze między ludzi, którzy czekali na zwrot długu. To najpewniej ten sam Fleig, któremu w 1902 roku ulewa zalała piwnicę. [372](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1)
 
-4 lipca 1914 roku o jedenastej sąd ogłosił upadłość samego Fleiga. Wykazał przed sądem, że nie może płacić. Zarządcą został Mogk, najpewniej ten prawnik, który prowadził radę miejską. [709](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WWZALG3I4SNP7PBU22KCJQLR3MAFSSB4?issuepage=29) [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Cztery tygodnie później zaczęła się wojna. Sprawa ją przetrwała, ale Fleig nie doczekał jej końca. Zmarł 27 sierpnia 1916 roku. Gazeta napisała, że był dawniej w magistracie i że w mieście powszechnie go lubiano. [775](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_206_169842/page/n1) Dwie jego nieruchomości miały pójść na przymusową licytację. Termin wyznaczono na 25 stycznia 1917 roku. [791](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_014_169983/page/n7) Czy ktoś je wtedy kupił, nie wiemy. Jeszcze w gazecie z 30 listopada 1918 roku sąd wyznaczał termin dla tych, którzy zgłosili się po pieniądze za późno. [710](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR5HKIBL2A2NNIBADGSZPWUF6YSL2QDE?issuepage=20)
+4 lipca 1914 roku o jedenastej sąd ogłosił upadłość samego Fleiga. Wykazał przed sądem, że nie może płacić. Zarządcą został Mogk, najpewniej ten prawnik, który prowadził radę miejską. [709](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WWZALG3I4SNP7PBU22KCJQLR3MAFSSB4?issuepage=29) [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Cztery tygodnie później zaczęła się wojna. Sprawa ją przetrwała, ale Fleig nie doczekał jej końca. Zmarł 27 sierpnia 1916 roku. Gazeta napisała, że był dawniej w magistracie i że w mieście powszechnie go lubiano. [775](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_206_169842/page/n1) Dwie jego nieruchomości miały pójść na przymusową licytację. Termin wyznaczono na 25 stycznia 1917 roku. [792](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_014_169983/page/n7) Czy ktoś je wtedy kupił, nie wiemy. Jeszcze w gazecie z 30 listopada 1918 roku sąd wyznaczał termin dla tych, którzy zgłosili się po pieniądze za późno. [710](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR5HKIBL2A2NNIBADGSZPWUF6YSL2QDE?issuepage=20)
 
 W maju 1921 roku firmę w Człuchowie wpisała Minna Fleig. [711](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) Czy była jego żoną, nie wiemy. Firmę Rudolfa wykreślono 25 kwietnia 1927 roku. [706](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J2QCCBZBYSQELCL5MYG5RIUNINBQMFHE?issuepage=28)
 
@@ -1542,7 +1542,7 @@ Na początku sierpnia 1914 roku fabrykant Fiehn z Człuchowa rozwoził samocho
 
 Po polsku: jedna z pierwszych ofiar. Wiadomość z Człuchowa z 7 sierpnia 1914 roku. [438](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
 
-W lutym 1915 roku berliński rzeźnik Biesold, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902) W marcu 1917 roku gazeta podała, że wielka rzeźnia firmy Biesold i Synowie z Berlina jest już zamknięta. [798](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_055_170026/page/n1)
+W lutym 1915 roku berliński rzeźnik Biesold, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [144](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902) W marcu 1917 roku gazeta podała, że wielka rzeźnia firmy Biesold i Synowie z Berlina jest już zamknięta. [799](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_055_170026/page/n1)
 
 W sobotę 20 lutego 1915 roku w gospodzie Jahnkego uczono rolników o nawozach. Przyszło dużo ludzi, także wiejscy nauczyciele i leśnicy. Mówił Endemann z Gdańska, szef rolniczego biura do spraw nawozów azotowych. Po południu tłumaczył, jak gospodarstwa mają się przygotować na „angielski plan zagłodzenia”. Na koniec pokazano na świetlnych obrazach, jak się robi sztuczny nawóz. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1)
 
@@ -1570,39 +1570,39 @@ Wiadomość z Człuchowa z 17 kwietnia 1916 roku. [774](https://archive.org/d
 
 Zimą 1917 roku brakowało jedzenia. [Landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) von Mach był od października na długim urlopie z powodu choroby. Zaraz zaczęto mówić, że nie wróci, bo ukrył w domu mąkę i szynki. Wrócił i ogłosił w gazecie, że to kłamstwo. „Jadowite języki wykorzystały moją nieobecność”, napisał. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_012_169981) Kto miał rację, nie wiemy.
 
-W trzecim roku wojny zbierano w Prusach słoninę, smalec i mięso. Zbiórkę nazwano od feldmarszałka: „Hindenburgspende”, czyli dar Hindenburga. Do 30 lipca 1917 roku powiat człuchowski oddał 4690 kilogramów. Sąsiedni powiat złotowski dał ponad dwa razy więcej, 10 450 kilogramów, a chojnicki trochę mniej, 4508. [801](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_178_170166/page/n6) Co dały poszczególne wsie, gazeta nie podała.
+W trzecim roku wojny zbierano w Prusach słoninę, smalec i mięso. Zbiórkę nazwano od feldmarszałka: „Hindenburgspende”, czyli dar Hindenburga. Do 30 lipca 1917 roku powiat człuchowski oddał 4690 kilogramów. Sąsiedni powiat złotowski dał ponad dwa razy więcej, 10 450 kilogramów, a chojnicki trochę mniej, 4508. [802](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_178_170166/page/n6) Co dały poszczególne wsie, gazeta nie podała.
 
 ### Poza drogą celną
 
-Johann Rutkowski, polski robotnik, pracował gdzieś w powiecie człuchowskim. W styczniu 1917 roku był już zwolniony. Próbował przejść granicę do Polski koło Brodnicy, z dala od drogi celnej. Nie udało się. 29 stycznia zajął się nim w Toruniu sąd stanu wojennego. Dostał dwa tygodnie więzienia. Sąd uznał, że karę już odsiedział. [792](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2)
+Johann Rutkowski, polski robotnik, pracował gdzieś w powiecie człuchowskim. W styczniu 1917 roku był już zwolniony. Próbował przejść granicę do Polski koło Brodnicy, z dala od drogi celnej. Nie udało się. 29 stycznia zajął się nim w Toruniu sąd stanu wojennego. Dostał dwa tygodnie więzienia. Sąd uznał, że karę już odsiedział. [793](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2)
 
-Tego samego dnia sądzono rodzeństwo, Johanna i Kasimirę Wendtów. Bez pozwolenia wyszli z miejsca pracy pod Toruniem i przeszli granicę. Chcieli przynieść z Polski rzeczy codziennego użytku. Dostali po tygodniu, też już odsiedzianym. [792](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2) U kogo pracował Rutkowski i co się z nim potem stało, nie wiemy.
+Tego samego dnia sądzono rodzeństwo, Johanna i Kasimirę Wendtów. Bez pozwolenia wyszli z miejsca pracy pod Toruniem i przeszli granicę. Chcieli przynieść z Polski rzeczy codziennego użytku. Dostali po tygodniu, też już odsiedzianym. [793](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2) U kogo pracował Rutkowski i co się z nim potem stało, nie wiemy.
 
 ### Wspólny kandydat
 
-Powiaty człuchowski, chojnicki i tucholski miały w pruskim sejmie wspólnego posła, Stanislausa Reuschela. Był właścicielem majątku w Ostrowitem koło Chojnic i należał do katolickiej partii Centrum. [793](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_083_170057/page/n1) Jego pogrzeb odbył się w Chojnicach 22 lutego 1917 roku. [797](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_048_170018/page/n1) 20 kwietnia wyborcy mieli wskazać elektorów. Dopiero ci mieli 4 maja wybrać nowego posła. [796](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_074_170048/page/n5)
+Powiaty człuchowski, chojnicki i tucholski miały w pruskim sejmie wspólnego posła, Stanislausa Reuschela. Był właścicielem majątku w Ostrowitem koło Chojnic i należał do katolickiej partii Centrum. [794](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_083_170057/page/n1) Jego pogrzeb odbył się w Chojnicach 22 lutego 1917 roku. [798](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_048_170018/page/n1) 20 kwietnia wyborcy mieli wskazać elektorów. Dopiero ci mieli 4 maja wybrać nowego posła. [797](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_074_170048/page/n5)
 
-Centrum postanowiło, że wystawi jednego kandydata razem z konserwatystami. [793](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_083_170057/page/n1) 10 kwietnia zebrali się w Człuchowie mężowie zaufania tej partii. Zaproponowano im hrabiego Strachwitza z Prochowic na Śląsku. [794](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_086_170060/page/n1) Poparli go też konserwatyści i Związek Rolników. Wiadomość z Chojnic z datą 11 maja mówi, że wybrano go tego dnia, czyli tydzień później, niż zapowiadano. Dlaczego, nie wiemy. Hrabia Kurt Strachwitz był niedługo przedtem wojennym landratem powiatu Görlitz. Ile dostał głosów i czy miał rywala, gazeta nie podała. [795](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_110_170084/page/n1)
+Centrum postanowiło, że wystawi jednego kandydata razem z konserwatystami. [794](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_083_170057/page/n1) 10 kwietnia zebrali się w Człuchowie mężowie zaufania tej partii. Zaproponowano im hrabiego Strachwitza z Prochowic na Śląsku. [795](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_086_170060/page/n1) Poparli go też konserwatyści i Związek Rolników. Wiadomość z Chojnic z datą 11 maja mówi, że wybrano go tego dnia, czyli tydzień później, niż zapowiadano. Dlaczego, nie wiemy. Hrabia Kurt Strachwitz był niedługo przedtem wojennym landratem powiatu Görlitz. Ile dostał głosów i czy miał rywala, gazeta nie podała. [796](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_110_170084/page/n1)
 
 ### Czerwonka
 
-Latem 1917 roku w Prusach Zachodnich szerzyła się czerwonka, zakaźna choroba jelit. Gazeta drukowała liczby z powiatów. W powiecie człuchowskim od 12 do 18 sierpnia zgłoszono 31 chorych. [799](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_204_170195/page/n6) W następnym tygodniu było ich 24 i nikt nie umarł. [800](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n2) Potem liczba nagle wzrosła. Od 26 sierpnia do 1 września zachorowało 58 osób, a osiem zmarło. Żaden inny powiat na tej liście nie miał tylu chorych i tylu zmarłych. [802](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_217_170209/page/n2) W których miejscowościach chorowano, gazeta nie podała. Późniejszych liczb z powiatu nie znaleźliśmy.
+Latem 1917 roku w Prusach Zachodnich szerzyła się czerwonka, zakaźna choroba jelit. Gazeta drukowała liczby z powiatów. W powiecie człuchowskim od 12 do 18 sierpnia zgłoszono 31 chorych. [800](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_204_170195/page/n6) W następnym tygodniu było ich 24 i nikt nie umarł. [801](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n2) Potem liczba nagle wzrosła. Od 26 sierpnia do 1 września zachorowało 58 osób, a osiem zmarło. Żaden inny powiat na tej liście nie miał tylu chorych i tylu zmarłych. [803](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_217_170209/page/n2) W których miejscowościach chorowano, gazeta nie podała. Późniejszych liczb z powiatu nie znaleźliśmy.
 
 ### Las za trzy miliony
 
-Bracia Neumann handlowali w Człuchowie drewnem. Mieli tu tartak i młyn. W październiku 1917 roku gazeta podała, że kupili wielkie lasy majątku „Krammen” w powiecie sławieńskim. Zapłacili około trzech milionów marek. Chcieli postawić tam tartaki. [803](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_237_170230/page/n1) Nazwę gazeta najpewniej przekręciła. Możliwe, że chodzi o Krąg, po niemiecku Krangen.
+Bracia Neumann handlowali w Człuchowie drewnem. Mieli tu tartak i młyn. W październiku 1917 roku gazeta podała, że kupili wielkie lasy majątku „Krammen” w powiecie sławieńskim. Zapłacili około trzech milionów marek. Chcieli postawić tam tartaki. [804](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_237_170230/page/n1) Nazwę gazeta najpewniej przekręciła. Możliwe, że chodzi o Krąg, po niemiecku Krangen.
 
 W 1923 roku firma Bracia Neumann należała do [Juliusa Neumanna](https://adamzorib.github.io/gledowo/#neumann1923). [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23) Kim byli pozostali bracia, nie wiemy.
 
 ### Z rąk do rąk
 
-W grudniu 1917 roku gazeta napisała, że w powiecie człuchowskim bardzo dużo handluje się majątkami. W ostatnim czasie właściciela zmieniły Zechlau, Lisewo, Zawada, Domisław, dwór w [Konarzynach](https://adamzorib.github.io/konarzyny/#dwor1917), [Pokrzywnica](https://adamzorib.github.io/pakotulsko/#pokrzywnica1913), [Skowarnki](https://adamzorib.github.io/skowarnki/#landbank1907) i [Ostrówek](https://adamzorib.github.io/starzno/). Często trafiały już w trzecie albo czwarte ręce. [790](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+W grudniu 1917 roku gazeta napisała, że w powiecie człuchowskim bardzo dużo handluje się majątkami. W ostatnim czasie właściciela zmieniły Zechlau, Lisewo, Zawada, Domisław, dwór w [Konarzynach](https://adamzorib.github.io/konarzyny/#dwor1917), [Pokrzywnica](https://adamzorib.github.io/pakotulsko/#pokrzywnica1913), [Skowarnki](https://adamzorib.github.io/skowarnki/#landbank1907) i [Ostrówek](https://adamzorib.github.io/starzno/). Często trafiały już w trzecie albo czwarte ręce. [791](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
-Ceny szły w górę. Gazeta wyliczyła, kto na tym zarabia: sprzedający i pośrednicy. Do tego dochodziły koszty umów i opłaty stemplowe. Uważała, że te wielkie sumy traci sama ziemia. [790](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Zechlau to najpewniej majątek koło [Sąpolna](https://adamzorib.github.io/sapolno/#ulrichsdorf1928), dziś Czosnowo. Tak samo nazywała się jednak wieś, dzisiejsze Ciecholewy.
+Ceny szły w górę. Gazeta wyliczyła, kto na tym zarabia: sprzedający i pośrednicy. Do tego dochodziły koszty umów i opłaty stemplowe. Uważała, że te wielkie sumy traci sama ziemia. [791](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Zechlau to najpewniej majątek koło [Sąpolna](https://adamzorib.github.io/sapolno/#ulrichsdorf1928), dziś Czosnowo. Tak samo nazywała się jednak wieś, dzisiejsze Ciecholewy.
 
 ![Handel majątkami](assets/u_handel1917.webp)
 
-Wiadomość z Człuchowa z 11 grudnia 1917 roku. Od czwartego wiersza są nazwy majątków, które zmieniły właściciela. [790](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+Wiadomość z Człuchowa z 11 grudnia 1917 roku. Od czwartego wiersza są nazwy majątków, które zmieniły właściciela. [791](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
 ## 1918–1945 · Miasto przy granicy
 
@@ -2274,7 +2274,7 @@ We wrześniu gazeta przepisała go w całości pod tytułem „Straszny wierszy
 
 ### Nowe granice i spis z 1970 roku
 
-W grudniu 1970 roku spis powszechny doliczył się w Człuchowie 7455 mieszkańców. Było wtedy w mieście 1395 zarejestrowanych telewizorów i tylko 147 prywatnych telefonów. Kino sprzedało w ciągu roku siedemdziesiąt tysięcy biletów. To ponad dziewięć na osobę. Po ulicach jeździły dwadzieścia cztery prywatne taksówki, a w granicach miasta wciąż było 289 gospodarstw rolnych. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+W grudniu 1970 roku spis powszechny doliczył się w Człuchowie 7455 mieszkańców. Było wtedy w mieście 1395 zarejestrowanych telewizorów i tylko 147 prywatnych telefonów. Według gazety już w 1965 roku Człuchów był pod względem liczby telewizorów na tysiąc osób trzeci w województwie koszalińskim, za [Debrznem](https://adamzorib.github.io/debrzno/#mistrz1970) i Kołobrzegiem. [790](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717) Kino sprzedało w ciągu roku siedemdziesiąt tysięcy biletów. To ponad dziewięć na osobę. Po ulicach jeździły dwadzieścia cztery prywatne taksówki, a w granicach miasta wciąż było 289 gospodarstw rolnych. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 Niecałe dwa lata wcześniej, 1 stycznia 1969 roku, miasto nagle zmalało. Z 5193 hektarów zostało 1204. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Rząd przesunął granicę i oddał pola i lasy sąsiednim gromadom, czyli ówczesnym małym gminom. Najwięcej dostało Chrząstowo. Przeszło do niego dziesięć miejscowości, które wcześniej należały do miasta: Dąbki, Gozdnica, [Kołdowo](https://adamzorib.github.io/koldowo/), Murzynowo, Nowosiółki, Piaskowo, [Sieroczyn](https://adamzorib.github.io/sieroczyn/), Skórzewo, Śniaty i Zbrzyca. [756](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) Miastu ubyło 160 budynków i około tysiąca mieszkańców. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Tego samego dnia zmniejszono też [Debrzno](https://adamzorib.github.io/debrzno/#mniejsze1969). [756](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
 
@@ -2752,15 +2752,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 VII 1916** — Krawcy zakładają spółdzielnię. [712](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYWQMYL7BARU3J4QYBBLNFX55LGEMMWJ?issuepage=17)
 
-**29 I 1917** — Sąd w Toruniu karze polskiego robotnika z powiatu za próbę przejścia granicy. [792](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2)
+**29 I 1917** — Sąd w Toruniu karze polskiego robotnika z powiatu za próbę przejścia granicy. [793](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2)
 
-**10 IV 1917** — Mężowie zaufania Centrum rozmawiają w Człuchowie o kandydacie do pruskiego sejmu. [794](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_086_170060/page/n1)
+**10 IV 1917** — Mężowie zaufania Centrum rozmawiają w Człuchowie o kandydacie do pruskiego sejmu. [795](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_086_170060/page/n1)
 
-**26 VIII–1 IX 1917** — Czerwonka w powiecie: w tydzień 58 chorych i osiem osób zmarłych. [802](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_217_170209/page/n2)
+**26 VIII–1 IX 1917** — Czerwonka w powiecie: w tydzień 58 chorych i osiem osób zmarłych. [803](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_217_170209/page/n2)
 
-**X 1917** — Gazeta podaje, że bracia Neumann kupili lasy za około trzy miliony marek. [803](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_237_170230/page/n1)
+**X 1917** — Gazeta podaje, że bracia Neumann kupili lasy za około trzy miliony marek. [804](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_237_170230/page/n1)
 
-**XII 1917** — Gazeta pisze o handlu majątkami w powiecie. [790](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+**XII 1917** — Gazeta pisze o handlu majątkami w powiecie. [791](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
 **31 I 1919** — Gazeta drukuje rachunek na 842 marki. Tydzień później hotelarz prostuje: było 60 marek i 20 fenigów. [491](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4D2XWLSRCWFZ63S7B35U5CS7L5RRJD4K?issuepage=5) [492](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DYGWY4TYC4NT63MTSRWAETFIJ4BTBUV?issuepage=6)
 
@@ -5567,49 +5567,52 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 789. [Głos Słupski, 14 VII 1970, nr 194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70536) · PL  
    S. 5: legenda o trzech dzwonach z człuchowskiego zamku. — Tekst rozpoznany maszynowo · XII 2026
 
-790. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
+790. [Głos Koszaliński, 26–27 VIII 1967, nr 205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66717) · PL  
+   S. 5: miasta województwa w liczbach. Pod względem telewizorów w 1965 roku Człuchów trzeci, za Debrznem i Kołobrzegiem. — Tekst rozpoznany maszynowo · XII 2026
+
+791. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
    Wiadomość z Człuchowa z 11 grudnia: handel majątkami w powiecie. — Odczyt ze skanu · XII 2026
 
-791. [„Die Presse”, Toruń, nr 14, 18 I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_014_169983/page/n7) · DE  
+792. [„Die Presse”, Toruń, nr 14, 18 I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_014_169983/page/n7) · DE  
    Terminy przymusowych licytacji w Prusach Zachodnich, 22–30 I 1917. — Odczyt ze skanu · XII 2026
 
-792. [„Die Presse”, Toruń, nr 25, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2) · DE  
+793. [„Die Presse”, Toruń, nr 25, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_025_169994/page/n2) · DE  
    Sąd stanu wojennego, posiedzenie z 29 stycznia: robotnicy, którzy chcieli przejść granicę. — Odczyt ze skanu · XII 2026
 
-793. [„Die Presse”, Toruń, nr 83, IV 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_083_170057/page/n1) · DE  
+794. [„Die Presse”, Toruń, nr 83, IV 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_083_170057/page/n1) · DE  
    Wiadomość z Chojnic z 5 kwietnia: Centrum i konserwatyści chcą wspólnego kandydata do sejmu. — Odczyt ze skanu · XII 2026
 
-794. [„Die Presse”, Toruń, nr 86, IV 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_086_170060/page/n1) · DE  
+795. [„Die Presse”, Toruń, nr 86, IV 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_086_170060/page/n1) · DE  
    Wiadomość z Człuchowa z 11 kwietnia: zebranie mężów zaufania Centrum. — Odczyt ze skanu · XII 2026
 
-795. [„Die Presse”, Toruń, nr 110, V 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_110_170084/page/n1) · DE  
+796. [„Die Presse”, Toruń, nr 110, V 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_110_170084/page/n1) · DE  
    Wiadomość z Chojnic z 11 maja: wynik wyborów. — Odczyt ze skanu · XII 2026
 
-796. [„Die Presse”, Toruń, nr 74, III 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_074_170048/page/n5) · DE  
+797. [„Die Presse”, Toruń, nr 74, III 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_074_170048/page/n5) · DE  
    Wiadomość z Chojnic z 26 marca: terminy wyborów po śmierci posła Reuschela. — Odczyt ze skanu · XII 2026
 
-797. [„Die Presse”, Toruń, nr 48, II 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_048_170018/page/n1) · DE  
+798. [„Die Presse”, Toruń, nr 48, II 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_048_170018/page/n1) · DE  
    Wiadomość z Chojnic z 23 lutego: pogrzeb posła Reuschela. — Odczyt ze skanu · XII 2026
 
-798. [„Die Presse”, Toruń, nr 55, III 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_055_170026/page/n1) · DE  
+799. [„Die Presse”, Toruń, nr 55, III 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_055_170026/page/n1) · DE  
    Wiadomość z Człuchowa z 4 marca: była rzeźnia firmy Biesold i Synowie. — Odczyt ze skanu · XII 2026
 
-799. [„Die Presse”, Toruń, nr 204, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_204_170195/page/n6) · DE  
+800. [„Die Presse”, Toruń, nr 204, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_204_170195/page/n6) · DE  
    Czerwonka w Prusach Zachodnich od 12 do 18 sierpnia, liczby z powiatów. — Odczyt ze skanu · XII 2026
 
-800. [„Die Presse”, Toruń, nr 212, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n2) · DE  
+801. [„Die Presse”, Toruń, nr 212, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_212_170204/page/n2) · DE  
    Czerwonka w Prusach Zachodnich od 19 do 25 sierpnia, liczby z powiatów. — Odczyt ze skanu · XII 2026
 
-801. [„Die Presse”, Toruń, nr 178, VIII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_178_170166/page/n6) · DE  
+802. [„Die Presse”, Toruń, nr 178, VIII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_178_170166/page/n6) · DE  
    Zbiórka „Hindenburgspende” w Prusach Zachodnich, wynik do 30 lipca. — Odczyt ze skanu · XII 2026
 
-802. [„Die Presse”, Toruń, nr 217, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_217_170209/page/n2) · DE  
+803. [„Die Presse”, Toruń, nr 217, IX 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_217_170209/page/n2) · DE  
    Czerwonka w Prusach Zachodnich od 26 sierpnia do 1 września, liczby z powiatów. — Odczyt ze skanu · XII 2026
 
-803. [„Die Presse”, Toruń, nr 237, X 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_237_170230/page/n1) · DE  
+804. [„Die Presse”, Toruń, nr 237, X 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_237_170230/page/n1) · DE  
    Wiadomość z Człuchowa z 7 października: bracia Neumann kupują lasy. — Odczyt ze skanu · XII 2026
 
-804. [„Die Presse”, Toruń, nr 194, VIII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_194_170183/page/n2) · DE  
+805. [„Die Presse”, Toruń, nr 194, VIII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_194_170183/page/n2) · DE  
    Krzyż Żelazny pierwszej klasy dla nauczyciela Senskego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
