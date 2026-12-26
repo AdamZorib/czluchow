@@ -806,6 +806,10 @@ Latem 1899 roku biblioteka ludowa w Człuchowie miała 260 książek. Wiele z�
 
 5 listopada nauczyciele zaprosili mieszkańców na muzykę, wykład i taniec elfów. Przyszło ponad pięćset osób. Wielu odesłano od drzwi, bo zabrakło miejsc. Zebrano około siedemdziesięciu marek dla biblioteki ludowej. [393](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_263_259507/page/n4)
 
+Lettau miał też przeciwników. 5 września 1910 roku egzaminował dzieci w szkole w majątku Hammerstein koło [Czarnego](https://adamzorib.github.io/czarne/miasto/). Pięć dni później gdańska gazeta „Westpreußisches Volksblatt” wydrukowała o tym artykuł. Napisała, że nauczyciel kazał dzieciom katolickim wyjść z klasy, a Lettau mimo to pytał przy nich z religii ewangelickiej. Miał też zapytać, co zrobił doktor Marcin Luter. Dalej były dłuższe uwagi. Lettau uznał, że zarzucono mu w nich brak taktu i kłamstwo. [457](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_084_166180/page/n1) W tytule pisano o szkole wspólnej dla obu wyznań. To był błąd. Według prawa szkoła była ewangelicka, choć chodziły do niej też dzieci katolickie. [457](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_084_166180/page/n1)
+
+5 kwietnia 1911 roku sąd w Gdańsku uznał artykuł za obrazę. Tekst ktoś przysłał do redakcji, [458](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) ale odpowiadał za niego redaktor, doktor Künemund. Dostał dwa miesiące więzienia. [457](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_084_166180/page/n1) 22 czerwca 1911 roku wyższy sąd też uznał to za obrazę, ale zamiast więzienia kazał zapłacić 300 marek. [458](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1)
+
 W czerwcu 1912 roku Lettau nagle zmarł w Człuchowie na serce. Gazeta napisała, że przez wiele lat doglądał szkół w powiecie i że wielu ludzi go lubiło. [426](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_139_166624/page/n1)
 
 ### Dwa automobile z Paryża
@@ -964,6 +968,42 @@ Na przełomie 1909 i 1910 roku teatr Wünsche grał w Człuchowie przez dzies
 
 We wrześniu tego samego roku miasto wybrało nowego burmistrza. Z trzech ostatnich kandydatów wygrał Ziegert z Tegla pod Berlinem. Wcześniej był kontrolerem w kasie. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) W lipcu 1912 roku miastem kierował tymczasowo Hinz. Następny burmistrz był już wybrany, ale czekał na zatwierdzenie. Potem Hinz miał pojechać do [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca), też w zastępstwie. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_160_166645/page/n1) Co stało się z Ziegertem, nie wiemy.
 
+### Strzemiona pod paleniskiem
+
+W styczniu 1911 roku gazeta napisała o znalezisku z Człuchowa. Pod starym paleniskiem leżały halabardy, topory z młotem po drugiej stronie, strzemiona i części broni palnej. Gazeta uznała, że to rzeczy z czasów rycerzy. Wszystko dostało miasto. [452](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) W jakim domu było palenisko i gdzie ta broń jest dzisiaj, nie wiemy.
+
+W kwietniu gazeta doniosła o czymś dużo starszym. Na południowym zboczu wzgórza Kaffkenberg miał ziemię rolnik Spors, mieszczanin z Człuchowa. Odsłonięto tam pradawny grób z trzema urnami. Ktoś obszedł się z nimi nieostrożnie i wszystkie się potłukły. [453](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_095_166192/page/n5)
+
+### Uczeń szewca
+
+Andreas Veller z Człuchowa uczył się na szewca. W nocy z 15 na 16 maja, najpewniej 1911 roku, uratował z pożaru żonę szewca i dwoje jej dzieci. Sam mógł przy tym zginąć. We wrześniu 1911 roku gazeta podała, że naczelnik rejencji dał mu 20 marek nagrody. [459](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4) Gdzie się paliło i czy była to rodzina jego majstra, gazeta nie napisała.
+
+### Chorał z wieży zamku
+
+27 i 28 czerwca 1911 roku w Człuchowie odbył się zjazd Stowarzyszenia Gustawa Adolfa z całych Prus Zachodnich. Zbierało ono pieniądze na kościoły dla ewangelików, nawet w Austrii i Brazylii. [454](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_151_166249/page/n9)
+
+![„Westpreußisches Provinzial-Gustav-Adolf-Fest”](assets/u_gustaw1911.webp)
+
+Początek relacji ze zjazdu. Gazeta pisze o wysokiej ośmiokątnej wieży dawnego zamku. [454](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_151_166249/page/n9)
+
+Drugi dzień zaczął się od chorału, który zagrano z wieży zamku. O ósmej do kościoła przyszły setki dzieci ze szkół. O wpół do dziesiątej ruszył przez miasto wielki pochód. Potem dziewczęta w białych sukienkach i chłopcy oddawali zebrane dary i mówili wierszyki. [455](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_152_166250/page/n6)
+
+Po południu w bukowym lasku pod miastem grała orkiestra z Chojnic. Gazeta pisała o tysiącach ludzi. Na ulicach stały ozdobne bramy. Każdy dom przystrojono brzozowymi gałązkami, także tam, gdzie mieszkali ludzie innych wyznań. [455](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_152_166250/page/n6)
+
+### Samochód na kamieniu
+
+W nocy na sobotę 15 lipca 1911 roku kilku panów wracało do Człuchowa z wycieczki. Jechali samochodem księgowego Reeskego. Niedaleko szkoły auto wjechało na kamień i się przewróciło. Wszyscy wypadli na szosę. [456](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
+
+Spohn z Czaplinka zmarł w szpitalu. Hotelarz Wolffrom i księgowy Bamberger mieli ciężko ranne ręce. Czterej inni, wśród nich sam Reeske, wyszli z tego z lżejszymi obrażeniami. [456](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
+
+### Napad na samochód
+
+W niedzielę 5 listopada 1911 roku wieczorem samochód jechał szosą z [Przechlewa](https://adamzorib.github.io/przechlewo/) do Człuchowa. W lesie Lindenberg napadli na kierowcę dwaj mężczyźni i kobieta. Strzelili raz i rozbili przednią szybę. Kierowca się zatrzymał i złapał kobietę. Zawiózł ją autem do Człuchowa i oddał policji. [460](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4) Kim byli napastnicy i co stało się z mężczyznami, gazeta nie napisała.
+
+![„Überfall auf ein Automobil”](assets/u_auto1911.webp)
+
+Po polsku: napad na samochód. To cała wiadomość. [460](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4)
+
 ### „Panie nauczycielu, masz ogień?”
 
 Pod koniec 1911 roku gazeta opisała zabawną historię z wioski pod Człuchowem. W klasie byli pierwszacy, którzy zaczęli szkołę na Wielkanoc. Jeden chłopiec usiadł z boku i nie patrzył ani w prawo, ani w lewo. Na pytania nie odpowiadał. Nauczyciel myślał, że jest chory.
@@ -993,6 +1033,8 @@ Wiadomość z Człuchowa z 12 lutego 1912 roku. Cena stoi w drugim wierszu, 
 ### Prąd, który nie doszedł
 
 W styczniu 1910 roku dziedzic Scheunemann z [Dąbrowy](https://adamzorib.github.io/dabrowa/) poprowadził w Człuchowie zebranie. Przyszło dużo ludzi. Chcieli założyć spółdzielnię, która dostarczy im prąd. Inżynier Samborn z Gdańska opowiedział, jak jedna duża elektrownia może zasilać całą okolicę. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
+
+16 grudnia 1911 roku zebrał się sejmik powiatu człuchowskiego. Jednogłośnie zgodził się ręczyć za odsetki od jednej czwartej kosztów takiej elektrowni. Miała stanąć koło miejsca Schwiedt-Liskau. Tego samego dnia sejmik postanowił zatrudnić powiatowego ogrodnika. [461](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_298_166460/page/n5)
 
 Na początku 1912 roku Zachodniopruska Spółdzielnia Elektryczna chciała budować taką elektrownię. Cztery powiaty, w tym człuchowski, były gotowe ręczyć za odsetki od 2,6 miliona marek. Pod koniec lutego sejmik prowincji zgodził się wziąć na siebie czwartą część tej gwarancji. [425](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_051_166536/page/n5) Mimo to 11 czerwca 1912 roku spółdzielnię rozwiązano na zebraniu w Człuchowie. Doradzili to jej zarząd i rada nadzorcza. Za było 44 głosy, przeciw 9. [427](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n4) Dlaczego, gazeta nie napisała. Czy to była ta sama spółdzielnia, o której mówiono w 1910 roku, nie wiemy.
 
@@ -1062,7 +1104,7 @@ W styczniu 1913 roku pisano, że Kirstein z magistratu przeniósł się do W�
 
 ### Czterdziestu uczniów
 
-Zimowa szkoła rolnicza działała dalej. Jej dyrektor Scheringer zmarł najpóźniej w marcu 1912 roku. 26 marca wspomniano go w Gdańsku na zebraniu izby rolniczej. Wszyscy wstali, żeby uczcić jego pamięć. [442](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_074_166559/page/n1) 23 października 1913 roku zaczął się nowy kurs. Przyszło na niego czterdziestu uczniów. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
+Zimowa szkoła rolnicza działała dalej. Od 1890 roku kierował nią Scheringer. Zmarł 19 grudnia 1911 roku. [462](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n5) 26 marca 1912 roku wspomniano go w Gdańsku na zebraniu izby rolniczej. Wszyscy wstali, żeby uczcić jego pamięć. [442](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_074_166559/page/n1) 23 października 1913 roku zaczął się nowy kurs. Przyszło na niego czterdziestu uczniów. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
 
 ### Numer pierwszy ma browar
 
@@ -1737,6 +1779,24 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 I 1910** — Pani Wünsche potajemnie wyjeżdża i zostawia aktorów bez pieniędzy. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1)
 
 **IX 1910** — Miasto wybiera Ziegerta na burmistrza. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
+
+**I 1911** — Gazeta pisze o starej broni spod paleniska. [452](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
+
+**IV 1911** — Gazeta pisze o grobie z trzema urnami na ziemi Sporsa. [453](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_095_166192/page/n5)
+
+**5 IV 1911** — Redaktor z Gdańska dostaje dwa miesiące więzienia za artykuł o inspektorze Lettau. [457](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_084_166180/page/n1)
+
+**22 VI 1911** — Wyższy sąd zamienia karę redaktora na 300 marek grzywny. [458](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1)
+
+**28 VI 1911** — Drugi dzień zjazdu ewangelików: chorał z wieży zamku i pochód. [455](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_152_166250/page/n6)
+
+**15 VII 1911** — W nocy przewraca się samochód Reeskego. Jeden człowiek umiera. [456](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1)
+
+**5 XI 1911** — Napad na samochód w lesie Lindenberg. [460](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4)
+
+**16 XII 1911** — Sejmik powiatowy uchwala, że będzie ręczył za odsetki od części kosztów elektrowni. [461](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_298_166460/page/n5)
+
+**19 XII 1911** — Umiera Scheringer, dyrektor zimowej szkoły rolniczej. [462](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n5)
 
 **I 1912** — Umiera najstarsza mieszkanka miasta, 96 lat. [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_022_166508/page/n5)
 
@@ -3402,6 +3462,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 451. [„Die Presse”, Toruń, nr 235, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6) · DE  
    Sprawozdanie ze zjazdu rzemieślników w Kwidzynie 5 października (początek na stronie n5): jak skończył się strajk w Człuchowie i które cechy straciły prawo do egzaminów — Odczyt ze skanu · XII 2026
+
+452. [„Die Presse”, Toruń, nr 4, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) · DE  
+   Wiadomość z Debrzna z 2 stycznia: kafle z Polnicy i stara broń z Człuchowa — Odczyt ze skanu · XII 2026
+
+453. [„Die Presse”, Toruń, nr 95, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_095_166192/page/n5) · DE  
+   Wiadomość z Człuchowa z 18 kwietnia: grób z trzema urnami — Odczyt ze skanu · XII 2026
+
+454. [„Die Presse”, Toruń, nr 151, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_151_166249/page/n9) · DE  
+   Zjazd Stowarzyszenia Gustawa Adolfa w Człuchowie: pierwszy dzień — Odczyt ze skanu · XII 2026
+
+455. [„Die Presse”, Toruń, nr 152, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_152_166250/page/n6) · DE  
+   Zjazd Stowarzyszenia Gustawa Adolfa w Człuchowie: drugi dzień, 28 czerwca — Odczyt ze skanu · XII 2026
+
+456. [„Die Presse”, Toruń, nr 166, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_166_166264/page/n1) · DE  
+   Wiadomość z Człuchowa z 16 lipca: wypadek samochodu — Odczyt ze skanu · XII 2026
+
+457. [„Die Presse”, Toruń, nr 84, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_084_166180/page/n1) · DE  
+   Wiadomość z Gdańska z 5 kwietnia: proces o artykuł z powiatu człuchowskiego — Odczyt ze skanu · XII 2026
+
+458. [„Die Presse”, Toruń, nr 146, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_146_166244/page/n1) · DE  
+   Wiadomości z Gdańska: wyrok za artykuł o inspektorze Lettau — Odczyt ze skanu · XII 2026
+
+459. [„Die Presse”, Toruń, nr 225, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4) · DE  
+   Wiadomość z Człuchowa z 21 września: nagroda dla ucznia szewskiego — Odczyt ze skanu · XII 2026
+
+460. [„Die Presse”, Toruń, nr 264, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_264_166426/page/n4) · DE  
+   Wiadomość z Człuchowa z 7 listopada: napad na samochód — Odczyt ze skanu · XII 2026
+
+461. [„Die Presse”, Toruń, nr 298, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_298_166460/page/n5) · DE  
+   Wiadomość z Człuchowa z 16 grudnia: posiedzenie sejmiku powiatowego — Odczyt ze skanu · XII 2026
+
+462. [„Die Presse”, Toruń, nr 301, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n5) · DE  
+   Wiadomość z Człuchowa z 20 grudnia: śmierć dyrektora szkoły rolniczej — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
