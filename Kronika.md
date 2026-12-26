@@ -1006,9 +1006,13 @@ W sobotę wieczorem miasto świętowało. Paliły się światła w urzędach i
 
 Chłopcy, którzy uczyli się rzemiosła u majstrów, musieli też chodzić do szkoły dokształcającej. W styczniu 1913 roku majstrowie z Człuchowa ich tam nie puszczali. Chcieli, żeby lekcje były o innej porze. Mówili, że nie mają z uczniów pomocy.
 
-Związek rzemieślników zagroził, że wyrzuci każdego majstra, który pośle ucznia do szkoły. Obiecał też, że zapłaci za sprawy w sądzie, jeśli majstrowie je przegrają. Szkoła stała prawie pusta. Pruski minister handlu wysłał w tej sprawie pismo do Kwidzyna. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1) 27 stycznia do szkoły dalej nie chodziło 45 uczniów. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_025_168271/page/n5)
+Związek rzemieślników zagroził, że wyrzuci każdego majstra, który pośle ucznia do szkoły. Obiecał też, że zapłaci za sprawy w sądzie, jeśli majstrowie je przegrają. Szkoła stała prawie pusta. Pruski minister handlu wysłał w tej sprawie pismo do Kwidzyna. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1) Najpewniej to samo pismo wydrukowała potem gazeta w Toruniu. Dostali je także prezesi innych rejencji. Minister przypomniał w nim, że przy układaniu lekcji trzeba liczyć się z życzeniami rzemieślników i kupców i rozmawiać z nimi. [443](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_030_168276/page/n5) 27 stycznia do szkoły dalej nie chodziło 45 uczniów. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_025_168271/page/n5)
 
 Rzemieślnicy opowiedzieli gazecie, skąd wziął się strajk. Wiosną 1912 roku zmieniono godziny lekcji. Niektórzy chłopcy siedzieli odtąd w szkole cztery godziny bez przerwy. Majstrowie prosili o zmianę i obiecano im ją. Potem usłyszeli: „Teraz nie da się tego zrobić”. W lutym do strajku dołączyło kilku kupców. Nie przychodziło już prawie trzech na czterech uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9) Jak to się skończyło, nie wiemy.
+
+### Czterdziestu uczniów
+
+Zimowa szkoła rolnicza działała dalej. Jej dyrektor Scheringer zmarł najpóźniej w marcu 1912 roku. 26 marca wspomniano go w Gdańsku na zebraniu izby rolniczej. Wszyscy wstali, żeby uczcić jego pamięć. [442](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_074_166559/page/n1) 23 października 1913 roku zaczął się nowy kurs. Przyszło na niego czterdziestu uczniów. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
 
 ### Numer pierwszy ma browar
 
@@ -1689,6 +1693,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1913** — Majstrowie nie puszczają uczniów do szkoły. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1)
 
 **II 1913** — Strajkuje prawie trzy czwarte uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9)
+
+**23 X 1913** — Szkoła zimowa zaczyna kurs, uczniów jest czterdziestu. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
 
 **VIII 1914** — Fabrykant Fiehn umiera po wypadku. Rozwoził rozkazy mobilizacyjne. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
 
@@ -3292,7 +3298,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomości z Człuchowa, najpewniej z 5 i 6 lutego: spadek z Ameryki i medal za ratowanie życia. Gazeta wydrukowała przy obu „Januar”, czyli styczeń, ale sąsiednie wiadomości są z 2 i 5 lutego — Odczyt ze skanu · XII 2026
 
 440. [„Die Presse”, Toruń, nr 45, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9) · DE  
-   Wiadomość z Człuchowa z 18 lutego: strajk trwa, przyczyny — Odczyt ze skanu · XII 2026
+   Wiadomość z Człuchowa z 18 lutego: strajk trwa, przyczyny (za gazetą „Westpreußisches Volksblatt”) — Odczyt ze skanu · XII 2026
+
+441. [„Die Presse”, Toruń, nr 252, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1) · DE  
+   Wiadomość z Człuchowa z 23 października: początek nauki w szkole zimowej — Odczyt ze skanu · XII 2026
+
+442. [„Die Presse”, Toruń, nr 74, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_074_166559/page/n1) · DE  
+   Zebranie izby rolniczej w Gdańsku, 26 marca 1912 roku — Odczyt ze skanu · XII 2026
+
+443. [„Die Presse”, Toruń, nr 30, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_030_168276/page/n5) · DE  
+   Pismo ministra handlu o godzinach lekcji, wydrukowane po strajku w Człuchowie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
