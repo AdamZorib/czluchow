@@ -688,11 +688,45 @@ W niedzielę 26 czerwca 1910 roku szkoła świętowała dwadzieścia pięć la
 
 W tym samym lesie był wtedy prawdziwy pożar. Spłonęło ponad czterdzieści mórg, czyli około dziesięciu hektarów, młodego lasu. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1) Kiedy przyjechała straż z miasta, ogień ugasili już żołnierze i robotnicy kolejowi. [380](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_216_245789/page/n1) Od czego się zapaliło, nie wiedziano.
 
+### Czternaście klas
+
+8 sierpnia 1892 roku przed południem miasto poświęciło nową szkołę. Miała czternaście klas. Przyszli landrat Kersten, duchowni, radni, nauczyciele, dzieci i wielu mieszkańców. Rektor Nauck podziękował miastu za budynek. Na koniec wszyscy zaśpiewali „Nun danket alle Gott”, po polsku „Dziękujcie wszyscy Bogu”. [481](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_185_245937/page/n1) Starą szkołę miasto przebudowało na ratusz. [488](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_232_245988/page/n1)
+
+![„14 klassige Stadtschule feierlich eingeweiht”](assets/u_szkola1892.webp)
+
+Po polsku: uroczyście poświęcono szkołę miejską z czternastoma klasami. Wiadomość z 8 sierpnia. [481](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_185_245937/page/n1)
+
+Kamień węgielny położono rok wcześniej. [379](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1) Szkoła stoi do dziś przy ulicy Szczecińskiej. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
+
+### Dwadzieścia pięć lat proboszcza
+
+W sierpniu 1892 roku ksiądz Hasse był proboszczem w Człuchowie od dwudziestu pięciu lat. Nikt nie pamiętał, żeby ktoś był tu proboszczem tak długo. [482](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_191_245943/page/n1) To najpewniej Theodor Hasse z [Chrząstowa](https://adamzorib.github.io/chrzastowo/), który umarł w Człuchowie trzy lata później. [484](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37) 13 sierpnia wieczorem mieszkańcy przyszli do niego z pochodniami i muzyką. Kobiety z towarzystwa świętego Wincentego dały mu rycinę według obrazu Rafaela. Parafia i cztery kościoły filialne zebrały 800 marek na nowe organy. Na końcu Gurski, nauczyciel głuchych dzieci, wręczył mu srebrną tabakierę od katolickiego towarzystwa ludowego. [483](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_191_245943/page/n4)
+
+Dwa dni później była uroczysta msza. Po południu wielki pochód przeszedł przez miasto do lasku. Były tam przemowy, śpiew, muzyka i tańce. [482](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_191_245943/page/n1)
+
+### Strach przed cholerą
+
+Latem 1892 roku do granicy zbliżała się cholera z Rosji. Ludzie umierali na nią także w Hamburgu. [486](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_207_245962/page/n1) O chorych w Człuchowie wiadomości nie znamy, ale miasto pilnowało czystości. W połowie sierpnia komisje prawie codziennie sprawdzały podwórza. Ulice i rynsztoki polewano środkami, które zabijają zarazki. Na podwórzach było na ogół czysto. [485](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_193_245945/page/n1)
+
+Na 4 września zapowiedziano święto kościelne dla dorosłych głuchych. Z powodu cholery zakazał go urząd landrata. [486](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_207_245962/page/n1) Takie święto odbyło się dwa lata później. [365](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_189_247441/page/n1) W tym samym miesiącu Żydzi obchodzili swój Nowy Rok. Zarząd gminy żydowskiej skrócił nabożeństwo w oba dni o dwie godziny. [487](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1)
+
 ### Dwadzieścia pięć dni w szpitalu
 
-1 października 1892 roku otwarto szpital powiatowy. Miał 52 łóżka i dwie siostry diakonisy z Gdańska. W 1898 roku leżało w nim 215 mężczyzn i 36 kobiet. Chory zostawał przeciętnie dwadzieścia pięć dni. Zmarło dwanaście osób. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) Dlaczego kobiet było tak mało, sprawozdanie nie wyjaśnia.
+1 października 1892 roku otwarto szpital powiatowy. Na domach wisiały flagi, a na ulicach były jodłowe gałęzie i bramy powitalne. Po południu pochód ruszył do szpitala. Szły w nim dwie diakonisy, czyli ewangelickie siostry, które miały pielęgnować chorych. Przyjechały z Gdańska. Przed szpitalem budowniczy powiatowy Gauger dał klucz landratowi Kerstenowi. Potem był obiad w hotelu Rutz. [488](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_232_245988/page/n1)
+
+Z Kwidzyna przyjechał prezydent rejencji von Horn. Obejrzał też nową szkołę i ratusz. Zabrakło nadprezydenta prowincji von Goßlera. Przysłał telegram, że nie może przyjechać, bo musi pilnie działać przeciw cholerze. [488](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_232_245988/page/n1)
+
+Szpital miał 52 łóżka. W 1898 roku leżało w nim 215 mężczyzn i 36 kobiet. Chory zostawał przeciętnie dwadzieścia pięć dni. Zmarło dwanaście osób. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471) Dlaczego kobiet było tak mało, sprawozdanie nie wyjaśnia.
 
 W mieście leczyli też Eugen Ammon i Peter Strowitzki. Obaj skończyli gimnazjum w Chojnicach. Ammon zdał maturę w 1874 roku, a w 1886 roku już nie żył. [309](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [310](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
+
+### Dwaj wynalazcy
+
+W grudniu 1892 roku gazeta napisała o wynalazku kupca Lewinskiego z Człuchowa. Umiał podobno wywołać zdjęcia bez ciemni, czyli bez pokoju, do którego nie wpada światło. W zaufaniu opowiedział o tym innemu panu. Ten podobno wysłał już rysunek do urzędu patentowego. Teraz każdy z nich mówił, że to on jest wynalazcą. [489](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_290_246050/page/n1) Kto miał rację i czy pomysł działał, nie wiemy.
+
+![„Ohne Dunkelkammer”](assets/u_lewinski1892.webp)
+
+Po polsku: bez ciemni. Wiadomość z 7 grudnia o wynalazku kupca Lewinskiego. [489](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_290_246050/page/n1)
 
 ### Siedemdziesiąt kobiet
 
@@ -1210,7 +1244,7 @@ Tory pod Brzeźnem, po niemiecku Deutsch Briesen. Z prawej granica z Polską. 
 
 ### Miasto rośnie
 
-W 1910 roku Człuchów miał 3616 mieszkańców. W 1925 roku już ponad pięć tysięcy. [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Nie urodziło się nagle tyle dzieci. W 1923 roku włączono do miasta sąsiednie [Kołdowo](https://adamzorib.github.io/koldowo/). [148](https://de.wikipedia.org/wiki/Kreis_Schlochau) Przyjechali też Niemcy z ziem, które dostała Polska. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [243](https://czluchow.eu/print/pdf/node/393)
+W 1910 roku Człuchów miał 3616 mieszkańców. W 1925 roku już ponad pięć tysięcy. [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Nie urodziło się nagle tyle dzieci. W 1923 roku włączono do miasta sąsiednie [Kołdowo](https://adamzorib.github.io/koldowo/). [148](https://de.wikipedia.org/wiki/Kreis_Schlochau) Mówiono o tym już wcześniej. Na 1 października 1892 roku sprawę wpisano do porządku obrad sejmiku powiatowego. [487](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Przyjechali też Niemcy z ziem, które dostała Polska. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [243](https://czluchow.eu/print/pdf/node/393)
 
 ### Pięćdziesiąt marek wdowy
 
@@ -1752,7 +1786,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14–15 IX 1891** — Manewry i pożar w lesie miejskim. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_218_245791/page/n1)
 
+**8 VIII 1892** — Poświęcenie nowej szkoły miejskiej z czternastoma klasami. [481](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_185_245937/page/n1)
+
+**13–15 VIII 1892** — Dwadzieścia pięć lat proboszcza Hassego. [482](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_191_245943/page/n1)
+
+**IX 1892** — Z powodu cholery urząd landrata zakazuje święta głuchych. [486](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_207_245962/page/n1)
+
 **1 X 1892** — Szpital powiatowy. [121](https://www.digitale-sammlungen.de/de/view/bsb12052103?page=471)
+
+**XII 1892** — Gazeta pisze o wynalazku kupca Lewinskiego: zdjęcia bez ciemni. [489](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_290_246050/page/n1)
 
 **I 1894** — Zebranie żydowskiego towarzystwa kobiet, siedemdziesiąt członkiń. [368](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_013_246654/page/n4)
 
@@ -3623,6 +3665,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 480. [„Die Presse”, Toruń, nr 261, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5) · DE  
    Wiadomość z Człuchowa z 2 listopada: nowy dom gminny ewangelików — Odczyt ze skanu · XII 2026
+
+481. [„Der Gesellige”, Grudziądz, nr 185, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_185_245937/page/n1) · DE  
+   Wiadomość z 8 sierpnia: poświęcenie nowej szkoły miejskiej z czternastoma klasami — Odczyt ze skanu · XII 2026
+
+482. [„Der Gesellige”, Grudziądz, nr 191, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_191_245943/page/n1) · DE  
+   Wiadomość z 15 sierpnia: koniec święta proboszcza Hassego — Odczyt ze skanu · XII 2026
+
+483. [„Der Gesellige”, Grudziądz, nr 191, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_191_245943/page/n4) · DE  
+   Wiadomość z 14 sierpnia: pochodnie i prezenty dla proboszcza Hassego — Odczyt ze skanu · XII 2026
+
+484. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37) · DE  
+   S. 36: Theodor Hasse z Chrząstowa, proboszcz w Człuchowie, zmarł 6 X 1895 — Odczyt ze skanu · XII 2026
+
+485. [„Der Gesellige”, Grudziądz, nr 193, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_193_245945/page/n1) · DE  
+   Wiadomość z 17 sierpnia: komisje sanitarne na podwórzach — Odczyt ze skanu · XII 2026
+
+486. [„Der Gesellige”, Grudziądz, nr 207, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_207_245962/page/n1) · DE  
+   Święto kościelne dla głuchych zakazane z powodu cholery. Obok wiadomości o cholerze w Rosji i w Hamburgu — Odczyt ze skanu · XII 2026
+
+487. [„Der Gesellige”, Grudziądz, nr 217, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) · DE  
+   Wiadomość z 14 września: porządek obrad sejmiku powiatowego, cholera i nabożeństwa w synagodze — Odczyt ze skanu · XII 2026
+
+488. [„Der Gesellige”, Grudziądz, nr 232, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_232_245988/page/n1) · DE  
+   Wiadomość z 2 października: otwarcie szpitala powiatowego — Odczyt ze skanu · XII 2026
+
+489. [„Der Gesellige”, Grudziądz, nr 290, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_290_246050/page/n1) · DE  
+   Wiadomość z 7 grudnia: kupiec Lewinski i zdjęcia bez ciemni — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
