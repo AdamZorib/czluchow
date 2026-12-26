@@ -1040,7 +1040,13 @@ Chłopcy, którzy uczyli się rzemiosła u majstrów, musieli też chodzić do 
 
 Związek rzemieślników zagroził, że wyrzuci każdego majstra, który pośle ucznia do szkoły. Obiecał też, że zapłaci za sprawy w sądzie, jeśli majstrowie je przegrają. Szkoła stała prawie pusta. Pruski minister handlu wysłał w tej sprawie pismo do Kwidzyna. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1) Najpewniej to samo pismo wydrukowała potem gazeta w Toruniu. Dostali je także prezesi innych rejencji. Minister przypomniał w nim, że przy układaniu lekcji trzeba liczyć się z życzeniami rzemieślników i kupców i rozmawiać z nimi. [443](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_030_168276/page/n5) 27 stycznia do szkoły dalej nie chodziło 45 uczniów. [434](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_025_168271/page/n5)
 
-Rzemieślnicy opowiedzieli gazecie, skąd wziął się strajk. Wiosną 1912 roku zmieniono godziny lekcji. Niektórzy chłopcy siedzieli odtąd w szkole cztery godziny bez przerwy. Majstrowie prosili o zmianę i obiecano im ją. Potem usłyszeli: „Teraz nie da się tego zrobić”. W lutym do strajku dołączyło kilku kupców. Nie przychodziło już prawie trzech na czterech uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9) Jak to się skończyło, nie wiemy.
+Rzemieślnicy opowiedzieli gazecie, skąd wziął się strajk. Wiosną 1912 roku zmieniono godziny lekcji. Niektórzy chłopcy siedzieli odtąd w szkole cztery godziny bez przerwy. Majstrowie prosili o zmianę i obiecano im ją. Potem usłyszeli: „Teraz nie da się tego zrobić”. W lutym do strajku dołączyło kilku kupców. Nie przychodziło już prawie trzech na czterech uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9)
+
+5 października 1913 roku mówiono o tym na zjeździe rzemieślników z Prus Zachodnich w Kwidzynie. Przyjechało około 250 majstrów. Strajk trwał siedem miesięcy i się udał. Według rzemieślników plan lekcji ustalono niezgodnie z prawem i władze musiały ustąpić. Potem miały się jednak zemścić. Uczniom, którzy nic nie zawinili, wpisano do świadectwa: „Brał udział w strajku szkolnym”. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6) To słowa jednej strony. Kto je powiedział, gazeta nie pisze. Co odpowiedziały władze, nie wiemy.
+
+![„Mit Erfolg ein siebenmonatiger Schulstreik”](assets/u_strajk1913e.webp)
+
+Po polsku: siedmiomiesięczny strajk szkolny, udany. Głos ze zjazdu rzemieślników. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6)
 
 ### Czterdziestu uczniów
 
@@ -1739,6 +1745,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1913** — Majstrowie nie puszczają uczniów do szkoły. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1)
 
 **II 1913** — Strajkuje prawie trzy czwarte uczniów. [440](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_045_168291/page/n9)
+
+**5 X 1913** — Rzemieślnicy mówią, że strajk trwał siedem miesięcy i się udał. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6)
 
 **23 X 1913** — Szkoła zimowa zaczyna kurs, uczniów jest czterdziestu. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
 
@@ -3377,6 +3385,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 450. [„Die Presse”, Toruń, nr 49, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1) · DE  
    Wiadomość z Człuchowa z 25 lutego: wykłady dla rolników — Odczyt ze skanu · XII 2026
+
+451. [„Die Presse”, Toruń, nr 235, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_235_168481/page/n6) · DE  
+   Sprawozdanie ze zjazdu rzemieślników w Kwidzynie 5 października (początek na stronie n5): jak skończył się strajk w Człuchowie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
