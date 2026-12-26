@@ -788,7 +788,7 @@ Obok pływał pastor Böttcher. Wyciągnął aktora na powierzchnię, ale tamten
 
 Latem 1899 roku komitet z Berlina wysłał do małych miast uczniów, którzy potrzebowali odpoczynku. Część przyjechała do Człuchowa, część do Debrzna. Zostali cztery tygodnie. Przyjechali bladzi i zmęczeni. 7 sierpnia machali na pożegnanie opaleni i roześmiani. [398](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_185_259430/page/n4) W pobliskim Sępólnie byli to uczniowie żydowscy. [400](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_183_259428/page/n4) Czy w Człuchowie też, gazeta nie napisała.
 
-Jeden z chłopców narobił kłopotów. Panom Vandsburgerowi i Sommerfeldowi zginęło 150 marek. Chłopiec sam pokazał, gdzie w lasku zakopał część pieniędzy. Brakowało tylko około dwudziestu marek. [399](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n4)
+Jeden z chłopców narobił kłopotów. Miał mniej więcej dwanaście lat. Kupcowi Vandsburgerowi ukradł sto marek, a Sommerfeldowi pięćdziesiąt. Kupił sobie pierścionki i zegarek. Swojej „narzeczonej” w Berlinie wysłał dwa bukiety kwiatów. [421](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_180_259425/page/n4) Potem sam pokazał, gdzie w lasku zakopał część pieniędzy. Brakowało tylko około dwudziestu marek. [399](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n4)
 
 ### Siedemdziesiąt cztery książki w jedną niedzielę
 
@@ -840,7 +840,7 @@ W 1900 roku dostał cztery lata ciężkiego więzienia. Przyznał się, że od
 
 ### Krzyż dla służącej
 
-Lisette Fischer służyła czterdzieści lat w jednym domu, u pani Döring. W marcu 1900 roku dostała za to od cesarzowej złoty krzyż honorowy. [410](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_059_260158/page/n8) W sierpniu cesarzowa przysłała też prezent paniom z towarzystwa dobroczynnego. Była to odbitka „Koncertu na flecie”, znanego obrazu Adolfa Menzla. [412](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_199_260875/page/n1)
+Lisette Fischer służyła czterdzieści lat w jednym domu, u pani Döring. W marcu 1900 roku dostała za to od cesarzowej złoty krzyż honorowy. [410](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_059_260158/page/n8) W sierpniu cesarzowa przysłała też prezent paniom z towarzystwa dobroczynnego. Była to odbitka „Koncertu na flecie”, znanego obrazu Adolfa Menzla. [412](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_199_260875/page/n1) 7 października panie urządziły w sali Jankego kiermasz i loterię. Zebrały 1053 marki. Główną wygraną był duży obraz od cesarzowej, najpewniej ten sam. [419](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_237_260915/page/n4)
 
 ### Węgiel prosto z kopalni
 
@@ -848,11 +848,19 @@ Człuchów miał w 1900 roku 3500 mieszkańców i 110 urzędników. Kupcy za�
 
 W kwietniu postanowili więc kupować towary u jednego sklepikarza, który da im zniżkę. Węgiel chcieli zamawiać razem, prosto z kopalni. Pierwsze zamówienia na węgiel zebrano od razu. [411](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
 
+### Każdy gasił, jak umiał
+
+29 marca 1900 roku wieczorem zapaliły się stajnie przy Langestraße, czyli ulicy Długiej. Jedna należała do Semraua, druga do von Gutrzenki, który kiedyś woził ludzi i towary. Ogień przeszedł na domy Semraua, Fischbacha i Kirscha. Większość mebli wyniesiono. Zginęły krowa, świnia i dziewięć owiec. [417](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_077_260176/page/n4)
+
+Miasto nie miało wtedy zorganizowanej straży, choć w 1889 roku założono ochotniczą. Co się z nią stało, nie wiemy. Każdy ratował i gasił na własną rękę, bez planu, napisała gazeta. W grudniu u Lipskiego było tak samo. Teraz, najpewniej przy Długiej, czeladnik szewski wszedł na dach płonącego domu i spadł. Złamał nogę i poranił głowę, ale przeżył. [417](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_077_260176/page/n4)
+
+23 kwietnia na tej samej ulicy znowu spłonęły dwie stajnie, wdowy Schöneberg i rolnika Ostrowitzkiego. Podejrzewano, że podpalił je zwolniony parobek. [418](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n2) Czy to prawda, nie wiemy.
+
 ### Pierwszy wyjazd
 
 W nocy na 15 czerwca 1900 roku zapaliło się u rzeźnika Ewalda, najpewniej w pustej stajni. Ogień szybko przeskoczył na spichlerze i stajnie kupców Neumanna i Hirscha. Neumann handlował też końmi. Wszystkie zwierzęta wyprowadzono na czas. Spłonęło około siedmiu i pół tony zboża, mąki i otrąb. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
 
-Gazeta chwaliła nową straż pożarną i mieszkańców, którzy jej pomagali. Udało się ocalić domy przy rynku. Dla tej straży był to pierwszy pożar. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2) Straż z ochotników założono w Człuchowie już w 1889 roku. Co się z nią stało, nie wiemy.
+Gazeta chwaliła nową straż pożarną i mieszkańców, którzy jej pomagali. Udało się ocalić domy przy rynku. Dla tej straży był to pierwszy pożar. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2) Jeszcze pod koniec marca, kiedy paliło się przy Długiej, zorganizowanej straży w mieście nie było. [417](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_077_260176/page/n4)
 
 ### Pytania do całego powiatu
 
@@ -868,7 +876,7 @@ O jego ojcu gazeta napisała w lutym 1907 roku. Burmistrz Klatt miał odejś�
 
 ### Gaz na świńskim targu
 
-W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano komisję, która miała pojechać do Złotowa i obejrzeć tamtejsze urządzenia. [376](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_287_259352/page/n1) Skończyło się jednak na gazie. 5 września 1900 roku miasto podpisało umowę ze spółką z Berlina. Radnych namówił landrat von Mach. Lampy miały świecić już 1 grudnia. [397](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_210_260886/page/n4) W listopadzie 1900 roku miasto ogłosiło, że chce zbudować gazownię. Miała stanąć nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano komisję, która miała pojechać do Złotowa i obejrzeć tamtejsze urządzenia. [376](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_287_259352/page/n1) Skończyło się jednak na gazie. 5 września 1900 roku miasto podpisało umowę ze spółką z Berlina. Radnych namówił landrat von Mach. Lampy miały świecić już 1 grudnia. [397](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_210_260886/page/n4) Dopiero 28 listopada urząd w Człuchowie ogłosił, że miasto chce zbudować gazownię. Kto był przeciw, miał dwa tygodnie na sprzeciw. Budowa najpewniej już się wtedy kończyła. Gazownia miała stać nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) 1 grudnia, tak jak się umówiono, miasto pierwszy raz zaświeciło nowym światłem. Palniki na ulicach okazały się za słabe. W mieszkaniach takie same wystarczały. [420](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_283_260974/page/n4) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
 
 ![Gaz na świńskim targu](assets/gaz1900.webp)
 
@@ -1558,6 +1566,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1900** — Czterej właściciele sal odmawiają antysemickiemu posłowi. [416](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513426/page/n1)
 
+**29 III 1900** — Pożar przy ulicy Długiej. Każdy gasi na własną rękę. [417](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_077_260176/page/n4)
+
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
 
 **15 VI 1900** — Nowa straż gasi pierwszy pożar. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
@@ -1567,6 +1577,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 IX 1900** — Umowa na oświetlenie miasta gazem. [397](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_210_260886/page/n4)
 
 **15 X 1900** — Drugi proces Berndta: cztery lata ciężkiego więzienia. [414](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1)
+
+**1 XII 1900** — Miasto pierwszy raz świeci nowym światłem. [420](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_283_260974/page/n4)
 
 **III 1901** — Max Tartara zmarł w więzieniu we Wronkach. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
 
@@ -3109,6 +3121,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 416. [„Thorner Zeitung”, 30 stycznia 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513426/page/n1) · DE  
    Wiadomość z Człuchowa z 25 stycznia: poseł Bindewald nie dostaje sali — Odczyt ze skanu · XII 2026
+
+417. [„Der Gesellige”, Grudziądz, nr 77, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_077_260176/page/n4) · DE  
+   Wiadomość z Człuchowa z 30 marca: pożar przy Langenstraße — Odczyt ze skanu · XII 2026
+
+418. [„Der Gesellige”, Grudziądz, nr 96, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_096_260195/page/n2) · DE  
+   Wiadomość z Człuchowa z 24 kwietnia: drugi pożar przy Langenstraße — Odczyt ze skanu · XII 2026
+
+419. [„Der Gesellige”, Grudziądz, nr 237, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_237_260915/page/n4) · DE  
+   Wiadomość z Człuchowa z 8 października: kiermasz i loteria — Odczyt ze skanu · XII 2026
+
+420. [„Der Gesellige”, Grudziądz, nr 283, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_283_260974/page/n4) · DE  
+   Wiadomość z Człuchowa z 2 grudnia: pierwszy wieczór z nowym światłem — Odczyt ze skanu · XII 2026
+
+421. [„Der Gesellige”, Grudziądz, nr 180, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_180_259425/page/n4) · DE  
+   Wiadomość z Człuchowa z 1 sierpnia: kradzieże chłopca z Berlina — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
