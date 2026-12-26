@@ -696,9 +696,11 @@ W kwietniu 1897 roku gazeta napisała o dawnym uczniu, czeladniku szewskim. P
 
 Rok później, 25 sierpnia 1901 roku, spotkali się znowu. Wielu przyjechało z daleka. [645](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_201_163785/page/n4) Trzy miesiące wcześniej dyrektor Karl Eimert złożył przysięgę jako tłumacz głuchych. Miał pomagać we wszystkich urzędach stanu cywilnego rejencji. [646](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_118_163690/page/n4)
 
-Takie święto zapowiedziano też na 14 sierpnia 1910 roku. Kto chciał jechać tańszym biletem, musiał napisać do dyrektora zakładu. Podawał nazwisko, zawód, wyznanie i stację, z której ruszy. [479](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_164_165291/page/n1)
+W almanachu szkolnym na 1908 rok zakład ma 117 uczniów. Prawie wszyscy, bo 112, byli tam bez żadnych opłat. Dyrektorem był już Heilscher. [755](https://archive.org/details/pbc.gda.pl.Od_17240_8_1908/page/n88)
 
-Pod koniec lutego 1912 roku sejmik prowincji zgodził się na dodatkowy kurs w zakładzie, bo uczniów przybyło. Wprowadzano wtedy obowiązek szkolny dla dzieci głuchych i niewidomych. [426](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_051_166536/page/n5)
+Święto dorosłych głuchych zapowiedziano też na 14 sierpnia 1910 roku. Kto chciał jechać tańszym biletem, musiał napisać do dyrektora zakładu. Podawał nazwisko, zawód, wyznanie i stację, z której ruszy. [479](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_164_165291/page/n1)
+
+Pod koniec lutego 1912 roku sejmik prowincji zgodził się na dodatkowy kurs w zakładzie, bo uczniów przybyło. Wprowadzano wtedy obowiązek szkolny dla dzieci głuchych i niewidomych. [426](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_051_166536/page/n5) W almanachach szkolnych na 1913 i 1914 rok jest jednak tylko 99 uczniów. [756](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n117)
 
 ![Dwadzieścia pięć lat szkoły](assets/glusi1899.webp)
 
@@ -1086,7 +1088,7 @@ Na budynek nie czekano. Szkołę otwarto 1 kwietnia 1900 roku, tak jak planowan
 
 Wiosną 1902 roku chciano otworzyć nową klasę. Na egzamin przyszło pięciu chłopców. Dwóch przyjęto, ale od razu do starszej klasy. Do nowej nie trafił nikt. Gazeta napisała, że winne są niskie pensje nauczycieli. [468](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n2)
 
-Budynek kosztował w końcu 42 tysiące marek, mniej, niż planowano. Powiedział o tym w lutym 1903 roku burmistrz Torunia, kiedy przekonywał radnych do takiej samej szkoły. [656](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_043_164134/page/n4)
+Budynek kosztował w końcu 42 tysiące marek, mniej, niż planowano. Powiedział o tym w lutym 1903 roku burmistrz Torunia, kiedy przekonywał radnych do takiej samej szkoły. [656](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_043_164134/page/n4) Według almanachu szkolnego na 1914 rok człuchowską preparandą kierował Blazejewski, a uczyli w niej Lüdtke i Sauer. [756](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n117)
 
 ### Paliki w polu
 
@@ -1904,7 +1906,7 @@ W 1929 roku gmina przebudowała synagogę. Liczyła wtedy około stu pięćdzi
 
 ### Listopad 1938
 
-W nocy z 9 na 10 listopada 1938 roku synagogę podpalono. Zniszczono żydowskie sklepy. Mężczyzn wywieziono do obozu Sachsenhausen. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Istnieje zdjęcie płonącej synagogi. Według podpisu zrobiono je do kroniki powiatowego propagandysty NSDAP. [198](https://fotopolska.eu/620609,foto.html) Nazwisk podpalaczy nie znamy.
+W 1937 roku żydowski związek pomocy wciąż wymieniał gminę żydowską w Człuchowie. [757](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) W nocy z 9 na 10 listopada 1938 roku synagogę podpalono. Zniszczono żydowskie sklepy. Mężczyzn wywieziono do obozu Sachsenhausen. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Istnieje zdjęcie płonącej synagogi. Według podpisu zrobiono je do kroniki powiatowego propagandysty NSDAP. [198](https://fotopolska.eu/620609,foto.html) Nazwisk podpalaczy nie znamy.
 
 ### Rodzina Weile
 
@@ -5277,6 +5279,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 754. [„Die Presse”, Toruń, nr 201, 28 VIII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_201_164094/page/n5) · DE  
    Lista patentów i znaków towarowych: piwo w butelkach z browaru Rudolfa Leya — Odczyt ze skanu · XII 2026
+
+755. [Danziger Schulalmanach, 1908, s. 71](https://archive.org/details/pbc.gda.pl.Od_17240_8_1908/page/n88) · DE  
+   Wykaz zakładów dla głuchych w prowincji: liczba uczniów i nauczyciele w Człuchowie. „Freizöglinge” to według almanachu uczniowie „bez jakichkolwiek kosztów”. — Odczyt ze skanu · XII 2026
+
+756. [Danziger Schulalmanach, 1914, s. 74](https://archive.org/details/pbc.gda.pl.Od_17240_8_1914/page/n117) · DE  
+   Szkoły w Człuchowie: zakład dla głuchych i preparanda. Rocznik 1913 podaje tę samą liczbę uczniów zakładu. — Odczyt ze skanu · XII 2026
+
+757. [Informationsblätter, pismo niemieckich organizacji żydowskich, 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PZJF3N7GT2GUSWHFOIAUD6HB2CQSVTZF?issuepage=22) · DE  
+   S. 22: podział żydowskiego związku pomocy z siedzibą w Pile, ważny od 24 września 1937 roku. Schlochau jest wśród gmin, które przechodzą do związku pomorskiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
