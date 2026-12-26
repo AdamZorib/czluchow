@@ -970,6 +970,10 @@ Pod koniec 1911 roku gazeta opisała zabawną historię z wioski pod Człuchow
 
 Nagle chłopiec wyjął z kieszeni fajkę nabitą tytoniem. „Panie nauczycielu, masz ogień?”, zapytał. Potem przyznał, że palił już nieraz i że fajka bardzo mu smakuje. Nie mógł zrozumieć, czemu nauczyciel nie chce mu pomóc. [438](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n6) Której wsi to dotyczy, gazeta nie napisała.
 
+### Najstarsza w mieście
+
+W styczniu 1912 roku zmarła pani Roggatz, najstarsza mieszkanka Człuchowa. Miała 96 lat. [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_022_166508/page/n5) Przyszła więc na świat około 1815 roku. W 1816 roku Człuchów miał 1273 mieszkańców, [106](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n228) a w 1910 już 3616. [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Czy mieszkała tu od urodzenia, nie wiemy.
+
 ### Farma w spadku
 
 Na początku 1912 roku murarz Rehwinkel z Człuchowa dostał wielki spadek z Ameryki: dużą farmę bez długów i 50 000 marek. Wyjechał tam z rodziną. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5) Po kim dziedziczył i jak im się potem wiodło, nie wiemy.
@@ -1021,6 +1025,14 @@ W piątek 13 września poprowadził swoich huzarów do ćwiczebnej bitwy. Noc s
 W Czarnem księcia obsługiwał fryzjer Schröder. Sam był kiedyś huzarem przybocznym. Teraz kazano mu jechać za księciem do Człuchowa i zostać z nim przez następne dni. [432](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1)
 
 W sobotę wieczorem miasto świętowało. Paliły się światła w urzędach i prywatnych domach. Gdy zapadł zmrok, z wieży kościoła ewangelickiego i z ruin zamku strzelały fajerwerki. Potem wieża stała w kolorowych ogniach, widocznych z daleka. W niedzielę wieczorem był jeszcze jeden pokaz, na Heumarkt, czyli rynku siennym, tuż przy starostwie. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+### Prawnik, kupiec i stolarz
+
+W sobotę 4 stycznia 1913 roku rada miejska wybierała swoje władze. Na czele stanął prawnik Mogk, a jego zastępcą został kupiec Hermann Freundlich. Pisanie protokołów powierzono stolarzowi Lehmannowi. W razie potrzeby miał go zastąpić Schönau, nauczyciel głuchych dzieci. Trzeba było też kogoś wybrać do magistratu, bo Kirstein przeniósł się do Wąbrzeźna. Radni wskazali Hollsteina, właściciela farbiarni. [448](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8)
+
+![„In der Stadtverordnetensitzung”](assets/u_rada1913.webp)
+
+Po polsku: na posiedzeniu rady miejskiej. [448](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8)
 
 ### Klasa bez uczniów
 
@@ -1706,6 +1718,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1910** — Miasto wybiera Ziegerta na burmistrza. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
 
+**I 1912** — Umiera najstarsza mieszkanka miasta, 96 lat. [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_022_166508/page/n5)
+
 **II 1912** — Murarz Rehwinkel dziedziczy farmę w Ameryce. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
 
 **II 1912** — Gazeta pisze o sprzedaży apteki za 225 000 marek. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4)
@@ -1717,6 +1731,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 VII 1912** — Woda tam, gdzie wskazał różdżkarz. [430](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_163_166648/page/n5)
 
 **14 IX 1912** — Następca tronu nocuje u landrata. Fajerwerki z ruin zamku. [436](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+**4 I 1913** — Rada miejska wybiera swoje władze. [448](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8)
 
 **I 1913** — Majstrowie nie puszczają uczniów do szkoły. [433](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_018_168264/page/n1)
 
@@ -3348,6 +3364,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 447. [„Die Presse”, Toruń, nr 160, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_160_166645/page/n1) · DE  
    Wiadomości urzędowe z 10 lipca 1912: burmistrz Hinz — Odczyt ze skanu · XII 2026
+
+448. [„Die Presse”, Toruń, nr 7, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) · DE  
+   Wiadomość z Człuchowa z 6 stycznia: wybory władz rady miejskiej — Odczyt ze skanu · XII 2026
+
+449. [„Die Presse”, Toruń, nr 22, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_022_166508/page/n5) · DE  
+   Wiadomość z Człuchowa z 24 stycznia: śmierć najstarszej mieszkanki — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
