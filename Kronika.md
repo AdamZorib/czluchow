@@ -486,6 +486,10 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Mogli w niej przeczytać o własnym mieście. To ta kronika opowiada, że po Grunwaldzie Człuchów nie poddał się królowi. [27](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=331) Zamówiły ją też szkoły w [czterdziestu trzech wsiach](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) z naszego portalu. Szkoły z samego Człuchowa na liście nie ma.
 
+### Żyto za pracę
+
+W styczniu 1824 roku gazeta w Stuttgarcie napisała o biedzie w tych stronach, „szczególnie w powiatach człuchowskim i chojnickim”. Państwo przeznaczyło dla potrzebujących 28 800 szefli żyta. Szefel miał około 55 litrów. Nie rozdawano go jednak za darmo. Ludzie mieli na niego zapracować przy drogach i innych publicznych budowach. W 1823 roku naprawiono i zbudowano w ten sposób wiele dróg. [627](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJDAB3UFDKOJRE6FE3HAJFVZU2QJQRV7?issuepage=2) Ile żyta trafiło do Człuchowa, gazeta nie podała.
+
 ### Schody, które kazano zasypać
 
 Król dał ewangelikom dziesięć tysięcy talarów na nowy kościół. Stanął w latach 1826–1827 w ruinach zamku, oparty o wieżę. Kiedy kopano fundamenty, robotnicy trafili na kamienne schody prowadzące w dół. Murarz chciał nimi zejść. Nie pozwolono mu. „Musiał schody zasypać”. Benwitz przypuszczał, że prowadziły do grobowców Krzyżaków. [72](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=553)
@@ -545,6 +549,10 @@ Do tej samej szkoły chodzili inni chłopcy stąd. Karl Grützmacher, syn rolnik
 Nauczyciel Haub z gimnazjum w Chojnicach co roku na wiosnę chodził po okolicy z uczniami albo sam. W 1847 roku wydał spis dzikich roślin, po łacinie. Na łąkach pod Człuchowem w maju kwitł tłustosz. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) To jedna z niewielu polskich roślin, które łapią owady. Muchy przylepiają się do jej liści. [314](https://pl.wikipedia.org/wiki/T%C5%82ustosz_pospolity) Pod koniec lata kwitła tam goryczuszka, a w czerwcu gółka, dziki storczyk o purpurowych, czasem białych kwiatach. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21)
 
 W lasku na wzgórzu Luizy, tym samym, którego burmistrz nie chciał oddać, latem żółto kwitł posłonek. [315](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n21) Czy te rośliny rosną tu do dziś, nie wiemy.
+
+### Czternaście wsi pisze do króla
+
+W kwietniu 1848 roku berlińska gazeta podała, że czternaście kaszubskich wsi z powiatu człuchowskiego napisało do króla. Było pod tym 158 podpisów. Chciały nadal należeć do Prus. [628](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDH4MSRSOML3ZLUESKPPQU6LNXCHL4CG?issuepage=4) Nazw wsi gazeta nie podała. Kto zbierał podpisy, nie wiemy.
 
 ### Poseł ma ustąpić
 
@@ -624,7 +632,7 @@ Syn dał słowo, że będzie milczał, i nic ojcu nie powiedział. Ojciec, urz�
 
 ### Jarmark musi poczekać
 
-Cholera, która w 1831 roku ominęła powiat, przyszła później. W listopadzie 1848 roku umarł na nią w Człuchowie dwudziestosiedmioletni Hans Carl Hellmuth Eggert, czwarty z siedmiu synów pocztowca z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice zawiadomili o tym przez berlińską gazetę. [102](https://www.digitale-sammlungen.de/de/view/bsb10505449?page=1441) We wrześniu 1866 roku z powodu cholery przełożono jarmark o cztery tygodnie. [83](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=282)
+Cholera, która w 1831 roku ominęła powiat, przyszła później. W listopadzie 1848 roku umarł na nią w Człuchowie dwudziestosiedmioletni Hans Carl Hellmuth Eggert, czwarty z siedmiu synów pocztowca z [Czarnego](https://adamzorib.github.io/czarne/miasto/). Rodzice zawiadomili o tym przez berlińską gazetę. [102](https://www.digitale-sammlungen.de/de/view/bsb10505449?page=1441) Urzędowy wykaz liczy chorych w mieście od 12 października. Zachorowało 76 osób, z tego 39 zmarło. [629](https://archive.org/details/pbc.gda.pl.Nr_049_74996/page/n8) W połowie grudnia nikt już w mieście nie chorował. [630](https://archive.org/details/pbc.gda.pl.Nr_050_74997/page/n6) We wrześniu 1866 roku z powodu cholery przełożono jarmark o cztery tygodnie. [83](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=282)
 
 W 1873 roku chorobę przywieźli flisacy, którzy płynęli Wisłą i Notecią. Cholera przeszła wtedy przez całą rejencję kwidzyńską. Ominęła tylko jeden powiat, człuchowski. Raport dodaje, że ten powiat leży najwyżej i nie łączy się bezpośrednio z tymi rzekami. Pewnie dlatego choroba tu nie dotarła. [331](https://www.digitale-sammlungen.de/de/view/bsb11384402?page=61)
 
@@ -669,6 +677,8 @@ Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodzi�
 W kwietniu 1897 roku gazeta napisała o dawnym uczniu, czeladniku szewskim. Podobno odzyskał słuch i mowę tak dobrze, że komisja wojskowa uznała go za zdatnego. Jesienią miał iść do wojska. [355](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2)
 
 2 września 1900 roku do Człuchowa zjechało 250 dorosłych głuchych. Było wśród nich osiem małżeństw. W kościele odprawiono dla nich nabożeństwo z komunią, a potem wszyscy zjedli razem obiad w restauracji w lasku. [415](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_206_260882/page/n4)
+
+Rok później, 25 sierpnia 1901 roku, spotkali się znowu. Wielu przyjechało z daleka. [638](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_201_163785/page/n4) Trzy miesiące wcześniej dyrektor Karl Eimert złożył przysięgę jako tłumacz głuchych. Miał pomagać we wszystkich urzędach stanu cywilnego rejencji. [639](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_118_163690/page/n4)
 
 Takie święto zapowiedziano też na 14 sierpnia 1910 roku. Kto chciał jechać tańszym biletem, musiał napisać do dyrektora zakładu. Podawał nazwisko, zawód, wyznanie i stację, z której ruszy. [478](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_164_165291/page/n1)
 
@@ -775,6 +785,8 @@ W 1890 roku szkoła ogłaszała szósty kurs. Wystarczyło skończyć zwykłą
 Ogłoszenie zimowej szkoły rolniczej w Człuchowie z 15 sierpnia 1890 roku. Wymienia przedmioty, cenę nauki i stancji. [550](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_203_232245/page/n5)
 
 Uczyło się dwudziestu dwóch chłopców. Jesienią chodzili po okolicznych majątkach i uczyli się oceniać ziemię. Na koniec pojechali do jednego z największych majątków w powiecie, najpewniej do [Domisławia](https://adamzorib.github.io/domislaw/). [559](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2)
+
+3 kwietnia 1901 roku egzamin końcowy znowu zdawało dwudziestu dwóch uczniów. Niektórzy dostali potem pracę jako zarządcy w majątkach. Inni wrócili do gospodarstw rodziców. [647](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_082_163654/page/n1)
 
 W niedzielę 26 czerwca 1910 roku szkoła świętowała dwadzieścia pięć lat. Dawni uczniowie założyli z tej okazji związek „Agronomia”. Od razu zapisało się blisko sto osób. Przewodniczącym został dyrektor Scheringer, a jego zastępcą Semrau, właściciel majątku z [Ględowa](https://adamzorib.github.io/gledowo/). [476](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5)
 
@@ -964,6 +976,8 @@ Człuchowskie bractwo strzeleckie co roku wybierało króla. Zostawał nim ten, 
 
 13 i 14 sierpnia bractwo urządziło strzelanie jubileuszowe. Przyjechali strzelcy z Chojnic, Przechlewa, Czarnego i Szczecinka. Najwięcej nagród zabrali goście z Chojnic. Düran wygrał serwis do kawy z niklu. [403](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n4)
 
+28 maja 1901 roku królem strzelców został krawiec Poch. Tuż za nim byli kupiec Gatz i krawiec Sawatzki. Zanim wszyscy wyszli na strzelanie, srebrny medal dostał Bartoczeck, który miał w Człuchowie rybołówstwo. Należał do bractwa od dwudziestu pięciu lat. [636](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_125_163697/page/n4)
+
 ### Starosta głosował przeciw
 
 Doktor Kersten był landratem, czyli starostą, przez ponad jedenaście lat. Był też posłem do sejmu w Berlinie. Latem 1899 roku rząd chciał zbudować wielki kanał przez środek Niemiec. Kersten głosował przeciw. Na przełomie sierpnia i września stracił urząd, tak jak wielu innych starostów, którzy zagłosowali tak samo. [404](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4) [407](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_305_259551/page/n1)
@@ -1018,6 +1032,8 @@ Na budynek nie czekano. Szkołę otwarto 1 kwietnia 1900 roku, tak jak planowan
 
 Wiosną 1902 roku chciano otworzyć nową klasę. Na egzamin przyszło pięciu chłopców. Dwóch przyjęto, ale od razu do starszej klasy. Do nowej nie trafił nikt. Gazeta napisała, że winne są niskie pensje nauczycieli. [467](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528869/page/n2)
 
+Budynek kosztował w końcu 42 tysiące marek, mniej, niż planowano. Powiedział o tym w lutym 1903 roku burmistrz Torunia, kiedy przekonywał radnych do takiej samej szkoły. [649](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_043_164134/page/n4)
+
 ### Paliki w polu
 
 Wiosną 1900 roku kolej z Człuchowa przez [Przechlewo](https://adamzorib.github.io/przechlewo/#kolej) do Słosinka była tylko rzędem palików. Gazeta pisała, że ludzie, przez których ziemię miał iść tor, prawie stale je zaorują albo usuwają. Dlatego początek budowy przesuwano już kilka razy, teraz najwcześniej na jesień. Urzędnik, który zastępował landrata, wezwał sołtysów i zarządców majątków, żeby zgłaszali winnych. [468](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_110_260207/page/n4) Czy kogoś ukarano, nie wiemy.
@@ -1052,17 +1068,53 @@ W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano ko
 
 Ogłoszenie miasta z 28 listopada 1900 roku. Podpisał burmistrz Klatt. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564)
 
+### Wozy na dworcu
+
+Wiosną 1901 roku z okolic Człuchowa wyjeżdżało na roboty więcej ludzi niż zwykle. Po Wielkanocy na dworzec codziennie przyjeżdżały całe rzędy wozów drabiniastych. Siedzieli na nich „Sachsengänger”, robotnicy, którzy na kilka miesięcy ruszali na zachód, na przykład do Saksonii. Według gazety byli to sami młodzi mężczyźni, od piętnastu do dwudziestu lat. [631](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_088_163660/page/n4)
+
+Ilu ich było i z których wsi, gazeta nie podała. W 1890 roku na takie roboty jeździł co szósty mieszkaniec [Łękini](https://adamzorib.github.io/lekinia/#saksonia).
+
+### Wóz piwa w niedzielę
+
+W pewną niedzielę przez Człuchów jechał wóz z piwem, z Bytowa do Chojnic. Było po dziewiątej. Na szosie woźnicę zatrzymano i spisano. W niedziele i święta nie wolno było wozić towarów z hałasem albo tak, żeby zwracały uwagę. Sąd w Człuchowie skazał właściciela browaru na sześć marek grzywny. Sąd w Chojnicach odrzucił jego odwołanie. [632](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_101_163673/page/n5)
+
+Browarnik poszedł z tym do sądu w Berlinie i wygrał. Sędziowie uznali, że wóz tylko przejeżdżał przez miasto, a droga trwała dłużej niż jeden dzień. Takiego przewozu zakaz nie obejmował. Gazeta z Torunia opisała wyrok 1 maja 1901 roku. [632](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_101_163673/page/n5)
+
+### Adwokat i cudze pieniądze
+
+We wtorek 14 maja 1901 roku wieczorem adwokat Oskar Lohwasser wrócił z [Debrzna](https://adamzorib.github.io/debrzno/). Od razu wezwano go do sądu. Czekał tam prokurator Schweigger, który przyjechał z Chojnic. Po dokładnym przesłuchaniu sędzia Richter kazał adwokata aresztować. [633](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_115_163687/page/n1) Gazeta napisała, że miasto jest wzburzone. W krótkim czasie był to już drugi adwokat, który miał wydać na siebie powierzone mu pieniądze. Pierwszym był najpewniej Tartara. Wśród poszkodowanych był najlepszy przyjaciel Lohwassera. [633](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_115_163687/page/n1) Mówiono, że stracił dziewięć tysięcy marek. [634](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_116_163688/page/n1)
+
+29 lipca stanął przed sądem w Chojnicach. Miał 51 lat i nie był już notariuszem, bo ten urząd odebrano mu za karę. Według oskarżenia od końca 1894 roku przywłaszczył sobie 11 784 marki. Lohwasser w głównych punktach się przyznał. Tłumaczył, że bał się o byt rodziny i że sam oddał w dwa lata 11 tysięcy marek długów. Dostał dwa i pół roku więzienia. Przez trzy lata nie mógł pełnić urzędów. [635](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_178_163750/page/n1)
+
 ### „A drzwi i tak będą”
 
 W 1901 roku miasto rozliczało remont ratusza. Na nowe drzwi rada dała 150 marek. Burmistrz sam przekroczył tę sumę o 125. Uważał, że mu wolno, bo oszczędził na innych pracach. Cały remont nie kosztował więcej, niż uchwalono. [592](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZKKPOYFR4CO6BPOGIA5AW2B2IUGCAUU?issuepage=2)
 
 Radni byli innego zdania. Oszczędności nie wolno było według nich tak po prostu przerzucać. Nie chcieli zapłacić tych 125 marek. „A drzwi i tak będą”, powiedział burmistrz. Radni oddali sprawę prezesowi rejencji, czyli urzędnikowi, który stał nad powiatem. Ten przyznał im rację. [592](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZKKPOYFR4CO6BPOGIA5AW2B2IUGCAUU?issuepage=2) Nazwiska burmistrza gazeta nie podała. Kto w końcu zapłacił, nie wiemy.
 
+### Garnek srebra
+
+12 sierpnia 1901 roku na ziemi młynarza Riecka kopano dół na wapno. W ziemi był garnek ze srebrnymi monetami. Ważyły około dwóch funtów, czyli mniej więcej kilogram. Gazeta napisała, że wyglądają na monety z czasów krzyżackich. [637](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_195_163773/page/n1) Czy ktoś to sprawdził i co się z nimi stało, nie wiemy.
+
+![Garnek w dole na wapno](assets/u_monety1901.webp)
+
+Cała wiadomość z Człuchowa z 13 sierpnia 1901 roku. „Münzenfund” znaczy znalezione monety. [637](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_195_163773/page/n1)
+
+### Żyto po suszy
+
+Lato 1901 roku zaczęło się od suszy. Rośliny więdły na polach. Porządny deszcz spadł dopiero w nocy na 18 lipca. [642](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1) W sobotę 31 sierpnia rozdzielano w Człuchowie żyto na siew dla rolników w potrzebie. Nie było za darmo, ale zapłatę odłożono na później. Za cetnar, czyli pięćdziesiąt kilogramów, liczono 8 marek i 50 fenigów. [640](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_209_163801/page/n1)
+
+Ktoś napisał do gazety, że najlepsze ziarno można kupić gdzie indziej za 7 marek i 50 fenigów, a nawet taniej. W całym powiecie różnica miała wynieść około 15 tysięcy marek. Pytał, kto ją dostanie. [640](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_209_163801/page/n1) Odpowiedział mu właściciel majątku. Zapewnił, że nie sprzedawał ziarna do tego podziału, a za naprawdę dobre żyto sam bierze 8 marek i 50 fenigów. [641](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_212_163804/page/n1) Kto miał rację, nie wiemy.
+
 ### Obraz za trzy i pół marki
 
 Jesienią 1901 roku dwaj obcy jeździli po wsiach powiatu człuchowskiego. Wóz z jednym koniem zostawiali przed karczmą i chodzili od domu do domu. Sprzedawali powieść „Tajemnice Londynu”. Co tydzień miały przychodzić dwa cienkie zeszyty, po dwadzieścia fenigów każdy. Pierwsze mieli ze sobą, w ponad dwóch tysiącach egzemplarzy.
 
 Kto dopłacił od razu trzy i pół marki, miał z ostatnim, dwudziestym czwartym zeszytem dostać obraz olejny w ozdobnej ramie. Zeszyty szybko się rozeszły. Kto dopłacił, dostawał poświadczenie po angielsku. Potem obcy już się nie odezwali. Listy do wydawcy w Berlinie wracały, bo jego nazwisko było zmyślone. Miesiąc później gazeta ostrzegła przed oszustami. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_252_163911/page/n4) Ilu ludzi dało się nabrać, nie wiemy.
+
+### Osiemnastu zamiast dwunastu
+
+27 października 1901 roku mieszkańcy zebrali się pod przewodnictwem Hollsteina, właściciela farbiarni. Rada miejska miała dwunastu członków. Zebrani chcieli, żeby było ich osiemnastu. Nikt nie był przeciw. Wniosek podpisali też zastępca burmistrza i kilku radnych. [644](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_257_163936/page/n1) Niecały miesiąc później miasto wybierało radnych i zaczął się spór o spis wyborców. Czy radę powiększono, nie wiemy.
 
 ### Nowa wyspa
 
@@ -1079,6 +1131,20 @@ Dzień przed wyborami spis podpisał burmistrz. Potem ktoś zaskarżył wybór d
 ### Sikawki pompują z piwnic
 
 5 czerwca 1902 roku nad Człuchowem przez kilka godzin lało. Spadł też grad wielkości wiśni. Rury pod ulicami nie pomieściły wody i wlała się do piwnic. U kupców Haasego i R. Fleiga wypompowywano ją strażackimi sikawkami. Fleig oceniał szkodę na kilka tysięcy marek i chciał, żeby zapłaciło miasto. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1) Czy zapłaciło, nie wiemy.
+
+### Nagroda za sprawców
+
+W nocy na pierwszy dzień Zielonych Świątek, 31 maja 1903 roku, ktoś zniszczył w Człuchowie drzewa i krzewy. Landrat wyznaczył sto marek nagrody. [650](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_130_164317/page/n4) Po tygodniu policja ogłosiła, że zna sprawców. Mieli to być czeladnik szewski i czterej uczniowie rzemiosła. Dwaj z nich byli wcześniej oddani na przymusowe wychowanie. Ucznia krawieckiego już aresztowano. [651](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_134_164321/page/n1) Czy ktoś dostał nagrodę i jaki był wyrok, nie wiemy.
+
+### Poseł z drugiej tury
+
+W czerwcu 1903 roku wybierano posła do parlamentu Niemiec. Powiaty człuchowski i złotowski miały wspólnego. Kandydatów było sześciu. Najwięcej głosów, 6956, dostał antysemita Otto Böckler. Drugi był Polak von Komierowski. Miał ich 5194. Konserwatysta Hilgendorff, dotychczasowy poseł, dostał 3225 i odpadł. Dalej byli Neumann z katolickiej partii Centrum, liberał Wagner i socjaldemokrata Schlichtholz, na którego głosowało 115 osób. [652](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_145_164332/page/n1)
+
+25 czerwca wybierano już tylko między dwoma pierwszymi. Niemiecki związek, który walczył z polskością, napisał do swoich oddziałów, że żaden Niemiec nie powinien zostać w domu i że trzeba głosować na Böcklera. [652](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_145_164332/page/n1) Böckler wygrał. Dostał 13 383 głosy, a Komierowski 7666. [653](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) Trzy tygodnie później sąd ukarał nowego posła, bo oczernił żydowskich świadków. [187](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=237) Jak głosowano w dwóch wsiach, piszą kroniki [Pieniężnicy](https://adamzorib.github.io/pienieznica/#glosy1903) i [Bielska](https://adamzorib.github.io/bielsko/#wybory1903).
+
+![Wynik drugiej tury](assets/u_wybory1903.webp)
+
+Gazeta z 30 czerwca 1903 roku: Böckler 13 383 głosy, Komierowski 7666. [653](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1)
 
 ### Wieża widoczna z daleka
 
@@ -1124,7 +1190,7 @@ Rzemieślnicy się obrazili. Ich związek miał ponad stu członków. Uchwalili,
 
 Rolnicy z powiatów Człuchów i Chojnice mieli wspólną spółdzielnię. Zbierała od nich tłuste zwierzęta i wysyłała na sprzedaż. W 1906 roku były to 4924 świnie, 755 cieląt, 39 baranów i 28 sztuk bydła. Świnie sprzedawano na targu w Berlinie. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1)
 
-Nigdy wcześniej spółdzielnia nie sprzedała tak dużo. W ciągu roku liczba członków wzrosła z 1376 do 1644. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1)
+Nigdy wcześniej spółdzielnia nie sprzedała tak dużo. W ciągu roku liczba członków wzrosła z 1376 do 1644. [336](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599260/page/n1) Pod koniec 1899 roku miała 1177 członków, a rok później 1357. [648](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_157_163729/page/n4) Przez następne pięć lat przybyło ich tylko dziewiętnastu.
 
 ### Trzy dni za jedno „hurra”
 
@@ -1410,7 +1476,7 @@ Tory pod Brzeźnem, po niemiecku Deutsch Briesen. Z prawej granica z Polską. 
 
 ### Miasto rośnie
 
-W 1910 roku Człuchów miał 3616 mieszkańców. W 1925 roku już ponad pięć tysięcy. [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Nie urodziło się nagle tyle dzieci. W 1923 roku włączono do miasta sąsiednie [Kołdowo](https://adamzorib.github.io/koldowo/). [148](https://de.wikipedia.org/wiki/Kreis_Schlochau) Mówiono o tym już wcześniej. Na 1 października 1892 roku sprawę wpisano do porządku obrad sejmiku powiatowego. [487](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) Przyjechali też Niemcy z ziem, które dostała Polska. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [243](https://czluchow.eu/print/pdf/node/393)
+W 1910 roku Człuchów miał 3616 mieszkańców. W 1925 roku już ponad pięć tysięcy. [111](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Nie urodziło się nagle tyle dzieci. W 1923 roku włączono do miasta sąsiednie [Kołdowo](https://adamzorib.github.io/koldowo/). [148](https://de.wikipedia.org/wiki/Kreis_Schlochau) Mówiono o tym już wcześniej. Na 1 października 1892 roku sprawę wpisano do porządku obrad sejmiku powiatowego. [487](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) We wrześniu 1901 roku gazeta podała, że miasto zabierze się do tego z większą energią. [643](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) Przyjechali też Niemcy z ziem, które dostała Polska. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [243](https://czluchow.eu/print/pdf/node/393)
 
 ### Pięćdziesiąt marek wdowy
 
@@ -1670,11 +1736,13 @@ Fałszywie posądzano też człuchowskiego rzeźnika Eisenstädta. Leżał wtedy
 
 Pytano, którego dnia przyjechał do Człuchowa. Budowniczy Johann Düran, ewangelik, spotkał go w omnibusie przy dworcu. Datę pamiętał dokładnie. „Tego dnia urodził mi się syn”. [171](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=775)
 
-Podejrzewano go potem jeszcze o fałszywe zeznanie. W 1901 roku śledztwo umorzono. Dwa lata później sam poszedł do sądu, razem z innymi oczernionymi świadkami, i 18 lipca 1903 roku wygrał. Otto Böckler, poseł do Reichstagu i dawny redaktor antysemickiej gazety, dostał 300 marek grzywny za zniesławienie. [187](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=237)
+Podejrzewano go potem jeszcze o fałszywe zeznanie. W 1901 roku śledztwo umorzono. Gazeta z Torunia napisała o tym w maju. [646](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_120_163692/page/n1) Dwa lata później sam poszedł do sądu, razem z innymi oczernionymi świadkami, i 18 lipca 1903 roku wygrał. Otto Böckler, poseł do Reichstagu i dawny redaktor antysemickiej gazety, dostał 300 marek grzywny za zniesławienie. [187](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=237)
 
 ### Brukiew w oknie
 
 W styczniu 1901 roku antysemici zapowiedzieli w Człuchowie wiec. W okno kupca Weilego poleciała wielka brukiew. Gmina żydowska poprosiła o pomoc prezesa rejencji. Zakazał wiecu telegramem. Burmistrz też bał się rozruchów, landrat nie. [172](https://www.digitale-sammlungen.de/de/view/bsb00000905?page=48)
+
+Trzy tygodnie później wiec jednak się odbył. W sobotę 16 lutego do sali Wolframa przyszło kilkuset mężczyzn z miasta i ze wsi. Prowadził go Stoll, nauczyciel ze szkoły dla głuchych. Przemawiał Wilhelm Bruhn z Berlina. Jego gazeta powtarzała kłamstwo, że Żydzi zabili gimnazjalistę w Chojnicach. Na sali byli landrat, burmistrz i dwaj żandarmi. [645](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_045_163617/page/n1)
 
 ### Dziewczyna się znalazła
 
@@ -2100,6 +2168,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **około 1844** — Wieża dostaje nowe blanki. [74](https://www.digitale-sammlungen.de/de/view/bsb10013944?page=135)
 
+**IV 1848** — Czternaście kaszubskich wsi z powiatu pisze do króla. [628](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDH4MSRSOML3ZLUESKPPQU6LNXCHL4CG?issuepage=4)
+
 **7 III 1850** — W dwie godziny płonie trzydzieści pięć stodół. [572](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HVH3HFEH4ZXWE4AKSERUWHFU2ZWAJ7BH?issuepage=4)
 
 **VI 1854** — Zabójstwo na poczcie. [88](https://www.digitale-sammlungen.de/de/view/bsb00001098?page=150) [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
@@ -2216,15 +2286,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1900** — Miasto pierwszy raz świeci nowym światłem. [420](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_283_260974/page/n4)
 
+**16 II 1901** — Wiec antysemitów w sali Wolframa. Trzy tygodnie wcześniej go zakazano. [645](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_045_163617/page/n1)
+
 **III 1901** — Max Tartara zmarł w więzieniu we Wronkach. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
 
+**IV 1901** — Codziennie całe rzędy wozów z robotnikami sezonowymi na dworcu. [631](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_088_163660/page/n4)
+
+**14 V 1901** — Aresztowany adwokat Lohwasser. W lipcu dostaje dwa i pół roku więzienia. [633](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_115_163687/page/n1) [635](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_178_163750/page/n1)
+
 **VI 1901** — Gazeta pisze o sporze burmistrza z radnymi o drzwi ratusza. [592](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VZKKPOYFR4CO6BPOGIA5AW2B2IUGCAUU?issuepage=2)
+
+**12 VIII 1901** — Garnek ze srebrnymi monetami na ziemi młynarza Riecka. [637](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_195_163773/page/n1)
+
+**31 VIII 1901** — Podział żyta na siew między rolników po suszy. [640](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_209_163801/page/n1)
 
 **IX 1901** — Oszuści sprzedają powieść po wsiach. [435](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_252_163911/page/n4)
 
 **IV 1902** — Na jeziorze wyrasta nowa wyspa. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
 
 **IV 1902** — Znajduje się zaginiona służąca. Żydów fałszywie oskarżano o jej śmierć. [353](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
+
+**31 V 1903** — W nocy ktoś niszczy drzewa i krzewy. Landrat daje sto marek nagrody. [650](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_130_164317/page/n4)
+
+**25 VI 1903** — Antysemita Böckler wygrywa drugą turę wyborów z Polakiem Komierowskim. [653](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1)
 
 **VI–VIII 1905** — Płoną stodoły pod słomą i dziesięć budynków przy Langestraße. [348](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1) [349](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1)
 
@@ -4539,6 +4623,87 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 626. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001, nr 31 (144)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
    S. 9: historia człuchowskiego motocrossu. — Tekst rozpoznany maszynowo · XII 2026
+
+627. [Schwäbischer Merkur, Stuttgart, 29 I 1824](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QJDAB3UFDKOJRE6FE3HAJFVZU2QJQRV7?issuepage=2) · DE  
+   żyto dla biednych, szczególnie w powiatach człuchowskim i chojnickim — Odczyt ze skanu · XII 2026
+
+628. [Vossische Zeitung, Berlin, 14 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BDH4MSRSOML3ZLUESKPPQU6LNXCHL4CG?issuepage=4) · DE  
+   pismo czternastu kaszubskich wsi do króla — Odczyt ze skanu · XII 2026
+
+629. [Amtsblatt der Regierung zu Marienwerder nr 49, 6 XII 1848, s. 305](https://archive.org/details/pbc.gda.pl.Nr_049_74996/page/n8) · DE  
+   wykaz chorych na cholerę w rejencji, stan z początku grudnia 1848 roku — Odczyt ze skanu · XII 2026
+
+630. [Amtsblatt der Regierung zu Marienwerder nr 50, 13 XII 1848, s. 315](https://archive.org/details/pbc.gda.pl.Nr_050_74997/page/n6) · DE  
+   następny wykaz chorych na cholerę: w Człuchowie 37 osób wyzdrowiało, nikt już nie choruje — Odczyt ze skanu · XII 2026
+
+631. [„Die Presse”, Toruń, nr 88, 16 IV 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_088_163660/page/n4) · DE  
+   Wiadomość z Człuchowa z 12 kwietnia: robotnicy sezonowi codziennie przyjeżdżają wozami na dworzec — Odczyt ze skanu · XII 2026
+
+632. [„Die Presse”, Toruń, nr 101, 1 V 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_101_163673/page/n5) · DE  
+   Wyrok sądu w Berlinie: wóz z piwem jadący w niedzielę przez Człuchów — Odczyt ze skanu · XII 2026
+
+633. [„Die Presse”, Toruń, nr 115, 18 V 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_115_163687/page/n1) · DE  
+   Wiadomość z Człuchowa z 15 maja: aresztowano adwokata Lohwassera — Odczyt ze skanu · XII 2026
+
+634. [„Die Presse”, Toruń, nr 116, 19 V 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_116_163688/page/n1) · DE  
+   Wiadomość z Człuchowa: Lohwasser przewieziony do Chojnic, zarzuty i długi — Odczyt ze skanu · XII 2026
+
+635. [„Die Presse”, Toruń, nr 178, 1 VIII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_178_163750/page/n1) · DE  
+   Proces i wyrok sądu w Chojnicach z 29 lipca. Krótka wiadomość dzień wcześniej (nr 177) pisała o ciężkim więzieniu, ta dłuższa o zwykłym — Odczyt ze skanu · XII 2026
+
+636. [„Die Presse”, Toruń, nr 125, 31 V 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_125_163697/page/n4) · DE  
+   Strzelanie królewskie w Człuchowie 28 maja: Poch, Gatz, Sawatzki, medal dla Bartoczecka — Odczyt ze skanu · XII 2026
+
+637. [„Die Presse”, Toruń, nr 195, 21 VIII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_195_163773/page/n1) · DE  
+   Wiadomość z Człuchowa z 13 sierpnia: garnek ze srebrnymi monetami u młynarza Riecka — Odczyt ze skanu · XII 2026
+
+638. [„Die Presse”, Toruń, nr 201, 28 VIII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_201_163785/page/n4) · DE  
+   Relacja ze święta kościelnego głuchych w Człuchowie 25 sierpnia — Odczyt ze skanu · XII 2026
+
+639. [„Die Presse”, Toruń, nr 118, 22 V 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_118_163690/page/n4) · DE  
+   Dyrektor Karl Eimert zaprzysiężony jako tłumacz dla urzędów stanu cywilnego — Odczyt ze skanu · XII 2026
+
+640. [„Die Presse”, Toruń, nr 209, 6 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_209_163801/page/n1) · DE  
+   Wiadomość z Człuchowa z 3 września: rozdzielanie żyta na siew i pytanie o cenę — Odczyt ze skanu · XII 2026
+
+641. [„Die Presse”, Toruń, nr 212, 10 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_212_163804/page/n1) · DE  
+   Odpowiedź właściciela majątku w sprawie ceny żyta, za gazetą „Der Gesellige” — Odczyt ze skanu · XII 2026
+
+642. [„Die Presse”, Toruń, nr 169, 21 VII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 18 lipca: deszcz po suszy — Odczyt ze skanu · XII 2026
+
+643. [„Die Presse”, Toruń, nr 211, 8 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_211_163803/page/n4) · DE  
+   Wiadomość z Człuchowa z 4 września: miasto chce przyłączyć część Kołdowa — Odczyt ze skanu · XII 2026
+
+644. [„Die Presse”, Toruń, nr 257, 1 XI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_257_163936/page/n1) · DE  
+   Wiadomość z Człuchowa z 28 października: zebranie mieszkańców w sprawie liczby radnych — Odczyt ze skanu · XII 2026
+
+645. [„Die Presse”, Toruń, nr 45, 22 II 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_045_163617/page/n1) · DE  
+   Wiadomość z Człuchowa: zebranie Bruhna w sali Wolframa w sobotę, 16 lutego — Odczyt ze skanu · XII 2026
+
+646. [„Die Presse”, Toruń, nr 120, 24 V 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_120_163692/page/n1) · DE  
+   Wiadomość z Chojnic z 21 maja: sąd z braku dowodów umorzył sprawę o fałszywe zeznanie. Gazeta była wroga Żydom, a oskarżenia wobec Eisenstädta były kłamstwem — Odczyt ze skanu · XII 2026
+
+647. [„Die Presse”, Toruń, nr 82, 7 IV 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_082_163654/page/n1) · DE  
+   Wiadomość z Człuchowa z 3 kwietnia: egzamin końcowy w szkole zimowej — Odczyt ze skanu · XII 2026
+
+648. [„Die Presse”, Toruń, nr 157, 7 VII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_157_163729/page/n4) · DE  
+   Bilans spółdzielni sprzedającej bydło za 1900 rok — Odczyt ze skanu · XII 2026
+
+649. [„Die Presse”, Toruń, nr 43, 20 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_043_164134/page/n4) · DE  
+   Obrady rady miejskiej w Toruniu: burmistrz Kersten o kosztach budynku w Człuchowie — Odczyt ze skanu · XII 2026
+
+650. [„Die Presse”, Toruń, nr 130, 6 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_130_164317/page/n4) · DE  
+   Wiadomość z Człuchowa z 1 czerwca: zniszczone drzewa i nagroda landrata — Odczyt ze skanu · XII 2026
+
+651. [„Die Presse”, Toruń, nr 134, 11 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_134_164321/page/n1) · DE  
+   Wiadomość z Człuchowa z 7 czerwca: policja znalazła sprawców — Odczyt ze skanu · XII 2026
+
+652. [„Die Presse”, Toruń, nr 145, 24 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_145_164332/page/n1) · DE  
+   Urzędowy wynik pierwszej tury wyborów i odezwa związku Ostmarkenverein — Odczyt ze skanu · XII 2026
+
+653. [„Die Presse”, Toruń, nr 150, 30 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1) · DE  
+   Wynik drugiej tury w okręgu Człuchów-Złotów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
