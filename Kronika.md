@@ -4324,10 +4324,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    ten sam rachunek, tydzień po sprostowaniu — Odczyt ze skanu · XII 2026
 
 494. [Westfälische Tageszeitung, 28 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCLUZBSC4YIEQFRACVVQQO7FXTNOV6FN?issuepage=3) · DE  
-   rachunek jako wiadomość z Człuchowa z 27 lutego — Tekst rozpoznany maszynowo · XII 2026
+   rachunek jako wiadomość z Człuchowa z 27 lutego — Odczyt ze skanu · XII 2026
 
 495. [Westdeutsche Landeszeitung, 8 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C3P5OF5METZPEGUJMBX7WGQ6UWOEITZ2?issuepage=2) · DE  
-   rachunek z inną datą, nazwany hulanką — Tekst rozpoznany maszynowo · XII 2026
+   rachunek z inną datą, nazwany hulanką — Odczyt ze skanu · XII 2026
 
 496. [Vorwärts, 13 IX 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVKDQB4MHL5BV5W7X5VLWAPBQIBSESDQ?issuepage=2) · DE  
    zebranie rady robotniczej i urlop landrata von Macha — Odczyt ze skanu · XII 2026
@@ -4345,7 +4345,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Heidsieck jako dawny poseł z Poznańskiego — Odczyt ze skanu · XII 2026
 
 501. [Deutsche Allgemeine Zeitung, 11 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCEJEZQ3NT2STV6S7TKS6LZYT7DZUA33?issuepage=3) · DE  
-   data wypadku Heidsiecka — Tekst rozpoznany maszynowo · XII 2026
+   data wypadku Heidsiecka — Odczyt ze skanu · XII 2026
 
 502. [Sächsische Elbzeitung, 12 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55ZQMYOJRXCSEQAXCHYHPL4WGOIBNEB2?issuepage=3) · DE  
    śmierć Heidsiecka, jako miejsce podana Piła — Tekst rozpoznany maszynowo · XII 2026
@@ -4354,7 +4354,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    życiorys, data i miejsce śmierci — Strona internetowa · XII 2026
 
 504. [Kölnische Zeitung, 8 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6U5YCJEAJ4PO5FV4JXMYZSKWB4VJ3T62?issuepage=10) · DE  
-   życiorys Happa, w 1921 roku landrata w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+   życiorys Happa, w 1921 roku landrata w Człuchowie — Odczyt ze skanu · XII 2026
 
 505. [Deutsche Allgemeine Zeitung, 22 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3) · DE  
    relacja uczestnika rajdu z Rygi do Monte Carlo — Odczyt ze skanu · XII 2026
@@ -4366,16 +4366,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    zdjęcie kierowców odkopujących drogę pod Człuchowem — Odczyt ze skanu · XII 2026
 
 508. [Neue Mannheimer Zeitung, 25 I 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHLPJNYO3PMS7P3EZCVP7T73TCVKL5LY?issuepage=8) · DE  
-   relacja z rajdu w następnym roku — Tekst rozpoznany maszynowo · XII 2026
+   relacja z rajdu w następnym roku — Odczyt ze skanu · XII 2026
 
 509. [Annener Zeitung, 2 VII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3SBYWL4XFFTEF7B2AJP7IQGNQLGXDK2Y?issuepage=1) · DE  
-   ognie na wzgórzach wzdłuż granicy — Tekst rozpoznany maszynowo · XII 2026
+   ognie na wzgórzach wzdłuż granicy — Odczyt ze skanu · XII 2026
 
 510. [Vorwärts, 24 VII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OETQMVDZX4TPOQXUCPGCNKUHNN3NPCKR?issuepage=2) · DE  
    odpowiedź ministra w sprawie ogłoszeń w urzędowej gazecie — Odczyt ze skanu · XII 2026
 
 511. [Volksblatt, Detmold, 10 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I6IRNS5HWTWTW3GGDDZTH6IRMBDP7YFH?issuepage=3) · DE  
-   reporter w drodze do obozu w Czarnem — Tekst rozpoznany maszynowo · XII 2026
+   reporter w drodze do obozu w Czarnem — Odczyt ze skanu · XII 2026
 
 512. [Wurzener Tageblatt, 18 III 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ME6F54HR2J3ZVNN5O6P4HKEYPXMGK4ZP?issuepage=2) · DE  
    uchwała rolników o zamknięciu gospodarstw — Odczyt ze skanu · XII 2026
@@ -4387,31 +4387,31 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    miasto bez pieniędzy na majowe pensje — Odczyt ze skanu · XII 2026
 
 515. [Münsterischer Anzeiger, 7 IV 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GO7QEV4GB6MX2F7ALKNBQ2AV55ZZP3R3?issuepage=2) · DE  
-   lista odwołanych landratów, wśród nich Jüllig — Tekst rozpoznany maszynowo · XII 2026
+   lista odwołanych landratów, wśród nich Jüllig — Odczyt ze skanu · XII 2026
 
 516. [Gütersloher Volks-Zeitung, 14 X 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8) · DE  
-   Schröder landratem w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+   Schröder landratem w Człuchowie — Odczyt ze skanu · XII 2026
 
 517. [Kölnische Zeitung, 8 X 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YANYTBU44GJQMNZCKN6HW7XVBAJLI5B?issuepage=4) · DE  
-   Schröder w stanie spoczynku — Tekst rozpoznany maszynowo · XII 2026
+   Schröder w stanie spoczynku — Odczyt ze skanu · XII 2026
 
 518. [Kölnische Zeitung, 25 XI 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8) · DE  
-   landrat von Alvensleben przychodzi z Lübben — Tekst rozpoznany maszynowo · XII 2026
+   landrat von Alvensleben przychodzi z Lübben — Odczyt ze skanu · XII 2026
 
 519. [Hannoverscher Kurier, 31 III 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIIYEAAZQYQIPFJEJIQCHIIU4MUDO7MZ?issuepage=12) · DE  
    landrat von Alvensleben odchodzi do Minden — Tekst rozpoznany maszynowo · XII 2026
 
 520. [Münsterischer Anzeiger, 19 XII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DNM3MBE4FMDO3WPERDMSYKFTFF2U2FU?issuepage=2) · DE  
-   prąd w ponad czterdziestu miejscowościach powiatu — Tekst rozpoznany maszynowo · XII 2026
+   prąd w ponad czterdziestu miejscowościach powiatu — Odczyt ze skanu · XII 2026
 
 521. [Hannoverscher Kurier, 13 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOMRMHCEJE7R7W7FIY5OGILLQTEIVHTU?issuepage=6) · DE  
    uroczystość pod ruinami zamku — Tekst rozpoznany maszynowo · XII 2026
 
 522. [Marbacher Zeitung, 13 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EANTRGTBKO6OPSNZ72NDYTOF4T6HQ4T?issuepage=2) · DE  
-   przemówienie ministra Fricka w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+   przemówienie ministra Fricka w Człuchowie — Odczyt ze skanu · XII 2026
 
 523. [Solinger Tageblatt, 14 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/35NDCXDLAGZRN2YBIQGECOQWSUDPDKZ4?issuepage=10) · DE  
-   kamienie węgielne w całych Niemczech, uroczystość w Człuchowie w radiu — Tekst rozpoznany maszynowo · XII 2026
+   kamienie węgielne w całych Niemczech, uroczystość w Człuchowie w radiu — Odczyt ze skanu · XII 2026
 
 524. [Hallische Nachrichten, 13 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DATWFPBDHR4FZCZ62TOPXR2BSF5RHRQF?issuepage=8) · DE  
    podpis pod rysunkiem domu Hitlerjugend w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
@@ -4459,10 +4459,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    lista z Leo Schmulem — Tekst rozpoznany maszynowo · XII 2026
 
 539. [Deutscher Reichsanzeiger, 27 IV 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC2OD74GUTJW4J4EEJNQ4CFV7MQQPN37?issuepage=1) · DE  
-   lista z Helmutem Dobrinem — Tekst rozpoznany maszynowo · XII 2026
+   lista z Helmutem Dobrinem — Odczyt ze skanu · XII 2026
 
 540. [Deutscher Reichsanzeiger, 29 VII 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RM2JEI3PV5IWMNAU7WIWRYTIOOY6ZWHP?issuepage=1) · DE  
-   lista z Anną Gerson — Tekst rozpoznany maszynowo · XII 2026
+   lista z Anną Gerson — Odczyt ze skanu · XII 2026
 
 541. [Deutscher Reichsanzeiger, 4 VII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2) · DE  
    lista z rodziną Landshut — Odczyt ze skanu · XII 2026
@@ -4495,7 +4495,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    skarga na urząd skarbowy w Człuchowie i odpowiedź ministerstwa — Tekst rozpoznany maszynowo · XII 2026
 
 551. [Kölnische Zeitung, 18 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7) · DE  
-   głos żydowskich żołnierzy frontowych po wybiciu szyb — Tekst rozpoznany maszynowo · XII 2026
+   głos żydowskich żołnierzy frontowych po wybiciu szyb — Odczyt ze skanu · XII 2026
 
 552. [Niemiecka Wikipedia, Paul von Hindenburg](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) · DE  
    wybór na prezydenta 26 kwietnia 1925 roku — Strona internetowa · XII 2026
@@ -4582,7 +4582,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    prośba o pomoc po pożarze i podziękowanie dla żołnierzy — Odczyt ze skanu · XII 2026
 
 580. [Berlinische Nachrichten, 7 V 1850](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6XFM2XBDPEEHOFBN3SG5GDNKHFPRC2L6?issuepage=6) · DE  
-   suma zebrana dla pogorzelców — Tekst rozpoznany maszynowo · XII 2026
+   suma zebrana dla pogorzelców — Odczyt ze skanu · XII 2026
 
 581. [National-Zeitung, 25 IX 1852](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PJ7BPGVEKPZS3HYMSAQKLX6WDPPVIVAL?issuepage=2) · DE  
    cholera w człuchowskim więzieniu — Odczyt ze skanu · XII 2026
@@ -4591,7 +4591,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    list zegarmistrza z Człuchowa — Odczyt ze skanu · XII 2026
 
 583. [Augsburger Anzeigeblatt, 24 VI 1860](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDH57UL4JW62POH3O74C7P2WO2USG2MN?issuepage=4) · DE  
-   ten sam list zegarmistrza — Tekst rozpoznany maszynowo · XII 2026
+   ten sam list zegarmistrza — Odczyt ze skanu · XII 2026
 
 584. [Berlinische Nachrichten, 27 XI 1863](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWKPCUFFZ4YLKKBW5Y2TETK2HQXFXCPO?issuepage=7) · DE  
    ojciec pyta o pojedynek syna — Odczyt ze skanu · XII 2026
@@ -4621,7 +4621,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    list z Człuchowa o budowie skrzydła starostwa — Odczyt ze skanu · XII 2026
 
 593. [Deutsche Tageszeitung, 14 II 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GTL6GSZARPAE3KQNZ2V66NWUNDCDMFEX?issuepage=1) · DE  
-   głos gazety rolników o tej samej sprawie — Tekst rozpoznany maszynowo · XII 2026
+   głos gazety rolników o tej samej sprawie — Odczyt ze skanu · XII 2026
 
 594. [Berliner Morgen-Zeitung, 3 I 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ROR6QPEI5UC2NJP2OWKHEOX7GI6FIYTX?issuepage=7) · DE  
    zabawa związku człuchowian w Berlinie — Odczyt ze skanu · XII 2026
@@ -4654,13 +4654,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 34: firmę Lewin Soldin prowadzą od 16 marca Alex i Max Soldinowie. — Odczyt ze skanu · XII 2026
 
 604. [Deutscher Reichsanzeiger, 21 VI 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2LRHBYFK5PHPGFVQN7X2CRTSDFXQN2IX?issuepage=25) · DE  
-   S. 25: Alex Soldin zarządza majątkiem upadłej firmy. — Tekst rozpoznany maszynowo · XII 2026
+   S. 25: Alex Soldin zarządza majątkiem upadłej firmy. — Odczyt ze skanu · XII 2026
 
 605. [Deutscher Reichsanzeiger, 30 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFWZP43FQ6NKE6FNTGO22EN4ZVEJSSKF?issuepage=13) · DE  
-   S. 13: to samo zadanie dostaje Max Soldin. — Tekst rozpoznany maszynowo · XII 2026
+   S. 13: to samo zadanie dostaje Max Soldin. — Odczyt ze skanu · XII 2026
 
 606. [Deutscher Reichsanzeiger, 10 XI 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJCOIFGUQH47PYW27BFZHEGNVEP5B4FJ?issuepage=14) · DE  
-   S. 14: Alex Soldin jeszcze raz zarządza majątkiem upadłej firmy. — Tekst rozpoznany maszynowo · XII 2026
+   S. 14: Alex Soldin jeszcze raz zarządza majątkiem upadłej firmy. — Odczyt ze skanu · XII 2026
 
 607. [Deutscher Reichsanzeiger, 24 VII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJYY6MXJYVKZQUM2QK2VUX7KLROJFDV5?issuepage=17) · DE  
    S. 17: Alex Soldin zmarł 14 lipca 1932 roku. Jego miejsce w firmie zajmuje Fritz Rosendorff. — Odczyt ze skanu · XII 2026
@@ -4702,7 +4702,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: pytanie w sejmie i odpowiedź ministra. — Tekst rozpoznany maszynowo · XII 2026
 
 620. [Hörder Volksblatt, 30 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6) · DE  
-   S. 6: data ogłoszenia uchwały i pełniejsza odpowiedź ministra. — Tekst rozpoznany maszynowo · XII 2026
+   S. 6: data ogłoszenia uchwały i pełniejsza odpowiedź ministra. — Odczyt ze skanu · XII 2026
 
 621. [Sächsische Volkszeitung, 4 IX 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3) · DE  
    S. 3: polecenie inspektora szkolnego. Gazeta katolicka. — Odczyt ze skanu · XII 2026
