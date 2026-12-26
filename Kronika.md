@@ -1230,6 +1230,16 @@ W czerwcu 1903 roku wybierano posła do parlamentu Niemiec. Powiaty człuchows
 
 Gazeta z 30 czerwca 1903 roku: Böckler 13 383 głosy, Komierowski 7666. [660](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1)
 
+### Polski redaktor w więzieniu
+
+W sierpniu 1903 roku tygodnik z Warszawy opisał więzienie w Człuchowie. Niedawno wyszedł z niego Stanisław Paszliński, redaktor polskiej „Gazety Grudziądzkiej”. W pruskich więzieniach było wtedy co najmniej kilkunastu redaktorów polskich gazet. [764](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022296_1903_033/page/n4)
+
+Paszliński opowiadał, że nad polskimi redaktorami znęcano się w więzieniu. Na progu ostrym tonem kazano takiemu więźniowi zdjąć kapelusz. Dozorca go przeszukiwał. Potem były kąpiel i więzienne ubranie. Po dwóch i pół tygodnia redaktor trafiał do celi ze złodziejami. Tygodnik pisał, że niemieckich redaktorów nigdy tak nie traktowano. Czy wszystko to spotkało samego Paszlińskiego, nie napisał wprost. Inspektor więzienia w Człuchowie miał powiedzieć, że „zniewag, popełnianych przez gazety polskie, jest stanowczo zadużo”. [764](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022296_1903_033/page/n4) Za co skazano Paszlińskiego, tygodnik nie napisał.
+
+![„Nawet w więzieniu…”](assets/u_wiezienie1903_115.webp)
+
+Początek notatki w warszawskim tygodniku „Prawda” z 15 sierpnia 1903 roku. [764](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022296_1903_033/page/n4)
+
 ### Wieża widoczna z daleka
 
 W lipcu 1905 roku nauczyciel Fritz Römer stanął na górze Burgwall za [Białym Borem](https://adamzorib.github.io/bialy-bor/#roemer1905). Gołym okiem zobaczył wieżę kościoła w Człuchowie. Zapisał, że stoi około 46 kilometrów dalej. [318](https://archive.org/details/jahresbericht00veregoog/page/n45) Którego kościoła, nie napisał. Kościół ewangelicki był oparty o wieżę zamku, więc może widział właśnie ją.
@@ -1598,6 +1608,10 @@ Wśród założycieli był Julius Neumann z Człuchowa. Zasiadł w radzie nadz
 
 W kwietniu 1923 roku kapitał podniesiono do 51 milionów marek. [716](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B52MQY5PU7QYPBLQNXM76TB6PHNYHABR?issuepage=31) Ta suma mówi niewiele. Trwała inflacja i pieniądze traciły wartość z dnia na dzień. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462) 9 grudnia 1924 roku spółkę rozwiązano. Mieli ją zamknąć Josef Landshut i Paul Blumenthal z Czarnego. [717](https://www.deutsche-digitale-bibliothek.de/newspaper/item/INVCNS4EAR7NFGGR755NF76IWB7ZJ3F6?issuepage=31) W lutym 1927 roku sąd w Polanowie zapowiedział, że skreśli ją z księgi, bo firma już nie istnieje. [718](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGYCZR6GFZH45WJQEMHBFL7GC7EKUTSB?issuepage=23) Czy wydobyła choć trochę węgla, nie wiemy.
 
+### Autobusem przez granicę
+
+W czerwcu 1925 roku gazeta z Chojnic zapowiedziała autobus do Człuchowa. Miał jeździć we wtorki i piątki. Z Chojnic miał ruszać o siódmej rano, a z Człuchowa wracać o czwartej po południu. Podróż przez granicę miała trwać pół godziny. [765](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_138_266359/page/n1) Jak długo jeździł, nie wiemy.
+
 ### Dom dla optantów
 
 Po wojnie zmieniła się granica i część Niemców mieszkała teraz w Polsce. Mogli wybrać niemieckie obywatelstwo. Takich ludzi nazywano optantami. 30 sierpnia 1924 roku Polska i Niemcy podpisały w Wiedniu umowę. Polska mogła żądać, żeby optanci wyjechali. Niemcy mogły żądać tego samego od Polaków, którzy mieszkali w Niemczech i wybrali Polskę. [722](https://ejournals.eu/czasopismo/studia-historica-gedanensia/artykul/przymusowy-wyjazd-z-polski-optantow-niemieckich-w-1925-roku)
@@ -1692,6 +1706,12 @@ W 1933 roku został przewodniczącym rady miejskiej, posłem do Reichstagu i 
 
 W październiku 1936 roku Schröder pracował już w Sulechowie i został odesłany w tymczasowy stan spoczynku. Dlaczego, gazeta nie podała. [517](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YANYTBU44GJQMNZCKN6HW7XVBAJLI5B?issuepage=4) W listopadzie do Człuchowa przeniesiono z Lübben landrata von Alvenslebena. [518](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8) Niemiecka Wikipedia podaje, że zastępował landrata już od czerwca 1935 roku, a w 1936 roku tymczasowo kierował też NSDAP w powiecie. [761](https://de.wikipedia.org/wiki/Udo_von_Alvensleben_(Politiker)) Wiosną 1940 roku dostał powiat Minden. [519](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIIYEAAZQYQIPFJEJIQCHIIU4MUDO7MZ?issuepage=12)
 
+### Strażacy jadą do Chojnic
+
+W niedzielę 30 czerwca 1935 roku strażacy z powiatu człuchowskiego pojechali do Chojnic, na zjazd polskich strażaków. Prowadził ich Noelle z Człuchowa. Była to rewizyta, bo kilka tygodni wcześniej Polacy przyjechali na święto strażaków do Człuchowa. Na rynku stanęły razem straże z obu stron granicy. Potem była msza, defilada, obiad i zawody, a na koniec tańce w ogrodzie hotelu. [766](https://archive.org/details/kpbc.umk.pl.publikacja35152_186881/page/n3)
+
+Przyjechał też [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat) von Alvensleben, ubrany w mundur nazistów. Mówił, że naród powinien „widzieć w sąsiedzie nie wroga, lecz przyjaciela”. Na polski tłumaczył go Hass, emerytowany nauczyciel z Człuchowa. [766](https://archive.org/details/kpbc.umk.pl.publikacja35152_186881/page/n3) Gazeta nazwała go landratem, ale na razie tylko zastępował landrata. [761](https://de.wikipedia.org/wiki/Udo_von_Alvensleben_(Politiker)) Na stałe przeniesiono go tu jesienią 1936 roku. [518](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8)
+
 ### Gazeta dla każdej szkoły
 
 Inspektor szkolny kazał wszystkim szkołom powiatu zamawiać od 1 września 1935 roku pismo „Die HJ”. Była to gazeta Hitlerjugend, organizacji nazistów dla młodzieży. Szkoły w miastach miały brać po dwa egzemplarze. Inspektor napisał, że gazetę ma czytać każdy nauczyciel, żeby dokładnie wiedzieć, czego chce Hitlerjugend. [621](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3)
@@ -1735,6 +1755,16 @@ W lipcu 1939 roku pociąg z dwudziestoma trzema wagonami przywiózł 480 stud
 Na początku 1939 roku Gerard Wojciechowski, młody szewc z Konarzyn, zaczął zbierać dla polskiego wywiadu wiadomości o niemieckim wojsku. Mieszkał po polskiej stronie granicy, ale w Człuchowie miał krewnych. Mógł więc mówić, że jedzie w odwiedziny. Na próbę kazano mu policzyć okna w tutejszym starostwie. [762](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
 
 28 czerwca zatrzymano go na granicy. Przyjechało po niego gestapo z Człuchowa. Dwa tygodnie siedział w tutejszym areszcie. Przesłuchiwano go trzy razy, a na noc zakładano mu kajdanki. Nie przyznał się. Potem zawieziono go do więzienia w Berlinie. W grudniu został uniewinniony, ale go nie wypuszczono. Trafił do obozów koncentracyjnych Sachsenhausen i Dachau. Przeżył. [762](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Piszemy o nim też w kronice [Dąbrowy](https://adamzorib.github.io/dabrowa/#agent1939).
+
+### Zerwana szosa
+
+22 sierpnia 1939 roku polska gazeta napisała o Polakach, którzy uciekli z Niemiec na kaszubskie Gochy, także w okolice [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/#uciekinierzy1939). Opowiadali, że na szosie do Człuchowa zerwano nawierzchnię, na kilku kilometrach. Niemcy mieli się bać, że szosą pojedzie polskie wojsko. [763](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) Czy to prawda i o którą szosę chodziło, nie wiemy.
+
+### Chłopiec ze straszakiem
+
+26 sierpnia 1939 roku polska gazeta opisała zajście na granicy koło Chojnic, na odcinku „Karolewo II”. Trzy dni wcześniej po południu od strony Człuchowa przyjechało 35 samochodów. Wysiadło z nich trzydziestu ludzi z SA, bojówki nazistów, i czterdziestu żandarmów. Na czele był minister Frank. [767](https://archive.org/details/kpbc.umk.pl.publikacja39195_186371/page/n9) To najpewniej Hans Frank, minister w rządzie Hitlera. W czasie wojny rządził częścią okupowanej Polski, a po wojnie stracono go za zbrodnie. Czy naprawdę był wtedy na granicy, nie wiemy.
+
+Po polskiej stronie stał jeden strażnik. Był z nim dziesięcioletni harcerz. Przybysze wyzywali ich i robili im zdjęcia. Wtedy chłopiec strzelił ze straszaka, czyli zabawkowego pistoletu, który tylko robi huk. Gazeta twierdziła, że wszyscy uciekli, a minister biegł przez pola, bo nie zdążył wsiąść do auta. [767](https://archive.org/details/kpbc.umk.pl.publikacja39195_186371/page/n9) Znamy to tylko z tej gazety, a ona chciała rozśmieszyć czytelników.
 
 ### Wrzesień 1939
 
@@ -2132,6 +2162,10 @@ W 1966 roku „ojcowie miasta” urzędowali tak ciasno, że interesanci nie m
 
 W czerwcu 1966 roku mieszkaniec Człuchowa napisał do gazety, że „syrena” powinna być pisana wielką literą. Chodziło o samochód. Redakcja odpowiedziała mu wykładem o ortografii. [223](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66242) Dwa lata później gazeta wydrukowała zdjęcie łabędzi. Zimę spędziły w zakładzie ogrodniczym i czekały „na wolną wodę”. [221](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68106)
 
+### Trzecia złota księga
+
+Latem 1966 roku zamek zwiedzało ponad dwieście osób dziennie, a przewodników brakowało. Goście zapełnili już dwie księgi pamiątkowe. W trzeciej podpisywali się ludzie z Dublina, Londynu i Moskwy. [222](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202)
+
 ### Trzy godziny w hali
 
 11 września 1967 roku do Człuchowa przyjechały siatkarki reprezentacji ZSRR, wicemistrzynie olimpijskie z Tokio. Grały z Polską. [289](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66744) Mecz trwał prawie trzy godziny. Skończył się tak późno, że gazeta nie zdążyła go opisać w następnym numerze. Polki wygrały 3:2. Piąty set „rozpalił widownię”. [290](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66749) Miasto miało wtedy prawie osiem tysięcy mieszkańców. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
@@ -2141,10 +2175,6 @@ W czerwcu 1966 roku mieszkaniec Człuchowa napisał do gazety, że „syrena�
 W grudniu 1970 roku spis powszechny doliczył się w Człuchowie 7455 mieszkańców. Było wtedy w mieście 1395 zarejestrowanych telewizorów i tylko 147 prywatnych telefonów. Kino sprzedało w ciągu roku siedemdziesiąt tysięcy biletów. To ponad dziewięć na osobę. Po ulicach jeździły dwadzieścia cztery prywatne taksówki, a w granicach miasta wciąż było 289 gospodarstw rolnych. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 1 stycznia 1969 roku miasto nagle zmalało. Z 5193 hektarów zostało 1204. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Rząd przesunął granicę i oddał pola i lasy sąsiednim gromadom, czyli ówczesnym małym gminom. Najwięcej dostało Chrząstowo. Przeszło do niego dziesięć miejscowości, które wcześniej należały do miasta: Dąbki, Gozdnica, [Kołdowo](https://adamzorib.github.io/koldowo/), Murzynowo, Nowosiółki, Piaskowo, [Sieroczyn](https://adamzorib.github.io/sieroczyn/), Skórzewo, Śniaty i Zbrzyca. [758](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf) Miastu ubyło 160 budynków i około tysiąca mieszkańców. [248](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Tego samego dnia zmniejszono też [Debrzno](https://adamzorib.github.io/debrzno/#mniejsze1969). [758](https://eli.gov.pl/api/acts/DU/1968/331/text/O/D19680331.pdf)
-
-### Trzecia złota księga
-
-Latem 1966 roku zamek zwiedzało ponad dwieście osób dziennie, a przewodników brakowało. Goście zapełnili już dwie księgi pamiątkowe. W trzeciej podpisywali się ludzie z Dublina, Londynu i Moskwy. [222](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66202)
 
 ### Stacja z plastiku
 
@@ -2550,6 +2580,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VI 1903** — Antysemita Böckler wygrywa drugą turę wyborów z Polakiem Komierowskim. [660](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_150_164337/page/n1)
 
+**15 VIII 1903** — Tygodnik z Warszawy pisze o polskim redaktorze, który siedział w tutejszym więzieniu. [764](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022296_1903_033/page/n4)
+
 **VI–VIII 1905** — Płoną stodoły pod słomą i dziesięć budynków przy Langestraße. [349](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549601/page/n1) [350](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549619/page/n1)
 
 **II 1907** — Gazeta pisze, że burmistrz Klatt odejdzie na emeryturę po prawie trzydziestu latach pracy. [335](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599161/page/n1)
@@ -2678,6 +2710,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 I 1935** — Firma Willy’ego Leibholza znika z księgi sądu. [739](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2RH2LB5F5XLEXFNQTSL4MRMNYIO7GFO?issuepage=16)
 
+**30 VI 1935** — Strażacy z powiatu na zjeździe w Chojnicach. Przemawia von Alvensleben, w mundurze nazistów. [766](https://archive.org/details/kpbc.umk.pl.publikacja35152_186881/page/n3)
+
 **1 IX 1935** — Każda szkoła w powiecie ma zamawiać gazetę Hitlerjugend. [621](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3)
 
 **10 XI 1937** — W Pile zaczyna się proces o łapówki. Śledztwo wyszło od sprawy inspektora budowlanego z Człuchowa. [625](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SCGIUA3SWZSNYPK3BENLRML7WTCU6DGM?issuepage=8)
@@ -2697,6 +2731,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 VI 1939** — Aresztowanie Gerarda Wojciechowskiego. Dwa tygodnie siedzi w Człuchowie. [762](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf)
 
 **13 VIII 1939** — Pochód pięciuset studentów po żniwach. [526](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4PJSG6PEMXSUFPE74RLBWOKISIVOBON?issuepage=7)
+
+**23 VIII 1939** — Według polskiej gazety od strony Człuchowa przyjeżdża na granicę 35 samochodów z ludźmi z SA i żandarmami. [767](https://archive.org/details/kpbc.umk.pl.publikacja39195_186371/page/n9)
 
 **II 1940** — Koniec gminy żydowskiej. [177](https://spurenimvest.de/2023/06/16/weile-johanna/)
 
@@ -5331,6 +5367,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 762. [K. Tyborski, Krótka działalność agenta wywiadu z Konarzyn, „Osorya” nr 2 (5), 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) · PL  
    S. 16–17: Gerard Wojciechowski, zadania w 1939 roku, areszt w Człuchowie i dalsze losy — Opracowanie wtórne · odczyt XII 2026
+
+763. [Dziennik Bydgoski, 22 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39191_186367/page/n2) · PL  
+   S. 3: uciekinierzy z Niemiec mówią o zerwanej szosie do Człuchowa. — Odczyt ze skanu · XII 2026
+
+764. [Prawda, tygodnik z Warszawy, 15 VIII 1903, nr 33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022296_1903_033/page/n4) · PL  
+   S. 389–390: jak traktowano polskich redaktorów w więzieniu. Opowiada Stanisław Paszliński, który siedział w Człuchowie. — Odczyt ze skanu · XII 2026
+
+765. [Dziennik Pomorski, 17 VI 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_138_266359/page/n1) · PL  
+   S. 2: autobus z Chojnic do Człuchowa. — Odczyt ze skanu · XII 2026
+
+766. [Dziennik Bydgoski, 5 VII 1935](https://archive.org/details/kpbc.umk.pl.publikacja35152_186881/page/n3) · PL  
+   S. 4: strażacy z Człuchowa i landrat w mundurze nazistów na zjeździe w Chojnicach. — Odczyt ze skanu · XII 2026
+
+767. [Dziennik Bydgoski, 26 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39195_186371/page/n9) · PL  
+   S. 12: 35 samochodów od strony Człuchowa, minister Frank i chłopiec ze straszakiem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
