@@ -598,6 +598,8 @@ Zakład nie miał internatu. Dzieci mieszkały na stancjach u ludzi, a chodzi�
 
 W kwietniu 1897 roku gazeta napisała o dawnym uczniu, czeladniku szewskim. Podobno odzyskał słuch i mowę tak dobrze, że komisja wojskowa uznała go za zdatnego. Jesienią miał iść do wojska. [355](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2)
 
+2 września 1900 roku do Człuchowa zjechało 250 dorosłych głuchych. Było wśród nich osiem małżeństw. W kościele odprawiono dla nich nabożeństwo z komunią, a potem wszyscy zjedli razem obiad w restauracji w lasku. [415](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_206_260882/page/n4)
+
 ![Dwadzieścia pięć lat szkoły](assets/glusi1899.webp)
 
 Pierwsze ćwierćwiecze zakładu dla głuchoniemych: 679 uczniów. [115](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
@@ -776,6 +778,86 @@ W niedzielę 11 września 1898 roku człuchowscy rowerzyści pierwszy raz urz�
 
 Tej samej nocy ktoś włamał się do kościoła katolickiego i do synagogi. W kościele złodzieje wycisnęli szyby, wyłamali żelazne pręty i opróżnili dwie skarbony. W zakrystii przerzucili szafę z szatami mszalnymi. W synagodze też zabrali tylko pieniądze ze skarbon. [375](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n4) Czy ich złapano, nie wiemy.
 
+### Pastor i aktor
+
+W lipcu 1899 roku występował w Człuchowie teatr Klingera z Wrocławia. 12 lipca przed południem jeden z aktorów, dwudziestodwuletni, kąpał się w jeziorze. Odpłynął za daleko, zmęczył się i poszedł pod wodę. [388](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_164_259409/page/n1) [389](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_163_259408/page/n1)
+
+Obok pływał pastor Böttcher. Wyciągnął aktora na powierzchnię, ale tamten objął go tak mocno, że pastor nie mógł ruszyć ręką ani nogą. Zanurkował, żeby się uwolnić. Nie udało się. Utonęliby pewnie obaj, gdyby ratownik z kąpieliska nie podał im tyczki i nie wyciągnął ich z wody. [388](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_164_259409/page/n1)
+
+### Dzieci z Berlina
+
+Latem 1899 roku komitet z Berlina wysłał do małych miast uczniów, którzy potrzebowali odpoczynku. Część przyjechała do Człuchowa, część do Debrzna. Zostali cztery tygodnie. Przyjechali bladzi i zmęczeni. 7 sierpnia machali na pożegnanie opaleni i roześmiani. [398](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_185_259430/page/n4) W pobliskim Sępólnie byli to uczniowie żydowscy. [400](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_183_259428/page/n4) Czy w Człuchowie też, gazeta nie napisała.
+
+Jeden z chłopców narobił kłopotów. Panom Vandsburgerowi i Sommerfeldowi zginęło 150 marek. Chłopiec sam pokazał, gdzie w lasku zakopał część pieniędzy. Brakowało tylko około dwudziestu marek. [399](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n4)
+
+### Siedemdziesiąt cztery książki w jedną niedzielę
+
+Latem 1899 roku biblioteka ludowa w Człuchowie miała 260 książek. Wiele z nich podarowali panna Rochel i doktor Strowitzki. W jedną niedzielę ludzie wypożyczyli aż 74. [391](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_154_259399/page/n4)
+
+28 sierpnia 1899 roku minęło 150 lat od urodzin poety Goethego. Rzemieślnicy urządzili mu w Człuchowie wieczór. Śpiewał chór, mówili pastor Böttcher i powiatowy inspektor szkolny Lettau. Przyszło bardzo dużo ludzi. [392](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_205_259450/page/n4)
+
+5 listopada nauczyciele zaprosili mieszkańców na muzykę, wykład i taniec elfów. Przyszło ponad pięćset osób. Wielu odesłano od drzwi, bo zabrakło miejsc. Zebrano około siedemdziesięciu marek dla biblioteki ludowej. [393](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_263_259507/page/n4)
+
+### Dwa automobile z Paryża
+
+17 sierpnia 1899 roku pod wieczór wjechały do Człuchowa dwa samochody na benzynę. Jechały z Paryża do Petersburga. Tego dnia miały dotrzeć jeszcze do Starogardu, ale w jednym coś się zepsuło. Podróżni przenocowali w hotelu Kraga. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n2)
+
+Gazeta nie podała ich nazwisk. Byli to najpewniej dwaj Francuzi, Thévin i Houry, z żonami. Tego lata Automobilklub Francji wysłał ich do Petersburga. Mieli sprawdzić drogi, bo na 1900 rok planowano tam z Paryża wielki wyścig. [385](https://archive.org/details/la-vie-au-grand-air/047/page/n7) Na nagrody czekało 25 tysięcy franków. [386](https://motorracinghistory.com/automobile-club-de-france-la-locomotion-automobile-29-june-1899/)
+
+Po powrocie Thévin i Houry napisali, że taki wyścig jest niemożliwy. Klub odłożył go o dwa lata, żeby Rosjanie zdążyli zbudować drogi. Thévin dostał pamiątkową plakietę, a Houry i obie panie złote medale. [387](https://motorracinghistory.com/le-reglement-de-la-coupe-gordon-bennett-la-locomotion-automobile-26-october-1899/)
+
+### Królem strzelców został cesarz
+
+Człuchowskie bractwo strzeleckie co roku wybierało króla. Zostawał nim ten, kto najlepiej strzelił. W 1899 roku ktoś oddał strzał w imieniu Wilhelma II i wygrał. Napisano więc do cesarza. W sierpniu przyszła odpowiedź: Wilhelm przyjmuje tytuł. Order króla oddał temu, kto za niego strzelał. Bractwu podarował drugi, srebrny. [390](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4) Strzelcem był najpewniej budowniczy powiatowy Düran. W listopadzie na uroczystym zebraniu zarządca powiatu von Mach wręczył bractwu srebrny medal od cesarza, najpewniej ten sam. Bractwo dało go Düranowi. Mógł go nosić, dopóki był jego członkiem. [401](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_274_259518/page/n2)
+
+13 i 14 sierpnia bractwo urządziło strzelanie jubileuszowe. Przyjechali strzelcy z Chojnic, Przechlewa, Czarnego i Szczecinka. Najwięcej nagród zabrali goście z Chojnic. Düran wygrał serwis do kawy z niklu. [403](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n4)
+
+### Starosta głosował przeciw
+
+Doktor Kersten był landratem, czyli starostą, przez ponad jedenaście lat. Był też posłem do sejmu w Berlinie. Latem 1899 roku rząd chciał zbudować wielki kanał przez środek Niemiec. Kersten głosował przeciw. Na przełomie sierpnia i września stracił urząd, tak jak wielu innych starostów, którzy zagłosowali tak samo. [404](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4) [407](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_305_259551/page/n1)
+
+W powiecie go żałowano. Wydział powiatowy ogłosił w gazecie, że cały powiat bardzo ubolewa nad tą stratą. Napisał, że Kersten tak samo traktował biednych i bogatych. [402](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_218_259463/page/n4) Założył spółkę, która sprzedawała bydło rolników i miała już prawie tysiąc członków. [407](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_305_259551/page/n1) Na pożegnalny prezent zebrano 2500 marek. [405](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_250_259494/page/n4) Bez pracy nie został długo. 24 listopada rada Torunia wybrała go na pierwszego burmistrza. Dostał 29 głosów, a toruński burmistrz Stachowitz pięć. [406](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_278_259522/page/n1)
+
+### Cielę i pies
+
+Jesienią 1899 roku leśnikowi miejskiemu Schröderowi z zabudowań pod Człuchowem padły szczenięta suki myśliwskiej. Suka zaczęła chodzić do obory i karmić cielę. Robiła to przez cztery tygodnie. [408](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521/page/n4)
+
+### Telefon bez dworca
+
+W listopadzie 1899 roku działały już w Człuchowie telefony. Trwało to dłużej, niż planowano, bo kolej nie chciała podłączyć dworca. Mieszkańcy, którzy zamówili telefon, napisali więc do dyrekcji kolei w Gdańsku. Pomogło. Dworzec miał dostać telefon 1 kwietnia 1900 roku. [394](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_273_259517/page/n4)
+
+### Pożar w spichlerzu
+
+6 grudnia 1899 roku o wpół do dziesiątej wieczorem zapaliło się w spichlerzu kupca Lipskiego. Na górze handlarz Neumann trzymał zboże i paszę za 30 tysięcy marek. Na dole leżała mąka i towary Lipskiego. Spłonęły spichlerz, stajnia, trzy domy Lipskiego i dom na sąsiedniej działce, u kupca Weilego. Mieszkały w nim dwie rodziny rybaków o nazwisku Wegner. Z mieszkań zdążono wynieść prawie wszystko. Straty liczono na prawie sto tysięcy marek. Większość pokrywało ubezpieczenie. [409](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_289_259533/page/n4)
+
+### Biuro na głowie żony
+
+W sobotę 30 grudnia 1899 roku rano komornika Alexandra Berndta niespodziewanie aresztowano w jego mieszkaniu. Odwieziono go do więzienia w Chojnicach. Sąd w Człuchowie zabrał jego akta. [413](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513350/page/n1)
+
+W 1900 roku dostał cztery lata ciężkiego więzienia. Przyznał się, że od początku chciał przywłaszczyć pieniądze. Sąd popełnił jednak błąd: odczytano dokument, który podpisał niewłaściwy urzędnik. Dlatego Sąd Rzeszy uchylił wyrok. [414](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1)
+
+15 października 1900 roku sądzono go jeszcze raz. Teraz Berndt mówił co innego. Winny był tylko bałagan. Połowę roku musiał spędzać w kaszubskiej części swojego okręgu i ściągać tam koszty sądowe. Biurem kierowała wtedy żona. Zostawiał jej puste druki ze swoim podpisem. Bałagan w biurze naprawdę był okropny, to się potwierdziło. Przysięgli i tak uznali Berndta za winnego. Znowu dostał cztery lata. [414](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1)
+
+### Krzyż dla służącej
+
+Lisette Fischer służyła czterdzieści lat w jednym domu, u pani Döring. W marcu 1900 roku dostała za to od cesarzowej złoty krzyż honorowy. [410](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_059_260158/page/n8) W sierpniu cesarzowa przysłała też prezent paniom z towarzystwa dobroczynnego. Była to odbitka „Koncertu na flecie”, znanego obrazu Adolfa Menzla. [412](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_199_260875/page/n1)
+
+### Węgiel prosto z kopalni
+
+Człuchów miał w 1900 roku 3500 mieszkańców i 110 urzędników. Kupcy założyli związek i razem podnosili ceny. Było tu drożej niż w sąsiednich miastach. Urzędnicy też więc założyli związek. Poprosili kupców o niższe ceny, ale nic nie wskórali. [411](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
+
+W kwietniu postanowili więc kupować towary u jednego sklepikarza, który da im zniżkę. Węgiel chcieli zamawiać razem, prosto z kopalni. Pierwsze zamówienia na węgiel zebrano od razu. [411](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1)
+
+### Pierwszy wyjazd
+
+W nocy na 15 czerwca 1900 roku zapaliło się u rzeźnika Ewalda, najpewniej w pustej stajni. Ogień szybko przeskoczył na spichlerze i stajnie kupców Neumanna i Hirscha. Neumann handlował też końmi. Wszystkie zwierzęta wyprowadzono na czas. Spłonęło około siedmiu i pół tony zboża, mąki i otrąb. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
+
+Gazeta chwaliła nową straż pożarną i mieszkańców, którzy jej pomagali. Udało się ocalić domy przy rynku. Dla tej straży był to pierwszy pożar. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2) Straż z ochotników założono w Człuchowie już w 1889 roku. Co się z nią stało, nie wiemy.
+
+### Pytania do całego powiatu
+
+Latem 1900 roku nauczyciel głuchych dzieci, Wollermann, pisał książkę o powiecie człuchowskim. Kilka osób próbowało już wcześniej, ale nikt nie skończył. Wollermannowi pomagał landrat von Mach. Rozesłał do urzędów w miastach i na wsi długie listy pytań i kazał na nie odpowiedzieć. [396](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_207_260883/page/n8) Czy książka powstała, nie wiemy.
+
 ### Urodzeni w Człuchowie
 
 Bernhard Caminer i Felix Finder urodzili się w Człuchowie, w żydowskich rodzinach, w 1862 i 1863 roku. Obaj zdali maturę w Szczecinku i obaj zostali lekarzami. W 1907 roku Finder leczył we Wrocławiu, a Caminer w Elberfeld nad Wupperem. [311](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n52) [312](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n54)
@@ -786,7 +868,7 @@ O jego ojcu gazeta napisała w lutym 1907 roku. Burmistrz Klatt miał odejś�
 
 ### Gaz na świńskim targu
 
-W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano komisję, która miała pojechać do Złotowa i obejrzeć tamtejsze urządzenia. [376](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_287_259352/page/n1) Skończyło się jednak na gazie. W listopadzie 1900 roku miasto ogłosiło, że chce zbudować gazownię. Miała stanąć nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
+W grudniu 1898 roku Człuchów chciał mieć światło elektryczne. Wybrano komisję, która miała pojechać do Złotowa i obejrzeć tamtejsze urządzenia. [376](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_287_259352/page/n1) Skończyło się jednak na gazie. 5 września 1900 roku miasto podpisało umowę ze spółką z Berlina. Radnych namówił landrat von Mach. Lampy miały świecić już 1 grudnia. [397](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_210_260886/page/n4) W listopadzie 1900 roku miasto ogłosiło, że chce zbudować gazownię. Miała stanąć nad jeziorem, koło rzeźni, na placu zwanym *Schweinemarkt*, czyli świński targ. Lampy miał zasilać acetylen, gaz robiony z karbidu. [122](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=564) Berlińska spółka wymieniała potem Człuchów w reklamie wśród miast, w których taką gazownię zbudowała. [125](https://www.digitale-sammlungen.de/de/view/bsb12070147?page=225) Pół wieku wcześniej, według jednego opisu, w Człuchowie nie świeciła się na ulicy żadna lampa. [87](https://www.digitale-sammlungen.de/de/view/bsb11185903?page=7)
 
 ![Gaz na świńskim targu](assets/gaz1900.webp)
 
@@ -991,6 +1073,10 @@ Gazeta opisuje wypadek „żydowskiej kobiety z Człuchowa”. [160](https://ww
 W 1856 roku gmina postanowiła posyłać dzieci do szkoły miejskiej. [157](https://www.digitale-sammlungen.de/de/view/bsb00097216?page=132) W 1876 roku burmistrz szukał siódmego nauczyciela, wyznania mojżeszowego. Miasto płaciło 750 marek, a gmina żydowska dokładała 600 za lekcje religii. [164](https://www.digitale-sammlungen.de/de/view/bsb11327940?page=742) W wykazie z 1887 roku taki nauczyciel jest: Abraham Ascher, urodzony w 1849 roku. Czy przyjechał na to ogłoszenie, nie wiemy. Daty by się zgadzały. Ernst Ascher, syn nauczyciela z Człuchowa, urodził się w styczniu 1876 roku jeszcze w Jastrowiu. W 1894 roku zdał maturę w Chojnicach i wybrał medycynę. [305](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_001_217387/page/n36) Abraham Ascher pracował z ośmioma ewangelikami i katolikami, a dzieci było w szkole 540. Najstarszy z nauczycieli, Anton Bleske, skończył seminarium jeszcze w 1838 roku. [293](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
 Wyjeżdżali stąd też ludzie, którym się powiodło. N. L. Weile urodził się w Człuchowie w 1850 roku. W Berlinie w 1879 roku kupił ze wspólnikiem firmę i zrobił z niej dużą hurtownię części do pianin. [165](https://www.digitale-sammlungen.de/de/view/bsb00004267?page=178)
+
+### Cztery sale, cztery odmowy
+
+W styczniu 1900 roku zaczął objeżdżać powiat Bindewald, poseł do Reichstagu i antysemita. Zaczął od zebrania w [Debrznie](https://adamzorib.github.io/debrzno/). W Człuchowie chciał wynająć salę i dawał za nią dużo pieniędzy. Odmówili mu wszyscy czterej właściciele sal. Tak samo było w 1894 roku, kiedy antysemici pierwszy raz agitowali w powiecie przed wyborami uzupełniającymi. [416](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513426/page/n1)
 
 ### Rok 1900: kłamstwo
 
@@ -1452,7 +1538,35 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 IX 1898** — Pierwsze święto rowerzystów, w nocy włamania do kościoła i synagogi. [374](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n8) [375](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_215_259275/page/n4)
 
+**12 VII 1899** — Pastor Böttcher ratuje w jeziorze aktora. [388](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_164_259409/page/n1)
+
+**7 VIII 1899** — Berlińskie dzieci wracają z wakacji w Człuchowie. [398](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_185_259430/page/n4)
+
+**17 VIII 1899** — Dwa samochody z Paryża do Petersburga nocują w Człuchowie. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n2)
+
+**VIII 1899** — Cesarz przyjmuje tytuł króla strzelców. [390](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4)
+
+**IX 1899** — Starosta Kersten traci urząd, bo głosował przeciw kanałowi. [404](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4)
+
+**5 XI 1899** — Na wieczór dla biblioteki przychodzi ponad pięćset osób. [393](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_263_259507/page/n4)
+
+**XI 1899** — Działają telefony, ale dworzec nie ma swojego. [394](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_273_259517/page/n4)
+
+**6 XII 1899** — Pożar w spichlerzu kupca Lipskiego. [409](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_289_259533/page/n4)
+
+**30 XII 1899** — Komornik Berndt aresztowany rano we własnym mieszkaniu. [413](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513350/page/n1)
+
+**I 1900** — Czterej właściciele sal odmawiają antysemickiemu posłowi. [416](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513426/page/n1)
+
 **24 IV 1900** — Wybite szyby w synagodze. [180](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_097_260196/page/n1/mode/1up)
+
+**15 VI 1900** — Nowa straż gasi pierwszy pożar. [395](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2)
+
+**2 IX 1900** — Zjazd 250 dorosłych głuchych. [415](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_206_260882/page/n4)
+
+**5 IX 1900** — Umowa na oświetlenie miasta gazem. [397](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_210_260886/page/n4)
+
+**15 X 1900** — Drugi proces Berndta: cztery lata ciężkiego więzienia. [414](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1)
 
 **III 1901** — Max Tartara zmarł w więzieniu we Wronkach. [344](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_063_163635/page/n5)
 
@@ -2896,6 +3010,105 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 383. [„Der Gesellige”, Grudziądz, nr 75, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) · DE  
    Wiadomość z Człuchowa z 26 marca: zebranie w sprawie nowej kolei — Odczyt ze skanu · XII 2026
+
+384. [„Der Gesellige”, Grudziądz, nr 195, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n2) · DE  
+   Wiadomość z Człuchowa z 18 sierpnia: dwa wozy motorowe z Paryża — Odczyt ze skanu · XII 2026
+
+385. [„La Vie au Grand Air”, Paryż, nr 47, 6 sierpnia 1899](https://archive.org/details/la-vie-au-grand-air/047/page/n7) · FR  
+   Notatka o wyprawie Thévina i Houry’ego do Petersburga — Odczyt ze skanu · XII 2026
+
+386. [„La Locomotion Automobile”, Paryż, 29 czerwca 1899](https://motorracinghistory.com/automobile-club-de-france-la-locomotion-automobile-29-june-1899/) · FR  
+   Zebranie Automobilklubu Francji: nagroda i zadanie dla Thévina i Houry’ego — Przepisany tekst artykułu · XII 2026
+
+387. [„La Locomotion Automobile”, Paryż, 26 października 1899](https://motorracinghistory.com/le-reglement-de-la-coupe-gordon-bennett-la-locomotion-automobile-26-october-1899/) · FR  
+   Automobilklub Francji odkłada wyścig i nagradza podróżnych — Przepisany tekst artykułu · XII 2026
+
+388. [„Der Gesellige”, Grudziądz, nr 164, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_164_259409/page/n1) · DE  
+   Wiadomość z Człuchowa z 13 lipca: pastor Böttcher ratuje tonącego aktora — Odczyt ze skanu · XII 2026
+
+389. [„Der Gesellige”, Grudziądz, nr 163, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_163_259408/page/n1) · DE  
+   Wiadomość z Człuchowa z 12 lipca: pierwsza notatka o tonącym — Odczyt ze skanu · XII 2026
+
+390. [„Der Gesellige”, Grudziądz, nr 203, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4) · DE  
+   Wiadomość z Człuchowa z 28 sierpnia: cesarz przyjmuje tytuł króla strzelców — Odczyt ze skanu · XII 2026
+
+391. [„Der Gesellige”, Grudziądz, nr 154, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_154_259399/page/n4) · DE  
+   Wiadomość z Człuchowa z 2 lipca: biblioteka ludowa — Odczyt ze skanu · XII 2026
+
+392. [„Der Gesellige”, Grudziądz, nr 205, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_205_259450/page/n4) · DE  
+   Wiadomość z Człuchowa z 29 sierpnia: wieczór Goethego — Odczyt ze skanu · XII 2026
+
+393. [„Der Gesellige”, Grudziądz, nr 263, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_263_259507/page/n4) · DE  
+   Wiadomość z Człuchowa z 6 listopada: drugi wieczór dla mieszkańców — Odczyt ze skanu · XII 2026
+
+394. [„Der Gesellige”, Grudziądz, nr 273, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_273_259517/page/n4) · DE  
+   Wiadomość z Człuchowa z 17 listopada: telefony gotowe — Odczyt ze skanu · XII 2026
+
+395. [„Der Gesellige”, Grudziądz, nr 139, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_139_260246/page/n2) · DE  
+   Wiadomość z Człuchowa z 15 czerwca: pożar i nowa straż — Odczyt ze skanu · XII 2026
+
+396. [„Der Gesellige”, Grudziądz, nr 207, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_207_260883/page/n8) · DE  
+   Wiadomość z Człuchowa z 3 września: opis powiatu i budowa kolei — Odczyt ze skanu · XII 2026
+
+397. [„Der Gesellige”, Grudziądz, nr 210, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_210_260886/page/n4) · DE  
+   Wiadomość z Człuchowa z 6 września: umowa na oświetlenie — Odczyt ze skanu · XII 2026
+
+398. [„Der Gesellige”, Grudziądz, nr 185, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_185_259430/page/n4) · DE  
+   Wiadomość z Człuchowa z 7 sierpnia: berlińskie dzieci wracają do domu — Odczyt ze skanu · XII 2026
+
+399. [„Der Gesellige”, Grudziądz, nr 182, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n4) · DE  
+   Wiadomość z Człuchowa z 3 sierpnia: pieniądze zakopane w lasku — Odczyt ze skanu · XII 2026
+
+400. [„Der Gesellige”, Grudziądz, nr 183, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_183_259428/page/n4) · DE  
+   Wiadomość z Sępólna z 4 sierpnia: czterdziestu uczniów żydowskich z Berlina — Odczyt ze skanu · XII 2026
+
+401. [„Der Gesellige”, Grudziądz, nr 274, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_274_259518/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 listopada: medal od cesarza — Odczyt ze skanu · XII 2026
+
+402. [„Der Gesellige”, Grudziądz, nr 218, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_218_259463/page/n4) · DE  
+   Wiadomość z Człuchowa z 14 września: oświadczenie wydziału powiatowego — Odczyt ze skanu · XII 2026
+
+403. [„Der Gesellige”, Grudziądz, nr 192, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_192_259437/page/n4) · DE  
+   Wiadomość z Człuchowa z 15 sierpnia: strzelanie jubileuszowe — Odczyt ze skanu · XII 2026
+
+404. [„Der Gesellige”, Grudziądz, nr 207, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_207_259452/page/n4) · DE  
+   Wiadomość z Człuchowa z 2 września: landrat Kersten odwołany — Odczyt ze skanu · XII 2026
+
+405. [„Der Gesellige”, Grudziądz, nr 250, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_250_259494/page/n4) · DE  
+   Wiadomość z Człuchowa z 21 października: nowy zarządca powiatu i 2500 marek na prezent — Odczyt ze skanu · XII 2026
+
+406. [„Der Gesellige”, Grudziądz, nr 278, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_278_259522/page/n1) · DE  
+   Wiadomość z Torunia z 24 listopada: życiorys Kerstena, wybór na burmistrza — Odczyt ze skanu · XII 2026
+
+407. [„Der Gesellige”, Grudziądz, nr 305, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_305_259551/page/n1) · DE  
+   Wiadomość z Człuchowa z 28 grudnia: pożegnanie Kerstena — Odczyt ze skanu · XII 2026
+
+408. [„Der Gesellige”, Grudziądz, nr 277, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_277_259521/page/n4) · DE  
+   Wiadomość z Człuchowa z 23 listopada: suka karmi cielę — Odczyt ze skanu · XII 2026
+
+409. [„Der Gesellige”, Grudziądz, nr 289, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_289_259533/page/n4) · DE  
+   Wiadomość z Człuchowa z 7 grudnia: pożar u Lipskiego — Odczyt ze skanu · XII 2026
+
+410. [„Der Gesellige”, Grudziądz, nr 59, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_059_260158/page/n8) · DE  
+   Odznaczenie służącej Lisette Fischer, marzec 1900 — Odczyt ze skanu · XII 2026
+
+411. [„Der Gesellige”, Grudziądz, nr 85, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_085_260184/page/n1) · DE  
+   Wiadomość z Człuchowa z 9 kwietnia: związek urzędników przeciw drożyźnie — Odczyt ze skanu · XII 2026
+
+412. [„Der Gesellige”, Grudziądz, nr 199, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_199_260875/page/n1) · DE  
+   Wiadomość z Człuchowa z 24 sierpnia: prezent od cesarzowej — Odczyt ze skanu · XII 2026
+
+413. [„Thorner Zeitung”, 5 stycznia 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513350/page/n1) · DE  
+   Wiadomość z Człuchowa z 2 stycznia: aresztowanie komornika Berndta — Odczyt ze skanu · XII 2026
+
+414. [„Der Gesellige”, Grudziądz, nr 243, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_243_260921/page/n1) · DE  
+   Sprawozdanie z drugiego procesu komornika Alexandra Berndta, Chojnice, 15 października — Odczyt ze skanu · XII 2026
+
+415. [„Der Gesellige”, Grudziądz, nr 206, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_206_260882/page/n4) · DE  
+   Wiadomość z Człuchowa z 2 września: święto kościelne dorosłych głuchych — Odczyt ze skanu · XII 2026
+
+416. [„Thorner Zeitung”, 30 stycznia 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513426/page/n1) · DE  
+   Wiadomość z Człuchowa z 25 stycznia: poseł Bindewald nie dostaje sali — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
