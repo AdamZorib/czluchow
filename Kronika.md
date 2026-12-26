@@ -880,6 +880,14 @@ W grudniu 1892 roku gazeta napisała o wynalazku kupca Lewinskiego z Człuch
 
 Po polsku: bez ciemni. Wiadomość z 7 grudnia o wynalazku kupca Lewinskiego. [490](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_290_246050/page/n1)
 
+### Sklepy prowadzone przez kobiety
+
+Sąd w Człuchowie prowadził księgę firm. Są w niej także kobiety. W lutym 1890 roku firmę po Hermannie Bütowie wpisano na wdowę Idę. Tak postanowił w testamencie jej mąż. [703](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EFYIZWAMH4VQQLYOCKZK76HTYHQYVGPH?issuepage=22) W maju 1891 roku sąd wpisał firmę panny Jenny Michaelis. [704](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOJNHBBWEIOKELUIB4FSZXK7SY5NBLDX?issuepage=18)
+
+Były też sklepy sióstr albo krewnych. Mathilde i Emilie Hehlke były modniarkami, czyli szyły i ozdabiały kapelusze. Wpisano je 11 maja 1900 roku. [705](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K4OM4UVVFFVOI66AT6VGPIHPNKHX2RG4?issuepage=28) Panny Helene i Klara Wolfram sprzedawały galanterię, czyli drobne ozdoby i dodatki. Prowadziły sklep razem od 1892 roku, ale do księgi trafił dopiero w listopadzie 1905 roku. [702](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBBZCIELKGLDCZYCCINW4FAGKEK4XHCF?issuepage=25) W 1916 roku doszły siostry Gertrud i Marie von Domarus. Czym handlowały, ogłoszenie nie mówi. [706](https://www.deutsche-digitale-bibliothek.de/newspaper/item/35EXO4DXTA5IY3FVECZWVYBXGOJAALI6?issuepage=15)
+
+Firmę Wolfram wykreślono w styczniu 1914 roku, a siostry Hehlke w marcu 1927 roku. [707](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TPUQMUUTDXWY7MRUWBVHD2ZELOIY4Q4O?issuepage=22) [708](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J2QCCBZBYSQELCL5MYG5RIUNINBQMFHE?issuepage=28) Od listopada 1924 roku działał sklep Friedy i Erny Golz. W 1938 roku mieścił się przy Königsstraße 4. Można było w nim kupić bieliznę, wełnę, przybory do robótek i zabawki. [709](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17)
+
 ### Siedemdziesiąt kobiet
 
 W styczniu 1894 roku zebrało się w Człuchowie żydowskie towarzystwo kobiet. Należało do niego siedemdziesiąt członkiń. Powstało w lutym 1891 roku, żeby pomagać chorym i rodzinom, w których ktoś umarł. [382](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_046_245459/page/n2) Na czele stanęła pani Neumann, żona kupca. W zarządzie były też panie Selbiger, Hoffmann i Oppel, żony kupców, i żona nauczyciela Aschera. [369](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_013_246654/page/n4) Imion gazeta nie podała.
@@ -908,7 +916,7 @@ W 1894 roku miasto chciało też mieć szkołę dla nauczycieli. W lutym szko
 
 ### Browar, młyn i cygara
 
-Książka adresowa z około 1896 roku wymienia browar Rudolfa Leya, młyn z parowym tartakiem, odlewnię żelaza, trzy drukarnie, dwa wiatraki i fabrykę cygar. Były cztery hotele i gospody, bank i szkoła dla córek. [136](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=366) Mleczarnia ogłaszała się aż w Palatynacie, na drugim końcu Niemiec. Dziesięć funtów sera wysyłała pocztą za 2,75 marki. [137](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190) Browar przetrwał do końca wojny. W 1947 roku przejęło go polskie państwo. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) Z całego zakładu został tylko budynek przy ulicy. Dziś jest tam bank. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
+Książka adresowa z około 1896 roku wymienia browar Rudolfa Leya, młyn z parowym tartakiem, odlewnię żelaza, trzy drukarnie, dwa wiatraki i fabrykę cygar. Były cztery hotele i gospody, bank i szkoła dla córek. [136](https://www.digitale-sammlungen.de/de/view/bsb11815715?page=366) Mleczarnia ogłaszała się aż w Palatynacie, na drugim końcu Niemiec. Dziesięć funtów sera wysyłała pocztą za 2,75 marki. [137](https://www.digitale-sammlungen.de/de/view/bsb11517187?page=190) W 1902 roku browar dostał znak towarowy na piwo w butelkach: „Brauerei Rud. Ley, Schlochau Westpr.”. [754](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_201_164094/page/n5) Browar przetrwał do końca wojny. W 1947 roku przejęło go polskie państwo. [247](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n50/mode/1up) Z całego zakładu został tylko budynek przy ulicy. Dziś jest tam bank. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
 
 ![Buty dla koni i ser](assets/ser1895.webp)
 
@@ -1172,17 +1180,39 @@ Kilka dni później duża część nasypu znowu zapadła się w głąb. Gazeta 
 
 W 1901 roku mieszkańcy Człuchowa wybierali radnych. Głosowali w trzech klasach, a o klasie decydowały podatki. Spis wyborców leżał do wglądu w lipcu. 19 listopada, dwa dni przed wyborami, ktoś go zmienił. Wymazał kreskę zrobioną ołówkiem i jedenaście numerów niżej narysował nową, atramentem. W ten sposób jedenastu ludzi z trzeciej klasy znalazło się w drugiej. Było ich tam wcześniej pięćdziesięciu siedmiu. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528945/page/n1)
 
-Dzień przed wyborami spis podpisał burmistrz. Potem ktoś zaskarżył wybór dwóch radnych, Totzka i Bohla. W czerwcu 1902 roku sąd zbadał dowody i zarzuty się potwierdziły. Wyborcy i partie nie wiedzieli o zmianie. Gazeta napisała, że musiało to wpłynąć na wynik. Totzek był przewodniczącym rady. Jego sprawa straciła sens, bo od 1 lipca przenoszono go gdzie indziej i tracił miejsce w radzie. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528945/page/n1) Kto narysował nową kreskę, gazeta nie napisała. Wyroku nie znamy.
+Dzień przed wyborami spis podpisał burmistrz. Potem ktoś zaskarżył wybór dwóch radnych, Totzka i Bohla. W czerwcu 1902 roku sąd zbadał dowody i zarzuty się potwierdziły. Wyborcy i partie nie wiedzieli o zmianie. Gazeta napisała, że musiało to wpłynąć na wynik. Totzek był przewodniczącym rady. Na co dzień kierował w mieście państwową kasą. Przeciwnicy mówili, że urzędnik zależny od państwa nie zawsze może otwarcie bronić miasta. [747](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_114_163948/page/n4) Jego sprawa straciła sens, bo od 1 lipca przenoszono go gdzie indziej i tracił miejsce w radzie. [371](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528945/page/n1) Sam prosił o przeniesienie do Szczecinka. [747](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_114_163948/page/n4) Kto narysował nową kreskę, gazeta nie napisała. Wyroku nie znamy.
 
 ### Sikawki pompują z piwnic
 
 5 czerwca 1902 roku nad Człuchowem przez kilka godzin lało. Spadł też grad wielkości wiśni. Rury pod ulicami nie pomieściły wody i wlała się do piwnic. U kupców Haasego i R. Fleiga wypompowywano ją strażackimi sikawkami. Fleig oceniał szkodę na kilka tysięcy marek i chciał, żeby zapłaciło miasto. [372](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1) Czy zapłaciło, nie wiemy.
 
+### Gwoździe do sztandaru
+
+21 i 22 czerwca 1902 roku Człuchów był odświętnie udekorowany. Zjazd miał tu związek towarzystw gimnastycznych z Chojnic, Tucholi, [Debrzna](https://adamzorib.github.io/debrzno/), [Czarnego](https://adamzorib.github.io/czarne/miasto/) i Człuchowa. Był to jego dziewiętnasty zjazd. Człuchowskie towarzystwo obchodziło przy okazji dwudzieste piąte urodziny. [746](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_146_163997/page/n4)
+
+![Dziewiętnasty zjazd](assets/u_turnzjazd1902.webp)
+
+Początek wiadomości z Człuchowa o zjeździe gimnastyków 21 i 22 czerwca 1902 roku. [746](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_146_163997/page/n4)
+
+W niedzielę wcześnie rano w bukowym lasku zaczęły się zawody. Wystartowało 27 gimnastyków. Najważniejsza chwila święta była przy pomniku wojennym. Towarzystwem kierował adwokat Mogk. Jego żona napisała na ten dzień wiersz. Kiedy go odczytano, dziewczęta podały wstęgę do sztandaru, dar kobiet z towarzystwa. Prezesi związku i innych towarzystw dali ozdobne gwoździe. Jeden gwóźdź przysłał z Berlina G. Wolffrom, dawny członek. [746](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_146_163997/page/n4)
+
+Najstarszym członkiem był właściciel browaru Ley. Dostał dyplom. Potem w lasku był obiad, koncert, pokazy, fajerwerki i tańce. [746](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_146_163997/page/n4) Kto wygrał zawody, gazeta nie podała. O zjeździe z 1911 roku pisze [kronika Debrzna](https://adamzorib.github.io/debrzno/#zjazd1911).
+
 ### Druga linia
 
-1 września 1902 roku ruszył pierwszy kawałek nowej kolei. Tor prowadził z Człuchowa przez [Kiełpin](https://adamzorib.github.io/kielpin/) i [Polnicę](https://adamzorib.github.io/polnica/) do Ciecholew. Miał ponad siedemnaście kilometrów. Na razie wożono nim tylko towary, całymi wagonami. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
+1 września 1902 roku ruszył pierwszy kawałek nowej kolei. Szyny zaczęto układać 9 czerwca. [748](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_138_163987/page/n4) Tor prowadził z Człuchowa przez [Kiełpin](https://adamzorib.github.io/kielpin/) i [Polnicę](https://adamzorib.github.io/polnica/) do Ciecholew. Miał ponad siedemnaście kilometrów. Na razie wożono nim tylko towary, całymi wagonami. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
 
-Od 1 listopada miały jeździć też pociągi z podróżnymi, już na całej linii, przez [Przechlewo](https://adamzorib.github.io/przechlewo/#kolej) aż do Słosinka. [699](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [700](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J5TVGHWHLUS5AHXRNA55NL6ZXWGAG7K7?issuepage=1) Sześć lat wcześniej komisja chciała zacząć tę linię w Brzeźnie, a nie w Człuchowie. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
+Od 1 listopada jeździły też pociągi z podróżnymi, już na całej linii, przez [Przechlewo](https://adamzorib.github.io/przechlewo/#kolej) aż do Słosinka. [699](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [700](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J5TVGHWHLUS5AHXRNA55NL6ZXWGAG7K7?issuepage=1) [750](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Sześć lat wcześniej komisja chciała zacząć tę linię w Brzeźnie, a nie w Człuchowie. [384](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
+
+26 listopada w mieście był uroczysty obiad na otwarcie kolei. Przyjechali prezesi dwóch rejencji, von Jagow z Kwidzyna i von Tepper-Laski z Koszalina, i pierwszy burmistrz Torunia, doktor Kersten. [749](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_282_164249/page/n4)
+
+### Sztuka bez pozwolenia
+
+Latem 1902 roku Konrad Niedt prowadził w Chojnicach letni teatr. Raz przyjechał z nim do Człuchowa i pokazał sztukę „Flachsmann als Erzieher”, po polsku „Wychowawca Flachsmann”. Nie kupił prawa do jej wystawienia. 22 grudnia sąd w Chojnicach ukarał go za to grzywną. Miał zapłacić dwadzieścia marek albo iść na cztery dni do więzienia. [752](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_302_164289/page/n4)
+
+![Dwadzieścia marek kary](assets/u_flachsmann1902.webp)
+
+Wiadomość z Chojnic z 22 grudnia o karze dla dyrektora teatru. Pokazał w Człuchowie sztukę, do której nie miał prawa. [752](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_302_164289/page/n4)
 
 ### Nagroda za sprawców
 
@@ -1210,7 +1240,7 @@ W piątek 4 sierpnia o wpół do dziesiątej rano zapaliło się przy Langestr
 
 ### Dom towarowy przy rynku
 
-W 1892 roku hotelarz Janke postawił obok swojego hotelu budynek dla poczty. Pracowało w nim około trzydziestu osób. Poczta jest tam do dziś. Z tego samego roku jest szkoła miejska przy ulicy Szczecińskiej, z ozdobami z ceramiki i aulą pod drewnianym stropem. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Kamień węgielny położono uroczyście 24 czerwca 1891 roku. Uczniowie słuchali przemówień, a rektor Nauck kazał im podziękować miastu pilnością, dobrym zachowaniem i okrzykiem „niech żyje”. [380](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1)
+W 1892 roku hotelarz Janke postawił obok swojego hotelu budynek dla poczty. Pracowało w nim około trzydziestu osób. Poczta jest tam do dziś. W maju 1902 roku gazeta podała, że budynek kupiła od hotelarza państwowa poczta. Zapłaciła 57 500 marek. [753](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_125_163967/page/n4) Z 1892 roku jest też szkoła miejska przy ulicy Szczecińskiej, z ozdobami z ceramiki i aulą pod drewnianym stropem. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Kamień węgielny położono uroczyście 24 czerwca 1891 roku. Uczniowie słuchali przemówień, a rektor Nauck kazał im podziękować miastu pilnością, dobrym zachowaniem i okrzykiem „niech żyje”. [380](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_146_245594/page/n1)
 
 W 1905 roku naprzeciwko kościoła stanął „Kaufhaus”, dom towarowy żydowskiego przedsiębiorcy Lewina Soldina. Ma wykusz, a na najwyższym piętrze półokrągłe okna. W 1945 roku przejęła go Spółdzielnia Spożywców „Odrodzenie”. W domu przy Królewskiej 13 wciąż są sklepy i mieszkania. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf) Co stało się z samym Lewinem Soldinem, nie wiemy.
 
@@ -1311,6 +1341,12 @@ Jesienią 1910 roku wielu ludzi w Człuchowie zachorowało na tyfus. W paźdz
 1 listopada 1910 roku wieczorem ewangelicy poświęcili w Człuchowie nowy dom gminny. Zrobił to superintendent Barkowski z [Debrzna](https://adamzorib.github.io/debrzno/). Miały tam być lekcje przed konfirmacją, spotkania młodzieży i wieczory dla rodzin. [481](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5)
 
 Dom zbudował za własne pieniądze pastor Böttcher. Gminie wynajął go tanio. [481](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5) To najpewniej ten sam pastor, który w 1899 roku ratował w jeziorze aktora. [389](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_164_259409/page/n1) Gdzie stał ten dom, gazeta nie napisała.
+
+### Trzydziestu na dwustu
+
+Na początku grudnia 1910 roku, w czwartek, w Człuchowie zwołał zebranie Bauernbund, związek chłopów. Przemawiał jego przywódca, Wachhorst de Wente. Zwolenników przyszło około trzydziestu. Przeciwników było ponad dwustu. Byli to konserwatyści i ludzie z konkurencyjnego Związku Rolników, po niemiecku Bund der Landwirte. [745](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
+
+Wiemy o tym z gazety, która stała po stronie przeciwników. Narzekała, że mówca opowiadał „nieskończenie długo”, nawet o związku gimnastyków i śpiewaków z lat 1848–1860. O celach swojego związku miał nie powiedzieć ani słowa. Potem każdy mógł mówić najwyżej dziesięć minut. Ostro sprzeciwili się mu między innymi Schneider z [Kołdowa](https://adamzorib.github.io/koldowo/), Scheunemann z [Dąbrowy](https://adamzorib.github.io/dabrowa/), Weise z [Prusinowa](https://adamzorib.github.io/prusinowo/#weise) i Janke z [Bukowa](https://adamzorib.github.io/bukowo/). Janke skończył okrzykiem na cześć Związku Rolników, a sala zawołała razem z nim. Zebranie zamknął sam Wachhorst de Wente, okrzykiem na cześć ojczyzny. [745](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
 
 ### Strzemiona pod paleniskiem
 
@@ -1446,6 +1482,8 @@ Głos zabrał Kirstein z Człuchowa. Przyznał, że obok dobrych komisji są te
 
 W styczniu 1913 roku pisano, że Kirstein z magistratu przeniósł się do Wąbrzeźna. [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Czy w Kwidzynie mówił ten sam człowiek, nie wiemy. Nie wiemy też, czy cechy odzyskały prawo do egzaminów.
 
+Krawcy spróbowali potem działać razem w inny sposób. W lipcu 1916 roku, w środku wojny, założyli spółdzielnię. Mieli wspólnie kupować materiały i narzędzia i wspólnie przyjmować zamówienia. Na czele stanął mistrz Johannes Martin Rahmel. [714](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYWQMYL7BARU3J4QYBBLNFX55LGEMMWJ?issuepage=17) 16 lipca 1920 roku członkowie ją rozwiązali. [715](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DDK57O6QL6KGGVSW3JHXN3AXBDMNATTI?issuepage=27) Dlaczego, nie wiemy.
+
 ### Czterdziestu uczniów
 
 Zimowa szkoła rolnicza działała dalej. Od 1890 roku kierował nią Scheringer. Zmarł 19 grudnia 1911 roku. [463](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n5) 26 marca 1912 roku wspomniano go w Gdańsku na zebraniu izby rolniczej. Wszyscy wstali, żeby uczcić jego pamięć. [443](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_074_166559/page/n1) 23 października 1913 roku zaczął się nowy kurs. Przyszło na niego czterdziestu uczniów. [442](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
@@ -1457,6 +1495,14 @@ W 1914 roku telefon numer 1 miał browar Leya w Kołdowie, wtedy jeszcze osob
 ![Kto miał telefon](assets/telefony1914.webp)
 
 Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [115](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n246/mode/1up)
+
+### Kupiec Fleig i cudze długi
+
+W maju 1911 roku sąd ogłosił upadłość blacharza Roberta Adeberga. Jego majątkiem miał się zająć kupiec Rudolf Fleig. [710](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IGEOWBWD5IKHNZK6W5TGHFS5SATDLL6?issuepage=28) Taki zarządca sprzedawał, co się dało, i dzielił pieniądze między ludzi, którzy czekali na zwrot długu. To najpewniej ten sam Fleig, któremu w 1902 roku ulewa zalała piwnicę. [372](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528936/page/n1)
+
+4 lipca 1914 roku o jedenastej sąd ogłosił upadłość samego Fleiga. Wykazał przed sądem, że nie może płacić. Zarządcą został Mogk, najpewniej ten prawnik, który prowadził radę miejską. [711](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WWZALG3I4SNP7PBU22KCJQLR3MAFSSB4?issuepage=29) [449](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_007_168253/page/n8) Cztery tygodnie później zaczęła się wojna. Sprawa ją przetrwała. Jeszcze w gazecie z 30 listopada 1918 roku sąd wyznaczał termin dla tych, którzy zgłosili się po pieniądze za późno. [712](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR5HKIBL2A2NNIBADGSZPWUF6YSL2QDE?issuepage=20)
+
+W maju 1921 roku firmę w Człuchowie wpisała Minna Fleig. [713](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) Czy była jego żoną, nie wiemy. Firmę Rudolfa wykreślono 25 kwietnia 1927 roku. [708](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J2QCCBZBYSQELCL5MYG5RIUNINBQMFHE?issuepage=28)
 
 ### Wojna z daleka
 
@@ -1542,6 +1588,28 @@ Pierwszy projekt odrzucono w Berlinie. Budowa ruszyła w kwietniu 1926 roku, 
 
 W lasku koło zamku zbudowano po wojnie kąpielisko i boisko. Kąpielisko nazwano „Grenzmarkbad”, od nowej prowincji na granicy. [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) Na mapie z 1935 roku jest i jedno, i drugie, a obok strzelnica. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) W 1927 roku do szkoły miejskiej chodziło 467 dzieci: 262 ewangelickie, 197 katolickich i 8 żydowskich. [114](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
+### Kopalnie „Irma” i „Frieda”
+
+5 marca 1922 roku kupcy z Człuchowa, [Czarnego](https://adamzorib.github.io/czarne/miasto/), Polanowa i okolic Berlina założyli spółkę górniczą. Nazywała się „Norddeutsche Bergbau-Aktiengesellschaft”, a siedzibę miała w Polanowie na Pomorzu. Chciała kupić albo wydzierżawić złoża węgla brunatnego, przede wszystkim kopalnie „Irma” i „Frieda”. Gdzie leżały, ogłoszenie nie mówi. Węgiel miano wydobywać i prasować w brykiety. Kapitał wynosił milion marek. [701](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19)
+
+Wśród założycieli był Julius Neumann z Człuchowa. Zasiadł w radzie nadzorczej razem z Josefem Landshutem, też z Człuchowa. Rok później obaj zakładali [spółkę z tartakiem](https://adamzorib.github.io/gledowo/#neumann1923). [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PLTX62JPOAWW4SSGERBH65YYO6OLDYC?issuepage=23) Spółkę górniczą zakładał też Helmuth Blumenthal, właściciel [firmy z Kołdowa](https://adamzorib.github.io/koldowo/#tonwerke1905). [701](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19)
+
+W kwietniu 1923 roku kapitał podniesiono do 51 milionów marek. [716](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B52MQY5PU7QYPBLQNXM76TB6PHNYHABR?issuepage=31) Ta suma mówi niewiele. Trwała inflacja i pieniądze traciły wartość z dnia na dzień. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462) 9 grudnia 1924 roku spółkę rozwiązano. Mieli ją zamknąć Josef Landshut i Paul Blumenthal z Czarnego. [717](https://www.deutsche-digitale-bibliothek.de/newspaper/item/INVCNS4EAR7NFGGR755NF76IWB7ZJ3F6?issuepage=31) W lutym 1927 roku sąd w Polanowie zapowiedział, że skreśli ją z księgi, bo firma już nie istnieje. [718](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGYCZR6GFZH45WJQEMHBFL7GC7EKUTSB?issuepage=23) Czy wydobyła choć trochę węgla, nie wiemy.
+
+### Dom dla optantów
+
+Po wojnie zmieniła się granica i część Niemców mieszkała teraz w Polsce. Mogli wybrać niemieckie obywatelstwo. Takich ludzi nazywano optantami. 30 sierpnia 1924 roku Polska i Niemcy podpisały w Wiedniu umowę. Polska mogła żądać, żeby optanci wyjechali. Niemcy mogły żądać tego samego od Polaków, którzy mieszkali w Niemczech i wybrali Polskę. [722](https://ejournals.eu/czasopismo/studia-historica-gedanensia/artykul/przymusowy-wyjazd-z-polski-optantow-niemieckich-w-1925-roku)
+
+Polska zażądała wyjazdu. Najpierw mieli wyjechać ci, którzy nie mieli ziemi. Według niemieckiej gazety do 1 sierpnia 1925 roku musiało to zrobić 20 tysięcy ludzi. [719](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDSU5IPNXNEQV3QI2W7CHOU2EQG5EVPA?issuepage=2) Wielu trafiło najpierw do obozu w Pile. 30 lipca było w nim ponad 6 tysięcy osób. [722](https://ejournals.eu/czasopismo/studia-historica-gedanensia/artykul/przymusowy-wyjazd-z-polski-optantow-niemieckich-w-1925-roku)
+
+Także w Człuchowie budowano dla nich dom. Zaczął go w 1925 roku przedsiębiorca Hermann Pflaum, ale nie skończył. 5 listopada o piątej po południu sąd ogłosił jego upadłość. [720](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LEXS4DWRNUVMC2L6IJ4CEUE3SWG5ZRZ6?issuepage=22) [721](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2K7RJDNGBBHYXKDAJ55SWHEISGLGQSFS?issuepage=27) Pod koniec maja 1926 roku ludzie, którym był winien pieniądze, mieli zdecydować, co dalej z budową. Drugi dom Pflauma stał przy szosie do [Dębnicy](https://adamzorib.github.io/debnica/). Zarządca uważał, że przez długi zapisane na tym domu inni nie dostaną z niego ani grosza. [721](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2K7RJDNGBBHYXKDAJ55SWHEISGLGQSFS?issuepage=27)
+
+![Niedokończony dom](assets/u_optryc1926.webp)
+
+Początek ogłoszenia sądu. Punkt pierwszy zebrania to dom dla optantów, zaczęty rok wcześniej i niedokończony. [721](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2K7RJDNGBBHYXKDAJ55SWHEISGLGQSFS?issuepage=27)
+
+Sprawę zamknięto dopiero w październiku 1935 roku. Sąd nie wiedział już, gdzie Pflaum mieszka. [723](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3RCPQT764FUDRTXJVUK5GMZ6VCGO6FRX?issuepage=16) Czy dom dla optantów dokończono i gdzie stał, nie wiemy.
+
 ### Dom towarowy Rosendorffa
 
 W październiku 1922 roku sąd wpisał do rejestru firmę kupca Alexandra Rosendorffa. [612](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UH5NT5RPRXNNWRASLSCPBLOQ5O47M6CI?issuepage=23) Od maja 1925 roku nazywała się „Kaufhaus Alexander Rosendorff”. „Kaufhaus” to dom towarowy. [613](https://www.deutsche-digitale-bibliothek.de/newspaper/item/46QKW4OIN4ELWWUWOG7TAIGYYDKOLPIX?issuepage=25) W którym domu był ten sklep, nie wiemy.
@@ -1549,6 +1617,16 @@ W październiku 1922 roku sąd wpisał do rejestru firmę kupca Alexandra Rose
 25 stycznia 1926 roku, o szóstej wieczorem, sąd ogłosił jego upadłość. Majątkiem miał się zająć Alex Soldin, współwłaściciel firmy Lewin Soldin. [614](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YK6HFIBVHHC7CX3F5LJCZRJBHIANE7SR?issuepage=24) [603](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YIIHZMLQGQSHFMF4XBS72QBDSJ6F7RRF?issuepage=34) W czerwcu przyjęto układ z wierzycielami, a 29 lipca sąd zamknął sprawę. [615](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W4PNALUP76LJDCVKI6O4KYHAMQIL6AGX?issuepage=18) Sześć lat później, w kwietniu 1932 roku, Rosendorff znowu musiał szukać układu. [616](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OKKSOZXS3WLQZRYBSG7X7KWDV2CKEBKP?issuepage=20)
 
 25 listopada 1937 roku sąd wykreślił firmę z rejestru. Tej jesieni zniknęło z niego siedem firm. Przyczyny ogłoszenie nie podaje. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) Czy Fritz Rosendorff, wspólnik Soldinów, był krewnym Alexandra, też nie wiemy.
+
+### Dwie spółdzielnie i bank
+
+W listopadzie 1920 roku rolnicy założyli w Człuchowie spółdzielnię. Miała kupować dla nich to, czego potrzebowali, i sprzedawać ich plony. Dyrektorem był Walter Keferstein z Lisewa, a jego zastępcą Wilhelm Wendt z [Ględowa](https://adamzorib.github.io/gledowo/). [724](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31) W marcu 1921 roku powstała druga spółdzielnia, handlowa. Przewodniczył jej Werner Ammelt z [Polniczki](https://adamzorib.github.io/polnica/#ammelt1926), a oddział miała w [Debrznie](https://adamzorib.github.io/debrzno/). [728](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) To najpewniej ona upadła pierwsza, 2 września 1926 roku. Nazywała się już „Raiffeisen”. [729](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) Spółdzielnię rolników już zamykano, gdy 6 lutego 1928 roku sąd ogłosił jej upadłość. [725](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19) 14 maja 1929 roku upadł też bank spółdzielczy „Grenzmärkischer Bankverein”. [731](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=28)
+
+Keferstein zmarł w sierpniu 1928 roku. Spółdzielnia czekała na 40 tysięcy marek z jego majątku. Okazało się, że zostawił więcej długów niż pieniędzy. 18 marca 1929 roku sąd ogłosił więc upadłość tego spadku. [727](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21)
+
+Zamykanie tych spraw trwało latami. We wrześniu 1931 roku spółdzielnia rolników miała jeszcze do oddania 597 526 marek. Dokładnie tyle było w kasie. „Wierzyciele zostaną zaspokojeni w całości”, ogłosił zarządca Bruno Arndt. [726](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K47EOZ7DDBTV2JD47OV6V7BEWMPITQBT?issuepage=13) W kwietniu 1932 roku także „Raiffeisen” miał tyle pieniędzy, ile długów: 377 478 marek. [730](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ILYE7YMVUB4U5LRDDMRSOB2ZUPJAMCXG?issuepage=17) Kto te pieniądze wpłacił, ogłoszenia nie mówią.
+
+Sprawę banku zamknięto 8 grudnia 1931 roku. [732](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCBJSXC4KBRZCBJC44EFM2RSJDGB332D?issuepage=15) Ile odzyskali ludzie, którzy trzymali w nim pieniądze, nie wiemy.
 
 ### Czarna lista
 
@@ -1861,6 +1939,18 @@ W takich listach są ludzie urodzeni w Człuchowie. W grudniu 1938 roku był
 Przy nazwiskach z lat wojny stoją dopisane imiona „Israel” i „Sara”. Od stycznia 1939 roku Żydzi musieli ich używać. [545](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) Neumannowie, Leibholzowie, Dobrinowie i Eisenstädtowie są też w innych rozdziałach tej kroniki. Kto był z kim spokrewniony, nie wiemy. Dokąd ci ludzie wyjechali i czy przeżyli, z gazety też się nie dowiemy.
 
 W sierpniu 1943 roku gestapo ogłosiło, że zabiera majątek, który zostawiło pięć osób. Jedną z nich była Hanna Jahn z domu Ries, urodzona w Człuchowie 7 października 1860 roku. Wcześniej mieszkała w Berlinie. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) Na te same przepisy powoływano się, gdy zabierano majątek Żydom czekającym na wywózkę do getta w Terezinie. [544](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Co stało się z Hanną Jahn, nie wiemy.
+
+### Firmy znikają z księgi sądu
+
+W lutym 1906 roku sąd wpisał do księgi dom towarowy Willy’ego Leibholza, następcy Bernharda Bauma. [738](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V3BBREYVF6GCXUBY3AT2F6BWEG43YMKW?issuepage=31) 17 stycznia 1935 roku firmę wykreślono z księgi. [739](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2RH2LB5F5XLEXFNQTSL4MRMNYIO7GFO?issuepage=16) To najpewniej ten Willi Leibholz, któremu w 1938 roku odebrano obywatelstwo. [536](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FKP4JHS47B2JLSF3NW5SCQA3FLA4Z5UH?issuepage=1)
+
+Firma „J. Arndt” działała co najmniej od 1882 roku. Ojciec przekazał ją wtedy synowi Salomonowi. [733](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FEZIS7XKTWU65SOWGUD3ACDRNL4334?issuepage=18) Od 1929 roku miał ją Arthur Igler. [734](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGZ7HSFUZRRIYVPHQAEIE4SLO4VY65Z4?issuepage=17) W grudniu 1937 roku sąd nie wiedział już, gdzie Igler mieszka. Dał mu trzy miesiące na sprzeciw. [735](https://www.deutsche-digitale-bibliothek.de/newspaper/item/47WEQKG4TVDQWH4P6AETTZ7ZKSDH476D?issuepage=22) Firmę wykreślono 1 czerwca 1938 roku, razem z firmą „Louis Groß”. [736](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) Tę w 1911 roku prowadziła wdowa Pauline Groß, a od 1914 roku Alex Neumann. [737](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C3VA653XJZGEDIAJGFQ4BGNSHUURJE7B?issuepage=27) [707](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TPUQMUUTDXWY7MRUWBVHD2ZELOIY4Q4O?issuepage=22) Alex Neumann jest na liście z marca 1939 roku, na której są ludzie pozbawieni obywatelstwa. [537](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NB7JZ2DOGCG62IYYBPHKRYP5MWTIJHOH?issuepage=1) To najpewniej ten sam człowiek. Kupiec Louis Groß był też ojcem czworga rodzeństwa, które wywieziono do Rygi i Auschwitz i zamordowano. [671](https://www.stolpersteine-berlin.de/de/biografie/4829) [672](https://www.stolpersteine-berlin.de/de/schonhauser-allee/174/ernestine-jellinek) Czy to jego firma, nie wiemy.
+
+Firmę kupca Benna Herzoga sąd wpisał do księgi 1 grudnia 1898 roku. [740](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J4BIN32TX6ZYRUD6IJF4AAEGIH5ZKG44?issuepage=28) W grudniu 1937 roku Herzog już nie żył. Do firmy weszła wdowa Jenny, z domu Bernhard. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) W kwietniu 1939 roku gazeta podała, że firmę wykreślono. [741](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R3J7CY535XZJG3L5GNF5GDUBKFYE4DOJ?issuepage=23) Co się stało z Jenny Herzog i z Arthurem Iglerem, nie wiemy. Ogłoszenia nie mówią, czy byli Żydami ani dlaczego te firmy zniknęły.
+
+W tamtych latach naziści zmuszali Żydów do sprzedawania i zamykania firm. [610](https://de.wikipedia.org/wiki/Arisierung) Firma „A. Freundlich” wygasła 26 listopada 1937 roku. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) To najpewniej sklep Maxa Freundlicha, który założył jego ojciec Alexander. Po 1933 roku sklep bojkotowano, a w 1937 roku Max musiał go sprzedać. [676](https://www.stolpersteine-berlin.de/de/biografie/154) Rok później, w listopadzie 1938 roku, zniszczono w mieście żydowskie sklepy i podpalono synagogę. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+
+Hermann Freundlich, najpewniej brat Maxa i radny z 1913 roku, stracił firmę wcześniej. 26 marca 1932 roku, jeszcze przed rządami Hitlera, sąd ogłosił jej upadłość. [742](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KQSBCCYPEUN63GTEA4AVJJ5RJRGS4GY3?issuepage=18) Pięć lat później zarządca miał 20 tysięcy marek na ponad 311 tysięcy marek długu. [743](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QODQ37ETVLTW6UAFAKMMYJO2KYLHZSYH?issuepage=24) Osobno rozliczano majątek samego Hermanna. W styczniu 1938 roku zostały z niego do podziału 2084 marki, a dług wynosił ponad 238 tysięcy. [744](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EFNY2Q6VT2RQCO4H4DNQBG2LDE2L7FZE?issuepage=16) Co się z nim potem stało, nie wiemy.
 
 ### Przez Piłę i Poznań
 
@@ -2300,6 +2390,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 XII 1889** — Ochotnicza straż pożarna. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251)
 
+**II 1890** — Firmę po Hermannie Bütowie przejmuje wdowa Ida. [703](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EFYIZWAMH4VQQLYOCKZK76HTYHQYVGPH?issuepage=22)
+
 **20 VII 1890** — Letnie święto człuchowskich cechów w lasku. [553](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_170_232213/page/n4)
 
 **VII 1890** — Miasto postanawia kupić trzy działki pod nową szkołę. [554](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1)
@@ -2428,7 +2520,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1902** — Znajduje się zaginiona służąca. Żydów fałszywie oskarżano o jej śmierć. [354](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528852/page/n1)
 
+**21–22 VI 1902** — Zjazd gimnastyków i dwadzieścia pięć lat miejscowego towarzystwa. [746](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_146_163997/page/n4)
+
 **1 IX 1902** — Rusza kolej z Człuchowa do Ciecholew, na razie dla towarów. [698](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DEXKFUPNQDPFULJ6ON5SNHBAUOV24LMN?issuepage=1)
+
+**1 XI 1902** — Otwarcie ostatniego odcinka kolei przez Przechlewo. Rusza ruch pasażerów. [751](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) [750](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
+
+**22 XII 1902** — Wyrok za sztukę wystawioną bez pozwolenia. [752](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_302_164289/page/n4)
 
 **31 V 1903** — W nocy ktoś niszczy drzewa i krzewy. Landrat daje sto marek nagrody. [657](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_130_164317/page/n4)
 
@@ -2461,6 +2559,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1910** — Tyfus w mieście. Gazeta wskazuje na wodę z jeziora. [480](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_238_165375/page/n5)
 
 **1 XI 1910** — Poświęcenie domu gminnego ewangelików. [481](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_261_165399/page/n5)
+
+**XII 1910** — Zebranie związku chłopów. Przeciwników jest więcej niż zwolenników. [745](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
 
 **I 1911** — Gazeta pisze o starej broni spod paleniska. [453](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
 
@@ -2506,6 +2606,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 X 1913** — Szkoła zimowa zaczyna kurs, uczniów jest czterdziestu. [442](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
 
+**4 VII 1914** — Upadłość kupca Rudolfa Fleiga. [711](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WWZALG3I4SNP7PBU22KCJQLR3MAFSSB4?issuepage=29)
+
 **VIII 1914** — Fabrykant Fiehn umiera po wypadku. Rozwoził rozkazy mobilizacyjne. [438](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
 
 **20 II 1915** — Wykłady dla rolników w gospodzie Jahnkego. [451](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1)
@@ -2513,6 +2615,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1915** — Niemiecka gazeta odpowiada na skargę sióstr szpitalnych trzymanych w Człuchowie. [598](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VTY5RKMVA7KMVAWDOYUKOYJKYR7XJZMM?issuepage=2)
 
 **XI 1915** — Stulecie szkoły miejskiej. [334](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
+
+**5 VII 1916** — Krawcy zakładają spółdzielnię. [714](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYWQMYL7BARU3J4QYBBLNFX55LGEMMWJ?issuepage=17)
 
 **31 I 1919** — Gazeta drukuje rachunek na 842 marki. Tydzień później hotelarz prostuje: było 60 marek i 20 fenigów. [491](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4D2XWLSRCWFZ63S7B35U5CS7L5RRJD4K?issuepage=5) [492](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DYGWY4TYC4NT63MTSRWAETFIJ4BTBUV?issuepage=6)
 
@@ -2522,11 +2626,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 X 1920** — Doktor Heidsieck, pełniący obowiązki landrata, ginie w wyścigu konnym. [499](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7CGLQNJK37DQZEKBVTFIVXNBMXYZYSO6?issuepage=3) [501](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCEJEZQ3NT2STV6S7TKS6LZYT7DZUA33?issuepage=3)
 
+**5 III 1922** — Kupcy z Człuchowa i Czarnego zakładają spółkę, która ma wydobywać węgiel. [701](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19)
+
 **1923** — Kołdowo częścią miasta. [149](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+
+**5 XI 1925** — Upadłość przedsiębiorcy Pflauma. Dom dla optantów stoi niedokończony. [720](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LEXS4DWRNUVMC2L6IJ4CEUE3SWG5ZRZ6?issuepage=22) [721](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2K7RJDNGBBHYXKDAJ55SWHEISGLGQSFS?issuepage=27)
 
 **25 I 1926** — Upadłość domu towarowego Rosendorffa. W lipcu sąd zamyka sprawę. [614](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YK6HFIBVHHC7CX3F5LJCZRJBHIANE7SR?issuepage=24) [615](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W4PNALUP76LJDCVKI6O4KYHAMQIL6AGX?issuepage=18)
 
 **1926–1928** — Rozbudowa kościoła św. Jakuba. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462)
+
+**6 II 1928** — Upadłość spółdzielni rolników. [725](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19)
 
 **8 XI 1928** — Lekarze ogłaszają czarną listę dłużników. [620](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CW56D4QDLPR42OFXMS3EPWBPG3ZTTXDV?issuepage=6)
 
@@ -2547,6 +2657,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1933** — Landrat Jüllig odwołany. [515](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GO7QEV4GB6MX2F7ALKNBQ2AV55ZZP3R3?issuepage=2)
 
 **X 1933** — Landratem zostaje Schröder, szef NSDAP w powiecie. [516](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8)
+
+**17 I 1935** — Firma Willy’ego Leibholza znika z księgi sądu. [739](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2RH2LB5F5XLEXFNQTSL4MRMNYIO7GFO?issuepage=16)
 
 **1 IX 1935** — Każda szkoła w powiecie ma zamawiać gazetę Hitlerjugend. [621](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UU5MF3BNUKVHYL765IUZUMVGYPSDZCXI?issuepage=3)
 
@@ -2726,6 +2838,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Ziegert albo Arno Ziegler** — burmistrz wybrany we wrześniu 1910 roku
 
+**Rudolf Fleig** — kupiec, zarządca cudzych długów, 1911, upadłość 1914
+
 **Bernhard Caminer i Felix Finder** — urodzeni w Człuchowie w latach sześćdziesiątych XIX wieku
 
 **Albrecht von Mach** — landrat w latach 1899–1920
@@ -2739,6 +2853,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Rudolf Caracciola** — kierowca, utknął w śniegu
 
 **Alexander Rosendorff** — kupiec, właściciel domu towarowego
+
+**Willy Leibholz, Arthur Igler, Benno i Jenny Herzogowie** — właściciele firm wykreślonych w latach 1935–1939
 
 **Alex i Max Soldinowie** — kupcy, od 1906 roku prowadzili firmę Lewin Soldin
 
@@ -4999,6 +5115,168 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 700. [Deutscher Reichsanzeiger, 31 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J5TVGHWHLUS5AHXRNA55NL6ZXWGAG7K7?issuepage=1) · DE  
    S. 1: urząd kolejowy o ostatnim odcinku linii Człuchów–Słosinko, 18,65 km. — Odczyt ze skanu · XII 2026
+
+701. [Deutscher Reichsanzeiger, 18 VIII 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UDCYQOI77IBUHMFPGBJRF4HIBDJCXABF?issuepage=19) · DE  
+   S. 19: wpis spółki „Norddeutsche Bergbau-Aktiengesellschaft” w sądzie w Polanowie, cel, kapitał, założyciele, zarząd i rada. — Odczyt ze skanu · XII 2026
+
+702. [Deutscher Reichsanzeiger, 13 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CBBZCIELKGLDCZYCCINW4FAGKEK4XHCF?issuepage=25) · DE  
+   S. 25: wpis sklepu „Auguste Wolfram, Galanteriewarengeschäft”, spółka istnieje od 20 X 1892. — Odczyt ze skanu · XII 2026
+
+703. [Deutscher Reichsanzeiger, 1 III 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EFYIZWAMH4VQQLYOCKZK76HTYHQYVGPH?issuepage=22) · DE  
+   S. 22: firma Hermann Bütow przechodzi z testamentu na wdowę Idę. — Odczyt ze skanu · XII 2026
+
+704. [Deutscher Reichsanzeiger, 4 VI 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOJNHBBWEIOKELUIB4FSZXK7SY5NBLDX?issuepage=18) · DE  
+   S. 18: wpis firmy panny Jenny Michaelis z 29 maja. — Odczyt ze skanu · XII 2026
+
+705. [Deutscher Reichsanzeiger, 18 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K4OM4UVVFFVOI66AT6VGPIHPNKHX2RG4?issuepage=28) · DE  
+   S. 28: wpis firmy modniarek Mathilde i Emilie Hehlke z 11 maja. — Odczyt ze skanu · XII 2026
+
+706. [Deutscher Reichsanzeiger, 17 XI 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/35EXO4DXTA5IY3FVECZWVYBXGOJAALI6?issuepage=15) · DE  
+   S. 15: wpis firmy sióstr von Domarus z 14 listopada. — Odczyt ze skanu · XII 2026
+
+707. [Deutscher Reichsanzeiger, 3 II 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TPUQMUUTDXWY7MRUWBVHD2ZELOIY4Q4O?issuepage=22) · DE  
+   S. 22: wpisy z 23 stycznia. Firmę Louis Groß przejmuje Alex Neumann, firma Auguste Wolfram wykreślona. — Odczyt ze skanu · XII 2026
+
+708. [Deutscher Reichsanzeiger, 12 V 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J2QCCBZBYSQELCL5MYG5RIUNINBQMFHE?issuepage=28) · DE  
+   S. 28: wykreślone firmy, między innymi Hehlke 5 marca i Rudolf Fleig 25 kwietnia. — Odczyt ze skanu · XII 2026
+
+709. [Deutscher Reichsanzeiger, 16 II 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2AG4HM77WWQGLB2FZ5A76H4H3L5LSV7V?issuepage=17) · DE  
+   S. 17: wpis firmy Friedy i Erny Golz z 13 stycznia, towary i adres. — Odczyt ze skanu · XII 2026
+
+710. [Deutscher Reichsanzeiger, 12 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IGEOWBWD5IKHNZK6W5TGHFS5SATDLL6?issuepage=28) · DE  
+   S. 28: upadłość blacharza Roberta Adeberga, zarządcą Rudolf Fleig. — Odczyt ze skanu · XII 2026
+
+711. [Deutscher Reichsanzeiger, 7 VII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WWZALG3I4SNP7PBU22KCJQLR3MAFSSB4?issuepage=29) · DE  
+   S. 29: upadłość kupca Rudolfa Fleiga, zarządcą Mogk. — Odczyt ze skanu · XII 2026
+
+712. [Deutscher Reichsanzeiger, 30 XI 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LR5HKIBL2A2NNIBADGSZPWUF6YSL2QDE?issuepage=20) · DE  
+   S. 20: termin na sprawdzenie spóźnionych roszczeń wobec Fleiga. — Odczyt ze skanu · XII 2026
+
+713. [Deutscher Reichsanzeiger, 11 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) · DE  
+   S. 33: wpis firmy Minny Fleig z 4 maja. — Odczyt ze skanu · XII 2026
+
+714. [Deutscher Reichsanzeiger, 29 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IYWQMYL7BARU3J4QYBBLNFX55LGEMMWJ?issuepage=17) · DE  
+   S. 17: wpis spółdzielni krawców, statut z 5 lipca, cel i zarząd. — Odczyt ze skanu · XII 2026
+
+715. [Deutscher Reichsanzeiger, 28 VII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DDK57O6QL6KGGVSW3JHXN3AXBDMNATTI?issuepage=27) · DE  
+   S. 27: spółdzielnia krawców rozwiązana 16 lipca. — Odczyt ze skanu · XII 2026
+
+716. [Deutscher Reichsanzeiger, 11 VII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B52MQY5PU7QYPBLQNXM76TB6PHNYHABR?issuepage=31) · DE  
+   S. 31: kapitał spółki górniczej podniesiony do 51 milionów marek. — Odczyt ze skanu · XII 2026
+
+717. [Deutscher Reichsanzeiger, 10 III 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/INVCNS4EAR7NFGGR755NF76IWB7ZJ3F6?issuepage=31) · DE  
+   S. 31: spółka górnicza rozwiązana uchwałą z 9 XII 1924. — Odczyt ze skanu · XII 2026
+
+718. [Deutscher Reichsanzeiger, 15 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MGYCZR6GFZH45WJQEMHBFL7GC7EKUTSB?issuepage=23) · DE  
+   S. 23: sąd w Polanowie zapowiada wykreślenie spółki górniczej. — Odczyt ze skanu · XII 2026
+
+719. [Neckar-Bergstrass-Post, 1 VIII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDSU5IPNXNEQV3QI2W7CHOU2EQG5EVPA?issuepage=2) · DE  
+   S. 2: ilu ludzi, którzy wybrali Niemcy, musi wyjechać z Polski i kiedy. — Odczyt ze skanu · XII 2026
+
+720. [Deutscher Reichsanzeiger, 10 XI 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LEXS4DWRNUVMC2L6IJ4CEUE3SWG5ZRZ6?issuepage=22) · DE  
+   S. 22: upadłość przedsiębiorcy budowlanego Hermanna Pflauma. — Odczyt ze skanu · XII 2026
+
+721. [Deutscher Reichsanzeiger, 25 V 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2K7RJDNGBBHYXKDAJ55SWHEISGLGQSFS?issuepage=27) · DE  
+   S. 27: porządek zebrania wierzycieli, niedokończony dom dla optantów. — Odczyt ze skanu · XII 2026
+
+722. [Marek Stażewski, Przymusowy wyjazd z Polski optantów niemieckich w 1925 roku](https://ejournals.eu/czasopismo/studia-historica-gedanensia/artykul/przymusowy-wyjazd-z-polski-optantow-niemieckich-w-1925-roku) · PL  
+   „Studia Historica Gedanensia”, t. 5, 2014, s. 95 i następne: umowa z Wiednia, terminy wyjazdu, obóz w Pile. — Opracowanie wtórne · XII 2026
+
+723. [Deutscher Reichsanzeiger, 17 X 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3RCPQT764FUDRTXJVUK5GMZ6VCGO6FRX?issuepage=16) · DE  
+   S. 16: koniec sprawy Pflauma, jego adres nieznany. — Odczyt ze skanu · XII 2026
+
+724. [Deutscher Reichsanzeiger, 27 XI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WP4WCODHQ4ICUIV65D7TTVWZMBKJEPGB?issuepage=31) · DE  
+   S. 31: wpis spółdzielni rolników do zakupów i sprzedaży, statut i zarząd. — Odczyt ze skanu · XII 2026
+
+725. [Deutscher Reichsanzeiger, 9 II 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19) · DE  
+   S. 19: upadłość tej spółdzielni. — Odczyt ze skanu · XII 2026
+
+726. [Deutscher Reichsanzeiger, 14 IX 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/K47EOZ7DDBTV2JD47OV6V7BEWMPITQBT?issuepage=13) · DE  
+   S. 13: ostatni podział pieniędzy, wierzyciele dostaną wszystko. — Odczyt ze skanu · XII 2026
+
+727. [Deutscher Reichsanzeiger, 21 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) · DE  
+   S. 21: upadłość spadku po Walterze Kefersteinie, żądanie spółdzielni. — Odczyt ze skanu · XII 2026
+
+728. [Deutscher Reichsanzeiger, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) · DE  
+   S. 17: spółdzielnia handlowa z Człuchowa, statut z 19 marca, zarząd i oddział w Debrznie. — Odczyt ze skanu · XII 2026
+
+729. [Deutscher Reichsanzeiger, 13 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) · DE  
+   S. 17: upadłość spółdzielni handlowej „Raiffeisen”. — Odczyt ze skanu · XII 2026
+
+730. [Deutscher Reichsanzeiger, 4 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ILYE7YMVUB4U5LRDDMRSOB2ZUPJAMCXG?issuepage=17) · DE  
+   S. 17: ostatni podział pieniędzy tej spółdzielni. — Odczyt ze skanu · XII 2026
+
+731. [Deutscher Reichsanzeiger, 16 V 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2KSCSBM5J7MOLV2PU5IVATOYTE3VK6Z?issuepage=28) · DE  
+   S. 28: upadłość banku „Grenzmärkischer Bankverein” 14 maja, bank nie mógł płacić. — Odczyt ze skanu · XII 2026
+
+732. [Deutscher Reichsanzeiger, 16 XII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCBJSXC4KBRZCBJC44EFM2RSJDGB332D?issuepage=15) · DE  
+   S. 15: koniec tej sprawy 8 grudnia. — Odczyt ze skanu · XII 2026
+
+733. [Deutscher Reichsanzeiger, 6 V 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FEZIS7XKTWU65SOWGUD3ACDRNL4334?issuepage=18) · DE  
+   S. 18: firma „J. Arndt” przechodzi na syna, Salomona. — Odczyt ze skanu · XII 2026
+
+734. [Deutscher Reichsanzeiger, 9 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZGZ7HSFUZRRIYVPHQAEIE4SLO4VY65Z4?issuepage=17) · DE  
+   S. 17: nowym właścicielem firmy „J. Arndt” jest Arthur Igler, wpis z 30 października. — Odczyt ze skanu · XII 2026
+
+735. [Deutscher Reichsanzeiger, 15 XII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/47WEQKG4TVDQWH4P6AETTZ7ZKSDH476D?issuepage=22) · DE  
+   S. 22: sąd zapowiada wykreślenie firmy Iglera, jego adres nieznany. — Odczyt ze skanu · XII 2026
+
+736. [Deutscher Reichsanzeiger, 8 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YE7SZIHRDOP7ZDM3AKFTWAMALVZ6SKMK?issuepage=26) · DE  
+   S. 26: firmy „J. Arndt” i „Louis Groß” wygasły, wpis z 1 czerwca. — Odczyt ze skanu · XII 2026
+
+737. [Deutscher Reichsanzeiger, 28 XII 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C3VA653XJZGEDIAJGFQ4BGNSHUURJE7B?issuepage=27) · DE  
+   S. 27: właścicielką firmy Louis Groß jest wdowa Pauline. — Odczyt ze skanu · XII 2026
+
+738. [Deutscher Reichsanzeiger, 23 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V3BBREYVF6GCXUBY3AT2F6BWEG43YMKW?issuepage=31) · DE  
+   S. 31: wpis domu towarowego Willy’ego Leibholza, następcy Bernharda Bauma. — Odczyt ze skanu · XII 2026
+
+739. [Deutscher Reichsanzeiger, 28 I 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2RH2LB5F5XLEXFNQTSL4MRMNYIO7GFO?issuepage=16) · DE  
+   S. 16: firma Bernhard Baum wygasła 17 stycznia. — Odczyt ze skanu · XII 2026
+
+740. [Deutscher Reichsanzeiger, 9 XII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J4BIN32TX6ZYRUD6IJF4AAEGIH5ZKG44?issuepage=28) · DE  
+   S. 28: wpis firmy kupca Benna Herzoga z 1 grudnia. — Odczyt ze skanu · XII 2026
+
+741. [Deutscher Reichsanzeiger, 25 IV 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R3J7CY535XZJG3L5GNF5GDUBKFYE4DOJ?issuepage=23) · DE  
+   S. 23: firma B. Herzog wykreślona. — Odczyt ze skanu · XII 2026
+
+742. [Deutscher Reichsanzeiger, 31 III 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KQSBCCYPEUN63GTEA4AVJJ5RJRGS4GY3?issuepage=18) · DE  
+   S. 18: upadłość firmy Hermann Freundlich. — Odczyt ze skanu · XII 2026
+
+743. [Deutscher Reichsanzeiger, 13 IV 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QODQ37ETVLTW6UAFAKMMYJO2KYLHZSYH?issuepage=24) · DE  
+   S. 24: pierwszy podział pieniędzy, 20 000 marek na 311 241 marek długu. — Odczyt ze skanu · XII 2026
+
+744. [Deutscher Reichsanzeiger, 22 I 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EFNY2Q6VT2RQCO4H4DNQBG2LDE2L7FZE?issuepage=16) · DE  
+   S. 16: ostatni podział, majątek firmy i osobno majątek Hermanna Freundlicha. — Odczyt ze skanu · XII 2026
+
+745. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
+   S. 9: zebranie związku Bauernbund w Człuchowie. — Odczyt ze skanu · XII 2026
+
+746. [„Die Presse”, Toruń, nr 146, 25 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_146_163997/page/n4) · DE  
+   Wiadomość z Człuchowa z 23 czerwca: zjazd gimnastyków i dwudzieste piąte urodziny towarzystwa — Odczyt ze skanu · XII 2026
+
+747. [„Die Presse”, Toruń, nr 114, 17 V 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_114_163948/page/n4) · DE  
+   Wiadomość z Człuchowa z 11 maja: Totzeck przenosi się do Szczecinka, zarzuty przeciwników i zaskarżony wybór — Odczyt ze skanu · XII 2026
+
+748. [„Die Presse”, Toruń, nr 138, 15 VI 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_138_163987/page/n4) · DE  
+   Wiadomość z Człuchowa z 10 czerwca: poprzedniego dnia zaczęto układać szyny — Odczyt ze skanu · XII 2026
+
+749. [„Die Presse”, Toruń, nr 282, 2 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_282_164249/page/n4) · DE  
+   Wiadomość z Człuchowa z 26 listopada: uroczysty obiad na otwarcie kolei — Odczyt ze skanu · XII 2026
+
+750. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+   S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
+
+751. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 23 III 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72ELRBPVXDPRM64PFTRX532QGIEIDIT7?issuepage=9) · DE  
+   S. 9: urzędowy spis nowych odcinków kolei. Zechlau–Neubraa, czyli Ciecholewy–Nowa Brda: 1 listopada 1902 roku — Odczyt ze skanu · XII 2026
+
+752. [„Die Presse”, Toruń, nr 302, 25 XII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_302_164289/page/n4) · DE  
+   Wiadomość z Chojnic z 22 grudnia: wyrok na dyrektora teatru Konrada Niedta — Odczyt ze skanu · XII 2026
+
+753. [„Die Presse”, Toruń, nr 125, 31 V 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_125_163967/page/n4) · DE  
+   Wiadomość z Człuchowa z 27 maja: państwowa poczta kupiła budynek od hotelarza Jankego — Odczyt ze skanu · XII 2026
+
+754. [„Die Presse”, Toruń, nr 201, 28 VIII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_201_164094/page/n5) · DE  
+   Lista patentów i znaków towarowych: piwo w butelkach z browaru Rudolfa Leya — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
