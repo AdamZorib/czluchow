@@ -1112,7 +1112,7 @@ Po polsku: wielki spadek. W ostatnich wierszach murarz z rodziną wyjeżdża d
 
 ### Apteka na dwa lata
 
-W lutym 1912 roku gazeta napisała, że Schleußner sprzedał aptekę w Człuchowie za 225 000 marek. Miał ją tylko dwa lata i zarobił na sprzedaży 36 000. Kupił ją ktoś spoza miasta. Nazwiska gazeta nie podała. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4) Dwa dni później przyszła podobna wiadomość z [Lędyczka](https://adamzorib.github.io/ledyczek/#apteka1912). Tam apteka kosztowała trzy razy mniej. [446](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
+W lutym 1912 roku gazeta napisała, że Schleußner sprzedał aptekę w Człuchowie za 225 000 marek. Miał ją tylko dwa lata i zarobił na sprzedaży 36 000. Kupił ją ktoś spoza miasta. Nazwiska gazeta nie podała. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4) Rachunek trochę się nie zgadza. Wychodziłoby, że sam zapłacił 189 000 marek. W styczniu 1910 roku ta sama gazeta pisała, że Schleußner z Wrocławia dał za aptekę 195 000. Sprzedał mu ją Oppel, który półtora roku wcześniej zapłacił 150 000. [541](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_024_165049) Dwa dni później przyszła podobna wiadomość z [Lędyczka](https://adamzorib.github.io/ledyczek/#apteka1912). Tam apteka kosztowała trzy razy mniej. [446](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
 
 ![„Die Apotheke in Schlochau”](assets/u_apteka1912c.webp)
 
@@ -1228,11 +1228,31 @@ Zimą 1917 roku brakowało jedzenia. [Landrat](https://adamzorib.github.io/czar
 
 W 1920 roku granica z Polską stanęła dziewięć kilometrów od miasta. Człuchów został po niemieckiej stronie, odcięty od Chojnic. Dwadzieścia pięć lat później przestał być niemiecki. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [146](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
+### Rachunek na 842 marki
+
+Zimą po wojnie w obozie wojskowym w [Czarnem](https://adamzorib.github.io/czarne/miasto/) działała rada żołnierska. W nocy z 20 na 21 stycznia 1919 roku kilku jej ludzi nocowało w Człuchowie, w hotelu „D. H.”. Berlińska gazeta wydrukowała potem ich pokwitowanie: sześć kolacji, sześć śniadań i dwa obiady. Miało to kosztować 842 marki. Redakcja dała tytuł „Nieźle im się żyje”. [490](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4D2XWLSRCWFZ63S7B35U5CS7L5RRJD4K?issuepage=5)
+
+Tydzień później do gazety napisał właściciel hotelu „Deutsches Haus”, Ernst Schröder. Według niego rachunek wynosił 60 marek i 20 fenigów, czyli nie był wyższy niż zwykle. Gazeta wydrukowała to i dodała, że wzięła wiadomość z innej gazety, z Pomorza. [491](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DYGWY4TYC4NT63MTSRWAETFIJ4BTBUV?issuepage=6)
+
+Plotka krążyła jednak dalej. 8 lutego gazeta z Nadrenii podała datę o dwa miesiące wcześniejszą i nazwała posiłki hulanką. [494](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C3P5OF5METZPEGUJMBX7WGQ6UWOEITZ2?issuepage=2) 13 lutego rachunek na 842 marki dał berliński „Reichsbote”. [492](https://www.deutsche-digitale-bibliothek.de/newspaper/item/45CB6JVWBOUH3ODJJN524LFTGCMRG7ZS?issuepage=3) Pod koniec miesiąca gazeta z Westfalii podała go jako świeżą wiadomość z Człuchowa. [493](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCLUZBSC4YIEQFRACVVQQO7FXTNOV6FN?issuepage=3) Sprostowania w tych notatkach nie ma. Kto pierwszy wpisał 842 marki i czy zrobił to celowo, nie wiemy.
+
+![842 marki](assets/u_rachunek1919.webp)
+
+Rachunek w berlińskiej gazecie „Der Reichsbote” z 13 lutego 1919 roku. Sprostowanie hotelarza wyszło sześć dni wcześniej w innej gazecie. [492](https://www.deutsche-digitale-bibliothek.de/newspaper/item/45CB6JVWBOUH3ODJJN524LFTGCMRG7ZS?issuepage=3)
+
 ### Granica, która chodziła po mapie
 
 28 lutego 1919 roku polska delegacja w Paryżu zażądała granicy „na zachód od miast Złotów i Człuchów”. Miasto miało więc być polskie. W maju zwycięskie państwa narysowały inną linię. Człuchów zostawał w Niemczech, ale kolej z Piły do Chojnic dostawała Polska. W ostatecznym traktacie Niemcy zatrzymały także kolej. [146](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
 
 Traktat zaczął działać 10 stycznia 1920 roku. Od powiatu odpadł kawałek na północnym wschodzie, między innymi [Konarzyny](https://adamzorib.github.io/konarzyny/). [148](https://de.wikipedia.org/wiki/Kreis_Schlochau) Co mówili o tym mieszkańcy Człuchowa, nie wiemy. Żadnej relacji nie znaleźliśmy.
+
+### Trzech landratów w trzy lata
+
+Na początku września 1919 roku rada robotnicza zwołała w Człuchowie zebranie o machlojkach w starostwie. Według rady starostwo utrudniało jej śledztwo. Landrat von Mach, ten sam, o którego szynkach mówiono w czasie wojny, miał dostawać ostrzeżenia i mimo to dawać podejrzanym kolejne urzędy. Ministerstwo odsunęło go na razie od pracy i wysłało na urlop do końca śledztwa. [495](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVKDQB4MHL5BV5W7X5VLWAPBQIBSESDQ?issuepage=2)
+
+Napisał o tym „Vorwärts”, gazeta socjaldemokratów. Powoływał się na miejscową gazetę powiatową. Na czym polegały machlojki, nie wyjaśnił. [495](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVKDQB4MHL5BV5W7X5VLWAPBQIBSESDQ?issuepage=2) Wyniku śledztwa nie znamy. W marcu 1920 roku prawicowi wojskowi próbowali w Berlinie obalić rząd. Nie udało im się. [497](https://de.wikipedia.org/wiki/Kapp-Putsch) W kwietniu socjaldemokraci podali listę urzędników usuniętych za udział w tej próbie albo za inną wrogość wobec republiki. Był na niej von Mach. [496](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N5WVWMW6SFHEYAQSEGGWANQDMK4R6BVW?issuepage=3) Co zarzucano jemu samemu, gazeta nie napisała.
+
+Obowiązki landrata przejął doktor Heidsieck. [500](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCEJEZQ3NT2STV6S7TKS6LZYT7DZUA33?issuepage=3) Należał do partii demokratów i był wcześniej posłem z Poznańskiego. [499](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJXH2KJQ76ZAVOCYGQ5W4CZOWHHETCWQ?issuepage=11) W październiku 1920 roku wystartował w wyścigu konnym. Koń poniósł. Heidsieck miał z wojny ranną rękę i nie mógł go zatrzymać. Spadł i zginął. [498](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7CGLQNJK37DQZEKBVTFIVXNBMXYZYSO6?issuepage=3) Było to 7 października. [500](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCEJEZQ3NT2STV6S7TKS6LZYT7DZUA33?issuepage=3) Gdzie odbył się wyścig, nie jest pewne. Kilka gazet pisało o wypadku w Pile, [501](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55ZQMYOJRXCSEQAXCHYHPL4WGOIBNEB2?issuepage=3) a niemiecka Wikipedia podaje Człuchów. [502](https://de.wikipedia.org/wiki/Werner_Heidsieck) W 1921 roku landratem był tu doktor Happ. Rok później miał już wyższy urząd w Pile. [503](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6U5YCJEAJ4PO5FV4JXMYZSKWB4VJ3T62?issuepage=10)
 
 ### Tory, które skręcają przed granicą
 
@@ -1256,15 +1276,85 @@ Pierwszy projekt odrzucono w Berlinie. Budowa ruszyła w kwietniu 1926 roku, 
 
 W lasku koło zamku zbudowano po wojnie kąpielisko i boisko. Kąpielisko nazwano „Grenzmarkbad”, od nowej prowincji na granicy. [118](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) Na mapie z 1935 roku jest i jedno, i drugie, a obok strzelnica. [134](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) W 1927 roku do szkoły miejskiej chodziło 467 dzieci: 262 ewangelickie, 197 katolickich i 8 żydowskich. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
+### Osiem godzin do Uniechowa
+
+W niedzielę 20 stycznia 1929 roku, o drugiej w nocy, z Rygi ruszyli kierowcy rajdu do Monte Carlo. Przed Elblągiem kopali w śniegu osiemnaście godzin. W poniedziałek około piątej rano minęli granicę koło Chojnic. Dogonili tam Rudolfa Caracciolę, znanego kierowcę wyścigowego. Spał w wozie. Czekał, aż ludzie z auta, które stało przed nim, odkopią drogę. [504](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
+
+Na czoło wyszły trzy wozy marki Steyr. Miały jednakowy rozstaw kół, więc drugi i trzeci jechały śladem pierwszego. Za Człuchowem utknęły. Jeden z jadących zapamiętał wschód słońca zza białych wzgórz. Ludzie w saniach, które jechały z przeciwka, mówili, że dalej nie przejadą. [505](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AJJLJJLFK7HONCILQVYWAABE2KALD2G5?issuepage=6)
+
+Do [Uniechowa](https://adamzorib.github.io/uniechow/) jest stąd w linii prostej około 17 kilometrów. Jechali osiem godzin. Kilka razy wozy ciągnęły konie. Po drugiej po południu siedem aut wyjechało na wolną drogę. O siódmej wieczorem pierwsi byli w Berlinie. [504](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3) Trzy dni później gazeta w Stuttgarcie pokazała zdjęcie ludzi z łopatami pod Człuchowem. Podpisała je: 35 kilometrów w 15 godzin. [506](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D4HYV5SBVCI74Y5LFVIIFEDTFCKLFNBC?issuepage=3) Skąd wzięła te liczby, nie wiemy.
+
+![Z łopatami przez śnieg](assets/u_rajd1929.webp)
+
+Kierowcy rajdu do Monte Carlo przy granicy koło Człuchowa. Zdjęcie z gazety ze Stuttgartu, 24 stycznia 1929 roku. Autora nie podano. [506](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D4HYV5SBVCI74Y5LFVIIFEDTFCKLFNBC?issuepage=3)
+
+Rok później kierowcy znów jechali przez Człuchów. Uczestnik wymienił go wśród miejsc, w których się spotykali. [507](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHLPJNYO3PMS7P3EZCVP7T73TCVKL5LY?issuepage=8)
+
+### Flaga w oknie korytarza
+
+Republika miała flagę czarno-czerwono-złotą. W Święto Konstytucji w 1928 roku urząd skarbowy w Człuchowie wywiesił ją z okna korytarza na najwyższym piętrze. Ministerstwo wyjaśniło później, że maszt był uszkodzony. [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+
+Wcześniej berlińskie biuro, które zbierało skargi w obronie republiki, oskarżyło kierownika urzędu i jednego z inspektorów. Inspektor kierował w mieście oddziałem Stahlhelmu, prawicowego związku dawnych żołnierzy. Obaj mieli przeszkodzić w wywieszeniu flagi, pisać w godzinach pracy listy do członków związku i dawać im dodatkowe wolne na zjazdy. Ministerstwo zbadało sprawę. Zarzuty się nie potwierdziły. Inspektora i tak kazało przenieść, żeby uniknąć dalszych sporów. Dokąd, nie wiemy. Gazeta, która to opisała, stała po jego stronie. [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+
+### Ognie i ogłoszenie
+
+Latem 1929 roku minęło dziesięć lat od podpisania traktatu, który wytyczył nową granicę. Na wzgórzach od Wschowy aż po Człuchów zapalono ognie. Miały być widoczne po polskiej stronie. Gazeta pisała, że to protest przeciw „kłamstwu” o winie samych Niemiec za wojnę i przeciw „bezprawnej” granicy. Na uroczystościach uchwalano wszędzie to samo oświadczenie. Jego treści gazeta nie podała. [508](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3SBYWL4XFFTEF7B2AJP7IQGNQLGXDK2Y?issuepage=1)
+
+W tym samym czasie nacjonalistyczna Niemieckonarodowa Partia Ludowa chciała ogłosić dwa zebrania w urzędowej gazecie powiatu. Do ogłoszenia dodała kilka zdań przeciw „dyktatowi” z Wersalu i odszkodowaniom za wojnę. Zastępca landrata go nie przyjął. Partia zapytała rząd Prus, czy to pochwala. Minister odpowiedział, że urzędnik miał rację, bo na polityczne wezwania w takiej gazecie nie ma miejsca. [509](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OETQMVDZX4TPOQXUCPGCNKUHNN3NPCKR?issuepage=2)
+
+### Miasto na kwadrans
+
+W grudniu 1929 roku reporter jechał do obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/), do Niemców, którzy uciekli z Rosji. W Człuchowie miał godzinę do pociągu. Zobaczył jezioro, podobny do zamku budynek z cegły wśród rozpadających się murów i „parę tuzinów ubogich domów”. Kwadrans mu wystarczył. Resztę czasu przesiedział w poczekalni. [510](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I6IRNS5HWTWTW3GGDDZTH6IRMBDP7YFH?issuepage=3) Cztery lata wcześniej w mieście mieszkało ponad pięć tysięcy ludzi. [112](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+### Bez siewu i bez pensji
+
+W marcu 1931 roku zebrali się w Człuchowie rolnicy z powiatu, z małych i dużych gospodarstw. Uchwalili, że 23 marca zamkną gospodarstwa i nie obsieją pól. Miały zostać tylko najpilniejsze prace. Wszystko, co da się sprzedać, chcieli sprzedać, a pieniądze oddać na płace oraz na długi u kupców i rzemieślników. Pisali, że pomoc obiecana przez rząd nie wystarcza. [511](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ME6F54HR2J3ZVNN5O6P4HKEYPXMGK4ZP?issuepage=2) Czy pola naprawdę zostały puste, nie wiemy.
+
+![„Verzweifelnde Bauern”](assets/u_rolnicy1931.webp)
+
+Po polsku: zrozpaczeni rolnicy. Uchwała z Człuchowa w gazecie z Saksonii, 18 marca 1931 roku. [511](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ME6F54HR2J3ZVNN5O6P4HKEYPXMGK4ZP?issuepage=2)
+
+Wiosną 1932 roku zabrakło pieniędzy w kasie miasta. Urzędnicy nie dostali pensji za maj. Miasto poprosiło o pomoc rząd pruski. Rząd odmówił. [513](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOEVBKP7BZCKQB556LU4NCMZG56XMZJU?issuepage=2) Kiedy pensje wypłacono, gazeta już nie napisała.
+
+### Zjazd oczami przeciwników
+
+W sierpniu 1931 roku do Człuchowa zjechali działacze Związku Ewangelickiego z całej prowincji. Znamy ten zjazd z gazety katolickiej, która była nim oburzona. Cytaty wzięła z gazety katolickiej z Piły, a ta z gazety nieprzychylnej katolikom. Znamy je więc z trzeciej ręki. Według tej relacji dyrektor związku Fahrenhorst powiedział, że najgroźniejszy wiatr wieje z Rzymu. [512](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3CCHOIDOGVGJPRPUPS7CJ7UYIK7TTBK?issuepage=10)
+
+O ruchu Hitlera miał mówić z sympatią i nazwać go „zrządzeniem Bożym”. Martwiło go, że Hitler i Goebbels są ochrzczeni jako katolicy. Dodał też, że skrajny nacjonalizm nie zastąpi chrześcijaństwa. [512](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3CCHOIDOGVGJPRPUPS7CJ7UYIK7TTBK?issuepage=10) Co mówili o tym miejscowi ewangelicy i katolicy, nie wiemy.
+
 ### Kolejarz z leśniczówki
 
 Karl Schröder urodził się w 1897 roku w leśniczówce Braunhirsch. Był to przysiółek miasta. W 1895 roku stał tam jeden dom i mieszkały cztery osoby. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) [109](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) Po wojnie pracował na kolei. Wstąpił do związku, który głosił nienawiść do Żydów. Od 1928 roku kierował NSDAP w całym powiecie. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319)
 
-W 1933 roku został przewodniczącym rady miejskiej, posłem do Reichstagu i zastępcą landrata. Sam to wszystko podał w swoim życiorysie. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) Kogo wtedy w Człuchowie usunięto, pobito albo zamknięto, nie wiemy. Nie znaleźliśmy nazwisk. To nie znaczy, że takich ludzi nie było. Nie znamy też wyników wyborów w samym mieście.
+W 1933 roku został przewodniczącym rady miejskiej, posłem do Reichstagu i zastępcą landrata. Sam to wszystko podał w swoim życiorysie. [132](https://www.digitale-sammlungen.de/de/view/bsb00000009?page=319) Jedno nazwisko człowieka usuniętego z urzędu znamy. 6 kwietnia 1933 roku nowe władze odesłały landrata Jülliga w tymczasowy stan spoczynku. [514](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GO7QEV4GB6MX2F7ALKNBQ2AV55ZZP3R3?issuepage=2) Jesienią landratem został Schröder. [515](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8) Kogo w Człuchowie pobito albo zamknięto, nie wiemy. To nie znaczy, że takich ludzi nie było. Nie znamy też wyników wyborów w samym mieście.
+
+W październiku 1936 roku Schröder pracował już w Sulechowie i został odesłany w tymczasowy stan spoczynku. Dlaczego, gazeta nie podała. [516](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YANYTBU44GJQMNZCKN6HW7XVBAJLI5B?issuepage=4) W listopadzie do Człuchowa przeniesiono z Lübben landrata von Alvenslebena. [517](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8) Wiosną 1940 roku dostał powiat Minden. [518](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIIYEAAZQYQIPFJEJIQCHIIU4MUDO7MZ?issuepage=12)
+
+### Czterdzieści wsi naraz
+
+Jeszcze w 1937 roku w wielu wsiach powiatu świecono naftą i świecami. Były daleko od siebie, a przewody dużo kosztowały. W grudniu prąd dostało ponad czterdzieści miejscowości. W starostwie w Człuchowie odbyła się uroczystość. Zaraz po niej światło włączono we wszystkich wsiach jednocześnie. [519](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DNM3MBE4FMDO3WPERDMSYKFTFF2U2FU?issuepage=2)
+
+Zbudowano 80 kilometrów linii wysokiego napięcia i 59 kilometrów sieci we wsiach. Kosztowało to ponad pół miliona marek. Gazeta chwaliła za to landrata i przywódcę partii nazistowskiej w całym okręgu. Zapowiadała, że na wsi będzie teraz więcej radia. [519](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DNM3MBE4FMDO3WPERDMSYKFTFF2U2FU?issuepage=2) Radio służyło wtedy partii do propagandy. Listy wsi gazeta nie dała.
+
+### Kamień pod zamkiem
+
+12 czerwca 1938 roku pod ruinami zamku ustawiono osiem tysięcy dzieci i młodzieży z Hitlerjugend, nazistowskiej organizacji młodych. Przyjechali minister Wilhelm Frick i Baldur von Schirach, przywódca tej organizacji. [520](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOMRMHCEJE7R7W7FIY5OGILLQTEIVHTU?issuepage=6) Wmurowali kamień węgielny pod dom Hitlerjugend w Człuchowie. [523](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DATWFPBDHR4FZCZ62TOPXR2BSF5RHRQF?issuepage=8) Tego dnia kładziono takie kamienie w całych Niemczech, pod 578 domów. Uroczystość z Człuchowa nadawało radio. [522](https://www.deutsche-digitale-bibliothek.de/newspaper/item/35NDCXDLAGZRN2YBIQGECOQWSUDPDKZ4?issuepage=10)
+
+Schirach namawiał młodych, żeby nie uciekali ze wsi do miast. [520](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOMRMHCEJE7R7W7FIY5OGILLQTEIVHTU?issuepage=6) Minister Frick mówił, że domy na wschodzie mają być wzorem niemieckości. [521](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EANTRGTBKO6OPSNZ72NDYTOF4T6HQ4T?issuepage=2) Gazeta podkreślała, że miasto leży przy granicy, a ruiny to dawny zamek zakonu rycerskiego. [520](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOMRMHCEJE7R7W7FIY5OGILLQTEIVHTU?issuepage=6) Pięć miesięcy później w tym mieście spłonęła synagoga. Czy dom w Człuchowie zbudowano, nie wiemy.
+
+### Pochód po żniwach
+
+W lipcu 1939 roku pociąg z dwudziestoma trzema wagonami przywiózł 480 studentów i studentek z północno-zachodnich Niemiec. Mieli pomóc przy żniwach w powiecie. W Człuchowie było ich biuro. Stamtąd co dzień ktoś jeździł po wsiach. W sześciu wsiach studentki pracowały w przedszkolach. [524](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Przyjechał też rektor uniwersytetu z Hamburga. Chodził do nich na pola. [526](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) Wyjazdy urządzała nazistowska organizacja studentów. Po co to robiła i jak studenci mieszkali i pracowali, piszą kroniki [Chrząstowa](https://adamzorib.github.io/chrzastowo/#studenci1939) i [Dębnicy](https://adamzorib.github.io/debnica/#studenci1939).
+
+13 sierpnia było w Człuchowie zebranie. Potem pięciuset studentów przeszło w pochodzie przed zastępcą przywódcy organizacji studentów. Jeden z nich napisał, że był dumny, bo pomagał w „wielkich zadaniach” Hitlera. [525](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4PJSG6PEMXSUFPE74RLBWOKISIVOBON?issuepage=7)
 
 ### Wrzesień 1939
 
 1 września niemieckie wojsko szło z tych stron na Chojnice. [154](https://en.wikipedia.org/wiki/Battle_of_Chojnice_(1939)) O samym Człuchowie w tym dniu nic pewnego nie znaleźliśmy. Jeszcze we wrześniu szły przez miasto kolumny polskich jeńców do obozu w [Czarnem](https://adamzorib.github.io/czarne/miasto/). [243](https://czluchow.eu/print/pdf/node/393)
+
+### Model okrętu
+
+W lutym 1940 roku gazety pisały o siedemnastolatku z człuchowskiej Hitlerjugend. Zbudował model okrętu podwodnego, który sam się zanurzał. Berlińskie wydawnictwo zamówiło u niego rysunki i opis. Książka miała mieć osiem tysięcy egzemplarzy. Już w 1938 roku chłopak dostał pierwszą nagrodę na wystawie modeli w Szczecinie. [527](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LBA2AQFRMX4QNNJN5O6P77ZPFKZ635T?issuepage=3) Trwała wojna, a o tym, co drukują gazety, decydowało państwo. Nazwiska gazeta nie podała. Książki nie znaleźliśmy.
 
 ### „Dzień dobry”
 
@@ -1404,6 +1494,8 @@ Po ponad tygodniu dziewczyna się znalazła. Była w Kamieniu, najpewniej Kraje
 
 Wiosną 1925 roku grupa nacjonalistów wracała z zabawy po wyborach. Wybili w synagodze wszystkie szyby. [174](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=46) Sprawców znaleziono. Sąd w Pile umorzył jednak sprawę na mocy amnestii. Uznał, że oskarżeni należeli do nacjonalistycznej partii, więc prowadzili walkę polityczną, kiedy niszczyli własność przeciwników. Berlińskie pismo skomentowało to gorzko. Napisało, że sąd uważa gminę, która zajmuje się tylko religią, za przeciwnika politycznego. Złożono zażalenie. Wyniku nie znamy. [188](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=93)
 
+Zabawę urządzono na cześć Paula von Hindenburga, dowódcy z czasów wojny. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7) 26 kwietnia 1925 roku wybrano go na prezydenta. [544](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) Gazeta z Kolonii nazwała sprawców ludźmi spod znaku swastyki. Odezwał się też związek żydowskich żołnierzy frontowych. Napisał, że oni też zawsze patrzyli na Hindenburga z szacunkiem i zaufaniem. [543](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7)
+
 ![„Bohaterska ucieczka”](assets/szyby1925.webp)
 
 Berlińskie pismo z ironią o ludziach, którzy wybili szyby synagogi. [174](https://www.digitale-sammlungen.de/de/view/bsb00000933?page=46)
@@ -1433,6 +1525,28 @@ Rosa Selo urodziła się w Człuchowie 4 stycznia 1873 roku. Dziewczynka o ty
 ### Inne nazwiska
 
 Laura Leibholz z domu Rothenberg i Julius Dobrin urodzili się w Człuchowie w tym samym roku, 1884. 12 stycznia 1943 roku oboje wywieziono z Berlina do Auschwitz. [177](https://www.stolpersteine-berlin.de/en/danckelmannstr/44/laura-leibholz) [190](https://www.bundesarchiv.de/gedenkbuch/de1022630) Ida Zlotnicki z domu Salinger miała 72 lata. Zamordowano ją 5 maja 1942 roku w Chełmnie nad Nerem. [178](https://www.stolpersteine-berlin.de/en/biografie/7026) Pełnej listy człuchowskich ofiar nie mamy.
+
+### Nazwiska w urzędowej gazecie
+
+Jesienią 1937 roku sąd w Człuchowie wykreślił z rejestru siedem firm. Były wśród nich firmy Braci Neumann, Adolfa Honiga i Moritza Dobrina. [528](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) Dlaczego, ogłoszenie nie mówi. Te nazwiska wracają w późniejszych ogłoszeniach. Czy chodzi o te same rodziny, nie wiemy.
+
+![Firmy wykreślone](assets/u_firmy1938.webp)
+
+Ogłoszenie sądu w Człuchowie ze stycznia 1938 roku. Pod słowem „Erloschen”, po polsku „wygasły”, są firmy, które zniknęły z rejestru. [528](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19)
+
+Od lipca 1933 roku niemieckie państwo mogło odebrać obywatelstwo tym, którzy wyjechali za granicę, a potem zabrać ich majątek. Nazwiska drukowano w urzędowej gazecie „Reichsanzeiger”. Najpierw byli to przeciwnicy Hitlera, później głównie Żydzi. [536](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit)
+
+W takich listach są ludzie urodzeni w Człuchowie. W grudniu 1938 roku była tam Käthe Leibholz, lat 32, i Hans Leibholz, lat 29. Na tej samej liście jest Willi Leibholz, urodzony w Czarnem. Käthe, Hansa i Gertrud, urodzoną w Chojnicach, wpisano jako jego rodzinę. Willi i Gertrud to najpewniej ich rodzice. [529](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FKP4JHS47B2JLSF3NW5SCQA3FLA4Z5UH?issuepage=1) W marcu 1939 roku doszedł Alex Neumann, [530](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NB7JZ2DOGCG62IYYBPHKRYP5MWTIJHOH?issuepage=1) a w 1940 roku Leo Schmul, Helmut Dobrin i Anna Gerson z domu Eisenstaedt. [531](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SZDBAKQHP6XRA7MGS2C4EEEF4TH7JN4J?issuepage=2) [532](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC2OD74GUTJW4J4EEJNQ4CFV7MQQPN37?issuepage=1) [533](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RM2JEI3PV5IWMNAU7WIWRYTIOOY6ZWHP?issuepage=1) W lipcu 1941 roku była to Edith Landshut z domu Neumann. Obok niej są Joseph, Frank i Vera Landshutowie, najpewniej mąż i dzieci. [534](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2)
+
+Przy nazwiskach z lat wojny stoją dopisane imiona „Israel” i „Sara”. Od stycznia 1939 roku Żydzi musieli ich używać. [537](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) Neumannowie, Leibholzowie, Dobrinowie i Eisenstädtowie są też w innych rozdziałach tej kroniki. Kto był z kim spokrewniony, nie wiemy. Dokąd ci ludzie wyjechali i czy przeżyli, z gazety też się nie dowiemy.
+
+W sierpniu 1943 roku gestapo ogłosiło, że zabiera majątek, który zostawiło pięć osób. Jedną z nich była Hanna Jahn z domu Ries, urodzona w Człuchowie 7 października 1860 roku. Wcześniej mieszkała w Berlinie. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) Na te same przepisy powoływano się, gdy zabierano majątek Żydom czekającym na wywózkę do getta w Terezinie. [536](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Co stało się z Hanną Jahn, nie wiemy.
+
+### Szukają się przez Nowy Jork
+
+Po wojnie „Aufbau”, gazeta niemieckich Żydów w Nowym Jorku, drukowała długie listy poszukiwanych. W sierpniu 1945 roku ktoś z Aleksandrii w Egipcie szukał Zandera i Berthy Kirschów z Człuchowa albo ich krewnych. Pisał w imieniu Hermanna Kirscha. [538](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7OBSAOJL3HSFFXBY6HWDVM3UHU4ZY74K?issuepage=19)
+
+W grudniu 1946 roku pewien doktor z Frankfurtu szukał rabina, który był w Człuchowie od 1933 do 1936 roku. Nazwiska rabina nie podał. [539](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28) Dwa tygodnie później szukano Fritza Honiga. Mieszkał w Człuchowie, potem w Berlinie. Ogłoszenie dał ktoś z Nowego Jorku w imieniu znajomego z São Paulo w Brazylii. [540](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OAOEHGMVXKCTMVM6HETAUYLEBULUVZ?issuepage=27) Czy ktokolwiek się odnalazł, nie wiemy.
 
 ### Pod szkolnym podwórkiem
 
@@ -1942,15 +2056,49 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1915** — Stulecie szkoły miejskiej. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
+**31 I 1919** — Gazeta drukuje rachunek na 842 marki. Tydzień później hotelarz prostuje: było 60 marek i 20 fenigów. [490](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4D2XWLSRCWFZ63S7B35U5CS7L5RRJD4K?issuepage=5) [491](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DYGWY4TYC4NT63MTSRWAETFIJ4BTBUV?issuepage=6)
+
+**IX 1919** — Landrat von Mach na urlopie do końca śledztwa. [495](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVKDQB4MHL5BV5W7X5VLWAPBQIBSESDQ?issuepage=2)
+
 **10 I 1920** — Nowa granica dziewięć kilometrów od miasta. [146](https://www.digitale-sammlungen.de/de/view/bsb00042820?page=162)
+
+**7 X 1920** — Doktor Heidsieck, pełniący obowiązki landrata, ginie w wyścigu konnym. [498](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7CGLQNJK37DQZEKBVTFIVXNBMXYZYSO6?issuepage=3) [500](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCEJEZQ3NT2STV6S7TKS6LZYT7DZUA33?issuepage=3)
 
 **1923** — Kołdowo częścią miasta. [148](https://de.wikipedia.org/wiki/Kreis_Schlochau)
 
 **1926–1928** — Rozbudowa kościoła św. Jakuba. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462)
 
+**21 I 1929** — Uczestnicy rajdu do Monte Carlo odkopują drogę za Człuchowem. [504](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
+
+**III 1929** — Ministerstwo przenosi urzędnika skarbowego, który kierował w mieście Stahlhelmem. [542](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2)
+
+**VII 1929** — Minister: na polityczne wezwania nie ma miejsca w urzędowej gazecie powiatu. [509](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OETQMVDZX4TPOQXUCPGCNKUHNN3NPCKR?issuepage=2)
+
+**XII 1929** — Reporter zwiedza miasto w kwadrans. [510](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I6IRNS5HWTWTW3GGDDZTH6IRMBDP7YFH?issuepage=3)
+
+**III 1931** — Rolnicy uchwalają, że nie obsieją pól. [511](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ME6F54HR2J3ZVNN5O6P4HKEYPXMGK4ZP?issuepage=2)
+
+**VIII 1931** — Zjazd Związku Ewangelickiego. [512](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3CCHOIDOGVGJPRPUPS7CJ7UYIK7TTBK?issuepage=10)
+
+**V 1932** — Miasto nie ma na pensje urzędników. [513](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOEVBKP7BZCKQB556LU4NCMZG56XMZJU?issuepage=2)
+
+**IV 1933** — Landrat Jüllig odwołany. [514](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GO7QEV4GB6MX2F7ALKNBQ2AV55ZZP3R3?issuepage=2)
+
+**X 1933** — Landratem zostaje Schröder, szef NSDAP w powiecie. [515](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8)
+
+**XII 1937** — Prąd w ponad czterdziestu miejscowościach powiatu. [519](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DNM3MBE4FMDO3WPERDMSYKFTFF2U2FU?issuepage=2)
+
+**12 VI 1938** — Kamień węgielny pod dom Hitlerjugend. Uroczystość nadaje radio. [520](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOMRMHCEJE7R7W7FIY5OGILLQTEIVHTU?issuepage=6)
+
 **9/10 XI 1938** — Spalenie synagogi. [175](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
+**XII 1938** — Rodzina Leibholzów na liście osób, którym odebrano obywatelstwo. [529](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FKP4JHS47B2JLSF3NW5SCQA3FLA4Z5UH?issuepage=1)
+
+**13 VIII 1939** — Pochód pięciuset studentów po żniwach. [525](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4PJSG6PEMXSUFPE74RLBWOKISIVOBON?issuepage=7)
+
 **II 1940** — Koniec gminy żydowskiej. [176](https://spurenimvest.de/2023/06/16/weile-johanna/)
+
+**VIII 1943** — Gestapo ogłasza, że zabiera majątek Hanny Jahn. [535](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1)
 
 **26/27 II 1945** — Miasto zajmuje 19. Armia. [116](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [202](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
 
@@ -1959,6 +2107,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 IV 1946** — Partyzanci przejeżdżają przez środek miasta. [320](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **7 V 1946** — Urzędowa nazwa Człuchów. [261](https://eli.gov.pl/eli/MP/1946/85/ogl)
+
+**XII 1946** — Nowojorska gazeta drukuje pytanie o rabina z Człuchowa. [539](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28)
 
 **1947** — Akcja „Wisła”, 22 transporty do powiatu. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640)
 
@@ -2092,6 +2242,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Albert Kather** — proboszcz, rozbudował kościół
 
+**Ernst Schröder** — hotelarz, sprostował rachunek
+
+**Heidsieck** — pełnił obowiązki landrata, zginął w wyścigu w 1920 roku
+
+**Rudolf Caracciola** — kierowca, utknął w śniegu
+
 **Karl Schröder** — kierował NSDAP w powiecie
 
 **Lewyn Jakob, Szmul Jakub, Hyrsch Falk** — żydowscy najemcy domów zamkowych, 1748 rok
@@ -2115,6 +2271,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Rosa Selo** — zamordowana jako chora w czasie wojny
 
 **Julius Dobrin, Laura Leibholz, Ida Zlotnicki** — ofiary Zagłady urodzone w Człuchowie
+
+**Käthe i Hans Leibholz, Edith Landshut, Hanna Jahn** — urodzeni w Człuchowie, w spisach urzędowej gazety
+
+**Zander i Bertha Kirsch, Fritz Honig** — poszukiwani po wojnie
 
 **Józef Michalak** — przyjechał w czerwcu 1945 roku
 
@@ -3692,6 +3852,171 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 489. [„Der Gesellige”, Grudziądz, nr 290, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_290_246050/page/n1) · DE  
    Wiadomość z 7 grudnia: kupiec Lewinski i zdjęcia bez ciemni — Odczyt ze skanu · XII 2026
+
+490. [Deutsche Tageszeitung, 31 I 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4D2XWLSRCWFZ63S7B35U5CS7L5RRJD4K?issuepage=5) · DE  
+   rachunek rady żołnierskiej z Czarnego za noc w Człuchowie — Odczyt ze skanu · XII 2026
+
+491. [Deutsche Tageszeitung, 7 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2DYGWY4TYC4NT63MTSRWAETFIJ4BTBUV?issuepage=6) · DE  
+   sprostowanie hotelarza Ernsta Schrödera — Odczyt ze skanu · XII 2026
+
+492. [Der Reichsbote, 13 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/45CB6JVWBOUH3ODJJN524LFTGCMRG7ZS?issuepage=3) · DE  
+   ten sam rachunek, tydzień po sprostowaniu — Odczyt ze skanu · XII 2026
+
+493. [Westfälische Tageszeitung, 28 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCLUZBSC4YIEQFRACVVQQO7FXTNOV6FN?issuepage=3) · DE  
+   rachunek jako wiadomość z Człuchowa z 27 lutego — Tekst rozpoznany maszynowo · XII 2026
+
+494. [Westdeutsche Landeszeitung, 8 II 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C3P5OF5METZPEGUJMBX7WGQ6UWOEITZ2?issuepage=2) · DE  
+   rachunek z inną datą, nazwany hulanką — Tekst rozpoznany maszynowo · XII 2026
+
+495. [Vorwärts, 13 IX 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVKDQB4MHL5BV5W7X5VLWAPBQIBSESDQ?issuepage=2) · DE  
+   zebranie rady robotniczej i urlop landrata von Macha — Odczyt ze skanu · XII 2026
+
+496. [Berliner Tageblatt, 23 IV 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N5WVWMW6SFHEYAQSEGGWANQDMK4R6BVW?issuepage=3) · DE  
+   urzędnicy usunięci po puczu Kappa, wśród nich von Mach — Odczyt ze skanu · XII 2026
+
+497. [Niemiecka Wikipedia, pucz Kappa](https://de.wikipedia.org/wiki/Kapp-Putsch) · DE  
+   próba obalenia rządu w marcu 1920 roku — Strona internetowa · XII 2026
+
+498. [Königsberger Hartungsche Zeitung, 15 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7CGLQNJK37DQZEKBVTFIVXNBMXYZYSO6?issuepage=3) · DE  
+   śmierć landrata Heidsiecka, wiadomość z Człuchowa — Odczyt ze skanu · XII 2026
+
+499. [Tägliche Rundschau, 15 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TJXH2KJQ76ZAVOCYGQ5W4CZOWHHETCWQ?issuepage=11) · DE  
+   Heidsieck jako dawny poseł z Poznańskiego — Odczyt ze skanu · XII 2026
+
+500. [Deutsche Allgemeine Zeitung, 11 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCEJEZQ3NT2STV6S7TKS6LZYT7DZUA33?issuepage=3) · DE  
+   data wypadku Heidsiecka — Tekst rozpoznany maszynowo · XII 2026
+
+501. [Sächsische Elbzeitung, 12 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55ZQMYOJRXCSEQAXCHYHPL4WGOIBNEB2?issuepage=3) · DE  
+   śmierć Heidsiecka, jako miejsce podana Piła — Tekst rozpoznany maszynowo · XII 2026
+
+502. [Niemiecka Wikipedia, Werner Heidsieck](https://de.wikipedia.org/wiki/Werner_Heidsieck) · DE  
+   życiorys, data i miejsce śmierci — Strona internetowa · XII 2026
+
+503. [Kölnische Zeitung, 8 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6U5YCJEAJ4PO5FV4JXMYZSKWB4VJ3T62?issuepage=10) · DE  
+   życiorys Happa, w 1921 roku landrata w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+
+504. [Deutsche Allgemeine Zeitung, 22 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3) · DE  
+   relacja uczestnika rajdu z Rygi do Monte Carlo — Odczyt ze skanu · XII 2026
+
+505. [Berliner Börsen-Zeitung, 3 II 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AJJLJJLFK7HONCILQVYWAABE2KALD2G5?issuepage=6) · DE  
+   druga relacja z tej jazdy — Odczyt ze skanu · XII 2026
+
+506. [Süddeutsche Zeitung, Stuttgart, 24 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D4HYV5SBVCI74Y5LFVIIFEDTFCKLFNBC?issuepage=3) · DE  
+   zdjęcie kierowców odkopujących drogę pod Człuchowem — Odczyt ze skanu · XII 2026
+
+507. [Neue Mannheimer Zeitung, 25 I 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HHLPJNYO3PMS7P3EZCVP7T73TCVKL5LY?issuepage=8) · DE  
+   relacja z rajdu w następnym roku — Tekst rozpoznany maszynowo · XII 2026
+
+508. [Annener Zeitung, 2 VII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3SBYWL4XFFTEF7B2AJP7IQGNQLGXDK2Y?issuepage=1) · DE  
+   ognie na wzgórzach wzdłuż granicy — Tekst rozpoznany maszynowo · XII 2026
+
+509. [Vorwärts, 24 VII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OETQMVDZX4TPOQXUCPGCNKUHNN3NPCKR?issuepage=2) · DE  
+   odpowiedź ministra w sprawie ogłoszeń w urzędowej gazecie — Odczyt ze skanu · XII 2026
+
+510. [Volksblatt, Detmold, 10 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I6IRNS5HWTWTW3GGDDZTH6IRMBDP7YFH?issuepage=3) · DE  
+   reporter w drodze do obozu w Czarnem — Tekst rozpoznany maszynowo · XII 2026
+
+511. [Wurzener Tageblatt, 18 III 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ME6F54HR2J3ZVNN5O6P4HKEYPXMGK4ZP?issuepage=2) · DE  
+   uchwała rolników o zamknięciu gospodarstw — Odczyt ze skanu · XII 2026
+
+512. [Wittener Volks-Zeitung, 27 VIII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F3CCHOIDOGVGJPRPUPS7CJ7UYIK7TTBK?issuepage=10) · DE  
+   zjazd Związku Ewangelickiego w Człuchowie w oczach gazety katolickiej — Tekst rozpoznany maszynowo · XII 2026
+
+513. [Dresdner Nachrichten, 5 V 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VOEVBKP7BZCKQB556LU4NCMZG56XMZJU?issuepage=2) · DE  
+   miasto bez pieniędzy na majowe pensje — Odczyt ze skanu · XII 2026
+
+514. [Münsterischer Anzeiger, 7 IV 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GO7QEV4GB6MX2F7ALKNBQ2AV55ZZP3R3?issuepage=2) · DE  
+   lista odwołanych landratów, wśród nich Jüllig — Tekst rozpoznany maszynowo · XII 2026
+
+515. [Gütersloher Volks-Zeitung, 14 X 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DWESUBU22MLMCADRPYH7G2FV2ZOFBQS?issuepage=8) · DE  
+   Schröder landratem w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+
+516. [Kölnische Zeitung, 8 X 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2YANYTBU44GJQMNZCKN6HW7XVBAJLI5B?issuepage=4) · DE  
+   Schröder w stanie spoczynku — Tekst rozpoznany maszynowo · XII 2026
+
+517. [Kölnische Zeitung, 25 XI 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3WZBE4USFTOOB6MV5HKD4GEDOSJTUO4?issuepage=8) · DE  
+   landrat von Alvensleben przychodzi z Lübben — Tekst rozpoznany maszynowo · XII 2026
+
+518. [Hannoverscher Kurier, 31 III 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIIYEAAZQYQIPFJEJIQCHIIU4MUDO7MZ?issuepage=12) · DE  
+   landrat von Alvensleben odchodzi do Minden — Tekst rozpoznany maszynowo · XII 2026
+
+519. [Münsterischer Anzeiger, 19 XII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5DNM3MBE4FMDO3WPERDMSYKFTFF2U2FU?issuepage=2) · DE  
+   prąd w ponad czterdziestu miejscowościach powiatu — Tekst rozpoznany maszynowo · XII 2026
+
+520. [Hannoverscher Kurier, 13 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IOMRMHCEJE7R7W7FIY5OGILLQTEIVHTU?issuepage=6) · DE  
+   uroczystość pod ruinami zamku — Tekst rozpoznany maszynowo · XII 2026
+
+521. [Marbacher Zeitung, 13 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5EANTRGTBKO6OPSNZ72NDYTOF4T6HQ4T?issuepage=2) · DE  
+   przemówienie ministra Fricka w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+
+522. [Solinger Tageblatt, 14 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/35NDCXDLAGZRN2YBIQGECOQWSUDPDKZ4?issuepage=10) · DE  
+   kamienie węgielne w całych Niemczech, uroczystość w Człuchowie w radiu — Tekst rozpoznany maszynowo · XII 2026
+
+523. [Hallische Nachrichten, 13 VI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DATWFPBDHR4FZCZ62TOPXR2BSF5RHRQF?issuepage=8) · DE  
+   podpis pod rysunkiem domu Hitlerjugend w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+
+524. [Hamburger Fremdenblatt, 19 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) · DE  
+   studenci na żniwach w powiecie — Odczyt ze skanu · XII 2026
+
+525. [Jeversches Wochenblatt, 24 VIII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4PJSG6PEMXSUFPE74RLBWOKISIVOBON?issuepage=7) · DE  
+   przemarsz studentów w Człuchowie 13 sierpnia — Tekst rozpoznany maszynowo · XII 2026
+
+526. [Hamburger Tageblatt, 28 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) · DE  
+   rektor z Hamburga odwiedza studentów — Odczyt ze skanu · XII 2026
+
+527. [Münsterischer Anzeiger, 17 II 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LBA2AQFRMX4QNNJN5O6P77ZPFKZ635T?issuepage=3) · DE  
+   model okrętu podwodnego zbudowany w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+
+528. [Deutscher Reichsanzeiger, 27 I 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6IBUYCBBSVT6ELKPFPVBFLAHQCODDATR?issuepage=19) · DE  
+   firmy wykreślone z rejestru sądu w Człuchowie — Odczyt ze skanu · XII 2026
+
+529. [Deutscher Reichsanzeiger, 6 XII 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FKP4JHS47B2JLSF3NW5SCQA3FLA4Z5UH?issuepage=1) · DE  
+   lista z rodziną Leibholz — Odczyt ze skanu · XII 2026
+
+530. [Deutscher Reichsanzeiger, 25 III 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NB7JZ2DOGCG62IYYBPHKRYP5MWTIJHOH?issuepage=1) · DE  
+   lista z Aleksem Neumannem — Odczyt ze skanu · XII 2026
+
+531. [Deutscher Reichsanzeiger, 29 I 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SZDBAKQHP6XRA7MGS2C4EEEF4TH7JN4J?issuepage=2) · DE  
+   lista z Leo Schmulem — Tekst rozpoznany maszynowo · XII 2026
+
+532. [Deutscher Reichsanzeiger, 27 IV 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XC2OD74GUTJW4J4EEJNQ4CFV7MQQPN37?issuepage=1) · DE  
+   lista z Helmutem Dobrinem — Tekst rozpoznany maszynowo · XII 2026
+
+533. [Deutscher Reichsanzeiger, 29 VII 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RM2JEI3PV5IWMNAU7WIWRYTIOOY6ZWHP?issuepage=1) · DE  
+   lista z Anną Gerson — Tekst rozpoznany maszynowo · XII 2026
+
+534. [Deutscher Reichsanzeiger, 4 VII 1941](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANSTPROL6I5D3AVBHHMMHQCG7FBZOVSQ?issuepage=2) · DE  
+   lista z rodziną Landshut — Odczyt ze skanu · XII 2026
+
+535. [Deutscher Reichsanzeiger, 13 VIII 1943](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LDYL4H5BSDWJ7SBNJJTMZ2TXKXJ3L64D?issuepage=1) · DE  
+   gestapo zabiera majątek Hanny Jahn — Odczyt ze skanu · XII 2026
+
+536. [Niemiecka Wikipedia, ustawa o odbieraniu obywatelstwa](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) · DE  
+   ustawa z 14 lipca 1933 roku i jej skutki — Strona internetowa · XII 2026
+
+537. [Niemiecka Wikipedia, rozporządzenie o imionach](https://de.wikipedia.org/wiki/Namens%C3%A4nderungsverordnung) · DE  
+   nakaz imion „Israel” i „Sara” od stycznia 1939 roku — Strona internetowa · XII 2026
+
+538. [Aufbau, Nowy Jork, 3 VIII 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7OBSAOJL3HSFFXBY6HWDVM3UHU4ZY74K?issuepage=19) · DE  
+   poszukiwani Zander i Bertha Kirsch — Tekst rozpoznany maszynowo · XII 2026
+
+539. [Aufbau, Nowy Jork, 27 XII 1946](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OYLQGTGM2TR3YAKGQ44TN5IJ77Y3L6TC?issuepage=28) · DE  
+   poszukiwany rabin z Człuchowa — Tekst rozpoznany maszynowo · XII 2026
+
+540. [Aufbau, Nowy Jork, 10 I 1947](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J7OAOEHGMVXKCTMVM6HETAUYLEBULUVZ?issuepage=27) · DE  
+   poszukiwany Fritz Honig — Tekst rozpoznany maszynowo · XII 2026
+
+541. [Die Presse, Toruń, 1910 nr 24](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_024_165049) · DE  
+   sprzedaż apteki w Człuchowie w styczniu 1910 roku — Odczyt ze skanu · XII 2026
+
+542. [Erzgebirgischer Volksfreund, 20 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4T4FK4B7SGZOHJ3C2MZEWILQHEI35YC4?issuepage=2) · DE  
+   skarga na urząd skarbowy w Człuchowie i odpowiedź ministerstwa — Tekst rozpoznany maszynowo · XII 2026
+
+543. [Kölnische Zeitung, 18 V 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LUX2YANMSR76ZVEEVHWJKGT6I4ZRGRGQ?issuepage=7) · DE  
+   głos żydowskich żołnierzy frontowych po wybiciu szyb — Tekst rozpoznany maszynowo · XII 2026
+
+544. [Niemiecka Wikipedia, Paul von Hindenburg](https://de.wikipedia.org/wiki/Paul_von_Hindenburg) · DE  
+   wybór na prezydenta 26 kwietnia 1925 roku — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
