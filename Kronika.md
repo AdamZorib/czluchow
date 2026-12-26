@@ -94,7 +94,7 @@ Witold miał wtedy zostać królem Litwy i czekał na koronę. Napastnicy pewni
 
 ### Husyci pod zamkiem
 
-W 1432 roku policzono straty od najazdów w okolicy. Wyszły 33 624 grzywny. [29](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n616) Rok później pod zamkiem stało polskie wojsko, a z nim husyci, czescy wojownicy, których bała się cała Europa. Stali krótko. 6 lipca poszli na Chojnice. [30](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n634) Czy próbowali zdobyć Człuchów, nie wiemy.
+W 1432 roku policzono straty od najazdów w okolicy. Wyszły 33 624 grzywny. [29](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n616) Rok później pod zamkiem stało polskie wojsko, a z nim husyci, czescy wojownicy, których bała się cała Europa. Stali krótko. 6 lipca poszli na Chojnice. [30](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n634) Czy próbowali zdobyć Człuchów, nie wiemy.
 
 ### Książka o Rolandzie
 
@@ -338,6 +338,14 @@ Na końcu komisarze poprosili o rachunki. Pisarz Michał Żychliński ich nie m
 
 W czasie wojny siedmioletniej przyszli Rosjanie. W marcu pojawiło się czterdziestu huzarów i kozaków „na wywiady”, a 16 czerwca główna armia, dziesięć pułków. Kościński wpisał to pod rokiem 1757. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Najpewniej był to rok 1758, bo dopiero wtedy armia generała Fermora szła tędy na zachód. [68](https://www.digitale-sammlungen.de/de/view/bsb11603541?page=122)
 
+### Posłaniec człuchowski
+
+W 1760 roku w Toruniu wychodził tygodnik. W 1913 roku ktoś przejrzał stare numery i opisał, jak się wtedy żyło. Poczta do Warszawy i do Gdańska odchodziła z Torunia dwa razy w tygodniu. Osobno chodził „Schlochauer Bote”, czyli posłaniec człuchowski. Zabierał listy do Kozielca, Grabowa, Chojnic, Tucholi, Człuchowa, Łobżenicy i Debrzna. [444](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_249_168495/page/n4) Jak często chodził, artykuł nie podaje.
+
+![„Schlochauer Bote”](assets/u_poslaniec1760.webp)
+
+Posłaniec człuchowski z 1760 roku w artykule z października 1913 roku. „Poln. Friedland” na końcu to Debrzno. [444](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_249_168495/page/n4)
+
 ### Od szewca do dziedzica
 
 Jan Jerzy Joede, zapewne szewc, urodził się w 1687 roku w pobliskiej wsi, a ożenił z córką człuchowskiego burmistrza Teskego. Ich syn Piotr był budowniczym Radziwiłła. Wnuk został w 1796 roku burmistrzem, kupił dobra i podpisywał się „von Joeden-Koniecpolski”. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) Czy szewc był potomkiem rajcy, który w 1617 roku czytał sąsiadom luterańskie kazania, nie wiemy.
@@ -540,7 +548,7 @@ Zachował się też list gończy. Sąd wysłał go już 25 czerwca, dzień po za
 
 ### Sąd na raty
 
-W 1855 roku zaplanowano nowy gmach sądu za 16 950 talarów. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81) Potem plan zmieniono i cena urosła do 24 200. Miasto i ludzie z okolicy obiecali dołożyć 2681, częściowo w materiałach. Państwo płaciło po kawałku. Na sam rok 1858 trzeba było jeszcze dziesięciu tysięcy. [95](https://www.digitale-sammlungen.de/de/view/bsb10518073?page=79)
+W 1855 roku zaplanowano nowy gmach sądu za 16 950 talarów. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81) Potem plan zmieniono i cena urosła do 24 200. Miasto i ludzie z okolicy obiecali dołożyć 2681, częściowo w materiałach. Państwo płaciło po kawałku. Na sam rok 1858 trzeba było jeszcze dziesięciu tysięcy. [95](https://www.digitale-sammlungen.de/de/view/bsb10518073?page=79)
 
 Potrzeba była pilna. Dawne więzienie spłonęło. Więźniów trzymano na strychach, w walącym się więzieniu miejskim i w dawnym areszcie z trzema małymi celami. Jednej z nich nie dało się ogrzać. [91](https://www.digitale-sammlungen.de/de/view/bsb10518065?page=81)
 
@@ -750,7 +758,7 @@ W połowie listopada opowiadano w Człuchowie, że Tartara zastrzelił się w�
 
 Tymczasem w nocy z niedzieli na poniedziałek, 6 na 7 grudnia, siedział w wiedeńskim lokalu „Ronacher” i częstował dziewczęta szampanem. [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2) Ktoś z gości widział list gończy w „Fliegende Blätter” i zawiadomił komisarza. Druga gazeta pisze, że rozpoznał go agent policji, który był na sali. Tartara zaprzeczał. Owszem, jest adwokatem, ale nazywa się inaczej. Zdradziła go wymowa. Miał przy sobie cztery tysiące marek, a więcej było zaszyte pod podszewką płaszcza. [346](https://www.digitale-sammlungen.de/de/view/bsb11787734?page=573) [340](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_289_257855/page/n2)
 
-W marcu 1897 roku policzono jego długi. Każdy, kto mu zaufał, miał odzyskać mniej więcej jedną czwartą pieniędzy. Duże sumy stracili też ludzie z Chojnic. [358](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n1) Jego odlewnię żelaza kupiła na licytacji kasa powiatowa. Na początku czerwca sprzedała ją za tę samą cenę, 20 010 marek, kupcowi Juliusowi Neumannowi. [359](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_128_264499/page/n2)
+W marcu 1897 roku policzono jego długi. Każdy, kto mu zaufał, miał odzyskać mniej więcej jedną czwartą pieniędzy. Duże sumy stracili też ludzie z Chojnic. [358](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_059_264061/page/n1) Jego odlewnię żelaza kupiła na licytacji kasa powiatowa. Na początku czerwca sprzedała ją za tę samą cenę, 20 010 marek, kupcowi Juliusowi Neumannowi. [359](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_128_264499/page/n2)
 
 25 czerwca 1897 roku Tartara stanął przed sądem przysięgłych w Chojnicach. Uciekł 24 października. Zabrał trzy depozyty, które mu powierzono, i pieniądze z kasy, razem około 18 tysięcy marek. Chciał zacząć od nowa w Ameryce. Zostawił 81 tysięcy marek długu. Przyznał się do większości zarzutów. Szkolny kolega, adwokat Gebauer, zeznał, że Tartara nie pił i nie grał, ale zupełnie nie umiał obchodzić się z pieniędzmi. Był też „zbyt dobrym synem”. Matka i siostry miały żyć ponad stan. [343](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_148_160078/page/n4)
 
@@ -954,7 +962,7 @@ W lipcu 1908 roku w Jeziorze Człuchowskim topili się dwaj chłopcy, którzy
 
 Na przełomie 1909 i 1910 roku teatr Wünsche grał w Człuchowie przez dziesięć tygodni. Bilety dobrze się sprzedawały, ale aktorzy prawie nie dostawali pieniędzy. 11 stycznia pani Wünsche potajemnie wyjechała. Aktorzy zostali w wielkiej biedzie. [422](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) Co było z nimi dalej, nie wiemy.
 
-We wrześniu tego samego roku miasto wybrało nowego burmistrza. Z trzech ostatnich kandydatów wygrał Ziegert z Tegla pod Berlinem. Wcześniej był kontrolerem w kasie. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
+We wrześniu tego samego roku miasto wybrało nowego burmistrza. Z trzech ostatnich kandydatów wygrał Ziegert z Tegla pod Berlinem. Wcześniej był kontrolerem w kasie. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1) W lipcu 1912 roku miastem kierował tymczasowo Hinz. Następny burmistrz był już wybrany, ale czekał na zatwierdzenie. Potem Hinz miał pojechać do [Czarnego](https://adamzorib.github.io/czarne/miasto/#nastepca), też w zastępstwie. [447](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_160_166645/page/n1) Co stało się z Ziegertem, nie wiemy.
 
 ### „Panie nauczycielu, masz ogień?”
 
@@ -964,7 +972,19 @@ Nagle chłopiec wyjął z kieszeni fajkę nabitą tytoniem. „Panie nauczyciel
 
 ### Farma w spadku
 
-Na początku 1912 roku murarz Rehwinkel z Człuchowa dostał wielki spadek z Ameryki: dużą farmę bez długów i 50 000 marek. Wyjechał tam z rodziną. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5) Po kim dziedziczył i jak im się potem wiodło, nie wiemy.
+Na początku 1912 roku murarz Rehwinkel z Człuchowa dostał wielki spadek z Ameryki: dużą farmę bez długów i 50 000 marek. Wyjechał tam z rodziną. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5) Po kim dziedziczył i jak im się potem wiodło, nie wiemy.
+
+![„Eine große Erbschaft”](assets/u_farma1912.webp)
+
+Po polsku: wielki spadek. W ostatnich wierszach murarz z rodziną wyjeżdża do Ameryki. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
+
+### Apteka na dwa lata
+
+W lutym 1912 roku gazeta napisała, że Schleußner sprzedał aptekę w Człuchowie za 225 000 marek. Miał ją tylko dwa lata i zarobił na sprzedaży 36 000. Kupił ją ktoś spoza miasta. Nazwiska gazeta nie podała. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4) Dwa dni później przyszła podobna wiadomość z [Lędyczka](https://adamzorib.github.io/ledyczek/#apteka1912). Tam apteka kosztowała trzy razy mniej. [446](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5)
+
+![„Die Apotheke in Schlochau”](assets/u_apteka1912c.webp)
+
+Wiadomość z Człuchowa z 12 lutego 1912 roku. Cena stoi w drugim wierszu, zarobek w przedostatnim. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4)
 
 ### Prąd, który nie doszedł
 
@@ -984,7 +1004,7 @@ Trzynaście lat wcześniej w Człuchowie nocowali automobiliści z Paryża.
 
 ### Różdżka na podwórzu hotelu
 
-W lutym 1912 roku Max Ewald sprzedał hotel „Deutsches Haus” komuś z Koszalina. Dostał 75 000 marek. [424](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_049_166534/page/n5)
+W lutym 1912 roku Max Ewald sprzedał hotel „Deutsches Haus” komuś z Koszalina. Dostał 75 000 marek. [424](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_049_166534/page/n5)
 
 Latem do miasta przyjechał różdżkarz z Tuczna. Szukał wody na podwórzach szpitala i hotelu. W obu miejscach powiedział, że jest 45 do 50 metrów pod ziemią. Hotelarz kazał wiercić. 11 lipca 1912 roku, na głębokości 47 metrów, trafiono na obfite źródło. [430](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_163_166648/page/n5) Czy w szpitalu też wiercono, gazeta nie napisała.
 
@@ -1027,6 +1047,10 @@ Abonenci centrali Schlochau. Numer 1 należał do browaru Leya. [114](https://ar
 Front pierwszej wojny nigdy tu nie doszedł. W niemieckich listach strat jest 266 osób z dopiskiem „Schlochau”, z tego 81 zabitych lub zmarłych. [153](https://doi.org/10.5281/zenodo.18330751) Część mogła pochodzić z powiatu, a nie z miasta.
 
 Na początku sierpnia 1914 roku fabrykant Fiehn z Człuchowa rozwoził samochodem rozkazy mobilizacyjne, czyli wezwania do wojska. Miał wypadek i zmarł od jego skutków. Gazeta nazwała go jedną z pierwszych ofiar wojny. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
+
+![„Eins der ersten Opfer”](assets/u_fiehn1914.webp)
+
+Po polsku: jedna z pierwszych ofiar. Wiadomość z Człuchowa z 7 sierpnia 1914 roku. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
 
 W lutym 1915 roku berliński rzeźnik, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902)
 
@@ -1500,7 +1524,7 @@ W 2025 roku mieszkańcy przeznaczyli 75 tysięcy złotych na boisko zniszczone
 
 ### Coraz mniej ludzi
 
-W 2002 roku Człuchów miał 14 642 mieszkańców. Pod koniec 2024 roku 12 958. [269](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) [270](https://www.polskawliczbach.pl/Czluchow) Autobusy są darmowe, kino świeci nowością, dworzec odnowiono. [278](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR8_10-internet.pdf) [281](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_062025-007.pdf) [275](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) Wieża stoi tam, gdzie stała.
+W 2002 roku Człuchów miał 14 642 mieszkańców. Pod koniec 2024 roku 12 958. [269](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/) [270](https://www.polskawliczbach.pl/Czluchow) Autobusy są darmowe, kino świeci nowością, dworzec odnowiono. [278](https://www.czluchow.eu/sites/default/files/pliki/PROSTO_Z_RARUSZA_A4_NR8_10-internet.pdf) [281](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_062025-007.pdf) [275](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) Wieża stoi tam, gdzie stała.
 
 ![Miasto z wieży](assets/rynek2014.webp)
 
@@ -1559,6 +1583,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1748** — Spis zamku, pokój po pokoju. [46](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 **16 VI 1758** — Przez miasto idzie rosyjska armia. Kościński podaje rok 1757. [40](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) [68](https://www.digitale-sammlungen.de/de/view/bsb11603541?page=122)
+
+**1760** — Z Torunia chodzi z listami „posłaniec człuchowski”. [444](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_249_168495/page/n4)
 
 **1772** — Miasto w Prusach, orzeł nad bramą zamku. [69](https://www.digitale-sammlungen.de/de/view/bsb11448907?page=257)
 
@@ -1681,6 +1707,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1910** — Miasto wybiera Ziegerta na burmistrza. [423](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_219_165349/page/n1)
 
 **II 1912** — Murarz Rehwinkel dziedziczy farmę w Ameryce. [439](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
+
+**II 1912** — Gazeta pisze o sprzedaży apteki za 225 000 marek. [445](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4)
 
 **11 VI 1912** — Koniec spółdzielni elektrycznej. [427](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n4)
 
@@ -2065,7 +2093,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 925–926: list komtura człuchowskiego o obrabowanych posłach, 19 VIII 1430. — Odczyt ze skanu · XII 2026
 
 29. [J. Voigt, Geschichte Preussens, t. 7, 1836](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n616) · DE  
-   S. 604 z przypisem 1: szkody od najazdów w Człuchowskiem policzone na 33 624 grzywny, 1432. — Odczyt ze skanu · XII 2026
+   S. 604 z przypisem 1: szkody od najazdów w Człuchowskiem policzone na 33 624 grzywny, 1432. — Odczyt ze skanu · XII 2026
 
 30. [J. Voigt, Geschichte Preussens, t. 7, 1836](https://archive.org/details/voigt-geschichte-preussens.-bd.-7-1836/page/n634) · DE  
    S. 622: wojsko husyckie krótko pod zamkiem człuchowskim, potem pod Chojnicami, lipiec 1433. — Odczyt ze skanu · XII 2026
@@ -2263,7 +2291,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 69: 143 dymy i 1024 mieszkańców, zamek „jetzt abgebrochen” — Odczyt ze skanu · XII 2026
 
 95. [Staatshaushaltsplan (budżet Prus) na 1858 r., załączniki, tom 3](https://www.digitale-sammlungen.de/de/view/bsb10518073?page=79) · DE  
-   s. 73: budowa sądu w Człuchowie za 24 200 talarów, składka miasta — Odczyt ze skanu · XII 2026
+   s. 73: budowa sądu w Człuchowie za 24 200 talarów, składka miasta — Odczyt ze skanu · XII 2026
 
 96. [Magdeburgische Zeitung, koniec lutego 1860](https://www.digitale-sammlungen.de/de/view/bsb10487694?page=698) · DE  
    przyczyny i rozmiar nędzy w powiecie człuchowskim — Odczyt ze skanu · XII 2026
@@ -2788,7 +2816,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Tabela za Głównym Urzędem Statystycznym. — Opracowanie wtórne · odczyt XII 2026
 
 270. [Polska w liczbach, Człuchów, stan na 31 grudnia 2024](https://www.polskawliczbach.pl/Czluchow) · PL  
-   12 958 mieszkańców, za Głównym Urzędem Statystycznym. — Opracowanie wtórne · odczyt XII 2026
+   12 958 mieszkańców, za Głównym Urzędem Statystycznym. — Opracowanie wtórne · odczyt XII 2026
 
 271. [„Dziennik Człuchowski” z 18 maja 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82053) · PL  
    Debiut Radpolu na giełdzie i redukcja zapisów na akcje. — Tekst rozpoznany maszynowo · XII 2026
@@ -2800,7 +2828,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Prace na zamku pod kierunkiem Michała Starskiego, s. 11. — Tekst rozpoznany maszynowo · XII 2026
 
 274. [„Prosto z Ratusza”, nr 2(26)/2019, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/INTERNR22019-ProstozRatusza.pdf) · PL  
-   Frekwencja w muzeum: 35 620 osób do końca listopada 2019 roku. — Sprawdzono ze źródłem · XII 2026
+   Frekwencja w muzeum: 35 620 osób do końca listopada 2019 roku. — Sprawdzono ze źródłem · XII 2026
 
 275. [„Prosto z Ratusza”, nr 2(28)/2020, Urząd Miejski w Człuchowie](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) · PL  
    Wykopaliska 2020, dworzec, książka „Człuchów wygrzebany z makulatury”. — Sprawdzono ze źródłem · XII 2026
@@ -3308,6 +3336,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 443. [„Die Presse”, Toruń, nr 30, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_030_168276/page/n5) · DE  
    Pismo ministra handlu o godzinach lekcji, wydrukowane po strajku w Człuchowie — Odczyt ze skanu · XII 2026
+
+444. [„Die Presse”, Toruń, nr 249, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_249_168495/page/n4) · DE  
+   Artykuł o toruńskiej gazecie z 1760 roku, październik 1913 — Odczyt ze skanu · XII 2026
+
+445. [„Die Presse”, Toruń, nr 37, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_037_166522/page/n4) · DE  
+   Wiadomość z Człuchowa z 12 lutego: sprzedaż apteki — Odczyt ze skanu · XII 2026
+
+446. [„Die Presse”, Toruń, nr 41, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_041_166526/page/n5) · DE  
+   Wiadomość z Lędyczka z 14 lutego: sprzedaż apteki — Odczyt ze skanu · XII 2026
+
+447. [„Die Presse”, Toruń, nr 160, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_160_166645/page/n1) · DE  
+   Wiadomości urzędowe z 10 lipca 1912: burmistrz Hinz — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
