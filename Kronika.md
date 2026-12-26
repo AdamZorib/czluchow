@@ -460,7 +460,7 @@ O wieży opowiadano legendę. Pod blankami wystaje kamień zwany szewskim stoł
 
 Druga legenda mówi o skarbie. Zarządca zamku znalazł w murze złoto i kołyskę z czystego złota. Skarb zataił, ale kołyskę podarował księciu Radziwiłłowi, gdy urodziło mu się dziecko. Tak się zdradził. Reszta skarbu leży podobno na dnie jeziora. [77](https://www.digitale-sammlungen.de/de/view/bsb11313981?page=321)
 
-W lipcu 1970 roku gazeta opowiedziała jeszcze jedną legendę. Piorun strącił do jeziora szczyt zamkowej wieży, a z nim trzy dzwony: miedziany, srebrny i złoty. Wydobyć je mógł tylko ktoś obcy, urodzony w niedzielę. Zjawił się taki młodzieniec, ale miedzianego i srebrnego nie chciał, bo czekał na złoty. Usłyszał wtedy: „Kto nie ceni tego, co małe, nie wart jest tego, co wielkie”. Wszystkie trzy dzwony zniknęły. [790](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70536)
+W lipcu 1970 roku gazeta opowiedziała jeszcze jedną legendę. Piorun strącił do jeziora szczyt zamkowej wieży, a z nim trzy dzwony: miedziany, srebrny i złoty. Wydobyć je mógł tylko ktoś obcy, urodzony w niedzielę. Zjawił się taki młodzieniec, ale miedzianego i srebrnego nie chciał, bo czekał na złoty. Usłyszał wtedy: „Kto nie ceni tego, co małe, nie wart jest tego, co wielkie”. Wszystkie trzy dzwony zniknęły. [791](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70536)
 
 ### Dziura w wieży
 
@@ -2244,9 +2244,9 @@ W lutym 1972 roku otwarto w Człuchowie pierwszą w Polsce stację benzynow�
 
 Pierwszą izbę muzealną urządzono w Człuchowie w 1911 roku, na polecenie starosty. W dwóch salach starostwa pokazywano głównie zabytki archeologiczne, podarowane przez miejscowych zbieraczy. Po drugiej wojnie światowej zbiory zostały zniszczone i rozproszone. [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569)
 
-W 1963 roku, kiedy do jezior spływały miejskie ścieki, miłośnicy ziemi człuchowskiej zaplanowali jedyne w Polsce muzeum ochrony środowiska. [788](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W 1964 roku otwarto w zamku izbę muzealną. [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Rok później reporterzy zastali salę historii w wieży zamkniętą „na cztery spusty”. [780](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883) W 1970 roku na wzgórzu koło zamku stało stare działo, może z wojen Napoleona, które niszczyły „czas i dzieci”. Miało być pierwszym eksponatem muzeum ciężkiego sprzętu bojowego. [786](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70546) Rok później mówiono już o muzeum walki człowieka z człowiekiem i o amfiteatrze jak w starożytnej Grecji. [787](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71080)
+W 1963 roku, kiedy do jezior spływały miejskie ścieki, miłośnicy ziemi człuchowskiej zaplanowali jedyne w Polsce muzeum ochrony środowiska. [788](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W czerwcu 1964 roku na chórze dawnej kaplicy zamkowej urządzono izbę muzealną. [790](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67620) Rok później reporterzy zastali salę historii w wieży zamkniętą „na cztery spusty”. [780](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65883) W 1970 roku na wzgórzu koło zamku stało stare działo, może z wojen Napoleona, które niszczyły „czas i dzieci”. Miało być pierwszym eksponatem muzeum ciężkiego sprzętu bojowego. [786](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70546) Rok później mówiono już o muzeum walki człowieka z człowiekiem i o amfiteatrze jak w starożytnej Grecji. [787](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71080)
 
-Muzeum regionalne powołano 2 stycznia 1976 roku. Mieściło się w miejskim dworze z XIX wieku. [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Gazeta z 1985 roku podaje rok 1975. Wśród zbiorów wymienia miniaturę „Bitwy pod Grunwaldem”, którą w 1946 roku znaleziono w ruinach domu przy rynku. [788](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W zamku jest od 2013 roku. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
+Muzeum regionalne powołano 2 stycznia 1976 roku. Mieściło się w starym miejskim dworku. [790](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67620) [789](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) Gazeta z 1985 roku podaje rok 1975. Wśród zbiorów wymienia miniaturę „Bitwy pod Grunwaldem”, którą w 1946 roku znaleziono w ruinach domu przy rynku. [788](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W zamku jest od 2013 roku. [241](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
 
 ### Dwie hale, których nikt nie zamawiał
 
@@ -5533,7 +5533,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 789. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81569) · PL  
    S. 2: „Jubileusz muzeum”, dyrektorka o początkach muzeum w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
 
-790. [Głos Słupski, 14 VII 1970, nr 194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70536) · PL  
+790. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67620) · PL  
+   S. 6: „25 lat minęło”, historia muzeum w Człuchowie od izby w 1964 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+791. [Głos Słupski, 14 VII 1970, nr 194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70536) · PL  
    S. 5: legenda o trzech dzwonach z człuchowskiego zamku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
