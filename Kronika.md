@@ -1066,6 +1066,8 @@ Po polsku: jedna z pierwszych ofiar. Wiadomość z Człuchowa z 7 sierpnia 19
 
 W lutym 1915 roku berliński rzeźnik, który miał tu rzeźnię, rozdawał węgiel wdowom i żonom żołnierzy. [143](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_029_168902)
 
+W sobotę 20 lutego 1915 roku w gospodzie Jahnkego uczono rolników o nawozach. Przyszło dużo ludzi, także wiejscy nauczyciele i leśnicy. Mówił Endemann z Gdańska, szef rolniczego biura do spraw nawozów azotowych. Po południu tłumaczył, jak gospodarstwa mają się przygotować na „angielski plan zagłodzenia”. Na koniec pokazano na świetlnych obrazach, jak się robi sztuczny nawóz. [450](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1)
+
 ### Stulecie po cichu
 
 W listopadzie 1915 roku szkoła miejska obchodziła sto lat. Świętowano skromnie, tylko w gronie szkoły. Gazeta wyjaśniła, że to z powodu poważnych czasów. Trwała druga jesień wojny. Szkoła była stara, ale jej budynek wciąż nowy: miał dwadzieścia trzy lata. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5) Stoi do dziś przy ulicy Szczecińskiej. [240](https://czluchow.eu/sites/default/files/attachments/2024-10/Czluchow_POnZ_2025-2028.pdf)
@@ -1741,6 +1743,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 X 1913** — Szkoła zimowa zaczyna kurs, uczniów jest czterdziestu. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_252_168498/page/n1)
 
 **VIII 1914** — Fabrykant Fiehn umiera po wypadku. Rozwoził rozkazy mobilizacyjne. [437](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_185_168741/page/n5)
+
+**20 II 1915** — Wykłady dla rolników w gospodzie Jahnkego. [450](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1)
 
 **XI 1915** — Stulecie szkoły miejskiej. [333](https://archive.org/details/dlibra.bibliotekaelblaska.pl.263.22590912/page/n5)
 
@@ -3370,6 +3374,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 449. [„Die Presse”, Toruń, nr 22, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_022_166508/page/n5) · DE  
    Wiadomość z Człuchowa z 24 stycznia: śmierć najstarszej mieszkanki — Odczyt ze skanu · XII 2026
+
+450. [„Die Presse”, Toruń, nr 49, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_049_168924/page/n1) · DE  
+   Wiadomość z Człuchowa z 25 lutego: wykłady dla rolników — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
