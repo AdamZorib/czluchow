@@ -714,7 +714,7 @@ W 1894 roku gazeta dwa razy wymieniła pudełko na torty z Człuchowa na liś
 
 30 sierpnia 1894 roku magistrat i radni uchwalili pięć nowych podatków. Od 1 kwietnia 1895 roku miasto miało brać pieniądze od psów, zabaw, piwa, fortepianów i rowerów. [366](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_205_247458/page/n5)
 
-W tym samym roku miasto chciało też mieć szkołę dla nauczycieli. W lutym szkolne władze prowincji zapytały, czy zbuduje ją za własne pieniądze, na dziewięćdziesięciu uczniów. Państwo płaciłoby 4500 marek czynszu rocznie. Podobno magistrat się zgodził. [367](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_034_246685/page/n4) Śladu po takiej szkole nie znaleźliśmy. W 1900 roku otwarto za to preparandę, czyli szkołę, która dopiero przygotowywała do seminarium. [466](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_249_260928/page/n4)
+W 1894 roku miasto chciało też mieć szkołę dla nauczycieli. W lutym szkolne władze prowincji zapytały, czy zbuduje ją za własne pieniądze, na dziewięćdziesięciu uczniów. Państwo płaciłoby 4500 marek czynszu rocznie. Podobno magistrat się zgodził. [367](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_034_246685/page/n4) Śladu po takiej szkole nie znaleźliśmy. W 1900 roku otwarto za to preparandę, czyli szkołę, która dopiero przygotowywała do seminarium. [466](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_249_260928/page/n4)
 
 ### Browar, młyn i cygara
 
