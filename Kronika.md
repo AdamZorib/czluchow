@@ -1696,7 +1696,7 @@ Sprawę zamknięto dopiero w październiku 1935 roku. Sąd nie wiedział już,
 
 ### Tory, które skręcają przed granicą
 
-Granica przecięła linię do Chojnic. Około 1926 roku zbudowano więc nowy tor do [Wierzchowa](https://adamzorib.github.io/wierzchowo/), do głównej linii po niemieckiej stronie. [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) Na mapie z 1935 roku widać, jak pod wsią [Brzeźno](https://adamzorib.github.io/brzezno/) skręca wielkim łukiem tuż przed Polską. Stary tor do Chojnic biegnie dalej prosto przez granicę. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Granica przecięła linię do Chojnic. 1 maja 1926 roku otwarto więc nowy tor do [Wierzchowa](https://adamzorib.github.io/wierzchowo/), do głównej linii po niemieckiej stronie. [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) [817](https://archive.org/details/zeitungdesverein1926unse) Na mapie z 1935 roku widać, jak pod wsią [Brzeźno](https://adamzorib.github.io/brzezno/) skręca wielkim łukiem tuż przed Polską. Stary tor do Chojnic biegnie dalej prosto przez granicę. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ![Łuk przed granicą](assets/petla1935.webp)
 
@@ -2162,6 +2162,14 @@ W 2007 roku mieszkanka Człuchowa opowiedziała gazecie o swoim domu przy uli
 
 Po 35 latach pod krzakiem jaśminu znalazł się jeszcze pocisk, ale ten zabrali już saperzy. Dom miał kiedyś ustąpić miejsca domowi kultury, więc rodzina mogła go wykupić dopiero po czterdziestu latach. Na jego ogromnym ogrodzie stanęły bloki i w 2007 roku właściciele żartowali, że ich lokatorzy mieszkają „w naszym ogródku”. [776](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054)
 
+### Sześćdziesiąt łóżek i tort
+
+Doktor Leopold Groński skończył studia w Wilnie w czerwcu 1939 roku. W czasie wojny leczył na Wileńszczyźnie. 9 maja 1945 roku wjechał do Poznania. Żona spodziewała się dziecka i zależało mu, żeby nie wędrować długo. „Trzeba zasiedlać i umacniać ziemie odzyskane”, powiedział w izbie lekarskiej. Tak nazywano wtedy ziemie, które po wojnie Polska przejęła od Niemiec. Został lekarzem powiatowym w Człuchowie. Którego dnia tu przyjechał, gazeta nie podała. [818](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3744)
+
+Budynek szpitala był okazały, ale „puściutki i z rozpadającym się dachem”. Na początku doktor był w nim zupełnie sam. Od majora, najpewniej radzieckiego komendanta, wytargował sześćdziesiąt łóżek i przepustkę na zakup leków w Toruniu. Do Chojnic pojechano z tortem. Tam wyprosił u przeoryszy kilka sióstr zakonnych, które były pielęgniarkami. Dachówki do naprawy dachu zdjęto z budynku, w którym nikt nie mieszkał. [818](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3744)
+
+Pracę zaczynał o ósmej, a na obiad wracał po siedemnastej. Potem wychodził do chorych tyle razy, ile go wezwano. Drugi lekarz długo tu nie został, a jego następca też szybko znalazł lepiej płatną pracę. W kwietniu 1950 roku doktor Groński przeniósł się do Słupska. Jego opowieść gazeta wydrukowała w styczniu 1983 roku. Miał wtedy 66 lat i dalej leczył w Słupsku. [818](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3744)
+
 ### Karabin i trzy naboje
 
 Jeden z osadników przyjechał 6 sierpnia 1945 roku. Zamieszkał w domu bez okien i drzwi. Sam je dorobił. Chciał jechać dalej, ale urzędnik mu nie pozwolił. Wysłano go na pół roku do gorzelni między Białym Borem a Szczecinkiem, żeby ją uruchomił. Rosjanie przyjeżdżali tam po spirytus. Kilka razy padły strzały. Do ochrony gorzelni dostał stary niemiecki karabin i trzy naboje. Musiał podpisać, że „żadnego Ruskiego nie zastrzeli”. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
@@ -2238,7 +2246,7 @@ Po wojnie powiat przerzucano z województwa do województwa. Od maja 1946 roku
 
 ### Babki od zamawiania chorób
 
-W 1945 roku w szpitalu powiatowym pracowało dwóch lekarzy. Około 1950 roku na wsiach powstały trzy izby porodowe i wiele punktów, w których przyjmował felczer, czyli ktoś, kto nie był lekarzem, ale umiał leczyć prostsze choroby. [777](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347)
+W 1945 roku w szpitalu powiatowym pracowało dwóch lekarzy. Około 1950 roku na wsiach powstały trzy izby porodowe i wiele punktów, w których przyjmował felczer, czyli ktoś, kto nie był lekarzem, ale umiał leczyć prostsze choroby. [777](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347)
 
 Wydziałem zdrowia w powiecie kierował wtedy syn chłopa z Wileńszczyzny. Na zebraniach powtarzał, że trzeba pomagać w ujawnianiu „cudotwórczych” babek od zamawiania chorób, czyli leczenia zaklęciami, nawet jeśli ktoś narazi się przez to swojej wsi. Kobiety namawiał, żeby rodziły w izbach porodowych. „Felczera nie przeciwstawiało się lekarzowi, lecz znachorce”, napisała gazeta w 1966 roku. W październiku tamtego roku powiat świętował dwudziestolecie swojej służby zdrowia i dał mu dyplom. [777](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347)
 
@@ -2346,6 +2354,12 @@ W styczniu 1983 roku miłośnicy miasta obejrzeli zamek i się zmartwili. Po 
 
 Szkoła nr 3 nosiła imię Kazimierza Jagiellończyka. 4 marca 1985 roku na apel przyszedł sam „król” i na cały dzień oddał władzę uczniom. Dzieci podzielono na dworzan, paziów i pacholęta. W planie dnia była „godzina szczerości” z władzami województwa. [287](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3331) Cztery lata później król dostał od kuratorium kolorowy telewizor. [288](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3938)
 
+### „Żałuję tej matury”
+
+W maju 1985 roku hufiec pracy 38-5 skończył dziesięć lat. Mieszkali w nim chłopcy, którzy uczyli się i pracowali na budowach. Na początku zgłosiło się ich ponad osiemdziesięciu. Niektórzy nie skończyli nawet czterech klas podstawówki. Stawiali mieszkania, piekarnię i liceum, a przy tym uczyli się na murarzy, tynkarzy i dekarzy. Dyrektor przedsiębiorstwa budowlanego mówił, że bez nich mieszkańcy długo czekaliby między innymi na piekarnię, dom kultury i mieszkania. [819](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3402)
+
+Komendantem od początku był major Jerzy Kassner. Po miesiącu dołączyła do niego żona i prowadzili hufiec razem. Kiedy otwarto dla chłopców szkołę średnią, kilku pytało głośno: „po co nam matura?”. Zgłosiło się 38. Reszta machnęła ręką. Jeden z nich dorósł i zmienił zdanie. „Żałuję tej matury”, przyznał przy spotkaniu. Dawni wychowankowie przychodzili do Kassnerów na kawę. „Nie żałuję tych lat spędzonych u pana, majorze”, mówili często. [819](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3402)
+
 ### Kino, gdy jest ciepło
 
 W listopadzie 1986 roku Człuchów był „niemal kinową pustynią”. W Czarnem i w Debrznie działały po dwa kina. Tutaj kino mieściło się w zamku i grało tylko, kiedy było ciepło, bo sali nie dało się ogrzać. [260](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3470)
@@ -2385,6 +2399,16 @@ W grudniu rada zebrała się na siedem minut. Potem, na polecenie burmistrza, n
 ### 548 kilometrów na rowerze
 
 W piątek 27 lipca 2001 roku o wpół do czwartej po południu z rynku wyjechało jedenaścioro rowerzystów. Jechali prawie trzydzieści jeden godzin, z kilkuminutowymi postojami. Przejechali 548 kilometrów. Najtrudniej było rano, między szóstą a ósmą, we mgle. [249](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70760)
+
+Chcieli pobić rekord Guinnessa w jeździe bez przerwy. Na każdą godzinę mieli trzy minuty odpoczynku. Za odpoczynek liczyło się każde dotknięcie ziemi, także pod szlabanem albo na czerwonym świetle. Jeden z nich zjadł po drodze pięćdziesiąt batoników. Pod Wałczem wiedzieli już, że rekord padł. Jechali jednak dalej, bo chcieli wjechać na zamek. [820](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70406)
+
+Silniejsi pomagali słabszym. Pomysłodawca wyprawy zobaczył, że kolega słabnie. Chwycił jego rower za siodełko i zaczął pchać. „Na najbliższym podjeździe tak mnie odstawił, że musiałem się sporo namęczyć, aby go dogonić”, opowiadał. W zamku czekało około dwóch tysięcy ludzi. Ta gazeta podała trochę inne liczby: 544 kilometry oraz 30 godzin i 16 minut. [820](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70406) Czy rekord wpisano do księgi, nie wiemy.
+
+### „Dzień dobry, nazywam się Zbigniew Wodecki”
+
+Latem 2001 roku dwoje młodych ludzi, ona z Człuchowa, on z Debrzna, miało próbę w zamku. Zaskoczył ich gość, który powiedział: „Dzień dobry, nazywam się Zbigniew Wodecki i zapraszam was do udziału w programie”. Przyjechał z ekipą telewizji TVN. Nagrywali zapowiedź programu „Droga do gwiazd”, w którym oboje mieli wystąpić. [821](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+
+Na eliminacje przygotowali sześć piosenek. Jury pozwoliło im zaśpiewać tylko pół jednej, ale przeszli dalej. Śpiewali razem dopiero od lipca. Pierwszy raz wystąpili we dwoje na turnieju wsi w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [821](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) Jak im poszło w telewizji, nie wiemy.
 
 ### Jeden cokół, wiele pomników
 
@@ -2904,6 +2928,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26/27 II 1945** — Miasto zajmuje 19. Armia. [117](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
 
+**po 9 V 1945** — Lekarzem powiatowym zostaje Leopold Groński. Szpital jest pusty. [818](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3744)
+
 **IX 1945** — Polska szkoła i liceum. [231](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81775)
 
 **30 IV 1946** — Partyzanci przejeżdżają przez środek miasta. [321](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
@@ -2936,11 +2962,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **lato 1980** — Rusza fabryka rur termokurczliwych, późniejszy Radpol. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3589) [233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044)
 
+**V 1985** — Dziesięć lat hufca pracy 38-5. [819](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3402)
+
 **4 VI 1989** — Wybory. Pierwszy głosuje emerytowany nauczyciel. [225](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
 
 **8 VIII 1995** — Umiera ksiądz Antoni Wołek-Wacławski. Zostawia dziesięć tomów pamiętników. [813](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82342)
 
 **1 I 1999** — Powiat wraca. [269](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf)
+
+**27–28 VII 2001** — Jedenaścioro rowerzystów jedzie ponad 30 godzin prawie bez przerwy. [820](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70406)
 
 **11 XI 2001** — Orzeł z brązu na placu Bohaterów. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
@@ -3196,7 +3226,7 @@ Człuchowski dworzec stał na ziemi tej wsi. [151](https://www.digitale-sammlung
 
 ### Brzeźno (Dt. Briesen)
 
-Tuż przed dawną granicą odchodzi tu łukiem tor do Wierzchowa, zbudowany około 1926 roku. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau)
+Tuż przed dawną granicą odchodzi tu łukiem tor do Wierzchowa, otwarty w 1926 roku. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau)
 
 ### Las miejski (Stadtwald)
 
@@ -5707,6 +5737,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 816. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
    S. 11: „Czarny Ląd na dwóch kółkach”, rozmowa po powrocie z Afryki. — Tekst rozpoznany maszynowo · XII 2026
+
+817. [Zeitung des Vereins Deutscher Eisenbahnverwaltungen, 1926](https://archive.org/details/zeitungdesverein1926unse) · DE  
+   Obwieszczenie z 7 IV 1926: 1 V 1926 otwarcie linii Dt. Briesen–Firchau, bez stacji pośrednich. — Tekst rozpoznany maszynowo · XII 2026
+
+818. [„Głos Pomorza”, nr 6 (9517), 8–9 I 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3744) · PL  
+   S. 6: Mirosława Mirecka, „Opowieść o najwspanialszej z przygód”, rozmowa z doktorem Leopoldem Grońskim. — Tekst rozpoznany maszynowo · XII 2026
+
+819. [„Głos Pomorza”, nr 116 (10242), 20 V 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3402) · PL  
+   S. 8: „Potrzebni miastu”, dziesięć lat hufca 38-5 w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+820. [„Dziennik Bałtycki”, 4–5 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70406) · PL  
+   S. 9: Krzysztof Lichucki, „Rowerem do księgi”, wspomnienia rowerzystów z Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+821. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 VIII 2001, nr 33 (146)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) · PL  
+   S. 5: „Duet stworzony dla sceny”, nagranie ze Zbigniewem Wodeckim w człuchowskim zamku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
