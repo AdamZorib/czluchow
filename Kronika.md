@@ -2026,7 +2026,11 @@ Berlińskie pismo z ironią o ludziach, którzy wybili szyby synagogi. [175](h
 
 ### Lwy na szczycie
 
+Synagogę zbudowano w drugiej połowie XIX wieku na skraju miasta, przy Kaldauer Straße, koło Nowego Rynku. W 1925 roku mieszkało w Człuchowie 167 Żydów. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
+
 W 1929 roku gmina przebudowała synagogę. Liczyła wtedy około stu pięćdziesięciu ludzi. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen) Zachowały się zdjęcia. Prosty, otynkowany dom dostał wysoki szczyt z gwiazdą Dawida, a pod nią tablice przykazań między dwoma lwami. W oknach były witraże. [196](https://fotopolska.eu/2409519,foto.html) W środku stała bogato rzeźbiona szafa na Torę. [197](https://fotopolska.eu/2414279,foto.html) Dziewięć lat później to wszystko spłonęło.
+
+Po 1933 roku Żydzi wyjeżdżali z miasta. W 1933 roku było ich 137, a cztery lata później już tylko 97. [176](https://www.jüdische-gemeinden.de/index.php/gemeinden/s-t/1751-schlochau-westpreussen)
 
 ### Firmy znikają z księgi sądu
 
