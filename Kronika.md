@@ -22,7 +22,7 @@ Kiedy zaczęto budowę, nie wiemy. W 1325 roku ludzie, którym nadano ziemię 
 
 Zamek był kwadratem o boku 48 metrów, z dziedzińcem w środku. Od miasta wchodziło się przez trzy mosty. Wszystko to zmierzył w XIX wieku konserwator Johannes Heise, częściowo już tylko z fundamentów. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163)
 
-Wieża ma prawie 45 metrów. Na dole mur jest gruby na cztery i pół metra, u góry na dwa. Drzwi były w połowie wysokości. Na dnie są dwa lochy, jeden nad drugim. Do każdego prowadził tylko otwór z góry. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163) W takim lochu siedzieli później burgrabia Jurga i dowódca Dąbrowski. [38](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646)
+Wieża ma prawie 45 metrów. Na dole mur jest gruby na cztery i pół metra, u góry na dwa. Drzwi były w połowie wysokości. Na dnie są dwa lochy, jeden nad drugim. Do każdego prowadził tylko otwór z góry. [9](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34961_300.67914581/page/n163) W takim lochu siedzieli później burgrabia Jurga i dowódca Dąbrowski. [38](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646) W 2005 roku wieżę zmierzono na nowo. [812](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81963)
 
 ![Zamek z lotu ptaka](assets/plan1887.webp)
 
@@ -2358,6 +2358,12 @@ W listopadzie 1986 roku Człuchów był „niemal kinową pustynią”. W Cza
 
 Miasto odzyskało powiat, [269](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf) obroniło kolej [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) i zajrzało na dno zamkowej studni. [281](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_nr12_1.pdf) Ludzi ubywa. [270](https://www.citypopulation.de/en/poland/pomorskie/człuchów/2203011__człuchów/)
 
+### Dziesięć tomów księdza
+
+Ksiądz Antoni Wołek-Wacławski urodził się w 1901 roku w Będziemyślu. Od 1927 roku pracował w Sanoku. Później przez trzynaście lat ukrywał się w diecezji gorzowskiej pod przybranym nazwiskiem. Ujawnił się dopiero w 1959 roku. Przed kim się ukrywał, gazeta nie napisała. Był proboszczem między innymi w [Czarnem](https://adamzorib.github.io/czarne/miasto/#parafia) i w Człuchowie. [813](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82342) W 1964 roku kupił w Poznaniu obraz Matki Boskiej Jasnogórskiej do kościoła w Człuchowie. [814](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462)
+
+Na emeryturze spisał w Człuchowie pamiętniki. Zajęły dziesięć tomów. Dwa z nich opowiadają o obronie praw Kościoła przed sądem w Człuchowie i przed kolegiami, które karały za wykroczenia. Są tam pisma ze spraw przeciwko księżom, którzy organizowali lekcje religii i nielegalne wtedy procesje Bożego Ciała. Dużo miejsca zajął też majątek parafii, który zabrało państwo. Przed śmiercią ksiądz oddał pamiętniki bibliotece miejskiej. Zmarł 8 sierpnia 1995 roku. [813](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82342)
+
 ### Francuzi i mur pruski
 
 W 1995 roku Człuchów podpisał umowę z francuskim Conches, cztery lata później z niemieckim Uslar. [214](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81956) Goście z Francji chwalili miasto za to, że jest inne niż ich. U nich wszędzie stoi mur pruski, a tu „inne są mury, dachy, kolory”. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
@@ -2390,6 +2396,12 @@ W 2007 roku pomnik rozebrano, a potem ustawiono nowy, też z orłem. Gazeta 
 
 W sierpniu 2002 roku do zamkowych lochów zeszła wyprawa, pierwsza od kilkudziesięciu lat. Niektórzy liczyli na skarb. Kilkanaście metrów pod ziemią było „trochę śmieci i napisy na murach”. Zszedł też burmistrz. Na górę wspinał się po drabince sznurowej. [292](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67408)
 
+### Nić z obciążnikiem
+
+Książki podawały różne wysokości zamkowej wieży. Różnice sięgały nawet dziesięciu metrów, mówił Wiktor Zybajło, prezes Towarzystwa Miłośników Ziemi Człuchowskiej. Towarzystwo i Człuchowskie Bractwo Rycerskie postanowiły to sprawdzić. Gazeta opisała pomiar w październiku 2005 roku. Członkowie bractwa, zabezpieczeni linami, spuścili z korony wieży dratwę, czyli mocną szewską nić, z obciążnikiem. Potem zmierzyli cały odcinek. Od gruntu do korony wyszło 45,64 metra. [812](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81963)
+
+Policzyli też blanki, czyli zęby muru na szczycie. Było ich czterdzieści. Kondygnacji naliczyli trzynaście, razem z dwiema w lochach. Z góry prowadzą w dół dwa szyby. Niektórzy pisali, że to dawna ubikacja albo że spuszczano nimi więźniów do lochów. Prezes się z tym nie zgadzał. Śladów ubikacji nie znaleziono, a z lochów nie ma do szybów wejścia. [812](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81963)
+
 ### Ostatni pociąg o 16.29
 
 Gazeta podała dokładną godzinę. 31 marca 2006 roku, 16.29, do Chojnic. Potem pociągów miało już nie być. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) Mieszkańcy założyli komitet, pomogli samorządowcy. W grudniu 2007 roku pociągi jeździły dalej, jeden nawet prosto do Słupska. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) Linia do [Przechlewa](https://adamzorib.github.io/przechlewo/) nie miała tyle szczęścia. Ostatni pociąg z ludźmi pojechał tam w 1991 roku. [180](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82045)
@@ -2412,9 +2424,21 @@ Od 2008 roku na zamku kopią archeolodzy z Warszawy. Na początku jeden z nic
 
 W 2020 roku znaleziono prawie czterdzieści bursztynowych paciorków. Na zamku pewnie pracował ktoś, kto je wyrabiał. [276](https://www.czluchow.eu/sites/default/files/pliki/Prosto_z_Ratusza-NR4-12_0.pdf) W 2024 roku archeolodzy doszli na dno studni, jedenaście metrów w dół. Leżało tam nosidło murarza z XVII wieku. Zaprawa jeszcze na nim była. [281](https://www.czluchow.eu/sites/default/files/pliki/INTERNET-PROSTO_Z_RARUSZA_nr12_1.pdf)
 
+### Rzeźbiarz samouk
+
+W marcu 2008 roku gazeta odwiedziła w Człuchowie rzeźbiarza, który miał ponad osiemdziesiąt lat. Był wcześniej stolarzem, górnikiem i kierownikiem sklepu. W 1946 roku pracował w stolarni, w której robiono kopyta dla szewców, czyli drewniane formy do butów. Gdzie była ta stolarnia, gazeta nie podała. Rzeźbić nikt go nie uczył. „Najpierw muszę się dobrze napatrzyć”, mówił. [815](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+
+Zrobił kilkaset rzeźb i płaskorzeźb, najczęściej krzyże i figurki świętych. Wyrzeźbił też skrzypce i wizerunek księdza Wołka-Wacławskiego. Rozdawał je rodzinie, znajomym i przyjaciołom. Jedna z pierwszych prac powstała ponad pięćdziesiąt lat wcześniej, kiedy był w obozie pracy w Kazachstanie. Była to marmurowa tablica z nazwiskami kolegów, „którzy nie doczekali wolności”. [815](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+
 ### Trzy słuchy z królikiem
 
 W 2009 roku miasto zamówiło w mennicy własne monety. Nazwało je słuchami, od dawnej nazwy Słuchów. Przez kilka miesięcy miało być można płacić nimi w niektórych sklepach. Na monecie za trzy słuchy z jednej strony był zamek, a z drugiej królik, bo mennica biła akurat serię ze zwierzętami domowymi. [227](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347) Srebrnych, po czterdzieści słuchów, zabrakło jeszcze przed premierą. [219](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82350)
+
+### Rowerem do Kapsztadu
+
+15 sierpnia 2008 roku młody człuchowianin wyruszył rowerem do Afryki. W czternaście miesięcy przejechał 22 tysiące kilometrów. Przez Europę dotarł do Maroka, a stamtąd zachodnią stroną Afryki do Kapsztadu. Jadł głównie ryż. Spał w namiocie, w tanich hotelach, a czasem w wioskach, u ich szefów. W Angoli zachorował na malarię. W Namibii kopnął kamień i złamał mały palec u nogi. Cztery tygodnie nie mógł jechać. [816](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468)
+
+Miał jechać dalej, wschodnim wybrzeżem do Egiptu, ale postanowił wrócić. Tuż przed Kapsztadem rozleciała się tylna oś i dwa odcinki musiał pokonać samochodem. 3 listopada 2009 roku był z powrotem w Polsce. Rower też wrócił, „prawie w jednym kawałku”. [816](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468)
 
 ### Muzeum w zamku
 
@@ -2914,13 +2938,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 VI 1989** — Wybory. Pierwszy głosuje emerytowany nauczyciel. [225](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4009)
 
+**8 VIII 1995** — Umiera ksiądz Antoni Wołek-Wacławski. Zostawia dziesięć tomów pamiętników. [813](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82342)
+
 **1 I 1999** — Powiat wraca. [269](https://eli.gov.pl/api/acts/DU/1998/652/text/O/D19980652.pdf)
 
 **11 XI 2001** — Orzeł z brązu na placu Bohaterów. [228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
+**28 X 2005** — Gazeta: zamkowa wieża ma 45,64 metra. [812](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81963)
+
 **31 III 2006** — Tego dnia miał odjechać ostatni pociąg do Chojnic. Kolej udało się obronić. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965) [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
 **XII 2007** — Kamień na dawnym cmentarzu żydowskim. [183](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+
+**14 III 2008** — Gazeta o rzeźbiarzu samouku. [815](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498)
+
+**3 XI 2009** — Człuchowianin wraca z wyprawy rowerem przez Europę i Afrykę. [816](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468)
 
 **XII 2009** — Gazeta: z rozkładu znika poranny pociąg w soboty i niedziele. [630](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467)
 
@@ -5660,6 +5692,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 811. [A. Groth, Die pommerellischen Kleinstädte in den Jahren 1777–1778, „Zeitschrift für Ostmitteleuropa-Forschung” 54, 2005](https://www.digitale-sammlungen.de/de/view/bsb00054564?page=380) · DE  
    S. 364, tabela 4: ludność szesnastu miast w 1773 i 1777 roku, z liczbą Żydów. Na podstawie pruskich akt. — Odczyt ze skanu · XII 2026
+
+812. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81963) · PL  
+   S. 14: „Zmierzona wieża”, wysokość 45,64 metra, 40 blanek, 13 kondygnacji. Zapowiedź tydzień wcześniej, 21 X 2005. — Tekst rozpoznany maszynowo · XII 2026
+
+813. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82342) · PL  
+   S. 10: życiorys i pamiętniki ks. Antoniego Wołka-Wacławskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+814. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82462) · PL  
+   S. 8: dzieje parafii świętego Jakuba w Człuchowie, w nich proboszcz Antoni Wołek-Wacławski. — Tekst rozpoznany maszynowo · XII 2026
+
+815. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
+   S. 12: „Wyrzeźbi choćby i skrzypce”, rzeźbiarz z Człuchowa. — Odczyt ze skanu · XII 2026
+
+816. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82468) · PL  
+   S. 11: „Czarny Ląd na dwóch kółkach”, rozmowa po powrocie z Afryki. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
