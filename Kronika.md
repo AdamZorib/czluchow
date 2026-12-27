@@ -8,7 +8,7 @@ Miasto Człuchów wyrosło przy zamku. Krzyżacy postawili go między jeziorami 
 
 ### 250 grzywien
 
-4 września 1312 roku Mikołaj, syn hrabiego Mikołaja z Ponieca, sprzedał Krzyżakom swoje dziedziczne dobra: Człuchów i wieś Brode. Dostał 250 [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna). Umowę spisano w Człuchowie. [2](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=86) [1](https://archive.org/details/voigt-geschichte-preussens.-bd.-4-1830/page/n294) To najstarsza pewna wiadomość o tym miejscu, jaką znamy. W streszczeniach, które znamy, nie ma słowa o zamku ani o mieście. Według historyka Karla Kasiskego zakon odzyskał wtedy od hrabiego także prawa władzy w okręgu dawnego kasztelana ze [Szczytna](https://adamzorib.github.io/szczytno/). [3](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815) Opowiada o tym strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+4 września 1312 roku Mikołaj, syn hrabiego Mikołaja z Ponieca, sprzedał Krzyżakom swoje dziedziczne dobra: Człuchów i wieś Brode. Dostał 250 [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna). Umowę spisano w Człuchowie. [2](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=86) [1](https://archive.org/details/voigt-geschichte-preussens.-bd.-4-1830/page/n294) To najstarsza pewna wiadomość o tym miejscu, jaką znamy. W streszczeniach, które znamy, nie ma słowa o zamku ani o mieście. Według historyka Karla Kasiskego zakon odzyskał wtedy od hrabiego także prawa władzy w okręgu dawnego kasztelana ze Szczytna. [3](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815) Opowiada o tym strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
 
 Czasem podaje się rok 1187. W 1830 roku Benwitz z Chojnic powtórzył za starą kroniką, że miasto powstało po śmierci księcia Subisława, który zmarł w 1187 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=31) To późna opowieść. Żaden znany nam dokument z tamtych czasów Człuchowa nie wymienia.
 
@@ -660,6 +660,16 @@ W nocy z 24 na 25 września 1868 roku z jarmarku w Brusach wracał wóz. Je
 
 Ranny Nax zdążył jeszcze krzyknąć: „Dajcie no pistolety!”. Chciał przestraszyć napastnika. Amanda zobaczyła w błysku strzału tylko czarno ubraną postać. Sąd skazał na śmierć Ignaza Molskiego, zwolnionego z wojska ułana. Następnego dnia Molski strzelił na tej samej drodze do robotnika i to mu udowodniono. Dowody w sprawie dwóch zabitych budziły jednak wątpliwości. Król zamienił wyrok na dożywocie. [104](https://www.digitale-sammlungen.de/de/view/bsb10621190?page=625) Kto naprawdę strzelał, nie wiadomo na pewno.
 
+Rozprawa odbyła się 12 marca 1869 roku w Chojnicach i przyszło na nią dużo ludzi. Gazeta z Gdańska streściła oskarżenie. 23 września 1868 roku Molski wyszedł z Nakła. Przyznał, że noc, w którą padły strzały, spędził w lesie przy szosie do Brus. Według gazety nie powiedział prawdy, dlaczego tam nocował. Miano go też widzieć blisko tego miejsca dwie godziny przed strzałami i około dziesięciu minut po nich. Molski temu zaprzeczył. Przysięgli uznali go za winnego w obu sprawach. [835](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603615/page/n1)
+
+### Pieniądze przynoszono im do domu
+
+Kupcy Exiner i Baer Jacobi z Człuchowa cieszyli się wyjątkowym zaufaniem. Ludzie przynosili im pieniądze do domu. [838](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603502/page/n1) 28 listopada 1868 roku sąd w Człuchowie ogłosił upadłość Baera Jacobiego i osobno firmy „Jacobi & Exiner”. Wspólnikami Israela Arona Exinera byli w niej wdowa i czworo niepełnoletnich dzieci po kupcu Hirschu Jacobim. [836](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603464/page/n2) [837](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603483/page/n1)
+
+9 stycznia 1869 roku gazeta napisała, że obaj kupcy zniknęli. Zostawili dużo ponad sto tysięcy talarów długu. Sprawa dotyczyła prawie całego Człuchowa i okolicy. Duże straty poniosły też Chojnice. Niektóre rodziny straciły wszystko. [838](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603502/page/n1) Czy kupców odnaleziono, nie wiemy.
+
+W 1859 roku panowie Jacobi i Exiner zbudowali koło [Szczytna](https://adamzorib.github.io/szczytno/#huta) hutę szkła. To najpewniej ta sama firma, a tamtym Jacobim był raczej Hirsch, nie Baer. Na wrzesień 1869 roku sąd wyznaczył licytację sołectwa w [Jęcznikach](https://adamzorib.github.io/jeczniki/#solectwo) i młyna w [Wierzchowie](https://adamzorib.github.io/wierzchowo/#mlyn1853). Oba należały do kupca Baera Jacobiego i jego żony Berthy. To najpewniej ten sam Baer Jacobi, który zbankrutował.
+
 ## 1871–1918 · Pociąg, gaz i cicha szkoła
 
 Po 1871 roku Człuchów dostał kolej, szpital, gaz i straż pożarną. Około 1900 roku wychodziły tu cztery gazety. Była tu też szkoła, do której przywożono głuche dzieci z całej prowincji. Miasto rosło jednak powoli. W 1871 roku miało 2908 mieszkańców, a w 1910 roku 3616. [93](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) [112](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [130](https://polona.pl/item-view/b67045cc-b484-4d27-8953-f6d794e4aca2?page=163)
@@ -716,9 +726,23 @@ W czasie pierwszej wojny światowej nauczyciel głuchoniemych Senske z Człuch
 
 2 lutego 1899 roku przed południem pod dwoma głuchymi chłopcami załamał się lód na jeziorze. Trzeci zdołał wyciągnąć jednego. Drugi, czternastoletni, utonął. [142](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72295934) Gazeta nie podała imienia tego, który ratował.
 
+### Źle się przywitali
+
+Zimą 1875 roku gazeta z Poznania podała wiadomość z Człuchowa. Dwaj członkowie wydziału powiatowego mieli się pobić na posiedzeniu. Wydział był kilkuosobowym zarządem powiatu. [839](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659269/page/n2)
+
+Potem sprostowanie wydrukowała gazeta z Berlina. Kto je przysłał, nie podano. Do „nieco poważnego spotkania” rzeczywiście doszło, ale nie na posiedzeniu, tylko po obradach sejmiku, w gospodzie. Nie poszło też o sprawy powiatu. Panowie źle się zrozumieli co do tego, jak się nawzajem witają. Wkrótce mieli się pogodzić. Nikt nie złożył urzędu, a landrat nie widział powodu do nadzwyczajnych kroków. W gazecie z Gdańska po słowie „powitanie” stoi w nawiasie wykrzyknik. [839](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659269/page/n2) Nazwisk nie podano.
+
+### Rektor chwali stare przepisy
+
+Najpewniej 18 czerwca 1875 roku nauczyciele z powiatu zebrali się w Człuchowie na urzędowej naradzie. Rektor Treichel chwalił przepisy szkolne z 1854 roku, które minister zniósł trzy lata wcześniej. Mówił, że zdały egzamin w wojnach z 1864, 1866 i 1870 roku. Zgadzał się z nim Henske, radca szkolny z Kwidzyna. Znamy to z gazety nauczycieli, która była przeciwna starym przepisom i zakpiła z rektora. Policzyła, że Duńczyków i Austriaków musieliby pokonać chłopcy po dziesięć i dwanaście lat. [841](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2)
+
+Schwalbe, nauczyciel z [Lędyczka](https://adamzorib.github.io/ledyczek/#berlin1869), mówił o szkolnych czytankach. Chciał, żeby uczyły niemieckości, i potępił ortodoksję, czyli sztywne trzymanie się nauki Kościoła. Henske uznał, że to liberalne frazesy. [841](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2) W 1881 roku inspektor szkół z Człuchowa też nazywał się Treichel. To najpewniej ten sam człowiek, choć imienia nie znamy. Pisze o nim [kronika Koczały](https://adamzorib.github.io/koczala/#nadzor1881).
+
 ### Trzydzieści marek za ciche msze
 
 W 1875 roku państwo pruskie walczyło z Kościołem katolickim. Sąd w Człuchowie skazał księdza Muchowskiego, bo bez pozwolenia odprawił kilka cichych mszy w [Polnicy](https://adamzorib.github.io/polnica/). Miał zapłacić 30 marek albo iść na pięć dni do aresztu. [153](https://www.digitale-sammlungen.de/de/view/bsb11305591?page=929)
+
+W czerwcu 1875 roku katolicka gazeta z Berlina opisała pismo z urzędu landrata w Człuchowie. Dostali je naczelnicy okręgów, w których biskup pomocniczy Jeschke z Pelplina miał udzielać bierzmowania. Procesji poza kościołem i jego ogrodzeniem mieli nie dopuszczać. Urząd uznał, że takich procesji nie było tu w zwyczaju. [840](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659527/page/n2) Gdzie biskup miał być i czy przyjechał, gazeta nie podała. Rok później poświęcił kościół w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/#kosciol76).
 
 ### Pociąg o 7.59
 
@@ -747,6 +771,8 @@ Na początku lat osiemdziesiątych agent namówił wielu mieszczan, żeby ubezpi
 ### Szkoła tylko na zimę
 
 W październiku 1885 roku otwarto szkołę rolniczą. Uczyła od połowy października do połowy kwietnia, kiedy w polu nie ma pracy. Kurs kosztował 20 marek. Uczniowie mieszkali u mieszczan za 30 marek miesięcznie, czyli stancja była droższa od nauki. [125](https://www.digitale-sammlungen.de/de/view/bsb11795212?page=100)
+
+Zimą 1888/1889 roku do szkoły chodziło 28 uczniów. Mieli od piętnastu do dwudziestu sześciu lat. Kilku spóźnionych nie przyjęto, bo brakowało miejsca. [822](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_007_154124/page/n2) W październiku 1889 roku zgłosiło się prawie dwa razy więcej chętnych, niż można było przyjąć. Odesłano nawet chłopców z powiatu, bo zapisali się za późno. Zaczęło 27 uczniów. Szkołą kierował Seidenschwanz. Szkoła chciała przyjąć jeszcze kilku chłopców, do trzydziestu, i dostawiała dla nich miejsca. [823](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_245_154549/page/n1)
 
 W 1890 roku szkoła ogłaszała szósty kurs. Wystarczyło skończyć zwykłą szkołę. Uczono rolnictwa, leczenia zwierząt, hodowli pszczół, sadów i ryb, budowania, mierzenia pól, rachunków i chemii. Osobny przedmiot uczył pism, jakie pisze sołtys. Był też śpiew. Stancja kosztowała wtedy 24 marki miesięcznie. Zapisywał rektor Nauck. [557](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_203_232245/page/n5)
 
@@ -777,6 +803,42 @@ Caspary oglądał też mury. Na ruinie zamku i na zachodniej ścianie ewangelic
 W lipcu 1888 roku przyjechał Arthur Seligo. Większe jezioro miało 33,3 metra głębokości. Zimą, 18 stycznia 1889 roku, temperaturę na dnie zmierzył człuchowski budowniczy powiatowy Dohne. Było od trzech do trzech i pół stopnia. Dohne narysował też mapę głębokości jeziora. [128](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=685) Latem 1889 roku rośliny powiatu spisywał Richard Schultz. Na wycieczkach pomagał mu nauczyciel Lorenz z Człuchowa. [319](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
 W lutym 1891 roku Seligo wydrukował wykaz wód całego dorzecza Gwdy. O człuchowskim jeziorze napisał: „raki wymarły”. [299](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) Zabiła je najpewniej zaraza. W 1883 roku doszła do dorzecza Gwdy i raki padły tam prawie wszędzie. [300](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B2_400.143699846/page/n120) Miasto miało za to szczupaki, leszcze i sielawy, a w innym swoim jeziorze stynki. Wpuszczono też nowe ryby: węgorze, sieje i sandacze, a do małego jeziora karpie. [299](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
+### Złoto w pończosze
+
+24 marca 1888 roku o siódmej wieczorem przyjechał z Chojnic pociąg z paczkami. Wyładowano je w izbie człuchowskiej poczty. Potem znaleziono tam ciemnobrązową damską pończochę z wełny. W środku był biały gałganek, a w nim 180 marek w złocie. Pieniądze najpewniej wypadły z którejś paczki. [834](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_189_153776/page/n2)
+
+Gazeta napisała o tym dopiero w sierpniu. [834](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_189_153776/page/n2) Czyje były pieniądze, nie wiemy.
+
+### Bela sukna za osiemdziesiąt marek
+
+Latem 1888 roku po powiecie jeździło dwóch oszustów z suknem. Tak samo oszukiwali w Borach Tucholskich. Za belę brali 80 marek, choć była warta najwyżej 40. Dało się nabrać kilku nauczycieli i gospodarzy. Kto nie miał gotówki, podpisywał coś w rodzaju weksla, czyli pisemną obietnicę zapłaty. Gazeta dodała, że do wsi daleko od miasta tacy ludzie przyjeżdżają zbyt często. [833](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_204_153819/page/n2)
+
+### Szarańcza, gęsi i krowy
+
+W czerwcu 1889 roku w kilku miejscach powiatu znowu pojawiła się szarańcza. Długo była susza i zboże już przedtem było rzadkie. Szarańcza zjadła resztę. [824](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_143_154357/page/n1)
+
+W lipcu po wsiach jeździli handlarze i skupowali większe gęsi. Płacili średnio od 3,40 do 3,60 marki za sztukę. Gazeta uznała to za niezłą cenę. [825](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_171_154398/page/n1)
+
+Na wrześniowy targ w Człuchowie spędzono ponad 500 sztuk bydła. Za dobre krowy mleczne i tak płacono bardzo dużo. Kupili je przeważnie przyjezdni handlarze i wysłali pociągiem. Koni było mało, i to słabych, więc poszły tanio. Kończono wtedy powiększać miejską rzeźnię. [829](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_222_154502/page/n1)
+
+### Uczeń barbiera znika
+
+Latem 1889 roku w [Debrznie](https://adamzorib.github.io/debrzno/#noz1889) było święto śpiewaków. Człuchowski barbier wysłał tam swojego ucznia, żeby pomógł hotelarzowi Ahlertowi podawać gościom. Wieczorem, w kłótni o zapłatę, chłopak ciężko zranił nożem ucznia seminarium. Potem zniknął bez śladu. [826](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1) Czy go znaleziono i czy ranny przeżył, nie wiemy.
+
+### Kwadrans
+
+W nocy z 18 na 19 sierpnia 1889 roku zapaliła się w Człuchowie stajnia pełna siana. Należała do piekarza. Zapewne zajęła się od iskry z piekarni, pisała gazeta. Wiał mocny wiatr i ogień przeszedł na sześć stajni sąsiadów. Mieszczanie gasili, jak mogli, ale budynki były przeważnie szachulcowe, z drewnianych belek i gliny. Po kwadransie paliły się już domy. Trzy spłonęły jeden po drugim. [827](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_198_154470/page/n1)
+
+Ludzie odeszli już z miejsca pożaru, kiedy znowu podniesiono alarm. Płonęły dwa następne domy. Jeden z nich palił się już wcześniej, ale go ugaszono. Razem poszło z dymem pięć posesji i kilkanaście budynków. O dziewiątej wydawało się, że już po wszystkim. O drugiej po południu zapalił się jeszcze dom panny Ostrowitzki i spłonął prawie cały. „Na szczęście dla naszego miasta” wiatr ucichł, pisała gazeta. [828](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_198_154470/page/n2)
+
+Nazwisko piekarza jest w zgięciu gazety. Widać tylko początek: „Fie”. [827](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_198_154470/page/n1) Może to Fiehn, u którego paliło się w 1890 roku. [563](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_272_232313/page/n1) Pewności nie ma.
+
+### Miasto chce kupić jeziora
+
+Latem 1889 roku miasto chciało kupić człuchowskie jeziora od ich właścicieli. Dawało 45 000 marek, a właściciele żądali 54 000. [830](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_181_154423/page/n1) [831](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_181_154423/page/n2)
+
+W środę 18 grudnia radni postanowili kupić dwa jeziora leżące tuż przy mieście za 48 000 marek. Pieniądze miasto miało pożyczyć. [832](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_300_154639/page/n2) Najpewniej wtedy do zakupu nie doszło. W 1895 roku połowę wielkich jezior kupił adwokat Tartara, [339](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_262_257825/page/n1) a w 1896 roku miasto postanowiło kupić część jezior od panien Tartara. [348](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_278_257841/page/n4)
 
 ### Osiemdziesięciu na raz
 
@@ -1696,7 +1758,7 @@ Sprawę zamknięto dopiero w październiku 1935 roku. Sąd nie wiedział już,
 
 ### Tory, które skręcają przed granicą
 
-Granica przecięła linię do Chojnic. 1 maja 1926 roku otwarto więc nowy tor do [Wierzchowa](https://adamzorib.github.io/wierzchowo/), do głównej linii po niemieckiej stronie. [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) [817](https://archive.org/details/zeitungdesverein1926unse) Na mapie z 1935 roku widać, jak pod wsią [Brzeźno](https://adamzorib.github.io/brzezno/) skręca wielkim łukiem tuż przed Polską. Stary tor do Chojnic biegnie dalej prosto przez granicę. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+Granica przecięła linię do Chojnic. 1 maja 1926 roku otwarto więc nowy tor do Wierzchowa, do głównej linii po niemieckiej stronie. [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) [149](https://de.wikipedia.org/wiki/Kreis_Schlochau) [817](https://archive.org/details/zeitungdesverein1926unse) Na mapie z 1935 roku widać, jak pod wsią [Brzeźno](https://adamzorib.github.io/brzezno/) skręca wielkim łukiem tuż przed Polską. Stary tor do Chojnic biegnie dalej prosto przez granicę. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ![Łuk przed granicą](assets/petla1935.webp)
 
@@ -2608,9 +2670,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 XI 1863** — W Berlinie umiera student Martins, postrzelony w pojedynku. [584](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GWKPCUFFZ4YLKKBW5Y2TETK2HQXFXCPO?issuepage=7)
 
+**28 XI 1868** — Sąd ogłasza upadłość Baera Jacobiego i firmy „Jacobi & Exiner”. [836](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603464/page/n2) [837](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603483/page/n1)
+
+**12 III 1869** — Sąd w Chojnicach skazuje Molskiego na śmierć. [835](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603615/page/n1) Król zamieni wyrok na dożywocie. [104](https://www.digitale-sammlungen.de/de/view/bsb10621190?page=625)
+
 **Jesień 1873** — Rentmistrz Romanowski zjednuje głosy dla landrata. [326](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 **1 XII 1873** — Zakład dla głuchoniemych. [116](https://www.digitale-sammlungen.de/de/view/bsb12024558?page=125)
+
+**II 1875** — Gazety piszą o sporze dwóch członków wydziału powiatowego. [839](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659269/page/n2)
+
+**VI 1875** — Narada nauczycieli powiatu, najpewniej 18 czerwca. [841](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2)
+
+**VI 1875** — Gazeta: urząd landrata nie pozwala na procesje poza kościołem przy bierzmowaniu. [840](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659527/page/n2)
 
 **1 XI 1877** — Pierwszy pociąg do Chojnic. [120](https://www.digitale-sammlungen.de/de/view/bsb11349603?page=1166)
 
@@ -2620,7 +2692,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1885** — Otwarcie zimowej szkoły rolniczej. [125](https://www.digitale-sammlungen.de/de/view/bsb11795212?page=100)
 
+**24 III 1888** — Na poczcie ktoś znajduje 180 marek w złocie, schowanych w pończosze. [834](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_189_153776/page/n2)
+
+**lato 1888** — Dwaj oszuści sprzedają po wsiach sukno za podwójną cenę. [833](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_204_153819/page/n2)
+
+**VI 1889** — W kilku miejscach powiatu szarańcza niszczy resztę zboża. [824](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_143_154357/page/n1)
+
+**19 VIII 1889** — Wielki pożar. Płonie pięć posesji. [828](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_198_154470/page/n2)
+
 **13 XII 1889** — Ochotnicza straż pożarna. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85251)
+
+**18 XII 1889** — Radni postanawiają kupić dwa jeziora za 48 000 marek. [832](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_300_154639/page/n2)
 
 **20 VII 1890** — Letnie święto człuchowskich cechów w lasku. [553](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_170_232213/page/n4)
 
@@ -3093,6 +3175,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johannes Martins** — student urodzony w Człuchowie, zmarł po pojedynku w 1863 roku
 
 **Schönemann i Nax** — młynarz i kupiec, zabici w 1868 roku
+
+**Baer Jacobi i Israel Aron Exiner** — kupcy, upadłość w 1868 roku
 
 **Eimert** — dyrektor zakładu dla głuchoniemych
 
@@ -5756,6 +5840,66 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 821. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 VIII 2001, nr 33 (146)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) · PL  
    S. 5: „Duet stworzony dla sceny”, nagranie ze Zbigniewem Wodeckim w człuchowskim zamku. — Tekst rozpoznany maszynowo · XII 2026
+
+822. [„Thorner Presse”, Toruń, nr 7, styczeń 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_007_154124/page/n2) · DE  
+   Wiadomość z Człuchowa z 6 stycznia: 28 uczniów szkoły rolniczej. — Odczyt ze skanu · XII 2026
+
+823. [„Thorner Presse”, Toruń, nr 245, październik 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_245_154549/page/n1) · DE  
+   Wiadomość z Człuchowa z 16 października: „Der Zudrang zur hiesigen landwirthschaftlichen Winterschule”. — Odczyt ze skanu · XII 2026
+
+824. [„Thorner Presse”, Toruń, nr 143, czerwiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_143_154357/page/n1) · DE  
+   Wiadomość z Człuchowa z 17 czerwca: „Die Heuschreckenplage”. — Odczyt ze skanu · XII 2026
+
+825. [„Thorner Presse”, Toruń, nr 171, lipiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_171_154398/page/n1) · DE  
+   Wiadomość z Człuchowa z 21 lipca: „Gänseverkauf”. — Odczyt ze skanu · XII 2026
+
+826. [„Thorner Presse”, Toruń, nr 155, lipiec 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_155_154369/page/n1) · DE  
+   Wiadomość z Człuchowa z 3 lipca: „Schlimmes Ende eines Streites”. — Odczyt ze skanu · XII 2026
+
+827. [„Thorner Presse”, Toruń, nr 198, sierpień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_198_154470/page/n1) · DE  
+   Wiadomość z Człuchowa z 22 sierpnia: „Großer Brand”. Początek. — Odczyt ze skanu · XII 2026
+
+828. [„Thorner Presse”, Toruń, nr 198, sierpień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_198_154470/page/n2) · DE  
+   „Großer Brand”, dokończenie na następnej stronie. — Odczyt ze skanu · XII 2026
+
+829. [„Thorner Presse”, Toruń, nr 222, wrzesień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_222_154502/page/n1) · DE  
+   Wiadomość z Człuchowa z 19 września: targ na bydło i konie, powiększenie rzeźni. — Odczyt ze skanu · XII 2026
+
+830. [„Thorner Presse”, Toruń, nr 181, sierpień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_181_154423/page/n1) · DE  
+   Wiadomość z Człuchowa z 1 sierpnia: rozmowy o kupnie jezior. Początek. — Odczyt ze skanu · XII 2026
+
+831. [„Thorner Presse”, Toruń, nr 181, sierpień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_181_154423/page/n2) · DE  
+   Dokończenie wiadomości z 1 sierpnia: ile chcieli właściciele jezior. — Odczyt ze skanu · XII 2026
+
+832. [„Thorner Presse”, Toruń, nr 300, grudzień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_300_154639/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 grudnia: „Ankauf zweier Seen”. — Odczyt ze skanu · XII 2026
+
+833. [„Thorner Presse”, nr 204, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_204_153819/page/n2) · DE  
+   S. 3, wiadomość z powiatu z 27 sierpnia: dwaj oszuści sprzedają sukno nauczycielom i gospodarzom. — Odczyt ze skanu · XII 2026
+
+834. [„Thorner Presse”, nr 189, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_189_153776/page/n2) · DE  
+   S. 3, wiadomość z Człuchowa z 11 sierpnia: 180 marek w złocie znalezione na poczcie 24 marca. — Odczyt ze skanu · XII 2026
+
+835. [„Danziger Zeitung”, nr 5356, 16 III 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603615/page/n1) · DE  
+   Wiadomość z Chojnic z 13 marca: „Todesurtheil”, rozprawa przeciw Molskiemu z 12 marca. — Odczyt ze skanu · XII 2026
+
+836. [„Danziger Zeitung”, nr 5207, 16 XII 1868, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603464/page/n2) · DE  
+   Sąd w Człuchowie, 28 listopada 1868: upadłość firmy „Jacobi & Exiner” i majątku wspólników, Israela Arona Exinera oraz spadkobierców Hirscha Jacobiego. — Odczyt ze skanu · XII 2026
+
+837. [„Danziger Zeitung”, nr 5226, 29 XII 1868, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603483/page/n1) · DE  
+   Sąd w Człuchowie, 28 listopada 1868: upadłość kupca Baera Jacobiego. Zarządcą majątku został Bauer z Kołdowa. — Odczyt ze skanu · XII 2026
+
+838. [„Danziger Zeitung”, nr 5245, 9 I 1869, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603502/page/n1) · DE  
+   Wiadomość z Chojnic z 9 stycznia: „Bankerott”. — Odczyt ze skanu · XII 2026
+
+839. [„Danziger Zeitung”, nr 8952, 2 II 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659269/page/n2) · DE  
+   Sprostowanie za „Kreuz-Zeitung”: spór dwóch członków wydziału powiatowego w gospodzie. Datę numeru podaje opis kopii. — Odczyt ze skanu · XII 2026
+
+840. [„Danziger Zeitung”, nr 9180, 21 VI 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659527/page/n2) · DE  
+   Pismo z urzędu landrata w Człuchowie o procesjach przy bierzmowaniu, za katolicką gazetą „Germania”. — Odczyt ze skanu · XII 2026
+
+841. [„Danziger Zeitung”, nr 9222, 15 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659580/page/n2) · DE  
+   Za gazetą nauczycieli z prowincji Preußen: urzędowa narada nauczycieli powiatu w Człuchowie 18 czerwca, rektor Treichel, radca Henske i nauczyciel Schwalbe z Lędyczka. Artykuł jest po stronie Schwalbego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
