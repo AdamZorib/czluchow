@@ -284,7 +284,7 @@ W 1657 roku na zamku siedziało czterech jezuitów z Chojnic. Wymieniono ich 
 
 ### Dwie wersje jednej nocy
 
-Na przełomie 1656 i 1657 roku król szwedzki wysłał spod Gdańska pułkownika Ascheberga, żeby wybadał, co robią Polacy. Ascheberg szedł całą noc i o trzeciej nad ranem uderzył na polskie oddziały stojące we wsiach pod Chojnicami. Według niemieckiej kroniki zginęło w ogniu około 2500 koni i wielu ludzi. Z łupem poszedł do Człuchowa. [48](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015) Polski żołnierz Mikołaj Jemiołowski zapamiętał to inaczej. Szwedami dowodził według niego Stenbock. O świcie to Polacy gonili Szwedów w stronę Człuchowa, „na milę albo na dwie”. [67](https://www.digitale-sammlungen.de/de/view/bsb10779269?page=134)
+Na przełomie 1656 i 1657 roku król szwedzki wysłał spod Gdańska pułkownika Ascheberga, żeby wybadał, co robią Polacy. Ascheberg szedł całą noc i o trzeciej nad ranem uderzył na polskie oddziały stojące we wsiach pod Chojnicami. Według niemieckiej kroniki zginęło w ogniu około 2500 koni i wielu ludzi. Z łupem poszedł do Człuchowa. [48](https://www.digitale-sammlungen.de/de/view/bsb11202306?page=1015) Polski żołnierz Mikołaj Jemiołowski zapamiętał to inaczej. Szwedami dowodził według niego Stenbock. O świcie to Polacy gonili Szwedów w stronę Człuchowa, „na milę albo na dwie”. [67](https://www.digitale-sammlungen.de/de/view/bsb10779269?page=134) Potem pod Chojnice przyjechał sam król. Miał mieszkać w [Brzeźnie](https://adamzorib.github.io/brzezno/#krol).
 
 ### Pięć razy rządziła kobieta
 
@@ -730,7 +730,7 @@ Dwa pociągi dziennie do Chojnic i dwa z powrotem. [120](https://www.digitale-
 
 Dworzec stanął po drugiej stronie jeziora. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg) Nazywał się Schlochau, ale do miasta nie należał. Leżał na ziemi wsi Lichtenhagen, dziś [Ględowa](https://adamzorib.github.io/gledowo/), choć do niej było ponad dwa kilometry. Wyszło to na jaw, gdy sejm pruski badał skargę na wybory. [151](https://www.digitale-sammlungen.de/de/view/bsb11502441?page=45) W 1881 roku kolej wystąpiła o prawo do brania z jeziora wody dla parowozów. [124](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=940)
 
-11 stycznia 1885 roku pociąg z Chojnic wypadł w śnieżycy z szyn koło [Rychnów](https://adamzorib.github.io/rychnowy/). Nikt nie ucierpiał. Około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym, jedynym, który został na torach. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Gazeta z Torunia podała 12 stycznia, ale berlińska wydrukowała wiadomość o tym pociągu z 11 stycznia. Według niej podróżnych zabrała druga lokomotywa. [602](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2)
+11 stycznia 1885 roku pociąg z Chojnic wypadł w śnieżycy z szyn koło [Rychnów](https://adamzorib.github.io/rychnowy/). Nikt nie ucierpiał. Około dwudziestu podróżnych dojechało do miasta w wagonie bagażowym, jedynym, który został na torach. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1885_012_137790) Gazeta z Torunia podała 12 stycznia, ale berlińska wydrukowała wiadomość o tym pociągu z 11 stycznia. Według niej stało się to koło [Ględowa](https://adamzorib.github.io/gledowo/#zaspa1885), a podróżnych zabrała druga lokomotywa. [602](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRSKAPCZKCWL33EVCESUXEOBAS5BXYG5?issuepage=2)
 
 ### Chorzy lekarze
 
@@ -1674,7 +1674,7 @@ W 1910 roku Człuchów miał 3616 mieszkańców. W 1925 roku już ponad pię
 
 ### Kąpielisko pod wieżą
 
-W lasku koło zamku zbudowano po wojnie kąpielisko i boisko. Kąpielisko nazwano „Grenzmarkbad”, od nowej prowincji na granicy. [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) Na mapie z 1935 roku jest i jedno, i drugie, a obok strzelnica. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
+W lasku koło zamku zbudowano po pierwszej wojnie kąpielisko i boisko. Kąpielisko nazwano „Grenzmarkbad”, od nowej prowincji na granicy. [119](https://www.schlochau.de/index.php/kreis-schlochau/staedte/schlochau) Na mapie z 1935 roku jest i jedno, i drugie, a obok strzelnica. [135](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ### Autobusem przez granicę
 
@@ -2242,7 +2242,7 @@ Na wykazach są też trzy warsztaty traktorów, młyn elektryczny, betoniarnia, 
 
 ### Akcja „Wisła”
 
-W 1947 roku do powiatu przywieziono 6930 osób wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Przyjechały dwadzieścia dwa transporty. Część ludzi czekała dwa tygodnie pod gołym niebem. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571) [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) We wrześniu w samym mieście mieszkało 851 rodzin polskich i 30 ukraińskich. [242](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+W 1947 roku do powiatu przywieziono 6930 osób wysiedlonych w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Przyjechały dwadzieścia dwa transporty. Część ludzi czekała dwa tygodnie pod gołym niebem. [217](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571) [218](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81640) Te same liczby wynikają z artykułu historyka Romana Drozda. W maju przyjechało dziewiętnaście transportów i 5904 osoby, a latem jeszcze trzy transporty. [242](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Część pociągów kończyła bieg [w Bińczu](https://adamzorib.github.io/bincze/#wisla47). We wrześniu w samym mieście mieszkało 851 rodzin polskich i 30 ukraińskich. [242](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Miasto, które wolało Bydgoszcz
 
