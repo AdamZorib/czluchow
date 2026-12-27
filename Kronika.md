@@ -1500,6 +1500,12 @@ W 1907 roku do Człuchowa przyjechał artysta z Berlina, który występował 
 
 W lipcu 1908 roku w Jeziorze Człuchowskim topili się dwaj chłopcy, którzy uczyli się na rzeźników. Uratował ich czeladnik rzeźnicki Wilhelm Meier z Człuchowa. Sam mocno ryzykował przy tym życie. Medal za ratowanie życia dostał dopiero na początku 1912 roku. Mieszkał już wtedy pod Berlinem. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
 
+### Sterowiec z orkiestry
+
+3 sierpnia 1909 roku orkiestra miejska z Chojnic grała w człuchowskim lasku. Była dobra pogoda i przyszło dużo ludzi. Najbardziej podobał się utwór „Wielka podróż”. Opowiadał muzyką o locie sterowca hrabiego Zeppelina z 4 i 5 sierpnia 1908 roku. Oklaski „nie chciały się skończyć”. [898](https://pbc.gda.pl/dlibra/publication/edition/41925)
+
+Następnego dnia dwuipółletni synek listonosza Gehrkego wpadł na podwórzu do kadzi z wodą. Nikt od razu tego nie zauważył. Kiedy go wyciągnięto, wyglądał na martwego. Lekarz przywrócił go do życia. [899](https://pbc.gda.pl/dlibra/publication/edition/41927)
+
 ### Dyrektorka zniknęła po cichu
 
 Na przełomie 1909 i 1910 roku teatr Wünsche grał w Człuchowie przez dziesięć tygodni. Bilety dobrze się sprzedawały, ale aktorzy prawie nie dostawali pieniędzy. 11 stycznia pani Wünsche potajemnie wyjechała. Aktorzy zostali w wielkiej biedzie. [424](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_014_165039/page/n1) Co było z nimi dalej, nie wiemy.
@@ -3033,6 +3039,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1907** — Gazety piszą, że ktoś wykuł trzydzieści dwie litery z napisu na pomniku cesarza. [589](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O467XXOY7AVB4AZ7MHVFUOGBDGU2UTGM?issuepage=5)
 
 **VII 1908** — Wilhelm Meier ratuje z jeziora dwóch chłopców. [441](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_032_166517/page/n5)
+
+**3 VIII 1909** — Orkiestra z Chojnic gra utwór o locie Zeppelina. [898](https://pbc.gda.pl/dlibra/publication/edition/41925)
 
 **IV 1910** — Krosno Odrzańskie wybiera na burmistrza doktora Straußa z Człuchowa. [472](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_094_165119/page/n5)
 
@@ -6266,6 +6274,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 897. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 25190](https://www.deutsche-digitale-bibliothek.de/item/PN343FFDVUQ5GCR62GZLMTG25RDJS67X) · DE  
    List Jana Zaremby, starosty Człuchowa i Grabowa, do wielkiego mistrza, Piotrków, 11 XII 1521: zapewnia o swoim oddaniu. — Opis w katalogu archiwum · XII 2026
+
+898. [„Konitzer Tageblatt”, Chojnice, nr 182, 6 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41925) · DE  
+   S. 3, wiadomość z Człuchowa z 4 sierpnia o koncercie orkiestry z Chojnic. — Odczyt ze skanu · XII 2026
+
+899. [„Konitzer Tageblatt”, Chojnice, nr 184, 8 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41927) · DE  
+   S. 2, wiadomość z Człuchowa z 5 sierpnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
