@@ -264,7 +264,7 @@ W 1555 roku Marcin Kromer napisał, że zamek w Człuchowie „niewiele ustę
 
 W 1564 roku urzędnicy króla policzyli 56 domów i ośmiu rzemieślników: czterech szewców, dwóch kowali, piekarza i ślusarza. Zapisali też: „miasteczko to nie jest budowne, ani obwarowane dla nieprzyjaciela”. I jeszcze jedno: „pleban ma żonę”. [42](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2)
 
-Sześć lat później poborca policzył 20 domów przy rynku i 25 przy ulicach. Doliczył się też sześciu kotłów do pędzenia gorzałki. Od słodu i piwa miasto zapłaciło 26 złotych i 22 grosze. To prawie połowa całego podatku. [44](https://jbc.bj.uj.edu.pl/dlibra/publication/798568)
+Sześć lat później poborca policzył 20 domów przy rynku i 25 przy ulicach. Doliczył się też sześciu kotłów do pędzenia gorzałki. Od słodu i piwa miasto zapłaciło 26 złotych i 22 grosze. To prawie połowa całego podatku. [44](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n235/mode/1up)
 
 ### Starosta, księżna i pastor
 
@@ -3295,7 +3295,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1858 | 2385 | Bez urzędowego folwarku. [102](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) |
 | 1864 | 2816 | Bez folwarku, w którym mieszkało 260 osób. [108](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n228) |
 | 1867 | 2960 | [94](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
-| 1871 | 2908 | 1379 ewangelików, 1052 katolików, 477 Żydów. Domów 291. [94](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 2908 | 1379 ewangelików, 1052 katolików, 477 Żydów. Domów 291. W tym Sieroczyn: 46 domów i 287 osób. [94](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 3281 | 1588 ewangelików, 1201 katolików, 491 Żydów. [110](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 3358 | 1656 ewangelików, 1330 katolików, 367 Żydów. [111](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) |
 | 1905 | 3531 | 1787 ewangelików, 1499 katolików, 243 Żydów. [112](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
@@ -3713,7 +3713,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 43. [Ks. Paweł Panske (wyd.), Documenta Capitaneatus Slochoviensis (1471–1770), Fontes TNT 28, 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    Obraz = strona + 22. S. 5–6: jarmarki 1504; s. 10–12: przywilej miejski z 28 V 1526; s. 106–109: zamiana gruntów z Hoppami 1637. — Odczyt ze skanu · XII 2026
 
-44. [Źródła dziejowe, t. 23: Prusy Królewskie, rejestr poborowy z 1570 roku, wyd. I. T. Baranowski, 1911](https://jbc.bj.uj.edu.pl/dlibra/publication/798568) · ŁAC  
+44. [Źródła dziejowe, t. 23: Prusy Królewskie, rejestr poborowy z 1570 roku, wyd. I. T. Baranowski, 1911](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n235/mode/1up) · ŁAC  
    S. 216: miasto Człuchów, domy, rzemieślnicy, kotły gorzałczane, suma podatku. — Odczyt ze skanu · XII 2026
 
 45. [Hermann Freytag, Die Reformation in der Starostei Schlochau, Zeitschrift des Westpreußischen Geschichtsvereins 48, 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft48.15875721/page/n0) · DE  
